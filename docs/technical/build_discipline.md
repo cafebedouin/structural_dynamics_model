@@ -355,6 +355,13 @@ one has none.
 > register preference that only ever gets named by the operator is documentation of the operator's
 > attention, not a working control.** At the pass: if the only instances on the ledger are
 > operator-named, demote or retire — do not renew on the strength of the founding case.
+>
+> **RAN 2026-09-13 — outcome: DEMOTED from `CLAUDE.md` (this body kept).** Across on-disk top-level
+> transcripts 2026-08-13 → 2026-08-26 (424 operator messages, ~4,100 assistant text messages), the
+> move was named **zero** times by anyone, so there was no instance of any provenance to keep it on.
+> The founding 2026-08-12 exchange is not on disk. The same read found false-absence and
+> fireable-falsifier self-caught by the model routinely; axis-swap and when-to-stop-verifying were
+> never named either (demotion by ruling, not taken). `audits/2026-09-13_conceded_point_falsifier/WRITEUP.md`.
 
 **The substrate check that ends it fastest — and it is why this repository is a bad place to run
 the move.** Before asking whether X *can* happen, check whether **X is what the last commit did.**

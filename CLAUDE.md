@@ -727,11 +727,6 @@ Full version: BD → *Over-confident moves on the synthesis side*; *When to stop
   must be FIREABLE** (name a world that satisfies it), and a repair that encodes the tested claim
   into the instrument owes a standing probe. (BD → *The relocating confound*; *A falsifier must be
   FIREABLE*.)
-- **(7) A conceded point is not a research question.** Converting a fact that is already the
-  operating condition into a question needing outside evidence — tell: every warrant is shaped
-  like an OUTSIDE while a self-instance sits unused in the transcript. Concede in the register the
-  point was made in. Falsifier attached at adoption (BD → *A conceded point*): load-bearing iff
-  instances found before the September consolidation pass were not operator-flagged.
 
 ## Critical Distinctions
 
