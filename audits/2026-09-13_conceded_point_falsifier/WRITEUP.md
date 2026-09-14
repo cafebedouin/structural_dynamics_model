@@ -8,8 +8,10 @@
   **conceded-point: zero instances named by anyone → the pre-committed outcome fires: demoted from
   `CLAUDE.md`, body kept in `build_discipline.md`.** False-absence and fireable-falsifier are live on
   both sides, with routine unprompted model self-catches. Axis-swap and when-to-stop-verifying were
-  never named by either party; hedging-as-rigor had no genuine instance. **Those three are
-  demotion candidates by operator ruling, not demoted here.**
+  never named by either party (demotion candidates by operator ruling, not demoted here).
+  **Hedging-as-rigor is NOT a candidate:** it had no genuine instance, but the operator reports it
+  lives mainly in essay/insight writing, which this code-and-audit transcript substrate barely
+  exercises. Its zero is a fact about the corpus, not the rule (correction, 2026-09-13).
 
 **Fired:** live — the adoption-time falsifier fired (zero instances of the move named by anyone in window), and its pre-committed outcome changed an always-loaded surface: move (7) removed from `CLAUDE.md`.
 
@@ -92,8 +94,9 @@ What the reading showed that the counts do not:
 - `CLAUDE.md`: move (7) removed from *Over-confident moves*, per the pre-committed rule.
 - `build_discipline.md`: the falsifier block records that it ran, what it found, and the demotion.
   The section body is kept: demotion is not deletion.
-- **Not taken:** demoting axis-swap, when-to-stop-verifying and hedging-as-rigor. The evidence
-  points the same way (never named), but they carry no pre-committed rule, so that is a ruling.
+- **Not taken:** demoting axis-swap and when-to-stop-verifying. The evidence points one way (never
+  named), but they carry no pre-committed rule, so that is a ruling. Hedging-as-rigor is excluded:
+  the substrate does not exercise the register it occurs in (essays), per operator observation.
 
 ## Evidence map
 
