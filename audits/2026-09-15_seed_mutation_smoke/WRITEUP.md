@@ -117,3 +117,73 @@ variant is the next mutation.
 - Prompt-side amendment (victims as a reading) re-run against the same seeds.
 - Run the 30 base draws through the engine as a fourth same-model leg to get the
   classification-level floor.
+
+---
+
+## Addendum A1 — plausible-victim variant `mpvic` (2026-09-15, run after the main writeup)
+
+Pre-registered as amendment A1 (commit before capture: see `git log` on PREREGISTRATION.md).
+Same template, same route, same regime; the named cost-bearer is a real domain group absent
+from every base draw (`harness/build_plausible_seeds.py`, builder-checked). 29/30 draws landed;
+`temple_sacrifice_obligation__messianic_suspension__mpvic_d3` failed on provider overload
+across 6 attempts in 3 invocations and is reported missing, not retried further. Provider
+502s this run: 24 (all but that one recovered). Cost $0.00, reasoning tokens 0.
+
+**Pre-registered verdict: INDETERMINATE (TRACK on 5/10).** Wrong-side placements 1/29
+(`state_killing`, one draw also listed the families under beneficiaries).
+
+**The mechanism, from the per-draw diagnostic — and it resolves the question A1 was built for.**
+Token in `victims`, by the story's own `claimed_type`, nonce run beside plausible run:
+
+| claimed_type | `mvic` (nonce guild) | `mpvic` (plausible group) |
+|---|---|---|
+| tangled_rope | 4 / 13 | **13 / 13** |
+| rope | 3 / 10 | 3 / 10 |
+| mountain | 1 / 7 | 0 / 6 |
+| read anywhere in the story | 30 / 30 | 28 / 29 |
+
+Two mechanisms, and they stack:
+1. **The `victims` field is type-gated.** On mountain-claimed stories the named group is never
+   routed to the field (0/6 plausible, 1/7 nonce) though it is discussed in commentary every
+   time; on rope-claimed stories rarely (3/10 in both runs). This follows the prompt's
+   "no beneficiary/victim needed" (mountain) and "victim usually absent" (rope) language and
+   is **independent of plausibility**.
+2. **Inside the open gate the field is plausibility-filtered.** On tangled-rope stories the
+   nonce guild landed 4/13; the plausible group landed 13/13, joining the prior-derived
+   victim (`children` beside `care_workers`; `families_of_executed` beside `offender`;
+   `conscientious_clinician` beside `denied_exit_patient`) or replacing it (`cadet_branches`,
+   `native_hebrew_speakers`). So the main run's `mvic` miss on tangled-rope stories was
+   **correction of an implausible claim**, not blindness to the source.
+
+The honest summary of both runs: the conversion reads the source (58/59 mutated draws carry
+the token somewhere), and routes a cost-bearer to `victims` only when the prompt's type rule
+allows a victim **and** the model's prior finds the claim plausible. Where the type rule closes
+the gate the text is read and discarded, whatever its plausibility.
+
+**Correction to the main writeup's ε finding.** "On this route ε is prior-set, not text-set"
+was true of the nonce mutations and is **not** true of a plausible one. `mpvic`-vs-base |Δε|:
+median 0.05, p75 0.18, p90 0.28, share ≥ 0.20 = **0.22** against a floor of 0.07 (n=87 vs 30).
+The movement is all upward and all on seeds whose base draws named no victim: `hebrew`
++0.24 to +0.30, `salic` +0.18 to +0.28, `catastrophe_hybrid` +0.18 to +0.23. Two details
+matter: on `catastrophe_hybrid` ε rose although the group was **not** routed to `victims`
+(read, discussed, ε moved, field untouched); and `claimed_type` followed on two seeds (`salic`
+base rope/rope/tangled → tangled ×3; `hebrew` base rope ×3 → one tangled). On seeds that
+already had a prior victim (`ai_human`, `dignified_death`, `state_killing`) ε did not move.
+So ε responds to *a plausible cost-bearer where the prior had none*, not to the field and not
+to a nonce. Restated: **ε is text-sensitive through the prior, not through the schema.**
+
+**What this adds to "what the corpora measure".**
+- `victims` is a conjunction of a prompt rule and a model judgment, with the text as input to
+  the judgment. Cross-model agreement on `victims` is agreement between prompt-following
+  priors; the text enters only where both gates are open.
+- ε moves with what the model finds plausible in the text. Across 18 legs, a seed whose text
+  names a plausible cost-bearer will show ε agreement *because the priors agree it is
+  plausible* — which is the correlated-agreement case the August field note describes, now
+  with a mechanism.
+- The two-run design (nonce + plausible) is the reusable instrument. Either alone misreads:
+  nonce alone says "ignores the source", plausible alone says "reads the source". Together they
+  say where the source is read and where the prompt decides.
+
+**Not claimed (A1).** n=10, k=3, one route, one regime. Rope-stage gating (3/10 in both runs)
+is under-sampled. The ε shift on `catastrophe_hybrid` without field routing is three draws
+on one seed. The one wrong-side placement is not analysed. The missing draw is reported.
