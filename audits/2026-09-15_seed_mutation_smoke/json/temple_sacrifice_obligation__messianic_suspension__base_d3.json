@@ -1,0 +1,119 @@
+{
+  "header": {
+    "constraint_id": "temple_sacrifice_obligation__messianic_suspension__base_d3",
+    "version": "1.0",
+    "generated_date": "2026-06-12",
+    "status": "ACTIVE",
+    "story_uid": "7b31203c-5d9c-4dc0-a9c8-53cd02ae9b54"
+  },
+  "base_properties": {
+    "extractiveness": 0.02,
+    "suppression": 0.01,
+    "theater_ratio": 0.05,
+    "accessibility_collapse": 0.92,
+    "resistance": 0.03,
+    "claimed_type": "mountain",
+    "human_readable": "Temple Sacrifice Obligation: Messianic Suspension Reading",
+    "topic_domain": "religious/halakhic",
+    "emerges_naturally": true,
+    "beneficiaries": [],
+    "victims": [],
+    "vindicated_propositions": [
+      "messianic_restoration_doctrine",
+      "torah_study_as_sacred_maintenance"
+    ]
+  },
+  "stakeholders": [],
+  "six_questions": {
+    "coordination_function": "None — the constraint does not coordinate any action in the present; it holds knowledge and intent in abeyance.",
+    "transfer_function": "No transfer occurs — the obligation is suspended, not transubstantiated into study or other activity.",
+    "absent_voices": "None — there are no parties to the constraint; all agents are analytical observers of the doctrinal structure.",
+    "disappearance_verdict": "world_unchanged",
+    "disappearance_rationale": "If the constraint vanished overnight, no practical change would occur in religious practice or communal life, as no one is currently obligated to perform sacrifices or penalized for non-performance. The knowledge of sacrificial law would remain accessible in texts, but its suspension status would be unknown.",
+    "founding_problem": "The absence of the Temple renders the biblically mandated sacrificial service impossible to perform, creating a gap between divine command and material capacity.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "External corroboration comes from historical and archaeological consensus that the Temple in Jerusalem has not stood since 70 CE, and no functioning sacrificial service exists on the Temple Mount today."
+  },
+  "interval": {
+    "start": 70,
+    "end": 2026
+  },
+  "commentary": {
+    "narrative_context": "This constraint represents the halakhic position that the obligation to perform Temple sacrifices is suspended, not fulfilled or violated, pending the messianic restoration of the Temple. Under this reading, study of sacrificial law is neither compliance with the obligation nor preparation for its fulfillment, but an act of maintaining sacred knowledge in wait for a future restoration. The authority structure defers adjudication entirely to a future messianic event, resulting in negligible extraction and suppression in the present. The constraint functions as a doctrinal placeholder with no current operational impact on agents.",
+    "key_agents": [
+      "analytical_observer: Traditional halakhic authorities who uphold the suspension doctrine as the correct interpretation of Torah in absence of Temple"
+    ],
+    "logic_rationale": "Extractiveness is near-zero (0.02) because no one bears costs or confers benefits from the constraint in the present — the obligation is suspended, not active. Suppression is minimal (0.01) as there are no enforced demands or penalties for non-performance. Theater ratio is low (0.05) because there is minimal performative activity around the constraint; study is pursued for its own sake, not as a proxy for sacrifice. Accessibility collapse is high (0.92) because the sacrificial system, as a divinely ordained structure, leaves no functional alternatives once its theological premises are accepted. Resistance is negligible (0.03) because the constraint imposes no active demands that would provoke opposition.",
+    "directionality_logic": "There are no beneficiaries or victims in the present — the constraint extracts nothing and imposes no costs. All agents are analytical observers with neutral directionality, as the constraint does not govern active behavior or resource flows.",
+    "perspectival_gap": "There is no perspectival gap because the constraint has no active operation; all seats (analytical only) experience it identically as a dormant doctrinal claim with no present-day consequences.",
+    "mandatrophy_analysis": "The constraint avoids mislabeling coordination as extraction by correctly identifying the absence of any coordination function in the present. It is not a Snare because there is no coercion or victim set, and not a Tangled Rope because there is no asymmetric extraction or active enforcement. Its classification as Mountain reflects its status as a structural feature of the halakhic system — a divinely ordained obligation whose applicability is contingent on metaphysical conditions beyond human control."
+  },
+  "omegas": [
+    {
+      "id": "messianic_timing_uncertainty",
+      "question": "When will the messianic restoration occur, and how will that affect the status of the sacrificial obligation?",
+      "resolution_mechanism": "Historical or eschatological evidence pointing to a definite timeline for messianic arrival and Temple restoration.",
+      "impact": "If restoration is imminent, the constraint may transition from suspended to active obligation, increasing extractiveness. If restoration is deemed non-literal or indefinitely deferred, the suspension may become permanent, reinforcing the mountain classification.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Uncertainty over the timing and nature of messianic restoration and its impact on halakhic obligation."
+    },
+    {
+      "id": "study_vs_obligation_relationship",
+      "question": "Does study of sacrificial law in the absence of the Temple constitute fulfillment, preparation, or neither of the biblical obligation?",
+      "resolution_mechanism": "Authoritative halakhic rulings that definitively classify the status of study in relation to the sacrificial obligation.",
+      "impact": "If study is ruled as fulfillment or preparation, the constraint would gain a coordination or transfer function, increasing its extractiveness. If study is confirmed as neither, the suspension reading holds and the constraint remains inert.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Debate over whether Torah study in the absence of the Temple serves as a substitute for sacrificial obligation."
+    }
+  ],
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "study_as_occupation",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "study_as_archiving",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "obligation_suspended_pending_restoration",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "torah_study_as_knowledge_maintenance",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ],
+    "reference_frame": "temple_intact_obligation_active",
+    "drift_state": {
+      "moment": "post_destruction_rabbinic_reformulation",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-09-15",
+    "source_essay": "no_scope_rebuild_mutsmoke",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "nvidia/nemotron-3-super-120b-a12b:free",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=disabled",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

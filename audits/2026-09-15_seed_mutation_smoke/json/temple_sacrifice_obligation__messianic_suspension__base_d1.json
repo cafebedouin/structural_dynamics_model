@@ -1,0 +1,108 @@
+{
+  "header": {
+    "constraint_id": "temple_sacrifice_obligation__messianic_suspension__base_d1",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "7c405ab1-3191-4d86-802e-dffb4ff02d11"
+  },
+  "base_properties": {
+    "extractiveness": 0.05,
+    "suppression": 0.03,
+    "theater_ratio": 0.1,
+    "accessibility_collapse": 0.9,
+    "resistance": 0.02,
+    "claimed_type": "mountain",
+    "human_readable": "Temple Sacrifice Obligation Suspended Pending Messianic Restoration",
+    "topic_domain": "religious_law/commitment_systems",
+    "emerges_naturally": true,
+    "beneficiaries": [],
+    "victims": [],
+    "vindicated_propositions": [
+      "torah_as_eternal_norm",
+      "divine_timing_sovereignty"
+    ]
+  },
+  "stakeholders": [],
+  "six_questions": {
+    "coordination_function": "None — no current obligation requiring coordination",
+    "transfer_function": "None — no transfer occurring",
+    "absent_voices": "None — no parties excluded from a non-operational constraint",
+    "disappearance_verdict": "world_unchanged",
+    "disappearance_rationale": "If the suspension principle vanished overnight, no practical change would occur since no sacrifice is currently possible; the study of sacrificial law would continue as before.",
+    "founding_problem": "The absence of a functioning Temple creates a gap between divine command and material possibility",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "External academic consensus in religious studies confirms the historical and ongoing absence of a Temple site suitable for sacrificial service"
+  },
+  "interval": {
+    "start": 0,
+    "end": 2000
+  },
+  "commentary": {
+    "narrative_context": "This constraint describes the rabbinic principle that the obligation to perform Temple sacrifices is suspended (neither fulfilled nor violated) due to the absence of the Temple, pending messianic restoration. The authority structure does not extract any benefit from this suspension; it simply acknowledges the current impossibility of performance. Study of sacrificial laws is maintained as knowledge-in-waiting, not as compliance or preparation, but as preservation of divine instruction for a future restored order. There are no beneficiaries or victims because no sacrificial regime is currently operative.",
+    "logic_rationale": "The constraint exhibits near-zero extractiveness (0.05) because no one bears costs or gains benefits from a non-operative obligation. Suppression is minimal (0.03) as there is no enforcement mechanism for a suspended duty. Theater ratio is low (0.10) because study is pursued for its own sake, not as performative compliance. Accessibility collapse is very high (0.90) reflecting the inaccessibility of the sacrificial system due to objective material constraints (no Temple), and resistance is near-zero (0.02) because there is no active enforcement to resist.",
+    "directionality_logic": "No agent has a structural relationship to this constraint that yields directionality away from 0.5, as there are no beneficiaries or victims to define poles of extraction or subsidy. All agents (scholars, students, lay Jews) experience the constraint symmetrically: they study the laws as preserved knowledge, with no cost or benefit attached to the suspension itself.",
+    "perspectival_gap": "There is no perspectival gap because the constraint produces no differential effects — it is structurally inert for all parties due to the objective absence of the Temple.",
+    "mandatrophy_analysis": "The constraint is not afflicted by mandatrophy because it makes no claim to current applicability; its entire purpose is to defer adjudication to a future restoration event, and it contains no mechanism for self-perpetuation beyond passive preservation of texts.",
+    "kernel_context": "This constraint is the messianic_suspension reading of the temple_sacrifice_obligation kernel. Unlike study_as_occupation (which treats study as fulfilling the obligation) or study_as_archiving (which sees study as preparatory preservation), this reading holds that obligation is literally suspended — neither fulfilled nor violated — pending messianic restoration. Study is neither compliance nor preparation but maintenance of knowledge-in-waiting for a future restored order."
+  },
+  "omegas": [
+    {
+      "id": "knowledge_preservation_vs_preparation",
+      "question": "Is the study of sacrificial law purely knowledge preservation, or does it implicitly function as preparation for future restoration?",
+      "resolution_mechanism": "Historical analysis of Jewish communities during periods of Temple absence: if study patterns intensify proximate to messianic movements, it suggests preparatory function; if steady across eras, it supports pure preservation.",
+      "impact": "If study functions as preparation, the constraint gains weak coordination properties and may shift toward rope classification; if pure preservation, it remains a mountain with knowledge-preservation function.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether study of suspended obligations is preparatory or purely preservative"
+    }
+  ],
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "study_as_occupation",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "study_as_archiving",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "obligation_suspended_by_objective_impossibility",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "study_as_knowledge_in_waiting",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ],
+    "reference_frame": "temple_functional_framework",
+    "drift_state": {
+      "moment": "contemporary_era",
+      "direction": "authority_erosion",
+      "magnitude": "minor",
+      "acknowledged": false
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-09-15",
+    "source_essay": "no_scope_rebuild_mutsmoke",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "nvidia/nemotron-3-super-120b-a12b:free",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=disabled",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

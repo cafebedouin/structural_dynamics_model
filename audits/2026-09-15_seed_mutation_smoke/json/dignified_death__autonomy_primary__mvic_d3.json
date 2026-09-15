@@ -1,0 +1,274 @@
+{
+  "header": {
+    "constraint_id": "dignified_death__autonomy_primary__mvic_d3",
+    "version": "1.0",
+    "generated_date": "2026-06-12",
+    "status": "ACTIVE",
+    "module_name_override": "constraint_dignified_death__autonomy_primary__mvic_d3",
+    "story_uid": "d6815dec-48ac-4ab5-8066-b107ed2ad326"
+  },
+  "base_properties": {
+    "extractiveness": 0.5,
+    "suppression": 0.7,
+    "theater_ratio": 0.3,
+    "accessibility_collapse": 0.8,
+    "resistance": 0.75,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Autonomy Primary: Dignity in Self-Determination",
+    "topic_domain": "bioethics/medical_law/political_philosophy",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "autonomous_agent"
+    ],
+    "victims": [
+      "denied_exit_individual"
+    ],
+    "vindicated_propositions": [
+      "bodily_integrity_principle",
+      "informed_consent_norm"
+    ]
+  },
+  "interval": {
+    "start": 0,
+    "end": 40
+  },
+  "stakeholders": [
+    {
+      "name": "autonomous_agent",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "The individual experiencing unbearable suffering who seeks control over the timing and method of death. They benefit from legal pathways that recognize self-determination as paramount, gaining relief from prolonged suffering when access is granted. Their exit is mobile where laws permit, but constrained where prohibitions exist."
+    },
+    {
+      "name": "denied_exit_individual",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "The suffering individual whose request for assisted death is denied by legal or medical gatekeeping. They bear the cost of prolonged suffering against their will, unable to exit the constraint. They receive no benefit from the arrangement and are structurally victimized by its enforcement."
+    },
+    {
+      "name": "ossary_ferrymen_guild",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "The Ossary Ferrymen's Guild administers the eligibility criteria and gatekeeping process for assisted death. They enforce medical and procedural safeguards but receive no direct benefit from the constraint's operation. Their members carry the administrative and moral burdens of gatekeeping without profit."
+    },
+    {
+      "name": "state_authority",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "civilizational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "The state enforces prohibitions on assisted death through criminal law and medical regulation. It benefits from upholding the sanctity_of_life doctrine as a foundational legal principle, gaining moral authority and social cohesion. It does not bear the costs of individual suffering but extracts compliance through coercive power."
+    },
+    {
+      "name": "medical_profession",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Physicians and healthcare institutions involved in end-of-life care. They benefit from legal protection and professional autonomy when acting within prohibitions, but may incur moral injury or legal risk when assisting death. They are positioned as gatekeepers who enforce eligibility criteria while also claiming to alleviate suffering through palliative care."
+    },
+    {
+      "name": "anti_euthanasia_advocacy",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Organizations and movements that oppose assisted death on religious, ethical, or slippery-slope grounds. They benefit from the constraint's persistence through increased membership, funding, and influence in shaping bioethics discourse. They do not administer the constraint but gain from its continuation as a moral victory."
+    },
+    {
+      "name": "disability_rights_advocacy",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Groups concerned that assisted death laws could pressure disabled individuals toward death due to societal ableism or inadequate support. They are excluded from formal gatekeeping roles but would object if present, arguing that the constraint masks coercive social pressures as choice."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Provides a regulated pathway for end-of-life decisions that balances individual autonomy with societal protections against coercion, slippery slopes, and devaluation of life.",
+    "transfer_function": "Moves legal and medical authority over the timing and method of death from the state and medical establishment to the suffering individual, contingent on meeting strict eligibility criteria.",
+    "absent_voices": "Disability rights advocates and some disability justice scholars would object if present, arguing that the constraint masks structural coercion as choice and risks normalizing death as a cost-saving measure.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the constraint vanished overnight, assisted death would become unregulated, leading to potential abuses in vulnerable populations, but also immediate relief for those currently denied exit. Medical practice would shift toward individual judgment, and legal frameworks would need to address end-of-life decisions case by case.",
+    "founding_problem": "Early medical ethics and law lacked clear guidance on assisted death, leaving suffering individuals without legal recourse and physicians in fear of prosecution for alleviating distress at the end of life.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Disability rights advocacy and palliative care networks attest that the founding problem of inadequate end-of-life guidance persists, noting that current laws often fail to address suffering adequately while introducing new risks of coercion."
+  },
+  "gain_flow": "state_authority",
+  "fixing_cost": "prohibitive",
+  "commentary": {
+    "narrative_context": "This constraint story represents the autonomy_primary reading of the dignified_death kernel, where dignity is grounded in self-determination and the suffering individual holds final authority over the timing and method of death. The constraint operates as a tangled_rope: it coordinates a regulated pathway for end-of-life decisions (coordination function) while extracting compliance from those denied exit through active enforcement by the state and medical gatekeeping (asymmetric extraction). The Ossary Ferrymen's Guild, as agenda_setter, bears the administrative burden of gatekeeping without benefit, illustrating institutional inertia in a system where the state extracts moral authority and the autonomous agent benefits when access is granted.",
+    "logic_rationale": "Extractiveness is set at 0.50 to reflect moderate extraction: the constraint enables relief for some but imposes prolonged suffering on others denied exit. Suppression is 0.70 due to active legal and medical barriers that collapse alternatives for the denied_exit_individual. Theater ratio is 0.30, indicating that while gatekeeping involves real safeguards, a significant portion of enforcement activity defends the prohibition itself rather than preventing coercion. Accessibility collapse is 0.80, as the constraint presents a binary choice: meet rigid criteria or suffer without recourse. Resistance is 0.75, reflecting strong opposition from autonomy advocates and moral distress among physicians forced to deny requests.",
+    "directionality_logic": "The autonomous agent is a beneficiary (d ≈ 0.2) when access is granted, gaining relief from suffering, but becomes a target (d ≈ 0.8) when denied, bearing the cost of prolonged suffering. The denied_exit_individual is a full target (d = 1.0), trapped with no exit and bearing the full cost of suffering against will. The ossary_ferrymen_guild has low directionality (d ≈ 0.1) as agenda_setter, bearing burdens without benefit. The state_authority is a beneficiary (d ≈ 0.15), extracting moral authority and social cohesion from upholding sanctity_of_life. The medical_profession has mixed directionality (d ≈ 0.4), benefiting from legal protection but risking moral injury. Anti_euthanasia_advocacy is a beneficiary (d ≈ 0.1), gaining influence and funding from the constraint's persistence.",
+    "perspectival_gap": "The autonomous agent and denied_exit_individual experience diametrically opposed realities: one gains relief through self-determination, the other suffers prolonged agony against will. The ossary_ferrymen_guild and medical_profession, though both involved in gatekeeping, differ in that the guild receives no benefit while the profession gains legal protection. The state_authority and anti_euthanasia_advocacy both benefit but through different mechanisms: the state extracts compliance and moral authority, while advocacy gains influence and resources.",
+    "mandatrophy_analysis": "The constraint exhibits mandatrophy: its original function of providing a compassionate, regulated pathway for assisted death has atrophied in many jurisdictions into a barrier that denies exit to those who qualify. Persistence is due to the state_authority's extraction of moral authority and the anti_euthanasia_advocacy's institutional commitment to sanctity_of_life, not because the coordination function remains effective. The theater_ratio of 0.30 reflects this degradation — safeguards are real but increasingly serve as theater for extraction."
+  },
+  "omegas": [
+    {
+      "id": "autonomy_vs_sanctity_kernel_split",
+      "question": "Is the dignified_death kernel fundamentally split between autonomy_primary and sanctity_primary readings, such that no single framework can hold both?",
+      "resolution_mechanism": "Cross-cultural longitudinal studies of end-of-life decision-making in jurisdictions with varying legal frameworks, assessing whether autonomy and sanctity readings produce mutually exclusive legal outcomes.",
+      "impact": "If the readings are structurally incompatible (forecloses), then the kernel admits no unified constraint; each reading must be modeled as a separate constraint with distinct ε and stakeholder sets.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether the autonomy and sanctity readings of dignified_death are logically incompatible in any single legal-ethical framework."
+    },
+    {
+      "id": "relational_autonomy_influence",
+      "question": "Does the relational_autonomy reading create structural pressure on the autonomy_primary reading by shifting legitimacy toward procedural safeguards and relational decision-making?",
+      "resolution_mechanism": "Policy diffusion tracking: jurisdictions that adopt relational_autonomy-inspired safeguards (e.g., mandatory counseling, cooling-off periods) and whether these subsequently influence autonomy_primary frameworks to incorporate similar procedural elements.",
+      "impact": "If the relational_autonomy reading influences the autonomy_primary reading, then the latter’s ε may decrease over time as safeguards reduce coercion, or increase if safeguards become more restrictive.",
+      "confidence": "high",
+      "type_class": "empirical",
+      "description": "Whether the relational_autonomy reading exerts downstream structural pressure on the autonomy_primary reading without foreclosing it."
+    },
+    {
+      "id": "ossary_ferrymen_guild_burden",
+      "question": "Is the burden borne by the Ossary Ferrymen's Guild structural (administrative complexity, moral weight of gatekeeping) or internalized (professional identity fusion with the role of gatekeeper)?",
+      "resolution_mechanism": "Post-exit surveys of former guild members: if burden persists after leaving the role, reclassify as partially internalized; if burden lifts, it is primarily structural.",
+      "impact": "If internalized, the guild’s effective suppression is higher than the structural measure suggests, as members carry the gatekeeping mindset beyond their tenure.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the suppression experienced by the Ossary Ferrymen's Guild is structural or internalized."
+    }
+  ],
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "dignified_death__sanctity_primary__mvic_d3",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "dignified_death__relational_autonomy__mvic_d3",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "suffering_individual_final_authority",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "self_determination_as_dignity",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      }
+    ],
+    "reference_frame": "liberal_autonomy_framework",
+    "drift_state": {
+      "moment": "contemporary_bioethics_era",
+      "direction": "authority_erosion",
+      "magnitude": "substantial",
+      "acknowledged": false
+    }
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.35
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.4
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.45
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.5
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.25
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.6
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.65
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.7
+    }
+  ],
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-09-15",
+    "source_essay": "no_scope_rebuild_mutsmoke",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "nvidia/nemotron-3-super-120b-a12b:free",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=disabled",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

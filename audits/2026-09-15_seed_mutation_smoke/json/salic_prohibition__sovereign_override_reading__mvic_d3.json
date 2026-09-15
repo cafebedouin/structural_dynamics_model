@@ -1,0 +1,257 @@
+{
+  "header": {
+    "constraint_id": "salic_prohibition__sovereign_override_reading__mvic_d3",
+    "version": "1.0",
+    "generated_date": "2026-07-25",
+    "status": "ACTIVE",
+    "module_name_override": "constraint_salic_prohibition__sovereign_override_reading__mvic_d3",
+    "story_uid": "bfff95dc-25ef-4d87-a74e-9fbd6136cf2b"
+  },
+  "base_properties": {
+    "extractiveness": 0.35,
+    "suppression": 0.25,
+    "theater_ratio": 0.45,
+    "accessibility_collapse": 0.65,
+    "resistance": 0.4,
+    "claimed_type": "rope",
+    "human_readable": "Salic Law as revocable positive law subject to sovereign legislative authority",
+    "topic_domain": "political/historical",
+    "requires_active_enforcement": true,
+    "emerges_naturally": false,
+    "beneficiaries": [
+      "dynastic_house",
+      "legislative_authority"
+    ],
+    "victims": [
+      "female_heirs",
+      "ossary_ferrymen_guild"
+    ],
+    "vindicated_propositions": [
+      "sovereign_prerogative_in_succession_law",
+      "legitimacy_through_defensive_war"
+    ]
+  },
+  "interval": {
+    "start": 500,
+    "end": 1500
+  },
+  "stakeholders": [
+    {
+      "name": "dynastic_house",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Gains predictable succession through male-preference primogeniture, reducing internal conflict over inheritance. Relies on the law for stability but accepts sovereign override via Pragmatic Sanction when necessary to secure female-line succession."
+    },
+    {
+      "name": "legislative_authority",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Possesses the sovereign power to suspend or modify the Salic prohibition via legislative act (e.g., Pragmatic Sanction). Uses this power to secure dynastic continuity when male heirs are absent, framing override as necessary for realm stability."
+    },
+    {
+      "name": "female_heirs",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "identity_locked",
+      "spatial_scope": "continental",
+      "situation": "Excluded from succession under Salic Law unless a sovereign override permits it. Their exclusion is absolute without override, but they possess no independent means to alter the law. Identity is fused with dynastic legitimacy, making exit unthinkable without abandoning claims to throne."
+    },
+    {
+      "name": "ossary_ferrymen_guild",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Bears the cost of maintaining the legal fiction through hereditary duty to ferry corpses across the Ossary River as part of death rituals tied to royal burial. Receives no benefit from the succession rule and cannot exit the guild due to hereditary obligation and social stigma."
+    },
+    {
+      "name": "rebel_factions",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Challenge successions that violate Salic Law, arguing for restoration of the pure rule. They would benefit from a return to strict male-only succession but lack the power to enforce it without sovereign backing."
+    },
+    {
+      "name": "dynastic_historians",
+      "role": "observer",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "continental",
+      "situation": "Record and interpret succession events, providing legitimacy narratives for both compliant and overridden successions. Their scholarship influences how the law is perceived but does not directly alter its operation."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Prevents succession disputes by establishing a clear, predictable rule for inheritance that reduces fratricidal conflict over the throne.",
+    "transfer_function": "Moves the right to inherit the throne from female line to male line, unless overridden by sovereign legislative act, thereby consolidating power in agnatic lines.",
+    "absent_voices": "Female heirs and the Ossary Ferrymen's Guild would object if present; female heirs are excluded from succession debates, and the guild's hereditary duty keeps them from influencing inheritance law.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the Salic prohibition vanished overnight, succession would follow cognatic principles, allowing female-line inheritance and altering dynastic alliances. Rival claims would multiply, increasing conflict until a new equilibrium emerges, likely favoring proximity to power over strict lineage.",
+    "founding_problem": "Early Frankish kingdoms suffered from violent succession conflicts where daughters and distant relatives challenged kings, leading to civil war and realm fragmentation.",
+    "founding_problem_status": "dead",
+    "founding_problem_corroboration": "Contemporary chronicles from non-Frankish territories (e.g., Lombard and Visigothic records) attest that the founding problem of violent succession conflict was resolved in those regions by adopting Salic-like rules, independent of Frankish influence."
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 500,
+      "value": 0.2
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 750,
+      "value": 0.25
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1000,
+      "value": 0.3
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1250,
+      "value": 0.33
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1500,
+      "value": 0.35
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 500,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 750,
+      "value": 0.35
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1000,
+      "value": 0.4
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1250,
+      "value": 0.42
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1500,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 500,
+      "value": 0.15
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 750,
+      "value": 0.18
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1000,
+      "value": 0.22
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1250,
+      "value": 0.24
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1500,
+      "value": 0.25
+    }
+  ],
+  "commentary": {
+    "narrative_context": "Salic Law, originating as a Frankish inheritance custom, functioned as a coordination device to prevent succession disputes by excluding female lines. Under the sovereign_override_reading, it is understood as revocable positive law subject to legislative authority, permitting exceptions like the Pragmatic Sanction to secure dynastic continuity. The dynastic house benefits from stability, the legislative authority exercises override power, female heirs bear exclusion as identity-locked costs, and the Ossary Ferrymen's Guild bears trapped costs through hereditary death rituals.",
+    "logic_rationale": "Extraction is moderate (0.35) because the law primarily coordinates succession, with extractive effects limited to excluded female heirs and the ferrymen's guild. Suppression is low (0.25) because alternatives (cognatic succession) exist and are only suppressed via sovereign will, not inherent to the rule. Theater ratio is elevated (0.45) due to performative rituals like the Ossary ferry duty, which persists despite diminished functional relevance to succession. Measurements show gradual increase in all metrics as sovereign overrides became more frequent and ritual burdens persisted.",
+    "directionality_logic": "The dynastic house is a beneficiary (low d) as it gains stability from predictable succession. The legislative authority is the agenda_setter with constrained exit, able to override but bound by tradition. Female heirs are identity-locked payers (high d) due to fused identity with dynastic legitimacy. The Ossary Ferrymen's Guild is trapped, bearing costs through hereditary duty with no exit. Rebel factions are excluded but not coordinated, seeking restoration of the pure rule.",
+    "perspectival_gap": "The legislative authority sees the constraint as a tool it wields for coordination; female heirs experience it as an identity-locked barrier to legitimacy; the Ossary Ferrymen's Guild experiences trapped cost from hereditary duty. These divergent experiences arise from differing exit options and structural roles, not from power alone.",
+    "mandatrophy_analysis": "The Salic prohibition persists not because it is indispensable coordination, but because sovereign override preserves its utility while allowing flexibility. It is not a snare, as the coordination function is genuine and not merely cover for extraction. It is not a piton, as the legislative authority still derives functional benefit from stability. It is a Rope with mild extractive elements, where the core coordination function remains intact but is layered with asymmetric costs and performative maintenance.",
+    "kernel_context": "This constraint is the sovereign_override_reading of the salic_prohibition kernel. It holds that Salic Law is revocable positive law subject to sovereign legislative authority, permitting female succession via acts like the Pragmatic Sanction. Sibling readings include the immutable_mandate_reading (Salic Law as irrevocable natural/divine law) and the cognatic_reversion_reading (Salic Law as a Frankish anachronism never binding on non-Frankish territories)."
+  },
+  "omegas": [
+    {
+      "id": "sovereign_override_legitimacy",
+      "question": "Does the sovereign's power to override Salic Law derive from inherent authority or from societal acceptance of the override as necessary for realm stability?",
+      "resolution_mechanism": "Analysis of contemporaneous justifications for Pragmatic Sanctions: if overrides are framed as emergency necessities accepted by nobles and clergy, legitimacy is sociological; if framed as inherent sovereign prerogative, it is authoritative.",
+      "impact": "If legitimacy is sociological, the constraint operates as conditional coordination dependent on elite consensus; if authoritative, the sovereign's power to modify succession law is structurally greater, increasing extraction potential.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Source of legitimacy for sovereign override of succession law"
+    },
+    {
+      "id": "ferrymen_guild_persistence",
+      "question": "Why does the Ossary Ferrymen's Guild persist in its hereditary duty despite the diminishing functional link between ferry duty and royal succession?",
+      "resolution_mechanism": "Investigation of guild records and social stigma data: if persistence is due to shame or exclusion from other livelihoods, it is internalized; if due to legal enforcement or economic dependence on guild privileges, it is structural.",
+      "impact": "If persistence is internalized, the suppression experienced by the guild is higher than the structural measure suggests, as members carry the duty psychologically even if legally released.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether the Ossary Ferrymen's Guild's duty is structurally enforced or internalized"
+    }
+  ],
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "immutable_mandate_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "cognatic_reversion_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "sovereign_can_modify_succession_law",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "dynastic_stability_requires_male_preference",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ],
+    "reference_frame": "agnatic_patriarchal_norm",
+    "drift_state": {
+      "moment": "post_pragmatic_sanction_era",
+      "direction": "practice_drift",
+      "magnitude": "minor",
+      "acknowledged": true
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-09-15",
+    "source_essay": "no_scope_rebuild_mutsmoke",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "nvidia/nemotron-3-super-120b-a12b:free",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=disabled",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

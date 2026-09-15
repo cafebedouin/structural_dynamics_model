@@ -1,0 +1,102 @@
+{
+  "header": {
+    "constraint_id": "price_formation_kernel__naturalist_reading__base_d3",
+    "version": "1.0",
+    "generated_date": "2026-06-11",
+    "status": "ACTIVE",
+    "story_uid": "eb9d7b8e-2f42-46c2-9b38-4595aa4a2a65"
+  },
+  "base_properties": {
+    "extractiveness": 0.05,
+    "suppression": 0.05,
+    "theater_ratio": 0.02,
+    "accessibility_collapse": 0.9,
+    "resistance": 0.05,
+    "claimed_type": "mountain",
+    "human_readable": "Naturalist Reading of Price Formation Kernel",
+    "topic_domain": "political_economy/housing_markets",
+    "emerges_naturally": true,
+    "beneficiaries": [],
+    "victims": []
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "commentary": {
+    "narrative_context": "Price formation operates as a natural equilibrium process reflecting objective scarcity and subjective preference, independent of institutional interference. The naturalist reading asserts that market prices emerge from decentralized voluntary exchange, with interventions creating deadweight loss rather than correcting market failures. This contrasts with institutional, financialization, and georgist readings which view price formation as socially constructed, financially distorted, or rent-split respectively.",
+    "key_agents": [
+      "market_participants: buyers and sellers in housing transactions (powerless/individual, biographical horizon, constrained exit) — engage in voluntary exchange",
+      "policy_interveners: governments and central banks (institutional/powerful, generational horizon, arbitrage exit) — attempt to influence prices through regulation",
+      "analytical_observers: economists and theorists (analytical power, civilizational horizon, analytical exit) — interpret price signals"
+    ],
+    "logic_rationale": "Extractiveness is minimal (0.05) as price formation under this reading reflects objective scarcity without systematic transfer. Suppression is low (0.05) as alternatives persist in unregulated markets. Accessibility collapse is high (0.90) because the price mechanism efficiently coordinates alternatives; resistance is low (0.05) as the natural process faces little organized opposition. Theater ratio is negligible (0.02) as there is little performative activity — the process is largely functional.",
+    "directionality_logic": "No structural beneficiaries or victims exist — price formation is a spontaneous coordination mechanism. Market participants experience symmetric costs and benefits (d ≈ 0.5). Policy interveners may attempt influence but lack structural power to sustain extraction (d ≈ 0.5). Analytical observers are neutral interpreters.",
+    "perspectival_gap": "Market participants see prices as signals of scarcity; policy interveners see them as levers to manipulate; analytical observers see equilibrium tendencies. The naturalist reading holds that only the participant view aligns with the constraint's deep structure.",
+    "mandatrophy_analysis": "The naturalist reading sees no mandatrophy — price formation as a natural equilibrium requires no maintenance. Any perceived need for intervention stems from misidentifying the constraint as constructed rather than discovered.",
+    "kernel_context": "This constraint is the naturalist reading of the price_formation_kernel. It views price formation as a natural equilibrium process reflecting objective scarcity and preference, contrasting with the institutional_reading (socially constructed), financialization_reading (credit-driven), and georgist_reading (land rent vs improvement value)."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "expertise",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "price_formation_kernel__institutional_reading__base_d3",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "price_formation_kernel__financialization_reading__base_d3",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "price_formation_kernel__georgist_reading__base_d3",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "price_equals_marginal_social_cost",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "interventions_create_deadweight_loss",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ],
+    "reference_frame": "classical_equilibrium_framework",
+    "drift_state": {
+      "moment": "contemporary",
+      "direction": "authority_erosion",
+      "magnitude": "substantial",
+      "acknowledged": false
+    }
+  },
+  "omegas": [
+    {
+      "id": "natural_vs_constructed_price",
+      "question": "Is price formation fundamentally a natural equilibrium process or a socially constructed outcome?",
+      "resolution_mechanism": "Comparative analysis of price formation in heavily regulated vs. deregulated housing markets over extended periods, controlling for confounding factors.",
+      "impact": "If natural, price signals reflect scarcity and interventions distort; if constructed, prices reflect power relations and can be intentionally shaped.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether price discovery is natural or socially mediated"
+    }
+  ],
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-09-15",
+    "source_essay": "no_scope_rebuild_mutsmoke",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "nvidia/nemotron-3-super-120b-a12b:free",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=disabled",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

@@ -82,9 +82,10 @@ def main():
     ap.add_argument("--leg", default="mutsmoke")
     ap.add_argument("--responses", default=None, help="override raw responses dir")
     ap.add_argument("--json-out", default=None)
+    ap.add_argument("--repaired", default=None, help="override repaired-stories dir (json_<leg>)")
     a = ap.parse_args()
     resp_dir = Path(a.responses) if a.responses else ROOT / "outputs" / f"no_scope_runs_{a.leg}" / "responses"
-    repaired_dir = ROOT / f"json_{a.leg}"
+    repaired_dir = Path(a.repaired) if a.repaired else ROOT / f"json_{a.leg}"
     if not resp_dir.exists():
         sys.exit(f"no responses dir: {resp_dir}")
 

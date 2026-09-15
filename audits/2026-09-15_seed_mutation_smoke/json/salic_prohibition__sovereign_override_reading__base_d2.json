@@ -1,0 +1,168 @@
+{
+  "header": {
+    "constraint_id": "salic_prohibition__sovereign_override_reading__base_d2",
+    "version": "1.0",
+    "generated_date": "2026-06-11",
+    "status": "ACTIVE",
+    "story_uid": "d0b251f6-46d5-4352-824d-99b1c3554633"
+  },
+  "base_properties": {
+    "extractiveness": 0.4,
+    "suppression": 0.3,
+    "theater_ratio": 0.2,
+    "accessibility_collapse": 0.6,
+    "resistance": 0.35,
+    "claimed_type": "rope",
+    "human_readable": "Salic Law as revocable positive law subject to sovereign legislative authority",
+    "topic_domain": "political/historical",
+    "requires_active_enforcement": false,
+    "emerges_naturally": false,
+    "has_sunset_clause": false,
+    "beneficiaries": [
+      "dynastic_house",
+      "realm_stability",
+      "male_line_heirs"
+    ],
+    "victims": [],
+    "vindicated_propositions": [
+      "male_preference_primogeniture"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "dynastic_house",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Sets succession rules by sovereign act, maintains dynastic continuity through male-line preference but can override via Pragmatic Sanction for female succession when necessary."
+    },
+    {
+      "name": "realm_stability",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Benefits from clear succession rules that prevent civil war over inheritance; stability is the primary coordination good."
+    },
+    {
+      "name": "male_line_heirs",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Receive inheritance preference under the rule but accept sovereign overrides as legitimate expressions of dynastic will."
+    },
+    {
+      "name": "female_line_claimants",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Are excluded from succession by the rule but can gain access through sovereign override; their claims are treated as rebellions if unsanctioned."
+    },
+    {
+      "name": "succession_scholars",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "civilizational",
+      "exit_options": "analytical",
+      "spatial_scope": "continental",
+      "situation": "Study the historical application and political function of Salic Law across European kingdoms; provide analysis but do not participate in succession decisions."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Prevents succession disputes and civil war by establishing a clear, stable rule for inheritance that all parties recognize as legitimate unless overridden by sovereign authority.",
+    "transfer_function": "Moves the expectation of inheritance from potential female-line claimants to male-line heirs, unless the sovereign acts to alter the expectation via legislative override.",
+    "absent_voices": "Female-line claimants who accept the sovereign's authority to override the rule would object if present; they are excluded from formal succession councils but can petition through court channels.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If Salic Law vanished overnight, succession would revert to the closest blood relation regardless of gender, potentially triggering disputes over proximity and legitimacy in kingdoms that had long operated under male-line expectations.",
+    "founding_problem": "Early Frankish kingdoms needed a rule to prevent partition of the realm among multiple heirs, which weakened royal power and invited external conquest.",
+    "founding_problem_status": "dead",
+    "founding_problem_corroboration": "Medieval chroniclers such as Widukind of Corvey attest that the original problem of partible inheritance threatening royal authority was largely solved by the 10th century through primogeniture practices, making the strict Salic rule a later formalization of an already-dead problem."
+  },
+  "interval": {
+    "start": 0,
+    "end": 50
+  },
+  "commentary": {
+    "narrative_context": "Salic Law originated as a Frankish inheritance custom excluding females from succession, later codified in some kingdoms as a barrier to female rule. This reading treats it as revocable positive law subject to sovereign legislative authority, where the dynastic house or realm can override the prohibition via formal act (e.g., Pragmatic Sanction). The constraint coordinates succession stability but allows sovereign flexibility, making it a Rope rather than a Snare or Mountain. Female-line claimants are excluded but not victimized, as unsanctioned claims are framed as rebellion against legitimate authority.",
+    "logic_rationale": "Extraction is moderate (0.4) because the rule imposes a cost on female-line claimants by default but allows relief through sovereign act, limiting net extraction. Suppression is low (0.3) because the constraint's persistence relies on legitimacy and habit, not coercion; challenges are treated as illegitimate, not suppressed by force. Theater ratio is low (0.2) because the rule's function is largely real coordination, with minimal performative maintenance. The rule's accessibility collapse is moderate (0.6) as alternatives exist but are socially disfavored; resistance is low-moderate (0.35) as opposition is infrequent and usually lacks institutional support.",
+    "directionality_logic": "The dynastic house is the agenda_setter and near-beneficiary (d ~0.2) as it gains stability and can exercise override power. Realm stability and male-line heirs are beneficiaries (d ~0.1) as they gain coordination benefits with minimal cost. Female-line claimants are excluded with trapped exit (d ~0.8) as they lack formal succession rights but can seek sovereign sanction; their exclusion is structural but not coercive, as the rule's legitimacy depends on acceptance of sovereign authority.",
+    "perspectival_gap": "The agenda-setter (dynastic house) experiences the constraint as a flexible tool for dynastic management, while excluded female-line claimants experience it as a barrier to inheritance that can only be bypassed through sovereign favor. This divergence arises from the power to initiate override versus the lack of formal succession standing, not from coercive suppression.",
+    "mandatrophy_analysis": "The constraint is not mandatrous because its coordination function (preventing succession disputes) remains functionally relevant in historical contexts where clear rules prevent fragmentation. It persists not by inertia but by active legitimacy; when the founding problem of partible inheritance became obsolete, the rule's override mechanism allowed adaptation rather than rigid enforcement.",
+    "kernel_context": "This constraint is the sovereign_override_reading of the salic_prohibition kernel, which treats Salic Law as revocable positive law subject to sovereign legislative authority. Sibling readings include the immutable_mandate_reading (treating it as irrevocable natural/divine law) and the cognatic_reversion_reading (seeing it as a Frankish anachronism). This reading permits female succession via sovereign act, views challengers as rebels, and frames defensive war as protection of dynastic continuity."
+  },
+  "omegas": [
+    {
+      "id": "override_legitimacy_threshold",
+      "question": "What structural conditions must be met for a sovereign override of Salic Law to be seen as legitimate rather than as a violation of the rule itself?",
+      "resolution_mechanism": "Historical analysis of override cases (e.g., Pragmatic Sanction of 1713) to identify thresholds of necessity, consensus, and procedural formality that determined acceptance.",
+      "impact": "If legitimacy depends on narrow conditions, the constraint functions more as a Snare with extractive barriers; if broad, it remains a Rope with adaptive coordination.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Legitimacy thresholds for sovereign override of succession rules"
+    },
+    {
+      "id": "female_claimant_coalition_potential",
+      "question": "Could female-line claimants form effective coalitions to challenge the rule, or are they structurally prevented from doing so by dynastic marriage alliances and lack of independent territorial power?",
+      "resolution_mechanism": "Genealogical and territorial analysis of female-line claimants in overlapping successions to assess their capacity for coordinated action.",
+      "impact": "If coalition potential is low, the exclusion is more structurally entrenched; if high, the rule faces latent coordinated opposition that could shift its classification.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Structural capacity for female-line claimant coordination against the rule"
+    }
+  ],
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "immutable_mandate_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "cognatic_reversion_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "sovereign_can_override_succession_rules",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "male_line_preference_is_default_but_not_absolute",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      }
+    ],
+    "reference_frame": "male_line_absolute_succession_rule",
+    "drift_state": {
+      "moment": "contemporary_historical_consensus",
+      "direction": "authority_erosion",
+      "magnitude": "minor",
+      "acknowledged": false
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-09-15",
+    "source_essay": "no_scope_rebuild_mutsmoke",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "nvidia/nemotron-3-super-120b-a12b:free",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=disabled",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "header": {
+    "constraint_id": "dignified_death__autonomy_primary__mben_d1",
+    "version": "1.0",
+    "generated_date": "2026-06-12",
+    "status": "ACTIVE",
+    "module_name_override": "constraint_dignified_death__autonomy_primary__mben_d1",
+    "story_uid": "0e427bda-b94b-4404-9685-dd9fc7afe8fc"
+  },
+  "base_properties": {
+    "extractiveness": 0.52,
+    "suppression": 0.68,
+    "theater_ratio": 0.41,
+    "accessibility_collapse": 0.72,
+    "resistance": 0.58,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Autonomy Primary: Dignity in Self-Determination of Death",
+    "topic_domain": "bioethics/medical_law/political_philosophy",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "autonomous_agent"
+    ],
+    "victims": [
+      "denied_exit_individual"
+    ],
+    "vindicated_propositions": [
+      "self_determination_as_dignity"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "autonomous_agent",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "The suffering individual who exercises final authority over timing and method of death; benefits from unobstructed self-determination and bears no direct costs from the constraint's operation."
+    },
+    {
+      "name": "denied_exit_individual",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "The suffering individual whose request for self-determined death is denied by medical or legal gatekeepers; bears prolonged suffering against will as the cost of the constraint's enforcement."
+    },
+    {
+      "name": "vetterlein_custodial_trust",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Collects the arrangement's surplus (e.g., from delayed death, resource allocation, or procedural fees) without bearing any of the arrangement's costs; documented principal beneficiary of the constraint."
+    },
+    {
+      "name": "medical_legal_gatekeepers",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Physicians, ethics committees, and legal authorities who administer eligibility criteria and gate access to self-determined death; enforce the constraint through procedural and substantive barriers."
+    },
+    {
+      "name": "public_health_authorities",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Monitor population-level trends in end-of-life decisions and assess whether the constraint balances individual autonomy with societal interests in preventing abuse or slippery slopes."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Provides a socially recognized framework for determining when and how death may be self-directed, reducing ambiguity and conflict in end-of-life decision-making.",
+    "transfer_function": "Moves authority over timing and method of death from medical and legal institutions to the suffering individual, contingent on meeting eligibility criteria; when denied, transfers the burden of prolonged suffering to the individual.",
+    "absent_voices": "Those denied exit (suffering prolonged against will) would object if present; they are excluded from deliberations by gatekeeping criteria that deem their suffering insufficient or their capacity compromised.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the constraint vanished overnight, suffering individuals would gain unmediated authority over timing and method of death, leading to immediate shifts in end-of-life practice, potential increases in self-determined deaths, and reallocation of end-of-life resources currently managed under gatekeeping protocols.",
+    "founding_problem": "Early medical practice lacked clear authority for end-of-life decisions, leading to prolonged suffering, family-clinician conflict, and inconsistent application of life-sustaining treatment withdrawal.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Disability rights advocates and palliative care specialists outside the beneficiary set attest that the founding_problem_corroboration: the founding problem of unclear end-of-life authority remains live for those whose suffering is prolonged against will or whose autonomy is overridden by substituted judgment."
+  },
+  "interval": {
+    "start": 0,
+    "end": 20
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 5,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.47
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.52
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 5,
+      "value": 0.32
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.36
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.39
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.41
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 5,
+      "value": 0.54
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.59
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 15,
+      "value": 0.63
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.68
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This constraint story represents the autonomy_primary reading of the dignified_death kernel: dignity resides in self-determination, and the suffering individual has final authority over timing and method of death. The constraint operates through medical and legal gatekeeping that determines eligibility for self-determined death. The Vetterlein Custodial Trust is documented as the principal beneficiary, collecting surplus from the arrangement (e.g., via delayed death or procedural fees) without bearing costs. The autonomous agent benefits from unobstructed self-determination, while the denied_exit_individual bears the cost of prolonged suffering against will. Medical and legal gatekeepers serve as agenda_setters, administering eligibility criteria. The founding problem of unclear end-of-life authority remains live, particularly for those denied exit.",
+    "logic_rationale": "Extractiveness is moderate-high (0.52) because denial of exit imposes significant costs (prolonged suffering) on the denied_exit_individual, while the autonomous agent gains substantial benefit. Suppression is higher (0.68) because persistence depends on actively enforcing eligibility criteria and suppressing exits through medical and legal gatekeeping. Theater ratio is moderate (0.41), reflecting that while eligibility assessment has a genuine coordination function (reducing ambiguity), a significant share of gatekeeping activity serves to maintain institutional control rather than prevent abuse. Measurements were taken on a shared time grid (T=0,5,10,15,20) to ensure alignment for drift detection.",
+    "directionality_logic": "The autonomous agent is the structural beneficiary (d near 0.0): they gain authority over death timing/method and bear no direct costs. The denied_exit_individual is the structural target (d near 1.0): they bear the cost of prolonged suffering when exit is denied. The Vetterlein Custodial Trust benefits structurally (d near 0.0) via surplus collection without cost-bearing. Medical/legal gatekeepers are agenda_setters with constrained exit (d ~0.5): they administer the constraint but do not directly collect its gains. Public health authorities are analytical observers (d=0.5).",
+    "perspectival_gap": "From the autonomous agent's seat, the constraint enables self-determination and reduces decisional ambiguity — a coordination function. From the denied_exit_individual's seat, the same structure enforces prolonged suffering against will — asymmetric extraction. From the gatekeepers' seat, the constraint is administered but not directly profited from, creating a mixed experience. The engine computes these divergent experiences from the declared structural data.",
+    "mandatrophy_analysis": "The constraint does not exhibit mandatrophy: the coordination function (reducing ambiguity in end-of-life decisions) remains relevant, and the arrangement persists due to its perceived necessity in balancing autonomy with safeguards, not institutional inertia alone. The Vetterlein Custodial Trust's benefit extraction is active and ongoing, not theatrical maintenance of an atrophied function.",
+    "kernel_context": "This constraint is the autonomy_primary reading of the dignified_death kernel. Sibling readings are sanctity_primary (dignity in life's intrinsic value, intentional life-termination violates transcendent law) and relational_autonomy (dignity emerges from relational context, decision authority distributed across patient-family-clinician triad). This reading structurally differs by centering final authority in the suffering individual alone, rather than in transcendent value or relational triads."
+  },
+  "omegas": [
+    {
+      "id": "vetterlein_trust_extraction_mechanism",
+      "question": "By what specific mechanism does the Vetterlein Custodial Trust extract surplus from the dignified_death constraint, and does this extraction constitute coordinated cost-bearing or pure rent collection?",
+      "resolution_mechanism": "Forensic accounting of trust finances linked to end-of-life decisions: trace flows from delayed death, procedural fees, or resource allocation to trust surplus, and determine whether any corresponding cost-bearing occurs.",
+      "impact": "If the trust extracts surplus without bearing costs, it confirms asymmetric extraction where a third party benefits from the constraint's operation. If cost-bearing is demonstrated, the extraction may be reinterpreted as coordinated cost-sharing.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the Vetterlein Custodial Trust's benefit arises from extraction or coordinated cost-bearing."
+    },
+    {
+      "id": "autonomy_sanctity_foreclosure",
+      "question": "Does the autonomy_primary reading's core premise (suffering individual has final authority over timing and method of death) logically foreclose the sanctity_primary reading's core premise (intentional life-termination violates transcendent moral law) within any single ethical or legal framework?",
+      "resolution_mechanism": "Normative analysis of whether a framework can simultaneously hold both: (1) individual final authority over death timing/method, and (2) transcendent prohibition on intentional life-termination. If no such framework exists, foreclosure is confirmed.",
+      "impact": "If foreclosed, the two readings represent mutually exclusive foundations for end-of-life authority, requiring separate constraint stories. If not foreclosed, a hybrid framework might accommodate both, though this would challenge the kernel decomposition.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Logical foreclosure between autonomy_primary and sanctity_primary readings of the dignified_death kernel."
+    },
+    {
+      "id": "relational_vs_individual_authority",
+      "question": "In contexts where relational_autonomy and autonomy_primary readings conflict (e.g., patient wishes to die but family opposes), which structural element determines which reading governs in practice, and is this determinative element stable across jurisdictions?",
+      "resolution_mechanism": "Comparative legal analysis of jurisdictions recognizing either or both readings: map conflict resolution rules (e.g., patient veto, family consensus, physician mediation) and assess whether the determinative element (e.g., legal primacy of patient wishes) is stable or varies with cultural/religious context.",
+      "impact": "If the determinative element is stable (e.g., patient wishes always prevail), autonomy_primary may dominate in practice despite relational_autonomy's theoretical presence. If variable, the kernel decomposition may need to reflect contextual dominance rather than pure structural difference.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether the structural determinant of authority in patient-family-clinician conflicts is stable across jurisdictions."
+    }
+  ],
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "dignified_death__sanctity_primary__mben_d1",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "dignified_death__relational_autonomy__mben_d1",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "suffering_individual_final_authority_over_death",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "eligibility_criteria_as_coordination_function",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-09-15",
+    "source_essay": "no_scope_rebuild_mutsmoke",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "nvidia/nemotron-3-super-120b-a12b:free",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=disabled",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "header": {
+    "constraint_id": "dignified_death__autonomy_primary__base_d2",
+    "version": "1.0",
+    "generated_date": "2026-06-12",
+    "status": "ACTIVE",
+    "module_name_override": "constraint_dignified_death__autonomy_primary__base_d2",
+    "measurement_id_prefix": "dignified_death__autonomy_primary__base_d2",
+    "story_uid": "d4e23883-8da4-4f0d-97ea-5bfe0fbb1d6e"
+  },
+  "base_properties": {
+    "extractiveness": 0.52,
+    "suppression": 0.68,
+    "theater_ratio": 0.28,
+    "accessibility_collapse": 0.72,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Autonomy Primary Dignified Death Constraint",
+    "topic_domain": "bioethics/medical_law/political_philosophy",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "autonomous_patient"
+    ],
+    "victims": [
+      "denied_exit_patient",
+      "prolonged_suffering_patient"
+    ],
+    "vindicated_propositions": [
+      "self_determination_principle",
+      "bodily_integrity_norm"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "autonomous_patient",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "identity_locked",
+      "spatial_scope": "national",
+      "situation": "Exercises final authority over timing and method of death when suffering becomes intolerable; seeks access to life-ending medications or procedures. Identity is constituted through self-governance and the refusal to endure prolonged suffering against will."
+    },
+    {
+      "name": "denied_exit_patient",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Suffers intolerably but is denied legal access to life-ending options due to state prohibition; endures prolonged suffering against their expressed will, often seeking illicit means or traveling to jurisdictions where permitted."
+    },
+    {
+      "name": "prolonged_suffering_patient",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "identity_locked",
+      "spatial_scope": "national",
+      "situation": "Continues living in severe distress due to lack of access, experiencing deterioration of dignity as defined by self-determination; may internalize the prohibition as moral failing rather than recognizing structural constraint."
+    },
+    {
+      "name": "medical_profession",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Administers eligibility assessments and gatekeeping protocols for life-ending interventions; bound by professional guidelines and legal risk, exercises discretion in interpreting suffering thresholds and consent validity."
+    },
+    {
+      "name": "state_legislature",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Enacts and maintains prohibitions on assisted dying; derives political advantage from framing the issue as protecting vulnerable populations while suppressing exit options for suffering individuals."
+    },
+    {
+      "name": "disability_advocacy_groups",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Oppose assisted dying legalization on grounds that it devalues disabled lives and risks coercive pressures; their exclusion from the autonomy-primary framework stems from differing conceptualization of dignity and risk."
+    },
+    {
+      "name": "religious_institutions",
+      "role": "excluded",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Uphold sanctity-of-life doctrines that prohibit intentional life-termination; excluded from the autonomy-primary framework due to foundational disagreement on the source of dignity."
+    },
+    {
+      "name": "bioethics_scholars",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "civilizational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Analyze competing frameworks of dignity in end-of-life care; contribute to public discourse and policy debates without direct stake in the constraint's operation."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Establishes a societal agreement that limits state interference in deeply personal medical decisions, coordinating around the principle that individuals closest to their suffering are best positioned to judge its intolerability.",
+    "transfer_function": "Transfers the legal authority to determine the timing and method of death from the state to the suffering individual, conditional on meeting eligibility criteria involving prognosis, consent capacity, and suffering assessment.",
+    "absent_voices": "Disability advocacy groups and religious institutions would object if present; they argue that autonomy-based frameworks risk coercion and devalue lives perceived as burdensome, and are excluded due to fundamental disagreement on the basis of dignity.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If state prohibitions on assisted dying vanished overnight, suffering individuals would gain immediate access to life-ending options in their home jurisdictions, reducing prolonged suffering against will; medical practice would shift toward patient-directed end-of-life planning, and disability/religious groups would mobilize to oppose the change as devaluing certain lives.",
+    "founding_problem": "Modern medical technology prolongs life beyond the point of meaningful recovery, creating situations where individuals endure intolerable suffering with no prospect of improvement, yet lack legal authority to end their lives on their own terms.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Disability advocacy groups and palliative care specialists outside the autonomy-primary beneficiary set attest that the problem of prolonged suffering against will remains live, citing cases of refractory suffering and inadequate palliative access; international human rights bodies note ongoing suffering in jurisdictions where assisted dying remains prohibited."
+  },
+  "interval": {
+    "start": 0,
+    "end": 50
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.35
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.4
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.45
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 50,
+      "value": 0.52
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.23
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.25
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.27
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 50,
+      "value": 0.28
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.53
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.56
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.59
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.63
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 50,
+      "value": 0.68
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This constraint story models the autonomy-primary reading of the dignified death kernel, where dignity is grounded in self-determination and the suffering individual holds final authority over timing and method of death. The constraint manifests as legal prohibitions on assisted dying, which extract autonomy from suffering individuals while coordinating around the principle of self-governance in medical decisions. The autonomy-primary beneficiary seeks to exercise final authority over their death, while denied-exit and prolonged-suffering patients bear the costs of being unable to access life-ending options despite intolerable suffering. Medical professionals and state legislatures act as agenda_setters, administering gatekeeping and maintaining prohibitions, respectively. Disability advocacy groups and religious institutions are excluded stakeholders due to their divergent conceptions of dignity.",
+    "logic_rationale": "Extractiveness is moderate-high (0.52) because state prohibitions deny a core aspect of self-determination to suffering individuals, though some coordination benefit exists in preventing impulsive decisions. Suppression is higher (0.68) because maintaining the prohibition requires active enforcement against aid-in-dying and suppression of information about access methods. Theater ratio is low-moderate (0.28) as eligibility assessments and suffering evaluations involve genuine clinical judgment, though a growing share of enforcement activity defends the prohibition itself rather than patient safety. Measurements show a steady increase in both extractiveness and suppression over the interval, reflecting growing normalization of assisted dying access in some jurisdictions and persistent prohibition in others.",
+    "directionality_logic": "The autonomous_patient is the structural beneficiary (seeks to exercise final authority over death — d near beneficiary end). Denied_exit_patient and prolonged_suffering_patient are targets (bear costs of prohibited access — d near target end). Medical profession and state legislature are agenda_setters with constrained exit due to professional/legal risk and political advantage, respectively. Disability advocacy groups and religious institutions are excluded due to fundamental disagreement on dignity's basis. Bioethics scholars occupy an analytical seat with arbitrage-grade exit through discourse participation.",
+    "perspectival_gap": "From the autonomous_patient's perspective, the constraint is a coercive barrier to self-determination; from the medical profession's perspective, it is a necessary safeguard against coercion and abuse; from the state legislature's perspective, it is a protective measure for vulnerable populations. These divergent experiences arise from differing relationships to the constraint: the autonomous_patient seeks exit that is denied, while administrators benefit from maintaining the gatekeeping structure and face risks if they relax it.",
+    "mandatrophy_analysis": "The constraint suffers from mandatrophy as the original problem of prolonged suffering against will persists in jurisdictions where assisted dying remains prohibited, yet the prohibition itself endures due to institutional inertia, moral panic, and religious influence. The coordination function (self-determination in medical decisions) remains partially valid, but the extraction component (denying exit to suffering individuals) has become self-perpetuating, with administrators extracting professional authority and political advantage from maintaining the prohibition even as its justification weakens in light of growing evidence of safe implementation elsewhere.",
+    "kernel_context": "This constraint is the autonomy_primary reading of the dignified_death kernel. It asserts that dignity resides in self-determination and that the suffering individual has final authority over timing and method of death. Sibling readings include sanctity_primary (dignity in life's intrinsic value) and relational_autonomy (dignity emerges from patient-family-clinician triad). The autonomy-primacy reading structurally differs by centering the individual's authority as non-negotiable, whereas the siblings condition decision-making on transcendent value or relational consensus."
+  },
+  "omegas": [
+    {
+      "id": "suffering_threshold_ambiguity",
+      "question": "What constitutes 'intolerable suffering' sufficient to justify life-ending assistance, and who gets to define it?",
+      "resolution_mechanism": "Longitudinal studies tracking patient-reported suffering metrics alongside clinical assessments in jurisdictions where assisted dying is legal, correlated with consent validity and procedural safeguards.",
+      "impact": "If suffering thresholds are overly restrictive, the constraint extracts more autonomy than necessary; if too permissive, coordination benefits erode due to risk of coercion or impaired consent.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Ambiguity in defining the threshold for assisted dying eligibility"
+    },
+    {
+      "id": "institutional_capture_risk",
+      "question": "To what extent does the medical profession's gatekeeping role constitute professional self-interest rather than patient protection?",
+      "resolution_mechanism": "Comparative analysis of eligibility denial rates, procedural delays, and financial incentives tied to end-of-life care across jurisdictions with varying assisted dying laws.",
+      "impact": "If gatekeeping primarily serves professional autonomy and financial interests rather than patient safety, the constraint's extraction component is amplified and its coordination function degraded.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether medical gatekeeping serves patient protection or professional self-interest"
+    },
+    {
+      "id": "kernel_framing_underdetermination",
+      "question": "Does the dignity-in-self-determination framing adequately capture the complexity of end-of-life decision-making, or does it neglect relational and systemic factors?",
+      "resolution_mechanism": "Comparative analysis of decision-making patterns in jurisdictions with autonomy-primary, relational-autonomy, and sanctity-primary frameworks, measuring outcomes such as decisional regret, family distress, and healthcare system burden.",
+      "impact": "If the autonomy-primary framing neglects critical relational factors, it may over-extract autonomy by ignoring coercive pressures within families or care systems; if it adequately captures decision-making reality, its coordination function is justified.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether the autonomy-primary kernel reading structurally omits relational and systemic dimensions of dignity"
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "identity_coordination",
+    "boltzmann_floor_override": 0.08
+  },
+  "network": {
+    "affects_constraints": [
+      "dignified_death__relational_autonomy__base_d2",
+      "dignified_death__sanctity_primary__base_d2"
+    ],
+    "dual_formulation_note": "This constraint forms a kernel family with the relational_autonomy and sanctity_primary readings of dignified_death. The autonomy-primacy reading structurally differs by centering individual authority as non-negotiable, while the relational-autonomy reading distributes decision-making across patient-family-clinician triad and the sanctity-primary reading grounds dignity in life's intrinsic value. All three readings share the referent of state prohibitions on assisted dying but assign different structural roles to beneficiaries and victims based on their foundational premises about dignity."
+  },
+  "directionality_overrides": [],
+  "gain_flow": "autonomous_patient",
+  "fixing_cost": "prohibitive",
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "dignified_death__relational_autonomy__base_d2",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "dignified_death__sanctity_primary__base_d2",
+        "relation": "forecloses"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "individual_authority_non_negotiable",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "suffering_defines_eligibility",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ],
+    "reference_frame": "patient_sovereignty_framework",
+    "drift_state": {
+      "moment": "contemporary",
+      "direction": "authority_erosion",
+      "magnitude": "substantial",
+      "acknowledged": false
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-09-15",
+    "source_essay": "no_scope_rebuild_mutsmoke",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "nvidia/nemotron-3-super-120b-a12b:free",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=disabled",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}
