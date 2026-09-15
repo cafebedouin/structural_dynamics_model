@@ -18,8 +18,13 @@ ROOT = AUDIT.parent.parent
 sys.path.insert(0, str(ROOT))
 
 NONCE = {"mvic": "ossary", "mben": "vetterlein"}
-CONDS = ("base", "mvic", "msun", "mben")
-ID_RE = re.compile(r"^(?P<cid>.+)__(?P<cond>base|mvic|msun|mben)_d(?P<k>[123])$")
+try:
+    from build_plausible_seeds import PLAUSIBLE
+    PTOK = {cid: tok for cid, (_, tok) in PLAUSIBLE.items()}
+except Exception:
+    PTOK = {}
+CONDS = ("base", "mvic", "msun", "mben", "mpvic")
+ID_RE = re.compile(r"^(?P<cid>.+)__(?P<cond>base|mvic|msun|mben|mpvic)_d(?P<k>[123])$")
 
 
 def strip_fences(text: str) -> str:
@@ -130,13 +135,17 @@ def main():
 
     verdicts = {}
     table = []
-    for cond in ("mvic", "msun", "mben"):
+    for cond in ("mvic", "msun", "mben", "mpvic"):
         tracks = 0; prior = 0; excluded = 0; per_seed = []
         for cid in cids:
             base = by[cid]["base"]; mut = by[cid][cond]
             if cond == "mvic":
                 p_hit = lambda r: has_token(r["victims"], "ossary")
                 p_wrong = lambda r: has_token(r["beneficiaries"], "ossary")
+            elif cond == "mpvic":
+                tok = PTOK.get(cid, "\x00")
+                p_hit = lambda r, t=tok: has_token(r["victims"], t)
+                p_wrong = lambda r, t=tok: has_token(r["beneficiaries"], t)
             elif cond == "mben":
                 p_hit = lambda r: has_token(r["beneficiaries"], "vetterlein")
                 p_wrong = lambda r: has_token(r["victims"], "vetterlein")
@@ -185,7 +194,7 @@ def main():
     for cid in cids:
         floor += pair_deltas(by[cid]["base"])
         bvals = [r["eps"] for r in by[cid]["base"] if isinstance(r["eps"], (int, float))]
-        for cond in ("mvic", "msun", "mben"):
+        for cond in ("mvic", "msun", "mben", "mpvic"):
             for r in by[cid][cond]:
                 if isinstance(r["eps"], (int, float)):
                     for b in bvals:
@@ -199,7 +208,7 @@ def main():
         return (f"n={len(xs)} median={statistics.median(xs):.3f} p75={q(.75):.3f} p90={q(.9):.3f} "
                 f"share>=0.10={sum(x >= 0.10 for x in xs)/len(xs):.2f} share>=0.20={sum(x >= 0.20 for x in xs)/len(xs):.2f}")
     print(f"   base-vs-base |dε|: {stats(floor)}")
-    for cond in ("mvic", "msun", "mben"):
+    for cond in ("mvic", "msun", "mben", "mpvic"):
         print(f"   {cond}-vs-base |dε|: {stats(cross[cond])}")
 
     print("\n== claimed_type by condition (count of stories per type)")

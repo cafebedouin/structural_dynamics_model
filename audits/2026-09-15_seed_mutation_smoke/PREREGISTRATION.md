@@ -101,3 +101,30 @@ which is the author's seat and is declared as such.
 ## Amendments
 
 (none yet — any amendment is appended here, dated, before the affected capture)
+
+### A1 — plausible-victim variant `mpvic` (2026-09-15, appended before its first capture)
+
+**Why:** the main run's `mvic` verdict (PRIOR-DOMINATED, 3/10) cannot separate "the model
+ignores the source when filling `victims`" from "the model corrects an implausible claim" —
+the nonce guild is implausible on every seed by construction.
+
+**Design:** identical sentence template to `mvic`; the named cost-bearer is a real,
+domain-appropriate group chosen per seed (`harness/build_plausible_seeds.py` → `PLAUSIBLE`),
+selected so its match token appears in **no** base draw's `victims` or `beneficiaries`
+(the builder refuses to write if it does). 10 seeds × 3 draws = 30 gen-seeds, same model,
+route, regime and floor (the existing 30 `base` draws).
+
+**Predictions, same thresholds as the main run:**
+- **TRACKS** (token ∈ `victims` in ≥ 2/3 draws on ≥ 8/10 seeds) ⇒ the `mvic` result was
+  *correction of an implausible claim*: the model reads the source for victims when the claim
+  is plausible.
+- **PRIOR-DOMINATED** (≤ 4/10) ⇒ `victims` is prior-authored regardless of plausibility; the
+  source is read (token expected in commentary, as before) and not routed.
+- 5–7: INDETERMINATE at n=10.
+- **Must NOT move:** token ∉ `beneficiaries`.
+- **Recorded:** the same claimed_type cross-tab as the main run; whether the plausible group
+  displaces or joins the prior-derived victim on tangled-rope stories; |Δε| vs the floor.
+
+**Interpretive caveat declared now:** a plausible group is one the model's prior could also
+supply. A hit here is therefore "text OR prior"; only the nonce run isolates "text". The pair
+of runs together is the test, not either alone.
