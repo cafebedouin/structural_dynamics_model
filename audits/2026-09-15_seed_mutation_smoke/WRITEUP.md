@@ -187,3 +187,40 @@ to a nonce. Restated: **ε is text-sensitive through the prior, not through the 
 **Not claimed (A1).** n=10, k=3, one route, one regime. Rope-stage gating (3/10 in both runs)
 is under-sampled. The ε shift on `catastrophe_hybrid` without field routing is three draws
 on one seed. The one wrong-side placement is not analysed. The missing draw is reported.
+
+---
+
+## Addendum A2 — engine-side correction (2026-09-15, after `audits/2026-09-15_victim_gate_census/`)
+
+The census found that `python/generate_constraint_pl.py:728-757` derives `constraint_victim/2`
+facts from `stakeholders[]` payer roles as well as from `base_properties.victims`. Everything
+above scored the **field**. Re-scored against the compiled `.pl` in `testsets/` (token in a
+victim fact, by claimed type; "FACT-ONLY" = absent from the field, present via a stakeholder role):
+
+| cond | type | in field | FACT-ONLY | neither | reaches the engine |
+|---|---|---|---|---|---|
+| `mvic` (nonce) | tangled_rope | 4 | 8 | 1 | **12/13** |
+| `mvic` | rope | 3 | 7 | 0 | **10/10** |
+| `mvic` | mountain | 1 | 1 | 5 | 2/7 |
+| `mpvic` (plausible) | tangled_rope | 13 | 0 | 0 | **13/13** |
+| `mpvic` | rope | 3 | 5 | 2 | 8/10 |
+| `mpvic` | mountain | 0 | 2 | 3 | 2/5 |
+
+**Corrections, stated plainly:**
+1. The main writeup's sentence "**the victim half of the engine's primary structural input is
+   model-authored, not text-authored, on this route**" is **wrong as written**. The nonce
+   cost-bearer reached the engine as a victim fact in 24/30 draws; the model put it in the
+   stakeholder block (role `payer`) rather than the `victims` list. The field was
+   prior-dominated; the engine input was text-tracking. Same error class as the census's v1:
+   measuring one representation and speaking about the other.
+2. The A1 "plausibility filter" is a filter on **which field** the model uses, not on whether
+   the cost-bearer reaches the engine (tangled rope: nonce 12/13 vs plausible 13/13 engine-side).
+3. The **mountain** gate survives engine-side on this model (2/7, 2/5) because it authored no
+   stakeholders on most mountain draws — a disposition the 18 legs do not share (census §4).
+4. The **ε result stands and sharpens**: nonce and plausible cost-bearers both reached the
+   engine as victim facts, yet only the plausible one moved ε. So ε is not driven by the
+   presence of a victim fact; it is driven by the model's assessment of the claim.
+
+The reusable lesson for this harness: score every field the engine consumes, from the artifact
+the engine reads, before saying anything about "the engine's input". Field-level results are
+about the schema; engine-level results are about the measurement.

@@ -6,6 +6,7 @@ Usage: .venv/bin/python audits/2026-09-15_victim_gate_census/harness/census.py [
 import argparse
 import json
 import random
+import re
 import statistics
 import sys
 from collections import defaultdict, Counter
@@ -17,7 +18,21 @@ RNG = random.Random(20260915)
 NPERM = 2000
 
 
-def load_legs():
+FACT_RE = {"victims": re.compile(r"constraint_victim\([^,]+,\s*([^)]+)\)"),
+           "beneficiaries": re.compile(r"constraint_beneficiary\([^,]+,\s*([^)]+)\)")}
+
+
+def load_pl_facts(leg_name, cid):
+    """A1: engine-side substrate — unique constraint_victim/2 and constraint_beneficiary/2 facts
+    in prolog/testsets_<leg>/<cid>.pl (includes stakeholder-role-derived facts). None if no .pl."""
+    pl = ROOT / "prolog" / f"testsets_{leg_name[len('json_'):]}" / f"{cid}.pl"
+    if not pl.exists():
+        return None, None
+    t = pl.read_text(encoding="utf-8", errors="replace")
+    return sorted(set(FACT_RE["victims"].findall(t))), sorted(set(FACT_RE["beneficiaries"].findall(t)))
+
+
+def load_legs(substrate="json"):
     legs = sorted(p for p in ROOT.glob("json_*") if p.is_dir())
     data = {}  # leg -> id -> record
     bad = Counter()
@@ -40,6 +55,10 @@ def load_legs():
                     bad[f"{leg.name}:{name} non-list -> excluded"] += 1
             v = [] if "victims" not in bp else (v if isinstance(v, list) else None)
             b = [] if "beneficiaries" not in bp else (b if isinstance(b, list) else None)
+            if substrate == "pl":
+                v, b = load_pl_facts(leg.name, f.stem)
+                if v is None:
+                    bad[f"{leg.name}:no .pl -> excluded"] += 1
             eps = bp.get("extractiveness")
             recs[f.stem] = {
                 "type": bp.get("claimed_type"), "v": v, "b": b,
@@ -53,8 +72,11 @@ def load_legs():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--json-out")
+    ap.add_argument("--substrate", choices=("json", "pl"), default="json",
+                    help="json = authored base_properties lists; pl = engine-side constraint_victim/beneficiary facts (A1)")
     a = ap.parse_args()
-    data, bad = load_legs()
+    data, bad = load_legs(a.substrate)
+    print(f"SUBSTRATE: {a.substrate}")
     legs = sorted(data)
     common = set.intersection(*(set(d) for d in data.values()))
     common = sorted(common)
