@@ -53,3 +53,29 @@ and the lockstep rate. Search 3 is the non-obvious one.
 ## Not claimed
 Anything about the text being read or discarded (fixed text, model perturbation only). The
 census nominates seeds/legs for the mutation harness; it does not adjudicate them.
+
+## Amendment A1 — engine-side substrate (2026-09-15, appended after the field-level run, before the fact-level run)
+
+**What the field-level run found (v2, absences counted):** the pre-registered positive control
+did **not** reproduce on `base_properties.{beneficiaries,victims}` (sonnet 5.41 vs 5.90; haiku
+3.84 vs 5.00). Cause, read from `python/generate_constraint_pl.py:728-757`: the generator ALSO
+derives `constraint_victim/2` from `stakeholders[]` roles (payer → victim) and
+`constraint_beneficiary/2` from beneficiary roles. So the engine's victim input is the union of
+the authored list and the stakeholder roles; a story with no `victims` key can still carry victim
+facts (haiku: 113 of 167 such stories do).
+
+**Consequence:** Search 1 and 3 as run answer "what does the model *declare* in the victims
+field", not "what does the engine *consume*". Both are legitimate; the prompt's gate language
+("constraint_victim/2 required for tangled rope") is about the facts, so the engine-side run is
+the one that tests the prompt rule.
+
+**A1 design:** re-run Search 1, 1b and 3 with `victims` := the set of `constraint_victim/2`
+facts in `prolog/testsets_<leg>/<id>.pl` (and beneficiaries likewise), ε and `claimed_type`
+from the JSON as before. Same predictions, same kill conditions, same thresholds. The
+fact-substrate positive control is the five-leg richness numbers (unique facts per story:
+sonnet 3.12 + 2.78 = 5.90; kimi 3.50; haiku 5.00; flash 4.19), ±0.1.
+
+**Declared before running:** if the field-level gate (mountain low, tangled 1.00, reasoning-on
+legs high on mountain) disappears at the fact level, then stakeholder roles are back-filling
+victims for mountains and the "gate" is a property of one JSON field, not of the engine input.
+If it persists, the engine sees it.

@@ -1,0 +1,75 @@
+legs=18 common ids=871 field problems={'json_flash:victims key absent -> []': 116, 'json_flash:beneficiaries key absent -> []': 14, 'json_flash2:victims key absent -> []': 103, 'json_flash2:beneficiaries key absent -> []': 8, 'json_flash3:victims key absent -> []': 96, 'json_flash3:beneficiaries key absent -> []': 6, 'json_flash_think:victims key absent -> []': 17, 'json_flash_think:beneficiaries key absent -> []': 2, 'json_flash_think2:victims key absent -> []': 16, 'json_flash_think2:beneficiaries key absent -> []': 3, 'json_haiku:victims key absent -> []': 167, 'json_haiku:beneficiaries key absent -> []': 16, 'json_haiku2:victims key absent -> []': 166, 'json_haiku2:beneficiaries key absent -> []': 8, 'json_haiku3:victims key absent -> []': 162, 'json_haiku3:beneficiaries key absent -> []': 12, 'json_kimi:victims key absent -> []': 109, 'json_kimi:beneficiaries key absent -> []': 26, 'json_kimi2:victims key absent -> []': 107, 'json_kimi2:beneficiaries key absent -> []': 36, 'json_nemotron:victims key absent -> []': 10, 'json_nemotron:beneficiaries key absent -> []': 6, 'json_nemotron_think:victims key absent -> []': 5, 'json_nemotron_think:beneficiaries key absent -> []': 4, 'json_sonnet:victims key absent -> []': 70, 'json_sonnet:beneficiaries key absent -> []': 1, 'json_sonnet2:victims key absent -> []': 69, 'json_sonnet2:beneficiaries key absent -> []': 3, 'json_sonnet3:victims key absent -> []': 67, 'json_sonnet3:beneficiaries key absent -> []': 2, 'json_stealth:victims key absent -> []': 98, 'json_stealth:beneficiaries key absent -> []': 17, 'json_stealth2:victims key absent -> []': 87, 'json_stealth2:beneficiaries key absent -> []': 12, 'json_stealth3:victims key absent -> []': 82, 'json_stealth3:beneficiaries key absent -> []': 12}
+
+== positive control: mean |beneficiaries|+|victims| per leg (five-leg audit: sonnet 5.90, kimi 3.50, haiku 5.00, flash 4.19)
+   json_flash             3.77  (n=960)  model=gemini-2.5-flash
+   json_flash2            3.64  (n=944)  model=gemini-2.5-flash
+   json_flash3            3.66  (n=958)  model=gemini-2.5-flash
+   json_flash_think       4.00  (n=988)  model=gemini-2.5-flash
+   json_flash_think2      4.08  (n=992)  model=gemini-2.5-flash
+   json_haiku             3.84  (n=960)  model=claude-haiku-4-5-20251001
+   json_haiku2            3.80  (n=996)  model=claude-haiku-4-5-20251001
+   json_haiku3            3.81  (n=993)  model=claude-haiku-4-5-20251001
+   json_kimi              3.30  (n=1005)  model=kimi-k2.6
+   json_kimi2             3.27  (n=1005)  model=kimi-k2.6
+   json_nemotron          5.21  (n=1000)  model=nvidia/nemotron-3-ultra-550b-a55b:free
+   json_nemotron_think    4.55  (n=1005)  model=nvidia/nemotron-3-ultra-550b-a55b:free
+   json_sonnet            5.41  (n=1001)  model=claude-sonnet-5
+   json_sonnet2           5.36  (n=1003)  model=claude-sonnet-5
+   json_sonnet3           5.35  (n=1003)  model=claude-sonnet-5
+   json_stealth           5.09  (n=1005)  model=stealth/ox-alpha
+   json_stealth2          5.24  (n=1005)  model=stealth/ox-alpha
+   json_stealth3          5.36  (n=1005)  model=stealth/ox-alpha
+
+== Search 1: P(victims≠∅ | claimed_type) per leg, over the common ids  [also P(benef≠∅ | mountain)]
+   leg                         tangled         rope     mountain      snare   scaffold      piton | benef|mtn  verdict
+   json_flash                1.00(374)    0.48(220)     0.23(92)  1.00(157)    0.56(9)   0.84(19) | 0.86(92)  between
+   json_flash2               1.00(371)    0.48(232)     0.26(85)  1.00(155)    0.33(9)   0.79(19) | 0.79(85)  between
+   json_flash3               1.00(367)    0.47(230)     0.18(87)  1.00(157)   0.45(11)   0.79(19) | 0.76(87)  PASS
+   json_flash_think          1.00(422)    0.59(202)     0.58(77)  1.00(129)   0.76(21)   0.90(20) | 0.83(77)  AGAINST
+   json_flash_think2         1.00(449)    0.52(188)     0.69(84)  1.00(119)   0.77(13)   0.83(18) | 0.86(84)  AGAINST
+   json_haiku                1.00(528)    0.21(172)     0.11(55)   1.00(83)   0.54(13)   0.80(20) | 0.80(55)  PASS
+   json_haiku2               1.00(557)    0.23(161)     0.16(44)   1.00(74)   0.58(19)   0.75(16) | 0.82(44)  PASS
+   json_haiku3               1.00(539)    0.27(169)     0.14(44)   1.00(88)   0.38(13)   0.78(18) | 0.86(44)  PASS
+   json_kimi                 1.00(654)     0.17(94)     0.44(34)   1.00(61)    0.33(9)   0.68(19) | 0.50(34)  between
+   json_kimi2                1.00(654)     0.19(94)     0.58(33)   1.00(60)   0.62(13)   0.82(17) | 0.45(33)  AGAINST
+   json_nemotron             1.00(500)    0.45(157)     0.26(72)   1.00(93)   0.74(27)   0.86(22) | 0.62(72)  between
+   json_nemotron_think       1.00(512)    0.46(141)    0.70(115)   1.00(78)   0.64(14)   0.73(11) | 0.83(115) AGAINST
+   json_sonnet               1.00(606)    0.47(150)     0.37(30)   1.00(47)   0.62(13)   1.00(25) | 0.90(30)  between
+   json_sonnet2              1.00(612)    0.48(143)     0.29(24)   1.00(54)   0.62(13)   0.96(25) | 0.88(24)  between
+   json_sonnet3              1.00(606)    0.53(141)     0.27(26)   1.00(55)   0.67(15)   0.96(28) | 0.88(26)  between
+   json_stealth              1.00(639)    0.38(112)     0.59(37)   1.00(55)   0.64(14)   0.86(14) | 0.68(37)  AGAINST
+   json_stealth2             1.00(646)    0.32(103)     0.73(37)   1.00(52)   0.60(15)   1.00(18) | 0.73(37)  AGAINST
+   json_stealth3             1.00(657)    0.34(100)     0.69(32)   1.00(53)   0.60(10)   0.95(19) | 0.69(32)  AGAINST
+   legs AGAINST the gate prediction: ['json_flash_think', 'json_flash_think2', 'json_kimi2', 'json_nemotron_think', 'json_stealth', 'json_stealth2', 'json_stealth3']
+
+== Search 1b lockstep: victims-presence differs in 7058/32565 = 0.217 of pairs with DIFFERENT claimed_type vs 4570/100698 = 0.045 of pairs with the SAME type; ratio 4.78  (prediction ≥ 2×)
+
+== Search 3: ε(victim-bearing legs) − ε(victim-free legs), within seed
+   UNSTRATIFIED (context only): units=248 median Δε=+0.122 (mean +0.149; >0: 209, <0: 37, =0: 2) permutation p=0.0005
+   TYPE-STRATIFIED (the claim): units=226 median Δε=+0.020 (mean +0.066; >0: 135, <0: 84, =0: 7) permutation p=0.0005
+      stratum rope          units= 149 median Δε=+0.012  >0: 85  <0: 58
+      stratum mountain      units=  58 median Δε=+0.059  >0: 38  <0: 19
+      stratum piton         units=  10 median Δε=+0.035  >0: 5  <0: 5
+      stratum scaffold      units=   9 median Δε=+0.019  >0: 7  <0: 2
+
+== recorded: per-leg share of stories that are victim-bearing, and mean ε by bearing/free (common ids)
+   json_flash             bearing 0.78  ε̄ bearing 0.599  ε̄ free 0.172
+   json_flash2            bearing 0.78  ε̄ bearing 0.615  ε̄ free 0.172
+   json_flash3            bearing 0.77  ε̄ bearing 0.625  ε̄ free 0.173
+   json_flash_think       bearing 0.86  ε̄ bearing 0.651  ε̄ free 0.155
+   json_flash_think2      bearing 0.86  ε̄ bearing 0.660  ε̄ free 0.162
+   json_haiku             bearing 0.78  ε̄ bearing 0.647  ε̄ free 0.295
+   json_haiku2            bearing 0.80  ε̄ bearing 0.656  ε̄ free 0.266
+   json_haiku3            bearing 0.80  ε̄ bearing 0.653  ε̄ free 0.268
+   json_kimi              bearing 0.87  ε̄ bearing 0.643  ε̄ free 0.188
+   json_kimi2             bearing 0.89  ε̄ bearing 0.635  ε̄ free 0.161
+   json_nemotron          bearing 0.83  ε̄ bearing 0.553  ε̄ free 0.135
+   json_nemotron_think    bearing 0.86  ε̄ bearing 0.601  ε̄ free 0.160
+   json_sonnet            bearing 0.88  ε̄ bearing 0.528  ε̄ free 0.162
+   json_sonnet2           bearing 0.89  ε̄ bearing 0.553  ε̄ free 0.173
+   json_sonnet3           bearing 0.90  ε̄ bearing 0.549  ε̄ free 0.164
+   json_stealth           bearing 0.89  ε̄ bearing 0.584  ε̄ free 0.180
+   json_stealth2          bearing 0.90  ε̄ bearing 0.575  ε̄ free 0.177
+   json_stealth3          bearing 0.91  ε̄ bearing 0.576  ε̄ free 0.179
+
+wrote audits/2026-09-15_victim_gate_census/results.json
