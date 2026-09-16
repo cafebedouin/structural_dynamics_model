@@ -1,0 +1,56 @@
+constraints=263 overlay rows=1578 errors=0
+
+== controls 1+2 (self-diff, restore): violations=0
+
+== control 3 (OQ-122 reproduction on radiative_levitation_stratification): seats same=True signature false_summit_mountain->false_summit_mountain type_1 fires baseline=2 after=0
+   seats baseline={'analytical': 'mountain', 'institutional': 'scaffold', 'moderate': 'scaffold', 'powerless': 'mountain'}
+== control 3b (type_1 stops under non-mountain overlay): checked=110 violations=0
+== control 4 (S3 type_5 invariant): violations=0
+
+== K1: dr_type at any standard seat changes under a claim-only overlay
+   K1 count: 46 (constraint,overlay) pairs over 30 constraints of 263
+   by seat: {'analytical': 46, 'institutional': 46, 'moderate': 46, 'powerless': 46}
+   top transitions (type_before -> type_after | sig_before -> sig_after):
+       60  rope -> scaffold | coupling_invariant_rope -> false_ci_rope
+       26  tangled_rope -> piton | constructed_high_extraction -> false_ci_rope
+       17  piton -> unknown | false_ci_rope -> false_natural_law
+       12  piton -> unknown | false_ci_rope -> constructed_high_extraction
+       12  piton -> tangled_rope | false_ci_rope -> false_natural_law
+       11  piton -> rope | false_ci_rope -> false_natural_law
+       11  rope -> piton | constructed_high_extraction -> false_ci_rope
+        8  piton -> scaffold | false_ci_rope -> false_natural_law
+        7  unknown -> piton | constructed_high_extraction -> false_ci_rope
+        4  snare -> piton | constructed_high_extraction -> false_ci_rope
+        4  piton -> scaffold | false_ci_rope -> constructed_high_extraction
+        4  rope -> piton | coupling_invariant_rope -> false_ci_rope
+   by (claim_from -> claim_to): {('tangled_rope', 'rope'): 12, ('tangled_rope', 'mountain'): 8, ('mountain', 'rope'): 4, ('mountain', 'tangled_rope'): 3, ('mountain', 'snare'): 3, ('mountain', 'scaffold'): 3, ('mountain', 'piton'): 3, ('rope', 'mountain'): 3, ('scaffold', 'mountain'): 1, ('rope', 'tangled_rope'): 1}
+   constraints: ['adjacency_reading', 'ai_governance_legitimacy__democratic_pluralist_reading', 'algorithmic_attribution_flat_control', 'architectural_pattern_validity', 'authority_vacuum_incommensurability', 'bounded_ownership_vs_capital_scale', 'cooperative_artifact_legitimacy_flat_control', 'credible_cooperator_kernel_flat_control', 'domestic_currency_vs_external_settlement_seam', 'evaluator_incentive_asymmetry', 'family_attention_reallocation', 'flow_extraction_reading', 'future_claims_present_resources_flat_control', 'genealogical_origin_reading', 'issuance_as_market_discovered_confidence'] ...
+
+== K2: constraint_signature changes under a claim-only overlay
+   K2 pairs: 423 over 231 constraints
+      116  constructed_high_extraction -> false_ci_rope   (claim tangled_rope -> rope)
+      108  constructed_high_extraction -> false_natural_law   (claim tangled_rope -> mountain)
+       35  false_ci_rope -> false_natural_law   (claim rope -> mountain)
+       28  false_ci_rope -> false_natural_law   (claim tangled_rope -> mountain)
+       26  constructed_high_extraction -> false_ci_rope   (claim snare -> rope)
+       25  constructed_high_extraction -> false_natural_law   (claim snare -> mountain)
+        8  false_ci_rope -> false_natural_law   (claim scaffold -> mountain)
+        6  false_ci_rope -> constructed_high_extraction   (claim rope -> tangled_rope)
+        6  false_ci_rope -> constructed_high_extraction   (claim rope -> snare)
+        6  false_ci_rope -> constructed_high_extraction   (claim rope -> scaffold)
+        6  false_ci_rope -> constructed_high_extraction   (claim rope -> piton)
+        4  constructed_high_extraction -> false_ci_rope   (claim mountain -> rope)
+
+== gates S4/S5/S6 readouts under overlay (should track the overlay claim)
+   appears_as_rope=explicit   overlay_is_target=False readout=False n=1105
+   appears_as_rope=explicit   overlay_is_target=True  readout=True  n=210
+   claimed_natural=explicit   overlay_is_target=False readout=False n=1074
+   claimed_natural=explicit   overlay_is_target=True  readout=True  n=241
+   nl_chain                   overlay_is_target=False readout=False n=1074
+   nl_chain                   overlay_is_target=True  readout=False n=241
+
+== K3: dr_claim_mismatch consistency with its own clause
+   K3 violations: 0
+
+== S7: signature_diagnostic_severity for constructed_high_extraction stories
+   {(False, 'informational'): 486, (True, 'severe'): 10}
