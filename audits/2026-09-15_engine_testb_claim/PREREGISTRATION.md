@@ -122,3 +122,11 @@ reference's guarantee) — separate runs. Nothing about the temporal path (S8) o
 
 ## Amendments
 (none — appended here, dated, before any affected capture)
+
+### A1 — mechanics only (2026-09-15, before the full run; after a 5-constraint pilot)
+The overlay template `constraint_claim(C, T0)` (the June OQ-122 shape) is refused by the harness's
+2026-08-21 install witness (check 4′, `probe_overlay_reach_undecidable`: the template must cover
+the replacement fact). Changed to `constraint_claim(C, _)` — second argument unbound; safe because
+`constraint_claim/2` is a fact table (the documented hazard is an unbound FIRST argument on a
+rule-bearing predicate). No prediction, class, or control changed. Pilot (5 constraints, 30
+overlays): controls 1–4 clean, 0 errors; kept as `results_pilot.jsonl`.

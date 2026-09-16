@@ -52,7 +52,7 @@ run_one(S, C, T0) :-
         ( ( T1 == T0 -> Phase = selfdiff ; Phase = overlay ),
           catch(
             probe_harness:with_overlay(
-                [ narrative_ontology:constraint_claim(C, T0) ],
+                [ narrative_ontology:constraint_claim(C, _) ],   % unbound 2nd arg: template must COVER the replacement (harness check 4'); constraint_claim/2 is a fact table, so this is safe
                 [ narrative_ontology:constraint_claim(C, T1) ],
                 ( score(C, V), emit(S, C, Phase, T0, T1, V) )),
             E,
