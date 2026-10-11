@@ -80,19 +80,20 @@ OQ-290 rules" corrected (ruled 2026-08-12). Declined (bias to history): the tail
 empty `post-impl gaps:` > 7 days). Apparatus catch rate read: 38 live / 1 latent / 1 no of 40 bits;
 OQ-276 WAKE is ripe for the operator. Residue declared in CLAUDE.md Memory Consolidation Review.
 
-## 2026-10-11 — [tripwire] `llm_call.sampling_overrides` mis-routes the newer model families — a generator swap to Sonnet 5.5 / Opus 5 / Opus 5.5 400s on the first call
-**Files:** agent/llm_call.py, agent/c-orchestrator.py
+## 2026-10-11 — [tripwire] `sampling_overrides` now routes the 5.x families exactly — fixed by API docs, NOT by an API call; a generator swap is still an engine change
+**Files:** agent/llm_call.py, agent/uke_narrative_orchestrator.py, agent/c-orchestrator.py, agent/generate_kernel_corpus.py
 **Tier:** tripwire
 
-`sampling_overrides` (`agent/llm_call.py:121`) tests `model.startswith("claude-sonnet-5")`, which also
-matches `claude-sonnet-5-5` and sends `thinking: {type: "disabled"}`, which Sonnet 5.5 rejects with a 400
-(it takes `between_tools` or adaptive). `claude-opus-5` / `claude-opus-5-5` match no prefix, so they
-receive `temperature`, which both reject with a 400. Source: Anthropic API reference via the claude-api
-skill (2026-10); NOT exercised — no API call was made. Loud, not silent, and no current generator uses
-these models (researcher `claude-haiku-4-5`, architect `claude-sonnet-5`, `c-orchestrator.py:126–127`).
-Fix when a swap is planned, not before: match exact model families and give Sonnet 5.5 / Opus 5.x their
-own branch (omit sampling params; thinking adaptive or `between_tools`). Under CLAUDE.md, a model swap is
-an engine change and needs a full structurally-gated run.
+Defect (found 2026-10-11): `startswith("claude-sonnet-5")` also matched `claude-sonnet-5-5` and sent
+`thinking: disabled` (Sonnet 5.5 400s); `claude-opus-5`/`-5-5` and `claude-haiku-5-5` fell through to
+`temperature` (all 400). FIXED same day in BOTH copies of the rule (`llm_call.sampling_overrides` and the
+self-contained `uke_narrative_orchestrator` call site — a deliberate fork; the docstring says change both):
+Sonnet 5.5 → `between_tools`; Sonnet 5 and Haiku 5.5 → `disabled`; Opus 4.7+/5.x, Fable, Mythos → no
+sampling params, thinking left on (size max_tokens to include it). Witness: the old function (from git)
+vs the new over every model-id string in agent/ + python/ (13) plus 6 new families: no in-use id changed
+output; the uke copy equals llm_call on all 19. **Not exercised against the API** — the shapes come from the
+Anthropic API reference (claude-api skill, 2026-10). Under CLAUDE.md, the first run on a new model is the
+witness, and a swap stays OPEN until one full run passes the structural gates.
 
 ## 2026-08-26 — [landed] Mine-the-14-legs ruling: OQ-346 → `future`; kimi regime made EXPLICIT in the driver; the retarget class swept (1 file, tested absence elsewhere)
 **Files:** ISSUES.md, agent/run_no_scope_kimi.py, audits/2026-08-25_oq342_section9_hard_seed_read/driver_capability_sweep.md

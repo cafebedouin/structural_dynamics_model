@@ -112,16 +112,25 @@ def call_with_retry(client, max_retries: int = 3, **kwargs):
 def sampling_overrides(model: str, temperature: float) -> dict:
     """Per-model request params for the sampling/thinking surface.
 
-    Sonnet 5 / Opus 4.7+ / Fable reject non-default sampling params with a
-    400 — omit temperature there. Sonnet 5 additionally runs ADAPTIVE
-    thinking when the field is omitted, which would spend max_tokens on
-    thinking — pin it off so max_tokens stays a pure text budget. Legacy
-    models keep the caller's temperature.
+    Sonnet 5+ / Opus 4.7+ / Haiku 5.5 / Fable / Mythos reject non-default
+    sampling params with a 400 — omit temperature there. Where thinking would
+    otherwise spend max_tokens, pin it off so max_tokens stays a pure text
+    budget: Sonnet 5 and Haiku 5.5 take `disabled`; Sonnet 5.5 rejects
+    `disabled` and takes `between_tools` instead. Opus 5.x / Fable / Mythos
+    keep thinking ON (Opus 5.5 and Fable cannot disable it), so size
+    max_tokens to include it. Legacy models keep the caller's temperature.
+    Families are matched EXACTLY (a bare `startswith("claude-sonnet-5")` also
+    catches `claude-sonnet-5-5`, which 400s on `disabled`). A copy of this rule
+    lives in agent/uke_narrative_orchestrator.py — change both.
     """
-    if model.startswith(("claude-sonnet-5", "claude-opus-4-7",
-                         "claude-opus-4-8", "claude-fable", "claude-mythos")):
-        if model.startswith("claude-sonnet-5"):
-            return {"thinking": {"type": "disabled"}}
+    if model.startswith("claude-sonnet-5-5"):
+        return {"thinking": {"type": "between_tools"}}
+    if model == "claude-sonnet-5" or model.startswith("claude-sonnet-5-2"):
+        return {"thinking": {"type": "disabled"}}
+    if model.startswith("claude-haiku-5"):
+        return {"thinking": {"type": "disabled"}}
+    if model.startswith(("claude-opus-4-7", "claude-opus-4-8", "claude-opus-5",
+                         "claude-fable", "claude-mythos")):
         return {}
     return {"temperature": temperature}
 

@@ -1237,17 +1237,23 @@ class AnthropicProvider:
         # Sonnet 5 runs ADAPTIVE thinking when the field is omitted, which
         # would spend the calibrated per-stage max_tokens caps on thinking
         # — pin it off. Legacy models keep the per-stage temperature.
-        # (Same rule as agent/llm_call.py sampling_overrides; kept local —
-        # this module is self-contained.)
+        # (Same rule as agent/llm_call.py sampling_overrides — see its
+        # docstring; kept local because this module is self-contained.
+        # CHANGE BOTH: families are matched exactly, Sonnet 5.5 takes
+        # between_tools, Opus 5.x/Fable/Mythos keep thinking on.)
         kwargs: dict[str, Any] = {
             "model": model,
             "max_tokens": max_tokens,
             "messages": [{"role": "user", "content": prompt}],
         }
-        if model.startswith(("claude-sonnet-5", "claude-opus-4-7",
-                             "claude-opus-4-8", "claude-fable", "claude-mythos")):
-            if model.startswith("claude-sonnet-5"):
-                kwargs["thinking"] = {"type": "disabled"}
+        if model.startswith("claude-sonnet-5-5"):
+            kwargs["thinking"] = {"type": "between_tools"}
+        elif (model == "claude-sonnet-5" or model.startswith("claude-sonnet-5-2")
+              or model.startswith("claude-haiku-5")):
+            kwargs["thinking"] = {"type": "disabled"}
+        elif model.startswith(("claude-opus-4-7", "claude-opus-4-8", "claude-opus-5",
+                               "claude-fable", "claude-mythos")):
+            pass
         else:
             kwargs["temperature"] = temperature
         if system_instruction:
