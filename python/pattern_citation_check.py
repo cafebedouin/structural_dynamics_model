@@ -174,7 +174,7 @@ DISPLACED = {
         "consumers": {
             "AGENTS.md": 1,
             "ISSUES.md": 1,
-            "KNOWN_STATE.md": 7,
+            "KNOWN_STATE.md": 4,  # 7 -> 4 at the 2026-10-11 roll-off: 3 cites were in compressed bodies (text in git)
             "audits/2026-08-17_oq251_natural_law_reachability/audit_log.md": 2,
             # OQ-302, 2026-08-19: the same-pass prior-art grep RECORDS where it hit, and it hit
             # the vacation notice at build_discipline.md:601. Naming the old index is the
