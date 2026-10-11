@@ -244,7 +244,8 @@ do not fold `trajectory` back into the parallel `tasks` list.
 - **The canonical interpreter is `.venv/bin/python`, not system `python3` (2026-08-18).** The
   2026-08-18 OS upgrade moved system Python 3.10→3.12 and stranded every pip package, so bare
   `python3 python/foo.py` now fails on ~20 tools (`scipy` ×15, `anthropic` ×14, `numpy` ×16, …).
-  Activate the venv, or prefix `.venv/bin/python`. `scripts/gate.sh` resolves this itself
+  Activate the venv, or prefix `.venv/bin/python`; every `python3 …` command written in this file
+  assumes the venv is active. `scripts/gate.sh` resolves this itself
   (`$SDM_PYTHON` → `.venv/bin/python` → `python3`) and its FIRST row, `python env`, asserts the
   running interpreter can import what the repo imports — **read that row before believing any
   other red**, and never `pip install` into system python to "fix" a ModuleNotFoundError
@@ -431,9 +432,8 @@ meaningful only relative to a timestamp. See `when_apparatus_sharpens_taxonomy.m
   `python/shared/schemas.py` `PIPELINE_FIELDS` in the SAME commit — skipping it is SILENT.** The
   contract is a consumer of the emit (Pattern 1); a mismatch only warns, into a stderr stream
   nobody reads, so the field ships un-contracted and every consumer's drift check fires forever
-  without escalating. Stated in KNOWN_STATE 2026-07-25 and violated 27 days later, four
-  recurrences to date; the warn-vs-fatal escalation is the open ruling OQ-368. Incidences and the
-  bounded-extraction measurements: KNOWN_STATE 2026-08-24.
+  without escalating. It has recurred despite being stated; the warn-vs-fatal escalation is the
+  open ruling OQ-368. Incidences and the bounded-extraction measurements: KNOWN_STATE 2026-08-24.
 - **Headline verdict = `verdict_join.verdict`; `diagnostic_verdict.verdict` is a raw input,
   never a headline** (OQ-98, 2026-06-11). `verdict_join` is computed in
   `diagnostic_summary:verdict_join/3` (base verdict + severity-floored alerts + grid/measurement
@@ -650,10 +650,8 @@ Each is one sentence here and a full section in `build_discipline.md` under the 
   vacuous check, this one publishes. Ask it of every criterion, control, printed label and
   pre-registered expected value, **including of your own repair**: the first clause of a
   corrected line is as suspect as the parenthetical. Both questions are one habit, and neither
-  reviewer nor author asks them by default — four instances in a single OQ (a control pair that
-  could not exist, an identity true by construction, a criterion that held only because its input
-  was constant, and a count named right whose printed label meant something else), two of them
-  invisible to review and caught only at execution. Incidences and the review-loop falsifier:
+  reviewer nor author asks them by default, and the misses surface at execution rather than
+  review. Incidences and the review-loop falsifier:
   BD → *A consistency check is not a discrimination check*; `.claude/skills/plan-review/RUNS.md`
   runs `2026-08-21-3` and `2026-08-24-1`.
 - **A control you ADD is itself a claim** — same-path, two-sided, riskiest-shape,
@@ -1007,16 +1005,13 @@ drained 52/52; ISSUES backlog drained 100/139) and installed the apparatus instr
 memory Feedback channel is capped at 33 entries (gated exchange — retire one to admit one) and
 every consolidation pass reads the rolling Fired: catch rate (OQ-276)**, both enforced/reported
 by `python3 python/apparatus_instrument.py --check` in the gate.
-**Out-of-cycle CLAUDE.md demotion pass, 2026-08-23** (prompted by an outside reader's verdict on
-`build_discipline.md` — sound ideas, unedited density): this file 15,174 → ~10,900 words, with the
-Build Discipline section cut to tripwire + pointer and every demoted detail verified present in
-`build_discipline.md`/KNOWN_STATE before removal; a glossary block added at the top of
-`build_discipline.md`. **The criterion for what stays in versus what is pointed to (operator
+**The criterion for what stays in versus what is pointed to (operator
 ruling, 2026-08-23): an always-loaded surface carries the PRINCIPLE; INCIDENCES — counts, rates,
 dated instances, the growing ledger of cases — are pointed to, never published as literals here,
 because they keep accumulating and a number in prose reads as current while being stale** (the
 `testsets/`-carries-no-count rule, generalised). A promotion that brings its incidences with it
-demotes them to the case-law file or the instrument in the same change. That pass also discharged
+demotes them to the case-law file or the instrument in the same change. The out-of-cycle
+demotion pass that made this ruling (2026-08-23; KNOWN_STATE 2026-08-23) also discharged
 residue (b) (header restored) and (c) (first catch-rate reading taken; OQ-276 RULED the same day
 — principle stated, readers referred to the live `apparatus` gate row, no rate or floor published;
 it stays a standing instrument re-read each monthly pass). **Declared residue for the 2026-09-10 pass:** (a) 40 borderline ISSUES entries left

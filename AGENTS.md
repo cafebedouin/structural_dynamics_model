@@ -58,8 +58,8 @@ engine-level issues.
 
 | Variable | Used by |
 |---|---|
-| `ANTHROPIC_API_KEY` | All Claude calls (orchestrator, story generation) |
-| `GOOGLE_API_KEY` | Haiku batch generation (`agent.generate_json_haiku`) |
+| `ANTHROPIC_API_KEY` | All Claude calls (orchestrator, story generation, `agent.generate_json_haiku`) |
+| `GOOGLE_API_KEY` | Gemini generation drivers (`agent/run_no_scope_gemini.py`, `agent/story_generator_base.py`) |
 
 Neither key is needed for read-only analysis of the existing corpus.
 
@@ -788,10 +788,9 @@ every call through it looks like a bypass).
 
 ## 5. Testing Requirements
 
-### Running `scripts/gate.sh` — it resolves its own interpreter now
+### Running `scripts/gate.sh`
 
-**The PATH workaround this section used to prescribe is obsolete (fixed 2026-08-18); plain
-`./scripts/gate.sh` is correct.** `gate.sh` resolves the interpreter once —
+Run plain `./scripts/gate.sh`. It resolves the interpreter once —
 `$SDM_PYTHON` → `.venv/bin/python` → `python3` — uses it for every row, and prints the
 resolved path in its banner, so a gate transcript says which interpreter produced it.
 
@@ -800,15 +799,10 @@ resolved path in its banner, so a gate transcript says which interpreter produce
 SDM_PYTHON=/usr/bin/python3 ./scripts/gate.sh   # override, e.g. to reproduce a system-python red
 ```
 
-**Correction to what this section previously said.** It called the `gap surfaces` red "an
-invocation artifact, not a defect in the row — do not fix the check," and that read was
-wrong in a way worth keeping: the row was reporting truthfully that *the interpreter running
-it could not import pandas*. Treating it as an artifact is what let the condition persist —
-and the single red badly understated the damage, because ~20 other affected tools are not
-gate rows at all (`scipy` ×15, `anthropic` ×14, `numpy` ×16, `sklearn` ×6). One red row read
-as one broken check; it was an empty interpreter.
-
-The replacement is the FIRST gate row, `python env` (`python/python_env_check.py`): it
+A red row can be an interpreter problem, not a defect in the check: an import failure in one
+gate row usually means many non-gate tools are broken too, so never dismiss it as an
+invocation artifact. The FIRST gate row, `python env` (`python/python_env_check.py`), catches
+this: it
 AST-scans `python/` + `agent/` and asserts the *running* interpreter can import everything
 they import, deriving the required set rather than declaring it (a hand manifest would be a
 second canonical list and would rot). It is first on purpose — **if it is red, later reds may
@@ -1438,8 +1432,8 @@ python3 -m agent.generate_json_haiku
 
 Reads `prolog/beta_seeds.json`, generates via Haiku with prompt caching. This is
 how the chimera-era corpus grew to 3,337 constraints (archived: `prolog/archives/datasets/original_v6/`)
-archive; live `testsets/` is now 223 after the chimera-collision rebuild (see CLAUDE.md
-Critical Distinctions / OQ-25). Cite the pipeline manifest, not a fixed count.
+archive. The live `testsets/` is the post-reset rebuild (see CLAUDE.md Critical Distinctions /
+OQ-25); it carries no count — cite the pipeline manifest or `ls prolog/testsets/*.pl | wc -l`, dated.
 
 ### Pipeline output manifest convention
 

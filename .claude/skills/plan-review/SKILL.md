@@ -99,8 +99,8 @@ sequencing consume its own clock before the clock's subject has been tested?*
    (`2026-08-21-3`, `2026-08-24-1`, `2026-08-25-3`). Every instance was a control-structure defect,
    invisible to review-for-correctness and immediate under review-for-falsifiability.
 4. **Model rule (two independence axes, §4.1), claimed at its altitude:** the reviewer must run on a
-   different model than this session (definition defaults to `opus`; if this session IS Opus, pass a
-   `model` override). A different Anthropic model buys fresh context plus a different capability
+   different model than this session (definition defaults to `sonnet`; if this session IS Sonnet,
+   pass a `model` override). A different Anthropic model buys fresh context plus a different capability
    profile — it does **not** remove lineage-shaped misreadings (same vendor, correlated failure
    modes). Where that axis matters (concept→surface mappings, framework readings), say so in the
    deliverable: the operator's relay to a non-Anthropic model remains the path for it.
@@ -127,7 +127,7 @@ sequencing consume its own clock before the clock's subject has been tested?*
      the artifact improves.)
 6. Iterate by SendMessage to the same reviewer (a send resumes it from its transcript — witnessed,
    not assumed; if continuation ever proves unavailable, carry the full prior negotiation in each
-   round's payload instead). **Cap at 2 rounds** (was 6 until 2026-08-25). If not converged, stop
+   round's payload instead). **Cap at 2 rounds.** If not converged, stop
    and report the sticking points to the operator rather than grinding — see *the fixer is a source
    of rounds* below, which is why the cap is a bound and not a target.
 
@@ -169,9 +169,8 @@ Implementation happens in a fresh session (§4.1, and seat 3 above).
 
 **COMPOSE the run row here. Do NOT append it *while in plan mode* — you cannot.** A session running
 this skill is in plan mode and structurally cannot write to `.claude/skills/plan-review/RUNS.md`.
-Four appends to this ledger have now failed, three of them consecutive planning-time blocks, and
-every one was discovered late or by a human re-derivation rather than by anything going red
-(OQ-337). An obligation placed on a session that cannot discharge it is unenforceable by
+Appends to this ledger have repeatedly failed, and every failure was discovered late or by a human
+re-derivation rather than by anything going red (OQ-337 carries the instances). An obligation placed on a session that cannot discharge it is unenforceable by
 construction, so Phase 3 **composes** the row and a write-capable session **lands** it.
 
 **Landing-chain link 1 fired for the first time on 2026-08-25** (`2026-08-25-3`): plan mode was
@@ -461,6 +460,5 @@ silent shape.
   marginal value on shape/record/reviver — that erosion is success, not failure. As it happens,
   narrow the reviewer's mandate toward the **two axes the sender structurally cannot run on
   itself**: the **specification test** (it cannot un-know its own context) and the
-  **falsifiability pass** (it wrote the criteria, so it reads them as it meant them). Amended
-  2026-08-25 — this bullet previously named the specification test *alone*, and the ledger's
-  three-instance record says the falsifiability axis is the scarcer of the two.
+  **falsifiability pass** (it wrote the criteria, so it reads them as it meant them). The ledger's
+  record says the falsifiability axis is the scarcer of the two.

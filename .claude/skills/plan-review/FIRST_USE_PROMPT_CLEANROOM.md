@@ -1,9 +1,5 @@
 # Clean-room first-use prompt for `repo-blind-reviewer`
 
-**Supersedes `FIRST_USE_PROMPT.md` for all future runs.** That file is left intact and unedited
-because a run was in flight against it when this was written; shifting a file under a live receiver
-corrupts its record without erroring. Retire it once that run has landed.
-
 **This file is SELF-CONTAINED by requirement, not by style.** The clean room has no project
 `CLAUDE.md`, so the operating session arrives without the project's discipline rules. Everything
 the session needs to run this correctly is stated below. Do not assume any repository document is
