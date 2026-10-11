@@ -1048,6 +1048,8 @@ band-near-type 19→0, threshold-comparisons 28→0); the line is now enforced b
 (assembled-payload check). Method record: `docs/technical/build_discipline.md`
 § Estimator-classifier independence.
 
+**Resolution (2026-06-05):** the question's premise was confirmed and fixed at scale: the prompt (and, binding, the SCHEMA shipped inside the prompt) exposed MI-decision-rule thresholds; all stripped (`audits/2026-06-05_generation_pipeline_deleak/` — assembled-payload witness: band-near-type 19→0, threshold-comparisons 28→0, NL-value grep 0 hits post). Definitional-vs-decision-rule line now enforced by AGENTS.md Rule 3b (assembled-payload check before adding any numeric threshold to author-facing surfaces).
+
 ---
 
 ## Wiring-Gap Census stubs (OQ-35 – OQ-42) — opened 2026-05-31
@@ -1057,8 +1059,6 @@ Source: `audits/2026-05-31_wiring_gap_census/wiring_gap_census.md` (read-only ce
 **routes** each for adjudication — it resolves none. Stubs below are grouped by adjudication
 decision; the row references map all 27 census rows so nothing is unrouted.
 **Adjudication (cruft-vs-wire) is a separate session.**
-
-**Resolution (2026-06-05):** the question's premise was confirmed and fixed at scale: the prompt (and, binding, the SCHEMA shipped inside the prompt) exposed MI-decision-rule thresholds; all stripped (`audits/2026-06-05_generation_pipeline_deleak/` — assembled-payload witness: band-near-type 19→0, threshold-comparisons 28→0, NL-value grep 0 hits post). Definitional-vs-decision-rule line now enforced by AGENTS.md Rule 3b (assembled-payload check before adding any numeric threshold to author-facing surfaces).
 
 ## OQ-35 — G1: authored fields the engine never consumes (or consumes only inertly)
 
@@ -18660,7 +18660,6 @@ not make. Nothing here rules them.
 **Status:** open — minted 2026-08-25, splitting the reusable half out of OQ-277's close.
 **Priority:** 3 — confirmed by operator ruling 2026-08-25 (was authored as a proposal; R2 discharged).
 **Deps:** splits_from OQ-277
-**Sunset:** 2026-09-10
 
 **Origin.** OQ-277 was retired 2026-08-12 because its comparison set self-disagreed under its own
 author's hand. The *finding* was retired with it; the *method* was not. A ChatGPT reading of the
@@ -18745,6 +18744,11 @@ ruling becomes a listed rider rather than a silent passenger.
    does NOT break `wu recon` — that tool checks the two source md5s itself against the frozen
    PREREGISTRATION.md's pin table, precisely so it does not depend on another row's exit code. What
    retiring it WOULD remove is the standing INFO report on the other pinned sources.
+   **DECIDED 2026-10-11 at the consolidation pass (operator delegated the call): KEEP the row,
+   `Sunset:` line removed — R5 DISCHARGED.** The row is GREEN, cheap, and is the only standing
+   report on the other pinned sources' drift; retiring it buys nothing, because `wu recon` checks
+   its own md5s. Its retire-by condition having fired is a fact about the row's ORIGIN, not about
+   its present use. Revisit only if the INFO block stops being read or the pinned sources are removed.
 4. **RULING R1 — discoverability. RULED 2026-08-25, DISCHARGED: NO CLAUDE.md line** (operator).
    The `when_apparatus_sharpens_taxonomy.md` §4 reverse pointer stands as the discovery path; the
    promotion test at close also promoted nothing.
