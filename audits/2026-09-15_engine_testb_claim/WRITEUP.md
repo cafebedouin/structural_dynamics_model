@@ -7,6 +7,8 @@ Pre-registration `PREREGISTRATION.md` frozen at `1e9e5a69a`; mechanics amendment
 overlay/self-diff + 263 post); pilot `results_pilot.jsonl`; scoring `harness/analyze.py` →
 `analysis_output.txt`. Zero spend; 2.3 s wall clock.
 
+**Fired:** live — the question's own claim flipped: "presentation is checked against the metric reality, never the reverse" is false for the published type on 30/263 constraints (K1) and for the signature layer on 231/263 (K2); audit verdicts clean (K3 = 0).
+
 ## Controls — all held
 
 | control | result |

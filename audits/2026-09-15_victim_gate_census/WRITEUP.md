@@ -7,6 +7,8 @@ Harness `harness/census.py`. Three outputs kept, in order:
 absences counted), `census_output_v3_pl_substrate.txt` (engine level). Data `results.json`
 (field) and `results_pl.json` (engine). Join: 871 ids common to all 18 legs.
 
+**Fired:** live — the type gate holds at field level but is GONE at engine level (mountain victim-fact rate 0.52–0.86, AGAINST 18/18; lockstep 1.61×, ≥ 2× prediction not met): the gate is a property of one JSON field, not of engine input.
+
 ## 0. The mistake, recorded first
 
 v1 dropped every story whose `victims` key was absent (up to 178 per leg) and reported

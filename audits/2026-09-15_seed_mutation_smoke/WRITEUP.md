@@ -7,6 +7,8 @@ conditions × 3 draws = 120 gen-seeds (`mutation_seeds.json`). Scored by `harnes
 over the **raw** persisted responses (`evidence/raw_responses.tar.gz`); repaired stories in
 `json/`, `.pl` in `testsets/`, run log `evidence/run1.log`, verdict data `results.json`.
 
+**Fired:** live — the pre-registered negative fired: `mvic` is PRIOR-DOMINATED (3/10 seeds) although the cost-bearer token is present in 30/30 draws — the generator reads it and does not route it to `victims` (`mben`/`msun` TRACK).
+
 ## Verdict (pre-registered rules, applied as written)
 
 | mutation | inserted sentence says | predicted field | verdict | TRACK seeds |
