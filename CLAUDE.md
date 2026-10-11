@@ -1025,11 +1025,10 @@ residue (b) (header restored) and (c) (first catch-rate reading taken; OQ-276 RU
 it stays a standing instrument re-read each monthly pass). **Declared residue for the 2026-11-11
 pass** (detail: KNOWN_STATE 2026-10-11): (a) closed ISSUES entries deliberately left long because
 their operative rulings ARE the body — re-check only those whose ruling has since been superseded;
-OQ-34's range also swallows the `## Wiring-Gap Census stubs` section header and a stray
-OQ-34 resolution paragraph (move the paragraph back, untouched so far); (b) four
-`audits/2026-09-15_*` WRITEUPs lack their `**Fired:**` line (`audit writeup` + `apparatus` rows
-RED) — the authoring session's bit to set; (c) `apparatus` reports an OQ-276 WAKE (`Fired: no`
-recorded) — the deferred value ruling is ripe for the operator.
+(b) the `engine-definitions-2026-09-15` branch is still unmerged (its audit record is on main;
+merge is the operator's call, WRITEUP §5); (c) the four 2026-09-15 `Fired:` bits were set by a
+later session, not by the audits' authors — spot-check them (OQ-276 self-assignment residual).
+Gate was GREEN at the close of the 2026-10-11 pass.
 
 ## Audit Methodology
 
