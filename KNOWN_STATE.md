@@ -38,7 +38,7 @@ always-loaded CLAUDE.md section or superseded.
 full provenance stays here):
 - Green cut `product_site_export.pl:75–77` → `CLAUDE.md` Architecture Invariants.
 - Run-tagged subdir glob isolation → `CLAUDE.md` Corpus Loading.
-- Corpus is 223 not 3,337 / cite the manifest → `CLAUDE.md` Critical Distinctions.
+- Live corpus carries no count; archives are not the live corpus / cite the manifest → `CLAUDE.md` Critical Distinctions.
 
 Entries are roughly chronological. New session findings go here (see `CLAUDE.md`
 End-of-Session Documentation Review), not in CLAUDE.md.
@@ -49,56 +49,15 @@ End-of-Session Documentation Review), not in CLAUDE.md.
 **Files:** ISSUES.md, agent/run_no_scope_kimi.py, audits/2026-08-25_oq342_section9_hard_seed_read/driver_capability_sweep.md
 **Tier:** landed
 
-**Operator ruling (sequencing):** *the corpus just gained 14 legs and has not been mined; generating
-more before learning what those teach is the wrong order.* OQ-346 (the OpenAI spend) → **`future`**
-with revival conditions, not deleted. The evaluation behind it, recorded on the entry so a reviver
-does not re-derive it: the buy is a **bundle** (new vendor lineage vs the tier-matched generation
-axis) optimal for neither; it repeats the entry's own **k=1** error one level up, at the vendor
-level; and a **cheaper competitor exists for the generation axis** — `claude-sonnet-4-5-20250929`
-(75 stories) and `claude-sonnet-4-20250514` (7) are already in the live leg, so a tier-matched
-`sonnet-5` vs `sonnet-4-5` contrast reuses the in-vendor floor already paid for by
-sonnet/sonnet2/sonnet3. **Sunset REMOVED rather than left**: `sunset_check.py` tracks Sunset only on
-ACTIVE entries, so a date on a `future` entry sits inert while reading as tracked; its intent is
-carried as revival condition (0), *the price basis lapses to "not yet — re-fetch first"*.
-
-**TRIPWIRE, and it is the same class as the previous entry's, caught one turn later: the kimi
-thinking regime was INHERITED, not sent.** The legs are thinking-ON because k2.6's *server-side
-default* is thinking-on — true today and **unpinned**. A provider-side default change, or a
-`DEFAULT_MODEL` bump to a model with a different default, would flip the regime for every future run
-and **nothing in the artifacts would disagree**: no toggle sent means no toggle recorded, so the leg
-would still read thinking-ON at all five surfaces that label it. `run_no_scope_kimi.py` now sends
-`thinking:{type:...}` explicitly (`--thinking {auto,enabled,disabled,omit}`), stamps what was
-actually sent into provenance (`reasoning=enabled`, not `reasoning=model_default`), and prints
-`inherited_default` loudly when it omits. `auto` is a **whitelist** keyed on models where the toggle
-is witnessed, so a new model omits rather than receiving an untested parameter. **General rule: a
-regime that matters is a property of the RUN, sent and stamped — never inherited from a vendor
-default, because an inherited default leaves no trace to contradict.**
-
-**The retarget class SWEPT (`driver_capability_sweep.md`), and the sweep's own instrument failed
-first.** Its first version scanned comments only and would NOT have caught the known instance — the
-`mandatory` claim lives in a module **docstring** — so it was rebuilt on `tokenize` + `ast` before
-any result was believed. Result over 7 drivers: **the other six carry ZERO capability claims naming
-any model.** The class is **one file**, and the mechanism is now nameable: **a model RETARGET**
-(kimi was built for K3, retargeted to k2.6 on 2026-07-19; the K3-era justifications stayed). So the
-sharper, more findable tell is *a capability claim that survived a retarget* — one candidate site in
-this repo today, rather than an open-ended grep.
-
-**The one remaining kimi claim, checked not assumed:** `:184`'s *"kimi-k3 … rejects a non-default
-sampling temperature"* guards a k2.6 default. Live: 0.2 → **HTTP 400** `invalid temperature: only 1
-is allowed for this model`; 1.0 → 200. **Mis-attributed but TRUE** — nothing foreclosed, so not a
-consequential instance; justification corrected to name k2.6 with the witness. **And that check's own
-first verdict was WRONG**: it labelled arm B `temperature 1.0` and read acceptance from it, but the
-API's own error says only 1 is allowed, so 1.0 *is* the default and arm B is a control, not
-evidence. The label was not true of what it measured — the exact class the sweep exists for,
-committed inside the sweep's instrument, caught before it was reported anywhere.
-
-**OQ-388 repriced:** the kimi off-arm went from "not purchasable as written" to a complete
-one-command purchase (the `--thinking` flag was most of the driver change), and on the merits it now
-**outranks the flash dose arms** — ~$43 for a regime contrast in a THIRD model family with the
-on-side floor already paid (kimi/kimi2), versus ~$30–40 for extra resolution in a family that
-already has the contrast. kimi currently contributes a magnitude and no direction (its 17% comes
-from a redraw pair with a prompt confound, not a regime pair). Not bought: the mine-first ruling
-applies here too.
+Operator ruling: mine the 14 new legs before generating more — OQ-346 (OpenAI spend) → `future` with
+revival conditions; its Sunset line removed (`sunset_check.py` tracks Sunset only on ACTIVE entries).
+`run_no_scope_kimi.py` now sends `--thinking` explicitly and stamps what was sent. Standing rule (kept):
+**a regime that matters is a property of the RUN, sent and stamped — never inherited from a vendor
+default, because an inherited default leaves no trace to contradict.** Retarget-class sweep over 7
+drivers: the class is one file (a capability claim that survived a model retarget). OQ-388 kimi
+off-arm repriced (~$43), not bought.
+Pointers: OQ-346, OQ-388, `audits/2026-08-25_oq342_section9_hard_seed_read/driver_capability_sweep.md`
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 
 ## 2026-08-26 — [tripwire] kimi-k2.6 reasons BY DEFAULT (not "mandatory"): the legs are labelled right, but a stale capability claim suppressed an experiment for months
@@ -195,142 +154,27 @@ learn it was handled.
 **Files:** ISSUES.md, docs/technical/bulk_corpus_generation.md, python/story_repair.py, agent/generate_kernel_corpus.py, audits/2026-08-25_oq342_section9_hard_seed_read/WRITEUP.md, audits/INVESTIGATIONS.md, .claude/skills/plan-review/RUNS.md
 **Tier:** correction-key
 
-The umbrella's own deliverable — the §9 write-up — was the last open item, and **§9's actual
-question had never been measured**. Closed 2026-08-25 with three children disposed, three OQs
-minted (OQ-386/387/388), and one instrument defect fixed.
-
-**1. The §9 hard-seed read: row 4, `just_misauthored` — a TESTED absence, not a failure to look.**
-§9 asks whether a model's hard seeds are structurally different stories or just mis-authored ones.
-The stakeholder-backfill stratum does NOT answer it (those stories were authored fine; they merely
-predate the `stakeholders` gate) — the stratum that answers it is the occupied `+rescue1`, and
-nothing had contrasted it with anything. Measured on four legs of the reclassified set — nemotron, stealth, haiku, flash, all four verified at `a3966e7` / `code_dirty False` at read time (see item 4 on why "19-leg" is the wrong phrase for a current artifact state): the
-rescued stratum's per-seat type-share vector sits **closer to first-pass than two random first-pass
-halves sit to each other** — R = observed mean L1 ÷ the leg's own size-matched permutation T95 =
-**0.599** (nemotron 144) and **0.582** (stealth 36, corroboration only), 3/1000 draws exceeding
-on each — the **variance-matched** figures, promoted over the pre-registered 0.601 / 0.589 because
-that null was noise-asymmetric in the direction of this very verdict (see below). Discrimination witnessed two-sided at the same m: the between-model first-pass
-anchor reads **1.914** vs T95 1.112, and the `+stakeholder_backfill` control arms exceed 25–37% of
-the time. Movement in this data is on the **regeneration** side, not the hardness side (C1 R =
-0.886/0.945; backfill strata author HIGHER ε than first-pass, rescue strata LOWER) — the direction
-that supports the null rather than threatening it. Consumer: **OQ-378's warrant moved from bias
-correction to composition nicety** (a warrant change, not a ruling — the spend stays the operator's).
-
-**How the design could have flattered itself, and the check that says it did not.** The
-pre-registered null is noise-asymmetric with its own observed arm (observed = fixed target vs
-random sample, ONE random side; null = two random samples, TWO), which widens the null, inflates
-T95, and biases R **downward — toward row 4, the convenient answer**. Tested rather than argued: a
-variance-matched null reproduces R_nemotron **0.599 vs 0.601**. The asymmetry is worth ~1% of T95.
-
-**2. TRIPWIRE — `stakeholder_role_remapped` was a Pattern-1 dangling wire, and OQ-344's own entry
-asserted the opposite.** That entry read *"the repair now counts remaps in `stats`, so every future
-run reports the rate per model for free."* It counted; it reported **nothing**. The counter was
-incremented at `python/story_repair.py:169` and read by **zero** call sites — the only caller
-passing a stats dict (`agent/generate_kernel_corpus.py:751 → 796`) reads it at exactly two lines
-(`:936`, `:938`), both for the unrelated `axiom_status_fallback` key, printed to stdout and never
-persisted. **No run has ever reported this rate and no artifact on disk carries it.** FIXED: it now
-serializes to a `repair_stats.json` sibling of each run's `rejections.json` from inside
-`process_batch_results` — the one function all four no_scope drivers route through, all of which
-supply `rejections_path` — recording WHICH value was remapped (`role=victim`), not just how many.
-Two-sided control GREEN 6/6 against the real function on its real path. **Forward-only: it cannot
-reconstruct any leg already generated.** The generalizable bit is the one CLAUDE.md already carries
-(*a producer is not done until something consumes its output*), and the tell here was a documented
-claim of delivery standing in for a delivery.
-
-**3. OQ-343's headline was NOT an artifact of the incoherent engine-commit mix.** Its published
-figures rested on `nemotron_regime_pair_fullN_2026-08-24.txt`, whose own first line reads
-`engine commits present: ['5603019','734d587'] <-- NOT coherent; reclassify`. Re-run on the
-coherent set at the new n (**nemotron 996 → 1000, nemotron_think 1003 → 1005**; shared 994 → 1000):
-all 38 headline figures and all 60 per-seat type-mix cells inside their pre-set mechanical bounds —
-largest move anywhere **1.0pp**, paired Δε mean +0.063 → +0.064 (bound 0.01 ε-units), **no signed
-quantity flipped sign**. OQ-377 precondition re-asserted live, not assumed: absent-ε = 0 on both
-legs (4 and 6 records carry a genuine authored ε = 0, which is exactly why it had to be checked).
-
-**4. Two substrate rows the plan asserted did not hold as written — both benign, both worth the
-next reader's attention.** (a) The "19 `pipeline_output.<leg>.json` all at `a3966e7`" claim is
-true of **18**: the 19th leg is the LIVE leg, whose `outputs/pipeline_output.json` is stamped
-`81e79a0` / `code_dirty: True` (re-run 2026-08-25T17:53Z, after the coherent reclassify). The
-coherent set is **18 model legs + a live leg that has since moved** — no step of this work read the
-live leg, so nothing was affected, but a future reader citing "the 19-leg coherent set" should know
-the 19th is not in it. (b) The `prolog/` diff from `a3966e7` to HEAD is not `constraint_indexing.pl`
-alone: it also carries `validation_suite.pl` (**auto-generated** — `python/python_gap_suite.py:75`
-writes it; the diff is `test_case`/comment lines only) and 6 new live-leg testset stories.
-`constraint_indexing.pl` IS comment-only (27 changed lines, zero non-comment, verified). **No engine
-change** — S2's substance holds even though its letter does not.
-
-**5. The umbrella's Deps line was a mislabeled edge, not a circular one.** OQ-342 declared **six**
-`gates` edges while its Resolution said it closed when every child closed — reading as circular. The
-gate condition was always the SUBSTRATE (a coherent leg set to measure against), never the entry's
-prose; it fired 2026-08-25 when the 19-leg set was adopted. All six are recorded **DISCHARGED, not
-abandoned**, in a `Deps (dropped on close)` line naming `a3966e7` as the release point, so a future
-reader sees six discharged gates rather than four abandoned ones.
-
-**Minted:** OQ-386 (the ≥6-MODEL victim/payer successor — gated on GENERATION, not analysis; the 6
-raw-response legs span only 3 model families, so a per-MODEL table is not reachable retrospectively
-and OQ-344 is narrowed to the per-LEG version). OQ-387 (the non-Western-lineage pair — split out
-because a `blocked_on_condition` edge routes to BLOCKED and was hiding OQ-346's RIPE OpenAI
-spend-go from BLOCKED-ON-YOU; watcher named with a read-site in `bulk_corpus_generation.md` §7c).
-OQ-388 (OQ-343's residual generation arms — sub-question **(c)**, the thinking dose-response, which
-no re-read can answer, plus (a)'s kimi thinking-off leg; split rather than shrunk in place, since
-the plan's close condition covered only (a) and (b)).
-
-**Also:** §9 item 1's checkbox ticked on a re-derived witness (`e03e2210e` names `payer` at every
-role-declaration site; `base_properties.victims[]` stays "victim" **by design** — it is an array
-name, not a StakeholderRole).
+OQ-342 umbrella closed. §9 hard-seed read: row 4 `just_misauthored`, a TESTED absence — cite the
+**variance-matched** R 0.599 (nemotron) / 0.582 (stealth), not the pre-registered 0.601 / 0.589.
+Corrections: (a) OQ-344's claim that remaps are "reported for free" was FALSE — `stakeholder_role_remapped`
+had zero readers; now persisted to a per-run `repair_stats.json`, forward-only (no existing leg carries it).
+(b) The "19-leg coherent set" is 18 model legs at `a3966e7` + a live leg that has since moved — do not cite
+the 19th as in it. (c) OQ-343's headline held on the coherent set (largest move 1.0pp, no sign flip).
+Pointers: `a3966e7`, `e03e2210e`, OQ-342, OQ-343, OQ-344, OQ-378, OQ-386, OQ-387, OQ-388, `audits/2026-08-25_oq342_section9_hard_seed_read/WRITEUP.md`
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 
 ## 2026-08-25 — [landed] `plan-review` recalibrated on its first NEGATIVE falsifier reading: 2-round cap, fixer proportionality + an explicit decline, a plan size budget, a required falsifiability pass, and post-impl annotation now GATED
 **Files:** .claude/skills/plan-review/SKILL.md, .claude/agents/repo-blind-reviewer.md, .claude/skills/plan-review/RUNS.md, python/runs_ledger_check.py
 **Tier:** landed
 
-Prompted by run `2026-08-25-3` (the Benter arc), whose planning loop delivered a plan the
-operator cut by ~60% — and **every cut item was loop-generated**. The skill's own falsifier
-(*"do the plans the operator receives read as better?"*) read NEGATIVE for the first time. It
-was recalibrated, not retired, because the same run's evidence is that the reviewers earned
-their keep: the definition-fires-on-absence catch, the liability-not-discharged catch, a
-framing correction the operator adopted against his own sentence, and — decisively — **the rule
-that later caught the operator's own fixture error came from loop round 2.**
-
-**The measurement that set the cap (first run to instrument per-round cost).** Cost/finding:
-r1 2,503 → r2 4,075 → r3 10,930 → r4 14,977 tokens; the **fresh-eyes pass 3,111**, cheaper than
-every loop round after the first while producing 27 findings — more than rounds 3 and 4
-combined. **6× degradation across four rounds**, and the fresh-pass yield does not fall as loop
-rounds accumulate (`2026-08-23-1` fresh 29 after 6 rounds; `2026-08-21-4` fresh 18 after 45 loop
-findings; `2026-08-21-3` fresh 8 including 2 blocking that survived all six). Cap is now **2**.
-
-**The bloat is measured and it is the SKILL, not the period.** Over `~/.claude/plans`, a
-fingerprint probe (`fresh-eyes` / `repo-blind` / `allocated-at-append`) fires on 11 of 22 plans
-from 2026-08-20 on and on **0 of 29** before — so it discriminates. Mean plan size: pre-skill
-19,447 B (n=29); same period **without** the skill 20,948 B (n=6); same period **with** it
-**51,508 B** (n=11). Contemporaneous non-skill plans are indistinguishable from baseline, so the
-2.5× is not a period effect. Nine of eleven exceed the pre-skill maximum. **NOT shown: that
-larger plans execute worse** — there is no pre-skill outcome data, which is why the outcome
-column is now gated.
-
-**The defective component is the FIXER, not the reviewer.** Reviewer findings were
-overwhelmingly real; each fix was two sizes too big (coverage floors invented where "report `n`"
-suffices; a copy-freeze that spawned a ruling, a label form, a verification row and a
-cross-phase reach; a decoy risking a corpus denominator to buy a negative statable at liveness
-grade). Every finding drew a fix and **none drew a decline** — the round cap does not constrain
-that, so two new obligations sit at the fix step: state the SMALLEST change that closes the
-finding, and DECLINE is an available per-item disposition.
-
-**`post-impl gaps` is now enforced, not merely instructed.** It was 40% empty (4 of 10 rows)
-under a prose-only obligation, and it is the only outcome-bearing column and the only one that
-has produced findings the loop could not — the *"check that cannot fail / name that does not
-match what it counts"* species was found there across `2026-08-21-3` and `2026-08-24-1` and
-promoted into CLAUDE.md on 2026-08-24. `runs_ledger_check.py` gained a second arm: a landed row
-still empty **more than 7 days past its planning date is a FINDING**. It is clock-dependent and
-therefore kept SEPARATE from the grammar arm with its own date-relative fixtures — merging them
-would rot the grammar fixtures' pinned dates. Four-way two-sided control: fires on a 30-day-old
-empty row; declines on the same row dated today, annotated, or annotated `UNRECORDED`.
-
-**Also: the reviewer now owes a falsifiability pass** (*what value would make this FAIL?* and
-*is the NAME true of everything it counts?*, asked of the plan's own repairs too), reported as
-its own `FALSIFIABILITY:` block. The ledger's verdict is that neither reviewer has ever asked
-either unprompted across three runs. And **landing-chain link 1 fired for the first time** —
-plan mode released in-session, so the planning session allocated and appended its own row.
-
-Gate GREEN after the change (`ledger grammar OK: 11 rows, ids unique, grammar clean`).
+`plan-review` recalibrated, not retired, after run `2026-08-25-3`'s first NEGATIVE falsifier reading:
+loop round cap 2 (cost/finding rose ~6× over four rounds; the fresh-eyes pass stayed cheapest); the
+fixer states the SMALLEST change and may DECLINE; plan size budget (skill plans measured ~2.5× baseline;
+worse execution NOT shown); reviewer owes a `FALSIFIABILITY:` block; `runs_ledger_check.py` second arm
+flags a landed row with empty `post-impl gaps` >7 days past planning (kept separate from the grammar arm).
+Pointers: `.claude/skills/plan-review/RUNS.md` runs `2026-08-25-3`, `2026-08-21-3`, `2026-08-24-1`
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-25 — [tripwire] The never-run `gauge_fixed` prediction: REFUTED — and the restricted-view instrument is far weaker than its own accessibility table implies (`partial` == `full`, three types unreachable, beneficiaries discarded)
 **Files:** prolog/constraint_indexing.pl, prolog/dirac_classification.pl, audits/2026-08-25_gauge_fixed_prediction/, ISSUES.md, docs/design/design_gaps.md, blog/2026-08/benter_structural_blindness/
@@ -625,128 +469,27 @@ routes to BLOCKED-ON-YOU — verified by execution, not by reading.
 **Files:** python/shared/schemas.py, python/boundary_normality.py, python/tangled_decomposition.py, python/extract_corpus_data.py, python/reports/queries/sufficiency_test.py, agent/generate_kernel_corpus.py, prolog/json_report.pl, ISSUES.md
 **Tier:** tripwire
 
-A ZEUGE topic run exited 1 and produced a log dominated by repeated warnings. Triaged as five
-classes; **one was cosmetic, four were defects, and the noise was load-bearing** — it is what kept
-the other four unread. Pipeline log after: **288 lines, 49/49 steps, exit 0** (was ~3,400+ lines
-of warnings alone). `[GATE]` GREEN.
-
-**TRIPWIRE — a `per_constraint` key added to `json_report.pl` MUST be registered in
-`python/shared/schemas.py` `PIPELINE_FIELDS` in the SAME commit, and skipping it is SILENT.**
-`72ec21feb` (OQ-306 C2+C3, 2026-08-21) added `member_kind` and touched four files, not
-`schemas.py`. The contract is a consumer of the emit (Pattern 1); the only signal is a warn-only
-stderr line. **This is the FOURTH occurrence** (2026-05-30 audit ~2,164/run; 2026-06-04
-`sheaf_status` 1,107/run; 2026-07-25 three OQ-205/53/91 fields, ~3 weeks) — and the 2026-07-25
-entry ALREADY STATES this rule and already diagnoses the channel as Pattern-6. It was violated 27
-days later. **A stated convention did not survive a commit that had four other files to get
-right**, which is the argument for a mechanical guard; warn-vs-fatal is a workflow ruling, filed
-as **OQ-368** with the measured bounded-extraction result (source-side scans over-read by 4 /
-under-read by 2; the exact artifact-side check would SKIP on a fresh clone). Fixed:
-registration `ace24a24f`; legibility `1d1607db4` — one aggregated line per field carrying `n/N`,
-which separates an unconditional emit (N/N, a missing registration) from a branch emit (n<N),
-a distinction 285 identical lines could not express. `_warn_unexpected_fields` was retired in the
-same commit as its replacement (both call sites moved; the sidecar path prints inline).
-
-**TRIPWIRE — `outputs/index_sufficiency.md` published `SUFFICIENT — Indices explain most
-variance. Current framework adequate.` computed from ZERO data, every pipeline run.**
-`detect_index_collisions` does `if not classifications: continue`; the authored-classification
-surface was retired at Phase C (2026-06-12, `9a992459a`), so all 285 were skipped, all four rates
-were 0, and `_calculate_verdict(0,0,0,0)` fell through to the SUFFICIENT branch. Pattern 5 issuing
-a framework-adequacy verdict at exit 0. Now gates on coverage and returns `INCONCLUSIVE (no_data)`
-(`e6ce56ecb`); controls two-sided — still SUFFICIENT/INSUFFICIENT at real coverage.
-**The surface is dead corpus-wide and has ~12 other consumers (OQ-370).** Witnessed against the
-engine, not inferred: exactly ONE asserted `constraint_classification/3` fact exists and it is
-`catholic_church_1200`, the engine demo, which `corpus_constraint/1` says is not a member — so
-0/285. Positive control that the read path can see such facts at all: `kernel_v1` carries 10,216.
-**Same surface as OQ-129** (2026-06-14), which killed `omega_from_gap/5` silently — *"a probe over
-it reads 'no gaps' when it means 'no facts'"*. `with_classifications: 0 (0.0%)` in the summary is
-therefore NOT a measurement; `extract_corpus_data.py` now ships
-`CLASSIFICATIONS_PROVENANCE` beside it and reports `with_perspectives` (285/285) as the live
-carrier (`af48741ff`). Note `variance_ratio` null / `index_configs` 0 / `types_produced` 0 on all
-285 are UNDETERMINED, not measured zeros.
-
-**The MaxEnt replication check was discarding its own result (OQ-367, P1).** Python
-`shared/maxent.py` vs Prolog `maxent_run/2`, both post-override: **21 discrepancies over 258, of
-which 9 are ARGMAX FLIPS** — different TYPES for the same constraint, 7 clustered on
-`signature = false_ci_rope` (py=scaffold vs pl=rope|piton). Three defects, all repaired
-(`b0a7c5e11`), the divergence itself deliberately NOT: `break` truncated the scan so the printed
-max was a lower bound (0.943640 printed, **0.967774 true**); a probability wobble and a type flip
-counted the same; the result went to stderr and the next line overwrote Python with Prolog,
-leaving nothing on disk. **And `Validation: 28/28 passed` was Prolog-vs-Prolog** — it runs AFTER
-the merge, against the Prolog-generated `maxent_report.md`, standing exactly where a reader takes
-it for the replication result. Relabelled; divergence now persisted to
-`outputs/maxent_replication_divergence.json` with `adjudicated: false`.
-
-**scipy `anderson` was a silent future breakage, not a cosmetic FutureWarning.** The code read
-`.critical_values` / `.significance_level` — removed in scipy ≥ 1.19 — inside a bare
-`except Exception: pass`, and the report's "Normal?" column ORs `reject_at_005` across three
-tests, so on upgrade a boundary that only AD rejects would have flipped NOT NORMAL → yes with no
-error. Migrated to `method="interpolate"` + `p_value` (`c1101901f`), witnessed under
-`-W error::FutureWarning`: all 6 populations' verdicts identical, statistics reproduce the
-published values, **plus a DECLINING control** (synthetic normal n=200 → p=0.15, fail-to-reject)
-so the agreement is not "both methods say True about everything". Failure path now stores the
-error and prints, verified by monkeypatching the 1.19 removal.
-
-**`Override-affected: 91, Non-affected: 0` is a missing control arm rendered as a comparison.**
-Nothing was numerically wrong; the report printed the 0 and then silently omitted that arm's
-heading. All 91 carry `constructed_high_extraction`, which is what the split exists to test and
-cannot at N_control=0. Now declares `comparison_available` + reason in JSON, report and stderr
-(`110b1fc4b`); control DECLINES on a forced two-arm split.
-
-**Generation: a single transient 500 on `batches.create` cost all 7 declared stories.**
-`poll_batch` retried `InternalServerError` up to 30× with the comment "must NOT kill a long run";
-the create three lines away had no retry at all. Now shares `BATCH_TRANSIENT`, and **all four
-sites in the module were routed, not just the one that failed** (`a975ad142`) — stopping at the
-observed site is the bounded-at-the-defect-boundary error. Controls include a **declining** arm
-(a 400 is not retried). OPEN: recovery is witnessed by simulation, not by a live 500. ~13 sites in
-other modules, plus the wave scheduler treating a FAILED upstream as satisfied (so dependents
-generate context-starved, silently) → **OQ-369**.
-
-**Promotion test applied.** The schema-contract rule PASSES (silent, stable, high-traffic file,
-four recurrences, not in an always-loaded section) → promoted to CLAUDE.md **Architecture
-Invariants** as one line carrying the principle and pointing here + OQ-368, per the 2026-08-23
-always-loaded-carries-the-principle ruling. The other four stay history: each is either already
-fixed with a two-sided control in place, or filed as an OQ a fresh agent reaches through the
-router.
+A ZEUGE run's ~3,400 warning lines hid four real defects. Tripwire, promoted to CLAUDE.md Architecture
+Invariants: a new `per_constraint` key in `json_report.pl` must be registered in `schemas.py`
+`PIPELINE_FIELDS` in the SAME commit — skipping it is silent (fourth recurrence; warn-vs-fatal = OQ-368).
+Also fixed: `index_sufficiency.md` published SUFFICIENT from zero data (now `INCONCLUSIVE (no_data)`;
+`with_classifications: 0` is NOT a measurement — OQ-370); MaxEnt replication check discarded its own 9
+argmax flips and `Validation: 28/28` was Prolog-vs-Prolog (OQ-367); scipy `anderson` migrated; zero-arm
+comparison declared; batch-create retry routed at all four sites (OQ-369).
+Pointers: `72ec21feb`, `ace24a24f`, `1d1607db4`, `e6ce56ecb`, `af48741ff`, `b0a7c5e11`, `c1101901f`, `110b1fc4b`, `a975ad142`, OQ-129
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-24 — [landed] OQ-352 pair arm re-witnessed clean: 0 substantive diffs; `code_dirty` rescoped fail-closed
 **Files:** python/run_pipeline.py, python/report_legs.py, audits/2026-08-23_oq352_report_driver/compare_dirty_vs_clean.py, audits/2026-08-23_oq352_report_driver/dirty_vs_clean_comparison.txt
 **Tier:** landed
 
-**The pair arm re-witnessed at clean HEAD `86a70f0042dc`** (both legs 10/10 stages, classify
-663 s / 651 s at n=1003, corpus hashes unchanged), with the dirty set PRESERVED rather than
-overwritten so the comparison was possible at all. Result: **24 content artifacts byte-identical,
-28 identical after stripping declared-varying keys, 2 transitively identical, 0 substantive
-differences.** The `code_dirty` caveat on the original artifacts was **bookkeeping, not
-substance** — a tested absence, since the comparator carries a planted-change positive control
-that fires.
-
-**TRIPWIRE — `code_dirty` was rescoped and its MEANING changed (`e9ca54785`, output-changing).**
-It was a bare `git status --porcelain`, which counts every untracked file, so writing an audit
-file stamped `code_dirty: True` on artifacts whose code matched HEAD. It is now a **fail-closed
-denylist**: `*.md`, `audits/**` (by location — an audit's `.py`/`.txt` is a record OF a run, never
-an input to one), corpus trees and `outputs/` are excluded; **everything else counts, including
-paths nobody anticipated.** Denylist not allowlist on purpose: an allowlist fails OPEN, letting a
-new source location read clean on a run no commit reproduces. **Consequence for reading older
-manifests: a pre-`e9ca54785` `code_dirty: True` may mean nothing more than an untracked file was
-present, so do not infer non-reproducibility from it without checking what was actually dirty.**
-16 controls pin the scoping two-sided (selftest 58 -> 74).
-
-**Corpus trees are excluded deliberately** — corpus identity is `corpus_hash`'s job (OQ-29), and
-counting a leg mid-fill would pin the flag True for as long as generation runs, which is when it
-most needs to mean something. This is also why the `testsets_nemotron_think` classify stamped
-dirty while its code matched HEAD.
-
-**Structural note, not repaired:** a sidecar stamping `artifact_sha256` over an artifact that
-itself embeds a run stamp is non-reproducible by construction (`_write_sidecar`) — the hash is of
-the un-normalized file. Surfaced by the comparator over-reporting 2 such sidecars as DIFFERS
-before the transitive-variance class was added.
-
-**Live instance of the same-commit constraint (tripwire 3), on a leg that is not mine:**
-`outputs/pipeline_output.nemotron_think.json` stamps `code_commit 560301910` while HEAD is
-`86a70f0042dc`, so `report_corpus` on that leg would refuse `MISSING_CLASSIFY_OUTPUT`. This is
-structural rather than an oversight — **any pass that commits AFTER classifying leaves its own
-artifact one commit stale.** OQ-353 will meet it on every leg it ingests; the order is
-classify-then-commit, or re-classify after.
+Pair arm re-witnessed at clean HEAD `86a70f0042dc`: 0 substantive diffs vs the preserved dirty set
+(planted-change control fires). `code_dirty` rescoped to a fail-closed denylist (`e9ca54785`,
+output-changing). Citation rule (kept): **a pre-`e9ca54785` `code_dirty: True` may mean nothing more than
+an untracked file was present, so do not infer non-reproducibility from it without checking what was
+actually dirty.** Any pass that commits AFTER classifying leaves its own artifact one commit stale.
+Pointers: `e9ca54785`, `86a70f0042dc`, OQ-29, OQ-353, `audits/2026-08-23_oq352_report_driver/dirty_vs_clean_comparison.txt`
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 
 ## 2026-08-24 — [landed] nemotron_think COMPLETE (1003); stale-manifest hazard closed by re-classify; four Flash legs registered late (stamp-vs-substance); OQ-364 minted (live-leg rename, deferred)
@@ -879,60 +622,14 @@ WRITEUP `## Close`, commit `9ba4782ef`.)*
 **Files:** python/shared/corpus_legs.py, outputs/pipeline_output.nemotron_think.json, python/audits/leg_diagnostic_table.py, prolog/testsets_nemotron_think/, outputs/pipeline_output.raw.json
 **Tier:** landed
 
-The OQ-352 driver session (`cfa3a76e1`) committed on top of `2041be82a` and ran read-only probes
-over `testsets_nemotron_think` after it landed. This is what that session holds that the
-corpus-building instance needs in order to close out. My commit touches no `prolog/testsets*`, so
-it does not interfere with corpus work.
-
-**1. THE ONE ITEM THAT WILL SILENTLY MISLEAD — the leg's classify output is stale.**
-`outputs/pipeline_output.nemotron_think.json` carries `n_constraints: 732`,
-`per_constraint: 732`, `code_commit bdb84ee00758`, `pipeline_run_at 2026-08-23T11:04:16Z`. **The
-leg on disk is 1003.** So the leg was committed COMPLETE without a re-classify, and the output
-describes 73% of it. It is not fail-closed: `leg_diagnostic_table.py:155-157` (OQ-353's named
-step-0 instrument) prints `[note] ... on-disk files 1003 != manifest n_constraints 732 (output
-predates the current directory state)` **and still emits the row**, with `n_stories` from the
-stale manifest — a warning channel a reader may skim, with the row landing in the TSV regardless.
-`assert_corpus_current` does raise on it, but for the wrong reason (the classify path stamps no
-top-level `corpus_hash` at all) and the instrument does not call it. **Re-classify before OQ-353
-ingests the leg.**
-
-**2. `LIVE_LEGS` annotation is stale.** `python/shared/corpus_legs.py:58` still reads
-`732 and growing (free-tier cap; auto-resume)`. The leg is 1003 and the auto-resume loop
-self-terminated cleanly (`outputs/no_scope_runs_nemotron_think/auto_resume.log`:
-`2026-08-23 22:13:05 leg at 1003 — done`), so nothing needs killing — only the annotation.
-
-**3. Leg-specific findings from my run.** `giant_component_analysis` **THROWS** on this leg
-(OQ-356): GC 888/1003 = 88.5%, two unknown-purity GC members —
-`genesis_creation_cosmology__young_earth_literal` and
-`vaccine_mandate_legitimacy__bodily_autonomy_primacy_reading`, both present in the original 732.
-So the leg cannot receive a full report-artifact set until OQ-356 lands. Corpus-relevant detail
-for OQ-236's under-authoring census: **5** stories lack `coordination_type`, but only those **2**
-score the throwing `unknown` atom — the other 3 (`latin_correctness__continuity_reading`,
-`press_reformation_causality__technological_determinism`,
-`qwerty_persistence_inevitability__path_dependency_reading`) score `-1.0`, the gate-fail sentinel,
-which is a number and is excluded safely. RULED (2026-08-24, this landing pass): do NOT author `coordination_type` into the two stories — a generated stratum is not edited to route around an engine defect (build_discipline → *Don't edit the substrate to route around an engine defect*); the OQ-356 code fix is the lane, and the leg ships without `giant_comp` until it lands.
-
-**4. Shared-`outputs/` overlap, disclosed.** `outputs/pipeline_output.raw.json` is a SHARED
-artifact that `classify_corpus` deletes and rewrites; my three classify runs spanned roughly
-19:00–05:00 while the auto-resume loop ran until 22:13, so the windows overlapped. It now holds
-v6's raw export (47 MB, 23:29) — **if anything downstream was counting on a different raw
-artifact, it is gone and must be regenerated.** Separately, the transit guard pre-deleted and
-restored `orbit_data.json`, `abductive_data.json` and `giant_component_analysis.raw.json` many
-times; each was verified restored byte-identical against a pre-run baseline, but a concurrent
-reader inside a delete window would have seen them absent.
-
-**5. Another write window is coming.** The OQ-352 ruling owes a pair-arm re-witness
-(`testsets_sonnet2`/`sonnet3`) at post-commit HEAD, which writes `outputs/legs/*` and touches the
-three transit paths again. Serialize behind it.
-
-**Counting corrections, recorded because I made three slips in one file-set question.** The leg
-was **732** committed at `909a4cbe0`, not 735 or 957: an earlier `957` was an uncommitted mid-fill
-on-disk snapshot git cannot reconstruct; a `735` came from counting `git show <tree>` output
-including its header line, blank line and a non-`.pl` file; and a `-3 removed` was that same
-artifact. Clean arithmetic, filtered to `*.pl` and sorted: **732 → 1003, +271 added, 0 removed**,
-and the stale manifest's 732 matches the committed set exactly, which is what confirms the
-classify was run at that state. The story-level persistence claim survives all three corrections
-(both unknown-purity stories are in the original 732).
+Handoff from the OQ-352 driver session to the corpus-building instance: the committed
+`pipeline_output.nemotron_think.json` described 732 of 1003 stories (re-classify before ingest — since
+done); `LIVE_LEGS` annotation stale; giant_comp threw on the leg (OQ-356). RULED: do NOT author
+`coordination_type` into generated stories to route around an engine defect — the code fix is the lane.
+Shared `outputs/pipeline_output.raw.json` was overwritten by v6's raw export in overlapping windows.
+Count: leg was 732 at `909a4cbe0` → 1003 (+271, 0 removed).
+Pointers: `cfa3a76e1`, `2041be82a`, `909a4cbe0`, OQ-236, OQ-353, OQ-356
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 
 ## 2026-08-23 — [landed] OQ-352: per-leg REPORT driver built; `giant_comp` found dead on 17 of 20 corpora
@@ -1032,63 +729,14 @@ token — `purity_score` succeeds AND `\+ number(P)`.
 **Files:** ISSUES.md, python/run_pipeline.py, audits/2026-08-17_giant_comp_segv_hang/round2_arms.sh, audits/2026-08-17_giant_comp_segv_hang/PREREGISTRATION.md, audits/2026-08-17_giant_comp_segv_hang/WRITEUP.md, audits/2026-08-17_giant_comp_segv_hang/audit_log.md, audits/README.md, audits/INVESTIGATIONS.md, .claude/skills/plan-review/RUNS.md
 **Tier:** correction-key
 
-**The result.** Round-2 arm A ran 150 serial, single-process, otherwise-idle
-`run_giant_component_analysis` invocations on swipl 10.0.2 against a frozen 285-file corpus
-snapshot: **0 failures**, every clean row emitting byte-identical output (7,740 B), wall 1,369–1,470
-ms (max 5.9% of the 25 s timeout). Exact one-sided 95% upper bound on the per-run rate **1.98%**
-under independence; `P(0/150 | p₀=.07)=1.9e-5`. Round 1 (2026-08-17, swipl 9.2.9, live corpus
-n=279) had *reported* 7/100.
-
-**How it may be cited — this is the correction-key part.** "The failure regime is not reproducible
-on the current system." **Never "the interpreter fixed it."** Round 1's evidence never reached the
-audit directory and its binary is purged, so its 7/100 is reported-not-witnessed and unrecheckable;
-interpreter, corpus and `run_pipeline.py` all moved in the window; and 150 runs in one 4-minute
-window on one box are not independent draws if the failure is state-dependent. The OQ-77/OQ-182
-co-residency challenge is recorded **unresolvable in principle** — an identical note now sits at
-BOTH entries so they cannot drift. Arms B–F, the valgrind pass and the crashing-frame question are
-moot; arm A′ and its watcher were never built.
-
-**Two substrate facts a future session will otherwise re-learn the slow way.**
-
-1. **`eu-stack -p` does not return on this WSL2 kernel.** Observed twice against a plain `sleep`
-   with `ptrace_scope=0` and matching uid — the easiest possible attach — hanging until an external
-   bound. `gdb -p <pid> -batch -ex 'thread apply all bt'` returns symbolized frames in seconds.
-   elfutils is installed and looks available; it is not. Any plan naming `eu-stack` as its attach
-   instrument on this box is naming a broken one.
-2. **The 2026-08-18 "core dumped with no core" hazard is RESOLVED here — and its first control was a
-   false negative for a reason worth keeping.** `ulimit -c <bound>; sleep 30 & kill -SEGV $!` printed
-   `(core dumped)` and left no `/tmp/core.sleep.*` — because the SEGV beat the `exec`, so the
-   crashing process's `comm` was still `bash` and `core_pattern`'s `%e` wrote `core.bash.<pid>`.
-   **`%e` is the comm at crash time, so a core file's NAME is confirmation, never the key**; collect
-   by mtime window or by set-difference around the run. With a 0.5 s settle the core appears as
-   expected: channel confirmed end to end, at the bound, not `unlimited`.
-
-**A watcher now exists for the only forward move.** `run_prolog` emits an `[OQ-301]` warning naming
-the OQ whenever its 3-attempt retry fires on `giant_component_analysis`, and its docstring records
-why the 0/150 does **not** license deleting the retry. Two-sided control committed
-(`audits/2026-08-17_giant_comp_segv_hang/r7_trigger_control.py`): fires through `run_prolog` on a
-signalled retry for giant_comp (goal-named or module-named), declines for an unrelated goal and
-declines when no retry fires. Declared blind spot: it watches the IN-PIPELINE regime only; a
-standalone-serial regression goes unwatched.
-
-**Convention landed (operator ruling, R2).** `audits/README.md`: **the `Fired:` bit tracks the OQ's
-QUESTION, not apparatus self-test or record hygiene.** This close scores `no` despite firing four
-detector plants, substituting a broken instrument, and correcting three record errors — because
-nearly every audit does those, and counting them would drive the rate to ~1 and stop the bit
-discriminating.
-
-**Three record corrections to OQ-301's own entry** (re-witnessed at execution): the sysctl pass is
-done; `/var/log/dpkg.log` is NOT "unrotated, beginning 2026-08-18" (it begins 2022-02-16, so the
-9.2.9→10.0.2 transition is recoverable and is now recovered — `00:13:15` upgrade to
-`10.0.2-0-jammyppa2`, `02:50:35` install of `10.0.2-1-gb8d8f931a-nobleppa2`, the running package);
-the three debug tools are installed, with the elfutils caveat above.
-
-**Also worth a line:** the single pre-upgrade `giant_comp` row in `outputs/prolog_children.log`
-took 5.27 s; all 14 post-upgrade rows sit at 1.24–1.66 s. In-pipeline wall time fell ~3.5× across
-the upgrade, so `TMO=25` has far more headroom than when it was chosen.
-
-Commits `4c55e3027` (apparatus, pre-result), `3c8f6d359` (arm A + WRITEUP), and this one.
-Evidence: `audits/2026-08-17_giant_comp_segv_hang/` (WRITEUP.md, audit_log.md, raw/arm_A.tsv).
+OQ-301 resolved: 150 serial `run_giant_component_analysis` runs (swipl 10.0.2, frozen 285-file snapshot)
+→ 0 failures (95% upper bound 1.98%). **Cite as "the failure regime is not reproducible on the current
+system" — never "the interpreter fixed it"**: round 1's 7/100 is reported-not-witnessed, and interpreter,
+corpus and `run_pipeline.py` all moved; the OQ-77/OQ-182 co-residency challenge is unresolvable in principle.
+Substrate facts: `eu-stack -p` does not return on this WSL2 kernel (use `gdb -p <pid> -batch`); `%e` in
+`core_pattern` is the comm at crash time, so a core file's NAME is confirmation, never the key.
+Pointers: `4c55e3027`, `3c8f6d359`, OQ-301, OQ-77, OQ-182, `audits/2026-08-17_giant_comp_segv_hang/`
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -1096,47 +744,13 @@ Evidence: `audits/2026-08-17_giant_comp_segv_hang/` (WRITEUP.md, audit_log.md, r
 **Files:** CLAUDE.md, docs/technical/build_discipline.md, ISSUES.md, python/apparatus_instrument.py, KNOWN_STATE.md
 **Tier:** landed
 
-Trigger: an outside reader (Perplexity, on `build_discipline.md` pasted cold) returned "sound
-ideas, private vocabulary, unedited density, best read as case law behind a checklist." The
-verdict was accurate about the wrong file — the case-law/checklist split already exists and the
-checklist (`CLAUDE.md`) had absorbed a third of the case law. So the pass was a DEMOTION, not an
-edit of the archive: Build Discipline 419 → 187 lines, the hooks paragraph, the memory-delivery
-tripwire, and three Critical Distinctions blocks cut to tripwire + pointer. Every demoted detail
-was grep-verified present in `build_discipline.md` or KNOWN_STATE BEFORE removal (one was not —
-the Pattern-7 bound-arg zero/nonzero asymmetry lived only in CLAUDE.md — and was added to BD's
-Pattern 7 body first). Witness of nothing lost: a 45-keyword tripwire sweep before/after (0 lost),
-with a positive control of three deliberately demoted strings (`443/519`, `orphaned_controls`,
-`three edits witnessed`) each reading 1 → 0 in CLAUDE.md and ≥1 in BD. `doc patterns` and the
-full gate GREEN after (2026-08-23). `build_discipline.md` gained a *How to read this file* block
-(glossary of OQ / witness / seat / Ω / altitude / surface / load-bearing / graduation step).
-
-Standing rule recorded in CLAUDE.md → Memory Consolidation Review, as RULED by the operator the
-same day (superseding the line-count rule first drafted): **an always-loaded surface carries the
-principle; incidences (counts, rates, dated cases) are pointed to, never published as literals,
-because they keep accumulating** — the `testsets/`-carries-no-count rule generalised to the
-CLAUDE.md / build_discipline.md split. The same ruling closed the OQ-276 questions: no verdict,
-no floor, both bits kept, readers referred to the live `apparatus` gate row (OQ-276 → *Ruling
-2026-08-23*); the OQ is back on the monthly `blocked_on_condition` watcher, not BLOCKED-ON-YOU.
-
-Same ruling, applied to the legs (operator, same turn): CLAUDE.md's "FIVE LIVE LEGS" paragraph
-is now *The live legs — a growing roster; enumerate it, never recall it*: the roster is
-`python/shared/corpus_legs.py` `LIVE_LEGS` (19 at the 2026-08-23 gate, expected to change as
-legs fill and are added — no count published in CLAUDE.md), and the planning rule is *enumerate
-the current roster, then pick the legs relevant to the question* (redraw pair / regime pair /
-cross-model set / still-filling). The engine-change testing bullet no longer names five legs.
-
-OQ-276: `apparatus_instrument.py --check` printed the WAKE line — 0 writeup / **11 ledger**
-`Fired: no` — so the ruling declared NOT RIPE on 2026-08-19 is ripe; the reading (channels
-disagree 31L/2l/0n vs 18/2/11; both latent bits spot-checked genuine; audit-dir creation ~1.1/day
-pre-bit vs ~2.4/day post-bit) is in OQ-276 *Consolidation read (2026-08-23)*, and its Deps line is
-now `blocked_on_human`. **Instrument fix:** the gate's `apparatus` summary said "NO DECLINE EVER
-RECORDED" from the writeup count alone while the WAKE line above it reported 11 — the verdict is
-now computed over both channels and the ledger `no` count is printed on the row.
-
-Also discharged: residue (b) of the 2026-08-10 pass (lost `##` header on the 2026-06-27
-stable/match tripwire restored; `known_state_status.py --file python/cohort_stability.py` now
-routes it). NOT done: memory-file re-consolidation (54 files, channel 33/33), KNOWN_STATE
-30-day roll-off, ISSUES compress-on-close — the 2026-09-10 full pass keeps them.
+Out-of-cycle demotion pass: CLAUDE.md 15,174 → 10,986 words, Build Discipline cut to tripwire + pointer;
+every demoted detail grep-verified present in `build_discipline.md`/KNOWN_STATE first (45-keyword sweep,
+0 lost, 3-string positive control). `build_discipline.md` gained a glossary. Ruled: an always-loaded surface
+carries the principle, incidences are pointed to (now in CLAUDE.md Memory Consolidation Review); live-legs
+paragraph rewritten to enumerate `LIVE_LEGS`. OQ-276 watcher fired; `apparatus` row fixed to count both channels.
+Pointers: OQ-276
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -1144,38 +758,14 @@ routes it). NOT done: memory-file re-consolidation (54 files, channel 33/33), KN
 **Files:** prolog/measurement_layer.pl, prolog/json_report.pl, prolog/maxent_classifier.pl, prolog/network_dynamics.pl, prolog/grothendieck_cohomology.pl, python/audits/leg_diagnostic_table.py, python/audits/five_leg_twin_comparison.py, outputs/pipeline_output.json
 **Tier:** correction-key
 
-- **What was measured.** The top-level `diagnostic` block of all 19 per-leg `classify_corpus` outputs
-  (18 legs at one engine state — no engine `.pl` differs across their stamps — plus canonical `testsets`
-  at `885151b`), flattened to 56 scalars, with between-model spread compared to within-pair |Δ| on the
-  five PURE same-model redraw pairs (classed from `story_provenance`, not directory names; reproduces
-  OQ-347's table). `audits/2026-08-23_leg_diagnostic_table/` (WRITEUP F1–F8, `leg_diagnostic_pairs.tsv`).
-- **Citable cross-model WITH the pair floor beside the claim:** type shares, purity coverage and
-  bands, drift-event rates, `network_n_drifting`/`_severe` shares, coupling categories, monotonicity
-  shares — between/within ratio 8–38; the model fingerprint reproduces on every pure pair (kimi
-  tangled_rope 0.749/0.741, stealth 0.731/0.731/0.745, sonnet 0.689/0.695/0.691, haiku 0.614/0.635/0.617,
-  flash-off 0.42 ×3 vs flash-on 0.48/0.51).
-- **NOT citable cross-model without the pair floor — and any pre-2026-08-22 cross-leg claim on them was
-  k=1 on a statistic whose draw floor is the size of its signal:** `corpus_wasserstein_fracture` (per
-  story: sonnet2 1.124 vs sonnet3 0.602, haiku2 0.194 vs haiku3 0.492, while flash/stealth pairs agree
-  within 10%; whole-distribution shift, not a tail) and `arakelov_threshold` (between 0.25 vs within
-  0.089). **Apparatus ruled out:** re-running `classify_corpus('testsets_sonnet2')` at HEAD reproduced
-  the 2026-08-22 output byte-for-byte on all 1003 stories and the whole block. Mechanism: Wasserstein
-  transport is a pure function of the corpus-fitted `maxent_distribution/3` (`measurement_layer.pl`
-  `wasserstein_edge_transport`) — the *ensemble refit* mechanism from CLAUDE.md, now witnessed at
-  corpus level on two pure pairs. Feeds OQ-155/OQ-175.
-- **Three block members carry no information (do not read them as findings):** `boltzmann_summary` is a
-  deterministic coarsening of `coupling_summary` (`boltzmann_compliant/2` and `categorize_coupling`
-  clause 1 are the same `CouplingScore =< Threshold` test; `compliant == independent`,
-  `non_compliant == strong+weak+nonsensical` on 19/19 legs); `network_stability` is `cascading` on
-  19/19 legs because the rule is an absolute `NumSevere >= 3` against a quantity that scales with n
-  (the size-normalized carrier, `network_n_severe / n`, ranges 0.21–0.62 and is the one to read —
-  OQ-61/OQ-239); `contextuality.by_type` is mountain 1.0 / scaffold 0.0 on every leg and
-  `corpus_fraction` ≈ share(tangled_rope+snare+mountain) ±0.05 on 15/19 (residual = undetermined share).
-- **Correction to OQ-236's premise:** the `coordination_type` under-author is now KIMI (kimi2 353/1005
-  files lack it, purity coverage 0.64; post-backfill flash 0.90). Note landed on OQ-236.
-- **Not measured here:** the report-stage corpus tools (orbits, FPN, giant comp, HAC, covering,
-  fingerprint) — they have no per-leg driver and run only in the full pipeline over `testsets/`; the
-  recon's proposal A is the precondition, gated behind OQ-301.
+Diagnostic block of 19 per-leg outputs vs five pure same-model redraw pairs. **Not citable cross-model
+without the pair floor beside the claim:** `corpus_wasserstein_fracture` and `arakelov_threshold` are
+DRAW-DOMINATED (sonnet2 vs sonnet3 1.9× on the median, apparatus byte-identical) — any pre-2026-08-22
+cross-leg claim on them was k=1. Citable with the pair floor: type shares, purity coverage/bands, drift
+rates, coupling categories (between/within 8–38). **Carry no information:** `boltzmann_summary` (coarsening of
+`coupling_summary`), `network_stability` (`cascading` 19/19 — read `network_n_severe / n`), `contextuality.by_type`.
+Pointers: `audits/2026-08-23_leg_diagnostic_table/` (WRITEUP F1–F8; also corrects OQ-236: the `coordination_type` under-author is now KIMI), OQ-61, OQ-155, OQ-175, OQ-236, OQ-239
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-23 — [tripwire] A `blocked_on_condition` edge on a `mitigated` OQ routes NOTHING; and `.claude/agents/`+`skills/` are COMMITTED, not machine-local
 
@@ -1299,33 +889,14 @@ OQ-120 stays open and re-specified; mints OQ-350 (four of six claimed types have
 **Files:** python/story_repair.py, agent/generate_kernel_corpus.py, prompts/constraint_story_generation_prompt_json.md, schemas/constraint_story_schema.json, prolog/testsets_flash2/, prolog/testsets_flash3/, prolog/testsets_flash_think/, prolog/testsets_flash_think2/, prolog/testsets_nemotron/, audits/2026-08-21_flash_regime_vs_redraw/WRITEUP.md, docs/technical/bulk_corpus_generation.md
 **Tier:** correction-key
 
-**Corrects the 2026-08-21 Gemini entry (item 2) and the regime-vs-redraw WRITEUP (incidental finding 1).**
-The nemotron leg is the first whose raw responses were persisted, and they show the failing draws
-DO carry `stakeholders` (290/291, 7–10 items). Mechanism: `repair_story`'s static
-`TOP_LEVEL_ALLOWED` (last edited 2026-06-02) never gained the stakeholder layer (2026-06-07/10),
-so any story entering repair for ANY reason lost `stakeholders`, `gain_flow`, `fixing_cost`,
-`six_questions`, `coercion_grid`; the `becd0f87` conditional gate then reported "required
-property" — the wrong defect, which is why two legs read as model omission. Trigger: prose-
-following models author role=`victim` (schema enum has `payer` = "bears its costs"; the prompt
-says "victim" 10×, names the enum once); `victim` is the ONLY out-of-enum role value (301 uses).
-Claude/Kimi follow the enum, Flash/Nemotron the prose.
-**Fix (this entry):** allow-list derived from the schema's top-level `properties` (static set kept
-as fallback, now complete); `STAKEHOLDER_ROLE_REMAP = {victim: payer}` on `role` and
-`secondary_role`, counted in `stats` like `AXIOM_STATUS_REMAP`; every top-level drop printed.
-**Witness:** re-processing the 291 persisted nemotron failures: 186 validate under the fix, 0/80
-under the stale code (control); residue is genuine item drift (negative `time_horizon`, missing
-`spatial_scope`, `organizational` scope). **Exposure in committed legs (census of json_*):**
-post-gate legs lack `stakeholders` in 0–18 stories each, none with parties (legitimate); the
-June `testsets_haiku` (465/960) and `testsets_flash` (212/960) legs are stakeholder-sparse
-because they PREDATE the gate — carry that when reading `h1_stakeholder` on them.
-**Consequences:** flash2/3/flash_think/flash_think2 and nemotron are short stories the engine
-would have accepted (recoverable by ladder rerun; nemotron also via `--from-responses`, no
-spend). The per-model "~35% failure" figures in the 2026-08-21 entries are repair artifacts,
-NOT prompt-robustness results; the real model-side residue is the `victim` vocabulary.
-**Pending regime change (operator ruling 2026-08-22: fixing generation beats comparability;
-drift is tracked by `prompt_commit`):** name the enum at the prompt's "victim" sites — held
-until the in-flight stealth/nemotron drivers exit (they re-read the prompt per attempt). Logged
-in runbook §9.
+Corrects the 2026-08-21 Gemini entry (item 2) and the regime-vs-redraw WRITEUP: "Flash omits `stakeholders`"
+was FALSE — `repair_story`'s stale `TOP_LEVEL_ALLOWED` deleted the stakeholder surface from every repaired
+story since 2026-06-07, triggered by prose-following models authoring role=`victim` (enum has `payer`). The
+per-model "~35% failure" figures are repair artifacts, NOT prompt-robustness results. Fixed: schema-derived
+allow-list + `victim → payer` remap. June `testsets_haiku` (465/960) and `testsets_flash` (212/960) are
+stakeholder-sparse because they PREDATE the gate — carry that when reading `h1_stakeholder` on them.
+Pointers: `becd0f87`, `audits/2026-08-21_flash_regime_vs_redraw/WRITEUP.md`, runbook §9
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -1333,103 +904,12 @@ in runbook §9.
 **Files:** agent/run_no_scope_stealth.py, agent/run_no_scope_gemini.py, python/story_repair.py, prompts/constraint_story_generation_prompt_json.md, prolog/testsets_stealth/, prolog/testsets_nemotron/, prolog/beta_processed_stealth.txt, prolog/beta_processed_nemotron.txt, docs/technical/bulk_corpus_generation.md, python/shared/corpus_legs.py, python/corpus_census_check.py
 **Tier:** landed
 
-- Both OpenRouter drivers were STOPPED on purpose at ~00:25 (stealth after attempt 1 wrote 731,
-  before any attempt-2 response landed; nemotron mid-429-storm) because their in-process
-  `story_repair` was the pre-fix code. `--from-responses` re-processed the persisted draws under
-  the fix: **stealth 731 → 969, nemotron 664 → 852** (commit `4b10a816`), zero API calls.
-- **Prompt is now at `e03e2210`** (runbook §9 item 1 DONE: `payer` named at the "victim" sites).
-  Everything generated from here carries the new `prompt_commit`; the eight legs built
-  2026-08-21 are at `685ed7cf`. Rescue passes are tagged `--run-tag rescue1` →
-  `provenance_source = no_scope_rebuild_<leg>+rescue1`.
-- **stealth #2 launched 00:50 into `testsets_stealth2/` at prompt `e03e2210`** — so stealth vs stealth2 is
-  redraw + prompt change (the flash-vs-flash2 shape), NOT the pure thinking-on floor; that is
-  stealth2 vs a later stealth3 at the same commit (free). Stealth is outside the free-tier daily cap
-  (0 × 429 over 1,040 requests; nemotron's first 429 at request #1025).
-- **2026-08-23 06:30 — nemotron_think first pass 732/1005 (free; cap at request ~943; auto-resume loop
-  `outputs/no_scope_runs_nemotron_think/auto_resume.sh` relaunches hourly until ≥1000).** The second regime
-  pair REPLICATES the Flash result: thinking moves the seat toward extraction (Δε +0.061, snare 9%→18%,
-  unknown 22%→15%) and the framing signature (mountains +0.12, benign stratum 17% ≥0.30) — OQ-343(a) answered
-  2/2 families; OQ-349 arm 1 can run on nemotron_think's persisted reasoning traces at $0. 15 legs registered.
-- **22:45 — DAY CLOSED: 14 live legs, census GREEN, every floor in OQ-347's table landed.** kimi2 COMPLETE
-  1005 ($42; the 63% band-3 kimi signature replicates at 64%). Floors: thinking-off Flash/Sonnet/Haiku seat
-  churn 22/38/65%; thinking-on kimi/Flash/stealth ε-move rates 17/22/25%. Still queued (OQ-342 children):
-  nemotron residue 153 + `_think` sibling (cap probe running hourly, self-launching); rescue passes on the
-  Flash legs' residues under e03e2210 (cents); reclassify ALL 14 legs at one commit + the six-plus-leg
-  harness read (OQ-347 step 2–4, `five_leg_twin_comparison.py` LEGS is hardcoded); OQ-349's three arms
-  (reasoning-text census first, free); OQ-346 new-family pairs after that. Balances: Moonshot ~$20,
-  Anthropic ~$35 + auto-load, Gemini cap $100, OpenRouter $50 untouched.
-- **22:15 — stealth3 COMPLETE 1005 (free) + certified; kimi2 at 1000/1005 after three batches ($42) with a
-  5-seed sync pass finishing.** Pure thinking-on floor (stealth2 vs stealth3, same commit): |Δε| ≥0.10 on
-  25% of seeds, seat-vector churn 63%, no direction — identical to the prompt-confounded pair (OQ-347 table).
-  Pending at this entry: kimi chain (reclassify July kimi at HEAD → sweep/classify kimi2), then register
-  kimi2, re-pin census (13→14 legs), gate, push; nemotron cap probe still 429 hourly (residue + `_think`
-  sibling queued behind it). Flash backfill final: 206/210.
-- **15:00 — floors and backfills LANDED; 12 live legs, census GREEN.** Pure thinking-off floors (same
-  commit, ε pinned): Flash seat-vector churn 22% / Sonnet 38% / Haiku 65% (h1 85/72/53%) — the
-  classification floor is model-specific and not derivable from ε (table on OQ-347). sonnet3 1003,
-  haiku3 993, stealth2 1005 all certified and registered. Stakeholder backfill: haiku 455/458, flash
-  195/210 + a pass 3 of 15 in flight (OQ-345 diff: `h1_stakeholder` null 100% → 4% on haiku; untouched
-  control 97–100%, the 3% = corpus-relative verdict components). **Defect found and fixed (c0e7c89f):**
-  backfill completion was counted from the ladder, which already listed every target — the flash pass
-  logged 210/210 having written 168; both drivers now count from the artifact's provenance tag.
-  Running: stealth3 (~430/1005, free), kimi2 batch 2/3 (Moonshot, $48 left; batch 3 when it exits),
-  nemotron cap probe (hourly). Before-arms for the OQ-345 diff: `outputs/pipeline_output.{haiku,flash}.prebackfill.json`.
-- **12:45 — Anthropic auto-load landed ($50.01); residues resumed (sonnet3 45, haiku3 172, chained) and the
-  OQ-345 stakeholder BACKFILL launched: haiku 458 ids (`--leg-name haiku --backfill-ids
-  prolog/kernels/rebuild_2026-06-13/haiku_stakeholder_backfill_ids.json --run-tag stakeholder_backfill`,
-  batch 019aWGkn…, ~$8) and flash 210 ids (Gemini driver, same flags, batch q0f6igal…, ~$5). Both
-  drivers now have `--backfill-ids` (ids excluded from the uniqueness registry, overwrite in place, ladder
-  ignored) + `--run-tag`. The originals stay in git history (pre-gate stratum); read the two legs
-  stratified by `story_provenance` source. stealth2 COMPLETE 1005 + certified (10 legs, census GREEN);
-  stealth3 running (189/1005 at 12:18); kimi2 batch 1 finalizing 335/335 — launch batches 2 and 3 with the
-  same command when each driver exits.
-- **10:05 — sonnet3 (960/1005) and haiku3 (833/1005) first passes landed, then BOTH drivers died on
-  attempt 2: Anthropic `credit balance is too low` (the $89.56 went to sonnet2/haiku2/sonnet3/haiku3
-  batches + reservations; auto-load not yet visible). RESUME once funded — same commands, ladder-driven:
-  `python3 -u -m agent.run_no_scope_sonnet --seeds prolog/kernels/rebuild_2026-06-13/never_generated_seeds.json
-  --n 0 --leg-suffix 3` and `... --leg-name haiku --leg-suffix 3 --model claude-haiku-4-5-20251001`.
-  The driver now exits cleanly on a batch-create failure (writes failures.json) instead of a traceback.
-- **10:00 — floors landed and pushed (e5b3f247): sonnet2 1003 (~$39.6), haiku2 996 (~$16), both certified and
-  registered (9 live legs, census GREEN).** Sonnet floor read (coherent, OQ-347): h1 69% / verdict 71% /
-  ε exact 54%, seat-vector churn 43% — redraw + prompt change (July leg at `becd0f87`); a pure floor =
-  sonnet2 vs sonnet3 (~$40, operator's call). OQ-349 minted: thinking raises ε most on mountains/ropes
-  (framing signature; regression-to-mean ruled out) — three arms, the free one is the reasoning-text
-  census on the nemotron thinking-on leg. **Still running:** stealth2 (attempt 1 ending ~10:10; then
-  stealth3 `--leg-suffix 3` for the same-commit floor), kimi2 batch 1/3 (87/335 at 09:50; ~$43 total
-  across three `--batch --n 335 --leg-suffix 2` passes, balance $62), haiku reclassify at HEAD (for the
-  haiku floor read), nemotron cap probe (`outputs/no_scope_runs_nemotron/auto_resume.sh`, hourly;
-  launches the residue `+rescue1` itself on the first 200). Anthropic credit $89.56 + auto-load covers
-  the haiku/flash stakeholder backfill (OQ-345) once the drivers have a registry-excluding backfill mode.
-- **09:30 — the program is in ISSUES as OQ-342 (umbrella) → OQ-343 (thinking-on ε instability: 22% of
-  seeds move ≥0.10, band-crossing), OQ-344 (`victim`/`payer` prompt-interpretation probe), OQ-345
-  (backfill: June haiku/flash stakeholder-less + every leg's missing seeds; needs a registry-excluding
-  backfill mode in the Anthropic/Gemini drivers first), OQ-346 (new-family pairs, blocked on the floors),
-  OQ-347 (floors + reclassify-all + situation-fixed core), OQ-348 (engine compresses idiom?). `[NEXT]`
-  surfaces them.** Launched 09:15: **kimi2** batch 1/3 (335, Moonshot balance $62.12 at launch; run
-  `--batch --n 335 --leg-suffix 2` twice more when each completes), **sonnet2** and **haiku2**
-  (Anthropic batch, 1005 each; `run_no_scope_sonnet --leg-name haiku --leg-suffix 2 --model
-  claude-haiku-4-5-20251001`). Nemotron free-tier cap: `free-models-per-day-high-balance`, 1000/day,
-  remaining 0 at 09:00 — its residue (153) and `_think` sibling wait for the reset. stealth3
-  (`--leg-suffix 3`) launches when stealth2 exits — the same-commit thinking-on floor.
-- **DONE 01:50: `testsets_stealth` COMPLETE 1005/1005** (rescue1 36/36 under prompt `e03e2210`), OQ-58 quarantine 15 edges,
-  `classify_corpus` GREEN n=1005 at `033b095`; registered in LIVE_LEGS + census (7 legs GREEN). First read: h1 band-3 34%,
-  red 4.1% — not the kimi signature; stealth-vs-nemotron same-seed ε agreement 9%. (Correction
-  key 2026-08-25: this 9% was later read as "near chance" in OQ-348's framing — it is NOT; the
-  marginal chance rate for that pair is ~2%, so 9% is ~4× chance. Permutation evidence:
-  KNOWN_STATE 2026-08-25 / OQ-348 + OQ-380.)
-- **Queued, in order:** (1) ~~stealth residue~~ done; next: OQ-58
-  sweep + `classify_corpus('testsets_stealth','pipeline_output.stealth.json','stealth/ox-alpha')`
-  + commit. (2) nemotron residue 153 → same command as the run (`--leg-name nemotron --model
-  nvidia/nemotron-3-ultra-550b-a55b:free --reasoning-effort off --workers 5 --run-tag rescue1`)
-  **after the free-tier daily cap resets** (it 429'd at ~1,150 requests/day). (3) Register both
-  legs: `shared/corpus_legs.LIVE_LEGS`, `corpus_census_check.STAMPED_FILE_COUNTS`, `--repin
-  --cause "stealth+nemotron legs" --authorized-by "operator 2026-08-21/22 chat"`; gate; commit;
-  push. (4) stealth #2 (`--leg-suffix 2`) and nemotron thinking-on (`--leg-suffix _think`, no
-  `--reasoning-effort`) — both free. (5) Flash legs' residues under the new prompt (cents), then
-  the older legs' missing seeds (sonnet 4, haiku 17, flash 34), each `+rescue1`. (6) Operator
-  ruling pending: backfill the June haiku (465) / flash (212) stakeholder-less stories
-  (`+stakeholder_backfill`, ~$20). (7) After backfill: reclassify ALL legs at one commit and run
-  the §9 before/after diff.
+Superseded generation handoff (2026-08-22 → 23): stealth 731 → 969 and nemotron 664 → 852 recovered via
+`--from-responses` under the repair fix (`4b10a816`); prompt moved to `e03e2210`; day closed at 14 live legs,
+census GREEN, OQ-347 floors landed. Correction kept: the stealth-vs-nemotron same-seed ε agreement of 9% is
+NOT "near chance" — the pair's marginal chance rate is ~2%, so ~4× chance (OQ-348 / OQ-380).
+Pointers: `4b10a816`, `e03e2210`, `e5b3f247`, `c0e7c89f`, `033b095`, OQ-342, OQ-345, OQ-347, OQ-348, OQ-349, OQ-380
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -1437,41 +917,11 @@ in runbook §9.
 **Files:** agent/run_no_scope_stealth.py, prolog/testsets_stealth/, prolog/testsets_nemotron/, json_stealth/, json_nemotron/, prolog/beta_processed_stealth.txt, prolog/beta_processed_nemotron.txt, python/module_boundary_check.py, python/shared/corpus_legs.py, python/corpus_census_check.py, docs/technical/bulk_corpus_generation.md, audits/INVESTIGATIONS.md
 **Tier:** landed
 
-Written at ~19:30 CDT because the operator's session was near its limit; the processes are
-`nohup setsid` children and outlive the session. State at writing (counts are live — re-count):
-- **stealth #1**: `agent.run_no_scope_stealth --n 0 --workers 20` (pid 410864, model
-  `stealth/ox-alpha`, reasoning model_default, FREE). ~370/1004 ok at 19:20, ~2.3/min, ≈ 5 more
-  hours. Log `outputs/no_scope_runs_stealth/full_run.log`; raw responses
-  `outputs/no_scope_runs_stealth/responses/<cid>.json` (persisted BEFORE parsing). `.pl` files
-  appear only when attempt 1 finishes (process_batch_results runs once per attempt); the ladder
-  `prolog/beta_processed_stealth.txt` is the done-list. 5 transport failures so far (2
-  `finish_reason=error`, 3 truncated bodies) — re-queued by the driver's 3-attempt loop.
-- **nemotron**: same driver, `--leg-name nemotron --model nvidia/nemotron-3-ultra-550b-a55b:free
-  --reasoning-effort off --workers 5` (FREE, thinking OFF; ~1 min/story). Log
-  `outputs/no_scope_runs_nemotron/full_run.log`. Expect the Flash-style `stakeholders` omission
-  on a fraction of draws (pilot: 1 of 2) — reruns recover about half per pass.
-- **glm-5.2:free**: PARKED — every call 429 `temporarily rate-limited upstream` (shared pool).
-- **Gemini**: DONE and gated (entry below). Kimi-off: constructible (k2.6 accepts
-  `thinking:{type:disabled}`), NOT started — needs `--leg-suffix` + a thinking-off flag on
-  `run_no_scope_kimi.py`, ≤335-request batches; operator has ~$62 there.
-
-**Resume recipe, per leg, once its driver has exited** (check `pgrep -af run_no_scope_stealth`):
-1. Reruns for the residue: re-issue the SAME command (ladder-driven; `--n 0` regenerates only
-   what is missing). Stop when a pass recovers little.
-2. OQ-58 sweep: `validate_reading_relation_integrity(seeds_on_disk, json_<leg>, testsets_<leg>)`
-   (agent/generate_kernel_corpus.py:1283; the 2026-08-21 Gemini entry shows the call shape).
-3. `classify_corpus('testsets_<leg>', 'pipeline_output.<leg>.json', '<model prefix>')` —
-   prefixes `stealth/ox-alpha`, `nvidia/nemotron-3-ultra-550b-a55b`. GREEN = fingerprint passed.
-4. Register: `module_boundary_check.CORPUS_DIRS` (already done for both), then
-   `shared/corpus_legs.LIVE_LEGS` + `corpus_census_check.STAMPED_FILE_COUNTS` + `--repin --cause
-   "…" --authorized-by "operator 2026-08-21 chat"` (executor-licensed). Then `./scripts/gate.sh`.
-5. Commit by pathspec (never `git add -A`). Close the open INVESTIGATIONS line for stealth with
-   its Fired: bit. Then **stealth #2** (`--leg-suffix 2`, same model/params — the free
-   thinking-on redraw floor) and **nemotron thinking-on** (`--leg-suffix _think`, no
-   `--reasoning-effort`) are the queued runs; extend `python/audits/five_leg_twin_comparison.py`
-   `LEGS` for the multi-leg read.
-Runbook §7c carries the driver contract; `audits/2026-08-21_flash_regime_vs_redraw/` the analysis
-template (`paired_agreement.py` takes leg names as argv).
+Superseded handoff (by the 2026-08-22 one above): stealth #1 and nemotron OpenRouter generators in flight
+at session end, with a per-leg resume recipe (ladder-driven rerun → OQ-58 sweep → `classify_corpus` →
+register in `LIVE_LEGS` + census repin → pathspec commit). Driver contract: runbook §7c.
+Pointers: `docs/technical/bulk_corpus_generation.md` §7c, `audits/2026-08-21_flash_regime_vs_redraw/`
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -1479,25 +929,13 @@ template (`paired_agreement.py` takes leg names as argv).
 **Files:** agent/run_no_scope_gemini.py, agent/run_no_scope_stealth.py, agent/generate_kernel_corpus.py, prolog/testsets_flash2/, prolog/testsets_flash3/, prolog/testsets_flash_think/, prolog/testsets_flash_think2/, json_flash2/, json_flash3/, json_flash_think/, json_flash_think2/, python/module_boundary_check.py, audits/2026-08-21_flash_regime_vs_redraw/, docs/technical/bulk_corpus_generation.md
 **Tier:** landed
 
-Operator-directed spend (Gemini balance) to build the controls the five-leg comparison never had.
-`--leg-suffix S` (gemini + stealth drivers) writes a sibling leg `testsets_<leg>S/` with its own
-json dir, ladder and `no_scope_rebuild_<leg>S` provenance; `--thinking-budget N` (gemini) turns
-thinking on and stamps it. Legs at prompt/schema `685ed7cf`: flash2 944 / flash3 958 (budget 0),
-flash_think 988 / flash_think2 992 (budget 8192); all classify_corpus GREEN on `gemini-2.5-flash`;
-`outputs/pipeline_output.<leg>.json`. Paired same-seed read (`audits/2026-08-21_flash_regime_vs_redraw/`):
-**thinking-off redraw floor h1 85% / verdict 89% / authored ε 81%; thinking-on floor 64 / 71 / 40%;
-off-vs-on 59 / 65 / 34%** — the regime mostly adds draw variance; the replicated marginal shift is
-red-verdict 6.5–6.8% → 13.4–14.3%. Three things a reader must carry:
-1. **`testsets_flash` (June) is NOT a redraw partner for flash2/3** — it predates the 2026-06-19
-   `stakeholders` gate (schema 2e9dff2f vs 685ed7cf); flash-vs-flash2 (h1 72%) is redraw + schema
-   change. Cite flash2 vs flash3 for the floor.
-2. **Flash omits the required `stakeholders` field in ~35% of draws** (sonnet/kimi ≈ 0% under the
-   same schema) — the residue is seed-persistent; two ladder reruns recover ~half each pass, then stop.
-3. **Every leg driver shares `process_batch_results` AND the seed pool**, so concurrent legs could
-   collide on the lint temp file — now `.tmp_kernel_<cid>_<pid>.pl` (`06cb27c1`). Gemini batch
-   attempt 2 errored 100% in both first passes with no text; the driver now prints the row error.
-Cost ≈ $17 × 4 (batch halves). Stealth (OpenRouter `stealth/ox-alpha`) leg #1 in flight at this
-entry; its own entry follows.
+Four gemini-2.5-flash legs at prompt/schema `685ed7cf` (flash2/flash3 budget 0; flash_think/flash_think2
+budget 8192), all classify_corpus GREEN. Paired read: thinking-off redraw floor h1 85% / verdict 89% / ε 81%;
+thinking-on 64/71/40%; off-vs-on 59/65/34%. Citation rule (kept): **`testsets_flash` (June) is NOT a redraw
+partner for flash2/3** — it predates the `stakeholders` gate; cite flash2 vs flash3 for the floor. The
+"Flash omits `stakeholders` ~35%" item was later shown FALSE (repair artifact; 2026-08-22 correction-key).
+Pointers: `06cb27c1`, `audits/2026-08-21_flash_regime_vs_redraw/`
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -1650,46 +1088,23 @@ Provenance: ISSUES OQ-306 close (rulings R1–R3, R-A..R-J recorded individually
 **Files:** ISSUES.md, docs/practice/reviews/README.md, .claude/skills/plan-review/RUNS.md, .claude/skills/plan-review/SKILL.md, audits/INVESTIGATIONS.md
 **Tier:** landed
 
-Commit `d4ac5c0a` + this unit. All checkpoint rulings resolved by the operator 2026-08-20 (relayed
-through the no-repo ruling session): **R1/R3/R5+R-D+R-E/R-A/R-C/R-B recorded verbatim in OQ-335**
-(the essay's tracking OQ, Priority 2, `splits_from OQ-334`); **Ω_P declined and the item-(7)
-deferral accepted (read-site: 2026-09-10 consolidation reads RUNS.md's post-impl-gaps column,
-registered same day)** in OQ-334's entry. **R4 resolution, recorded HERE per the plan:** returned
-cross-vendor reviews of the practice paper land in `docs/practice/reviews/` under
-`<YYYY-MM-DD>_<model>.md`; the per-relay KNOWN_STATE entry is written at SEND time. **First relay
-SENT 2026-08-20** by the operator to a no-context incognito web instance and **RETURNED the same
-day — Claude Opus 5, High reasoning; filed as `docs/practice/reviews/2026-08-20_opus-5-high.md`**
-(packet = the paper + the verbatim cold-reader line; no §IV.4 framing — returns are not an
-instrument for that question).
-`.claude/skills/plan-review/RUNS.md` created (first live run's row, executor-written from
-planning-session-supplied values; post-impl gaps column filled at 7 — the first entry in the
-item-(7) prospective decline-side record). SKILL.md's fixer paragraph now states its counts'
-contamination at the site (R5 addendum). Step-0 fired live mid-checkpoint (concurrent OQ-332/OQ-276
-session landed 5 commits; held for operator clearance) — INVESTIGATIONS.md lines registered. The
-essay itself is drafted OUTSIDE the repo (public venue, cafebedouin.org — ruling R-A) — OQ-335 closes
-when it ships with its per-claim table recorded there.
+Checkpoint executed: OQ-335 minted (essay tracking, `splits_from OQ-334`) with its rulings recorded verbatim;
+OQ-334 Ω_P declined. R4: cross-vendor reviews land in `docs/practice/reviews/<YYYY-MM-DD>_<model>.md`, the
+KNOWN_STATE entry written at SEND time; first relay returned as `2026-08-20_opus-5-high.md`.
+`.claude/skills/plan-review/RUNS.md` created. The essay is drafted outside the repo (cafebedouin.org).
+Pointers: `d4ac5c0a`, OQ-334, OQ-335
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-20 — LANDED: OQ-332 ruled (descriptive+dated axis note at both read-sites); OQ-276 routed out of BLOCKED-ON-YOU via the new blocked_on_condition relator + mechanical wake watcher
 **Files:** python/omega_resolver.py, python/apparatus_instrument.py, docs/technical/omega_resolver.md, docs/amnesiac_institution/amnesiac_institution_v0_6.md, docs/technical/build_discipline.md, CLAUDE.md, ISSUES.md, audits/INVESTIGATIONS.md
 **Tier:** landed
 
-Commits `50bb3942`, `bdb59763`, `9d14e593`, `f4124b27`. **OQ-332 resolved** as scoped Reading 2 with
-the operator's three-way claim split (shared-property witnessed / admission-rule NOT / completeness
-not claimed): §5.1 and the `build_discipline.md` scope note each carry a **dated descriptive**
-sentence — all eight indices index on a layer of the value's journey; environment-indexed incidents
-(OQ-57 shape) have no index here and are typed at §6.2 row A (trifurcation Type B). Dated because a
-standing invariant in prose is unmaintained (`doc_pattern_check` syncs members, not prose); a ninth
-non-layer member makes it out-of-date, never silently false. CLAUDE.md deliberately not given the
-sentence (BD carries it; asymmetry declared in the close). **OQ-276:** value ruling stays NOT RIPE
-(readout 24L/2l/0n — still no decline); new resolver relator `blocked_on_condition <freetext>`
-(selftest control 10, two-sided against the Ω_P-leaf control) routes it to BLOCKED;
-`apparatus_instrument.oq276_wake` is the watcher (fires on first `Fired: no` in either channel, or
-20 ledger closes with zero `no`); CLAUDE.md Audit Methodology gains the ledger delivery line —
-framed in the OQ addendum as the **disambiguating instrument** (day-one zero's cause deliberately
-unrecorded: delivery vs hunch-time selection indistinguishable at n=1 day). Ledger's first line
-opened+closed (`Fired: live` — the Ω_P-leaf routing finding). Two items pre-staged for the
-2026-09-10 pass in the OQ-276 addendum: spot-check the first two `latent` bits; denominator drift
-(4/53 → 26/75 writeups carrying bits).
+OQ-332 resolved as scoped Reading 2: §5.1 and `build_discipline.md` each carry a dated descriptive sentence
+(all eight indices index on a layer of the value's journey; environment-indexed incidents typed at §6.2 row A).
+OQ-276 value ruling NOT RIPE; new resolver relator `blocked_on_condition` routes it to BLOCKED with
+`apparatus_instrument.oq276_wake` as watcher; CLAUDE.md Audit Methodology gained the ledger delivery line.
+Pointers: `50bb3942`, `bdb59763`, `9d14e593`, `f4124b27`, OQ-276, OQ-332
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-20 — LANDED: OQ-310 walked — the §7.4 rule survives with its first witness; ONE tripwire stands, and the other was retracted the same day as a false absence
 **Files:** scripts/gate.sh, python/omega_resolver.py, python/check_axis_boundary.py, python/amnesiac_carriage_check.py, python/apparatus_instrument.py, docs/amnesiac_institution/amnesiac_institution_v0_6.md, docs/technical/build_discipline.md, docs/technical/omega_resolver.md, CLAUDE.md, ISSUES.md
@@ -1816,71 +1231,14 @@ in the repo; §7.4 cites one.)
 **Files:** docs/amnesiac_institution/amnesiac_institution_v0_6.md, ISSUES.md, audits/2026-08-18_appendix_b_discharge/crosswalk_v04_to_v06.md, docs/technical/swipl_load_path_and_probe_gotchas.md
 **Tier:** correction-key
 
-**All eight rows landed** (`audits/2026-08-20_oq328_v04_residue/`, commits `db06fc79`,
-`60e6bac0`, `1e5f3e26`). Rows 8/9+10/23/28(b) into §7.3, row 11 into §5.4, row 19 into §7.4,
-row 22-A at §6.2 + Appendix B. Carriage check 15/15 throughout; gate GREEN at every package
-boundary; every pinned count unmoved (`5.4 correction count` 1, `7.4 numbered rows` 11,
-`7.4 property restated` 2, `8.2 framing carried` 3).
-
-**How row 22-A's result may be cited — it split.** The zero (*§6.2's row A: no taxonomy member
-expresses Wu's class A*) is now a **tested absence** in §7.8's terms: eight indices enumerated
-against the criterion, 0 of 8 environment-indexed, and the reason is better than the row's own —
-every member of this taxonomy indexes on a **layer of the value's journey**, Wu's A indexes on
-**which machine the journey is running on**, so no member of a layer-indexed set can express an
-environment-indexed class. Cite that (axis-level) rather than *no member* (recognition).
-
-**But the row's stated REASON is falsified and must not be cited.** The cell claims *"this
-institution has no dev/prod split of the relevant kind."* It has at least four, all in the
-project's own always-loaded rules:
-
-1. **OQ-57 — suite load path vs pipeline load path.** A wrong-module-qualified call **threw** on
-   the suite path and **silently resolved** through `json_report.pl`'s user-imports on the
-   pipeline path, producing correct-by-accident drift events **for months**
-   (`swipl_load_path_and_probe_gotchas.md` §1: *"the two paths witnessed opposite behaviors for
-   the same line of code"*). This is Wu's class A almost verbatim, polarity inverted.
-2. **Fresh worktree vs main checkout** — gitignored `outputs/` makes pre-computed-value probes
-   *"read empty/stale and look fine"* (CLAUDE.md, already typed Pattern-6 there).
-3. **`[stack]` REPL vs `run_pipeline`** — MaxEnt unfitted, reads **fail soft** (OQ-66).
-4. **Edit/Write tool channel vs Bash channel** — the `PreToolUse` matcher is `Edit|Write` only.
-
-The institution has the incidents; it has no *index* for them. **The gap is axis-level, not
-incident-level.** Corrected in the paper in the house form, with the against-interest paragraph
-left intact above the correction.
-
-**The cell's SECOND clause was mistyped on the same axis error, and the first landing missed it**
-(caught on operator review, same day; both clauses now retired). The clause offered *regime
-boundaries and corpus resets, typed **Type A drift**,* as the analogue. §2.8 glosses **Type A as
-*"the framing expired"*** — spec-vs-code drift, an undated corpus, repaired by as-of stamps: a
-**temporal** discontinuity. Wu's A is **locational**. A time-indexed analogue for a
-location-indexed class is the identical confusion, one clause earlier, as its own remedy.
-**The four splits are Type B** (*two framings contradict inside one system*), and the typing is
-confirmed by a route nobody chose for it — Type B's declared repair is *machine-enforced invariants
-in the standing gate*, and OQ-57's actual **2026-06-04** repair was `prolog/check_stack.pl` run as a
-standing baselined command. **How this may be cited: the gap NARROWED and did not soften.** Do not
-cite it as *the institution cannot see these failures* — it can, under the trifurcation. Cite it as
-**the eight-index taxonomy has no index for what the institution's own trifurcation can type.**
-
-**A correction to the governing plan, refused rather than executed.** The plan reported that
-`crosswalk_v04_to_v06.md:69` and ISSUES OQ-328 quote a phrase absent from the paper — *"the
-losses are independent"*, 0 hits — and directed both citations be fixed. **The phrase is
-present** at §5.4, split across a hard wrap inside a blockquote; line-oriented grep returns 0,
-the wrap-safe normaliser returns 1. **Both citations are correct and were left untouched.**
-This is **wrap-trap instance 7** — the sixth of the *storage-form* species a normaliser closes;
-item 31's *paraphrase* instance holds number 6 (2026-08-20 correction-key entry below draws that line). Notable only for
-where it happened: in the plan written to discharge item 31's class, with the fix prescribed
-four sections below the finding that needed it. Evidence + two-sided probe control:
-`audits/2026-08-20_oq328_v04_residue/phantom_quotation_refused.md`.
-
-**§7.4 stated its own gate-row population twice, with different values.** *"twenty-one gate
-rows"* and, seventeen lines later, *"twenty-two"* — unmarked, undated, inside the sentence
-registering OQ-310, live count **26**. Marked and dated with the count carried as-of; **whether
-it is a twelfth §7.4 self-instance is deferred to OQ-310** and deliberately not decided at the
-landing, because `7.4 numbered rows: 11` is itself a value-checking gate row of exactly the class
-the rule under test predicts is blind to self-instances.
-
-**Row 19 carries no 11 → 12 obligation.** The unit-06 leak was a **catch**, not a self-instance
-— §7.4's table enumerates defects committed inside repairs — so it landed as prose with the
-running tally (two untracked paths, one real leak, **zero of five instrument defects**).
+OQ-328 resolved: all eight V04 residue rows landed in the paper. Row 22-A: cite the zero at AXIS level —
+**the eight-index taxonomy has no index for environment-indexed classes** (every member indexes on a layer
+of the value's journey) — not as "no member". The row's stated REASON ("no dev/prod split") is FALSIFIED and
+must not be cited: four splits exist (OQ-57 load paths, worktree vs main, `[stack]` REPL vs pipeline,
+Edit/Write vs Bash), typed Type B, not Type A drift. Do not cite the gap as "the institution cannot see
+these failures". The plan's "phrase absent" claim was refused — present across a wrap (wrap-trap instance 7).
+Pointers: `db06fc79`, `60e6bac0`, `1e5f3e26`, OQ-57, OQ-310, `audits/2026-08-20_oq328_v04_residue/`
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -2019,41 +1377,13 @@ is what it costs to skip it twice in one session.
 **Files:** docs/amnesiac_institution/amnesiac_institution_v0_6.md, docs/amnesiac_institution/README.md, ISSUES.md
 **Tier:** landed
 
-Commits `d49a41bb`, `d98e0679`, `d8bb9522`, `6f8c014d`. Gate GREEN at each.
-
-**OQ-280 — amend, phrased historically** (operator ruling). §4.3 takes one marked correction:
-the retrospective classification left no artifact, so §5.1's patterns rest on named exemplars
-(§4.4) and not on a coded corpus; and *"a weekend of work"* is retracted in the same block. The
-correction is historical on a ruling — a coded corpus arriving later is an **addition** to the
-record, not a correction of the correction.
-
-**The re-scoping, which is the part that will look like an error to a future reader.** OQ-280's
-literal 2026-08-10 wording (*"no file assigns a P-label … as a data row"*) was overtaken **one day
-later**: `audits/2026-08-10_oq277_rq2_crosscoding/packets/iii_prime_units/*.json` and
-`.../controls/anchors.json` carry `true_label` fields — **n=10**. They are **not** a counterexample:
-every one records its label as *"Read off, not assigned"* in its own `label_source`, so they derive
-FROM the taxonomy rather than evidencing it. Both paths are named inside the closed entry precisely
-so compression cannot strip them.
-
-**The retirement was ruled 2026-08-12 and the paper carried it NOWHERE for eight days.** Now at
-four sites — §6.2 (its four PROPOSED rows have no named settling experiment, and it is not a
-resource deferral), §14 (a new dated block **beneath** the `[COST CORRECTED]` box, box text intact),
-§4.3, and Appendix D.5. The D.5 colophon was amended against the drafting default on the operator's
-argument: it **instructs** successor drafts rather than describing, so it is the one site a v0.7
-drafter would act on.
-
-**Two plan figures did not reproduce, and the measured ones were used.** The plan said four content
-edits had landed against `README.md`'s *"pointer-only … no content edits"* policy; `git log` shows
-**nine** since `96db0124` (2026-08-14). The plan also predicted a pre-existing `gap surfaces` red;
-the gate was **fully GREEN** at baseline, so nothing red could be attributed away.
-
-**A pasted witness is shaped like a citation.** The OQ-294 flag's sample TSV rows quoted
-`Pattern 3` and turned gate row `displaced cites` RED — two undeclared consumers of the renumbered
-member. Fixed by choosing rows carrying no renumbered index (`d98e0679`), not by declaring an
-artifact excerpt in the consumer manifest; same shape `claim_cite_check` sentinel-wraps its own
-example for. **This was one of TWO partial-check-passes-where-the-full-gate-caught-it in this
-session; both are tabled in the sibling tripwire entry above** (the hook-matcher one), because both
-arrived through the door that entry describes.
+OQ-280 resolved by amend, phrased historically: §4.3 correction — §5.1's patterns rest on named exemplars,
+not a coded corpus; "a weekend of work" retracted. The n=10 `true_label` files under
+`audits/2026-08-10_oq277_rq2_crosscoding/packets/` are NOT a counterexample (labels "Read off, not
+assigned"). RQ2 retirement carried into the paper at §6.2, §14, §4.3, Appendix D.5. A pasted witness is
+shaped like a citation: quoting `Pattern 3` in a TSV excerpt turned `displaced cites` RED.
+Pointers: `d49a41bb`, `d98e0679`, `d8bb9522`, `6f8c014d`, `96db0124`, OQ-294, OQ-329
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-20 — TRIPWIRE: minting an OQ at the tail of `ISSUES.md` overwrites the footer's opening line, and no gate sees it
 **Files:** ISSUES.md, python/issues_status.py, issues/INDEX.md
@@ -2210,53 +1540,27 @@ Records: `audits/2026-08-20_oq287_limb2_discharge/WRITEUP.md` and
 **Files:** docs/technical/build_discipline.md, audits/2026-08-18_appendix_b_discharge/crosswalk_v04_to_v06.md, docs/amnesiac_institution/amnesiac_institution_v0_6.md
 **Tier:** correction-key
 
-**How prior results may be cited.** `crosswalk_v04_to_v06.md`'s **item 31 verdict was WRONG** and is
-corrected in place (original quoted, not overwritten). It published *"Git is not identified as the
-cross-type instrument"*; §3.3 identifies it — *"One instrument works across every row: version
-control and dated records… Every instrument in the table is amnesia-type-specific except that
-one"* — and has since v0.6's first commit (`1265d0c1`). **The row was never residue.** Any citation
-of the walk's "ten open rows" or of item 31 as absent is superseded; the corrected count is
-**eight** (OQ-328).
-
-**The mechanism, and why it needed a new name.** The probe searched the literal string `cross-type`
-against a claim made *in other words*. Wrap-trap instances 1–5 are **storage-form** false absences
-(hard wrap, blockquote markers) and a normaliser closes them; this is a **paraphrase** false absence
-and **the normaliser is no help — it returns the same 0 while raising confidence in it.** Filed at
-`build_discipline.md` → *A textual probe's zero is a fact about the probe*, with the disjoint-fix
-table. **Scope rule that generalises: an absence verdict licensed by keyword hits alone is scoped to
-the keywords, and the keywords are the author's, not the document's.**
-
-**What caught it: a positive control, not a re-read** (`"sixteen texts"` = 1, itself wrapped and
-blockquoted, so the normaliser was exercised, while `cross-type` = 0). Same shape as the same OQ's
-audit-directory row, where only *re-running the command* — not re-reading the row — showed the value
-came from a different instrument than the command beside it.
-
-**Second correction in the same document.** The crosswalk's roll-up published the **superseded**
-row-count regex `'^\| [0-9]+ \|'` beside the number **35**. That regex returns **32**; the correct
-form is `'^\| [0-9]+ (‡ )?\|'` (the three `‡`-marked rows escape the old one). The pass that wrote
-the crosswalk is the same pass that *fixed* this regex in the manifest — number carried from the
-corrected run, command from the defective one, nothing re-ran the pair. Both sites corrected
-2026-08-20 (`da6de5b2`).
+`crosswalk_v04_to_v06.md` item 31 verdict was WRONG (corrected in place): §3.3 identifies git as the
+cross-type instrument, since `1265d0c1`; any citation of the walk's "ten open rows" or of item 31 as absent
+is superseded — the corrected count is **eight** (OQ-328). A PARAPHRASE false absence is distinct from the
+storage-form wrap trap and no normaliser fixes it: **an absence verdict licensed by keyword hits alone is
+scoped to the keywords, and the keywords are the author's, not the document's.** Second correction: the
+roll-up's regex `'^\| [0-9]+ \|'` returns 32; the correct form is `'^\| [0-9]+ (‡ )?\|'` (35).
+Pointers: `1265d0c1`, `da6de5b2`, OQ-328, `build_discipline.md` → *A textual probe's zero is a fact about the probe*
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-19 — LANDED: the 18-ruling BLOCKED-ON-YOU session — and its two recurring shapes, recorded ahead of the individual rulings
 **Files:** ISSUES.md, python/issues_status.py, python/sunset_check.py, python/apparatus_instrument.py, audits/INVESTIGATIONS.md, docs/design/design_gaps.md, docs/technical/build_discipline.md, docs/commitment_systems/commitment_systems_sketch_v6.md
 **Tier:** correction-key
 
-All 18 BLOCKED-ON-YOU items ruled 2026-08-19 (each second-instance reviewed; per-ruling records
-in the OQ entries and per-commit witnesses). **The thing worth recording is not the individual
-rulings but that FOUR of them turned on the same distinction — an UNTESTED instrument vs a
-FAILED one (OQ-127's 0-TP-by-no-material; OQ-276's no-decline-ever; OQ-292's unrecheckable
-disposition; OQ-281's corpus-scoped zero) — and THREE MORE on whether a stated trigger could
-actually FIRE (OQ-295's prevention-invisible ratchet; OQ-297's unfireable branch (b); OQ-299's
-re-discovery window).** Those two shapes were the session's real content, and they are a
-reasonable pair of opening questions for any future ruling pass: (1) is this zero a tested
-absence or an untested instrument? (2) can this trigger's falsifying branch actually fire, and
-who is reading what when it does? Mechanisms minted for them: `sunset_check.py` (dated
-obligations gate-enforced), named read-sites (undated triggers), `audits/INVESTIGATIONS.md`
-(registration making `no` reachable), the `**Disposition:**` sub-field (retraction countable).
-OQ-291's landing also produced two live catches of its own instruments: the checker's first run
-flagged five legacy `**Disposition (…)**` prose headings (regex tightened), and the ledger
-counter counted its own header examples (fencing-aware fix, two-sided control pasted).
+All 18 BLOCKED-ON-YOU items ruled 2026-08-19 (records in each OQ). Payload: four rulings turned on an
+UNTESTED vs a FAILED instrument (OQ-127, OQ-276, OQ-292, OQ-281) and three on whether a trigger could
+actually FIRE (OQ-295, OQ-297, OQ-299) — so open any future ruling pass with: (1) is this zero a tested
+absence or an untested instrument? (2) can this trigger's falsifying branch actually fire, and who is
+reading what when it does? Mechanisms minted: `sunset_check.py`, named read-sites, `audits/INVESTIGATIONS.md`,
+the Disposition sub-field (OQ-291).
+Pointers: OQ-127, OQ-276, OQ-281, OQ-291, OQ-292, OQ-295, OQ-297, OQ-299
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-19 — LANDED: OQ-317 trigger enforced — sunset_check.py gate row; the disposition itself deliberately NOT ruled early
 **Files:** python/sunset_check.py, scripts/gate.sh, ISSUES.md, docs/technical/build_discipline.md
@@ -2329,85 +1633,14 @@ not attention economics. Witness commit + OQ-127 resolved entry.
 **Files:** prolog/boltzmann_compliance.pl, python/dispatch_head_check.py, prolog/codewalk_caller_allowlist.txt, docs/logic_extensions.md, docs/logic_thresholds.md, docs/noether_implementation.md, docs/lawvere_implementation_notes.md, docs/lawvere_glossary.md, docs/grothendieck_framing.md, docs/v8/foundations/logic_extensions.md, docs/v8/foundations/logic_thresholds.md, docs/technical/build_discipline.md, audits/2026-08-19_oq302_bound_false_repair/
 **Tier:** landed
 
-`boltzmann_invariant_mountain/2` clause 1 called `epistemic_access_check(C, false)` with `false`
-BOUND — the idiom the file's own header warns against 79 lines above (`:470–477`, written
-2026-06-03 when the sibling `structural_purity/2` instance was repaired and this one was not
-swept). The catch-all unifies with everything, so clause 1 fired for every constraint and the
-four-test body had **never executed on any corpus**. Repaired to
-`once(epistemic_access_check(C, S)), S == false, !` (`fb10708a`).
-
-**Measured before landing** (`audits/2026-08-19_oq302_bound_false_repair/`; prereg md5
-`c7a7345c…` frozen before the probe was written; six legs — testsets 279 counted at run time,
-haiku 960, flash 960, kimi 1005, sonnet 1001, kernel_v1 1106 = **5,311**; every leg's md5
-identical before and after both arms):
-
-- *fires* control: `arm(defect)` = `inconclusive(insufficient_data)` **5311/5311**. Reported as
-  **a wiring check with a known answer, NOT discrimination** — it follows from head unification,
-  which is the finding itself.
-- *declines* control (the two-sided one): **753/753** genuinely access-insufficient constraints
-  still report `inconclusive` post-repair. Subject present on every leg; `testsets_sonnet` n=1,
-  declared thin.
-- **Verdict stays constant in KIND; payload does not.** `invariant(_)` is unreachable —
-  `T4 = fail(natural_law_signature)` on **5311/5311**, because `has_viable_alternatives/2`'s
-  range is `{true, unknown}` (OQ-113). `N_reaching` = 4,558, giving **129–270 distinct
-  `(T1,T2,T3)` tuples per leg** where every constraint previously got the same token.
-- Throws: **0**. Transcription cross-check: 4,558 match / 0 mismatch.
-- OQ-137 totality 10/10; `run_dynamic_suite` GOOD; gate GREEN.
-
-**Blast radius zero live consumers** (OQ-38 census rows 110/620 both `STATIC_ORPHAN`), so the
-pipeline clean-vs-edited pair is byte-identical by construction and was deliberately not run —
-declared in the audit rather than left looking like an oversight.
-
-**Three things a later reader should not have to re-derive:**
-
-1. **`probe_harness:with_overlay/3` CANNOT REPORT THAT IT OVERLAID NOTHING → minted as OQ-326.**
-   It snapshots FACTS only (`probe_harness.pl:91–100`, `clause(M:T, true)`); a template matching a
-   RULE produces a *warning*, not an error, and asserted facts land AFTER the existing clauses —
-   so an overlay "counterfactual" on a cut-ordered rule silently measures the unmodified program.
-   An empty snapshot for ANY other reason (wrong arity, undefined predicate, unloaded corpus,
-   absent id) is equally silent. **The harness verifies RESTORE; nothing verifies INSTALL** — so
-   an overlay pair is not a witness unless the probe asserts, inside the overlay, that the change
-   took effect. The plan specified this mechanism; it was refused and replaced with
-   `clause/2`-fetch-and-call of the engine's own clause body (`PREREGISTRATION.md` §0a).
-   **Retroactive census DONE (OQ-326 Phase 1), and it clears the record:** 44 call sites / 27
-   files / 13 distinct retract-side templates; 12 rule-free; the 1 rule-bearing template
-   (`constraint_indexing:constraint_classification/3` at
-   `audits/2026-06-07_stakeholder_layer_migration/a1_probe.pl:77`) is safe by BINDING — its rule
-   clauses are hard-keyed to the two engine demo constraints. **No prior audit is voided.** The
-   live trap is that `probe_harness.pl`'s OWN header example is the unsafe form of that same call
-   (first argument unbound). Method note for a re-runner: parse ARGUMENT POSITIONS — a
-   functor-proximity grep flags goal-body predicates and produced six rule-bearing false
-   positives. Evidence:
-   `audits/2026-08-19_oq302_bound_false_repair/overlay_template_census.md`.
-   **`clause/2` on a static predicate is legal only while `protect_static_code` is `false`** (SWI
-   default; `access_level=user`), and the refusal path is real — a foreign built-in still raises
-   `permission_error`. That idiom is **n=1** and deliberately lives in gotchas §12, not CLAUDE.md.
-2. **The spec prescribed the defect.** `docs/logic_extensions.md`'s "How to Activate" instructed
-   `boltzmann_invariant_mountain(C, true)` — unsatisfiable against every result shape. Corrected
-   at the origin (`4f8f0e3f`), together with `logic_thresholds.md:260` (Stage-7 enhancement now
-   marked **unimplemented and dark**, not deleted) and four docs that described T4 as working.
-   `docs/v8/` was **annotated, not rewritten** — it is v8 source material for OQ-135, so the
-   erroneous text is preserved with the correction beside it. New sub-shape appended to the
-   Pattern-7 incidence ledger in `build_discipline.md`.
-3. **`latent-B` is 0 → 1 again**, one day after OQ-303 recorded it empty. `epistemic_access_check/2`
-   left `finding` for `latent-B` (`5f9ec36d`), which turned `codewalk caller` RED — the arm found
-   a bound caller the Phase-0 enumeration had adjudicated but the class label denies. It is
-   `boltzmann_compliant/2` at `:94–95`, bound-**`true`**, safe by head unification and now
-   allowlisted with `ATOMS=true` on a naturally-arising two-sided record: it declines on exactly
-   the 753 the unbound call declines on and fires on exactly the other 4,558. The row is a
-   genuine class-B **conversion** candidate (output last arg, reached, 5 callers on live output
-   paths) → routed to OQ-303 arm (a); conversion owes the six-leg pair, not the template.
-   **And the count edit did NOT reach a published OQ-303 conclusion.**
-   `audits/2026-08-18_classb_conversion_rollout/clause_order_census.md:19` — *"No latent-B
-   predicate carries a nonzero steal-risk at any atom"* — was a set-level claim over a set that
-   has since gained a member. Re-running that arm's own tool (its pre-registered naturally-arising
-   control firing first: `signature_grade/2` correction=0, commentary=1 at `6c1bfa44`) makes it
-   **FALSE: 1 of 1**, `epistemic_access_check/2` at atom `false`, steal-risk 1, skipped `[true]`,
-   zero at `true`. **A set-level claim is re-witnessed by RE-RUNNING the instrument, not by editing
-   the count the claim was computed over.** The 2026-08-18 dir was not edited (point-in-time,
-   restored byte-identical); re-run filed at `oq303_steal_risk_recensus.md`. That standing
-   condition — a `latent-B` predicate stealable at `false` — is tracked at OQ-303 arm (a), not
-   only as the allowlist's scope justification.
+`boltzmann_invariant_mountain/2` called `epistemic_access_check(C, false)` with `false` BOUND, so clause 1
+fired for every constraint and the four-test body never ran; repaired to
+`once(epistemic_access_check(C, S)), S == false, !` (`fb10708a`). Six legs (5,311): declines control 753/753,
+`invariant(_)` still unreachable (OQ-113), 0 throws, zero live consumers. The spec prescribed the defect —
+corrected at origin (`4f8f0e3f`). Spun off OQ-326. Rule (kept): **a set-level claim is re-witnessed by
+RE-RUNNING the instrument, not by editing the count the claim was computed over** (OQ-303 `latent-B` 0 → 1).
+Pointers: `fb10708a`, `4f8f0e3f`, `5f9ec36d`, `6c1bfa44`, OQ-302, OQ-303, OQ-326, `audits/2026-08-19_oq302_bound_false_repair/`
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -2488,172 +1721,49 @@ Provenance: OQ-308 (resolved), `audits/2026-08-18_oq308_schema_shape/`, commits 
 **Files:** prolog/schema_shape.txt, python/module_boundary_check.py, ISSUES.md
 **Tier:** correction-key
 
-**Citable as measured (2026-08-18, HEAD `d0caef57`→close):** register 63; 40 written / 23 rowless;
-15 multi-module members (10 `scenario_manager`, 4 `cs_axiom_engine`, 1 `data_repair`); 162 declared
-argument positions, 54 enforced; 60,642 distinct authored values compared; 4,205 story files over
-five legs (279/960/960/1005/1001); allowlist 117 rows; selftest 50.
-
-**Three counts in the OQ-308 plan are WRONG and must not be re-cited:**
-1. *"only 3 readerless: `coupling_profile/2`, `input_vector/2`, `theater_ratio/2`"* — it is **five**;
-   `attribute/3` and `intent_fact/4` join them. Verified with a positive control (the same probe
-   fires on `update_authority`).
-2. *"a named-module scan gives 61; the delta is `cs_axiom_engine.pl` (4) and `intent_fact/4`"* —
-   `cs_axiom_engine`'s four are ALSO declared in `narrative_ontology.pl`, so excluding that module
-   loses DECL sites and **zero members**. The real delta of a `narrative_ontology`-only anchor is
-   **six members from three other modules**. The escape is wider than the plan estimated.
-3. *"arm H fires on two real in-tree sites (`constraint_claim/3`, `measurement/2`)"* — neither is an
-   arity skew; both arities are genuinely declared, so arm H never sees them. Arm H's one live
-   finding is a different fact: `tests/axis_boundary_ctl_payload_widen.pl:12` calling
-   `cs_axiom_foreclosed/2`, which resolves at **no** arity anywhere, and is a deliberate fixture.
-   The exemption registry is therefore `SCHEMA_ARITY_EXEMPT`, **not** `SCHEMA_ARITY_ALIASES`.
-
-**Also did not reproduce:** the plan's `--full` timing ("4.3s / 36s; the 1.4s/13s comment is stale")
-measured 1.35s/14.4s at open — the existing comment was nearly right. And the `PATH=` prefix the plan
-called moot was already absent from `gate.sh`.
-
-**How arm E's control quality may be cited.** Arm E has two checks at two altitudes and the strong one
-does not cover the weak one. Anchor resolution: **naturally arising, two-sided** (57 vs 63, declining
-on nothing). Derivation: **fixtures only, and unavoidably so** — the rule was derived from the
-substrate it checks, so an in-tree positive is unavailable BY CONSTRUCTION, the same circularity as
-arm F's declared sets. Cite the derivation half at fixture altitude, never at the anchor's.
-
-**Step 0 is the pass's only falsifier.** Correction (b)'s IFF rule replaced a first rule that was
-wrong; the register design rests on it. A non-empty disagreement set on the 40 means the FOUNDATION
-is broken, not a row — re-derive the rule, do not repair rows. Measured 0/0 on sets, committed at
-`c2aa6a67` before any authoring.
+Citable as measured (HEAD `d0caef57`→close): register 63 (40 written / 23 rowless); 162 declared argument
+positions, 54 enforced; 4,205 story files over five legs; allowlist 117. **Do not re-cite three OQ-308 plan
+counts:** readerless is FIVE, not 3 (`attribute/3`, `intent_fact/4` join); a `narrative_ontology`-only anchor
+misses SIX members from three other modules; arm H's one live finding is the deliberate fixture calling
+`cs_axiom_foreclosed/2` (registry is `SCHEMA_ARITY_EXEMPT`). Cite arm E's derivation half at fixture altitude
+only. A non-empty Step-0 disagreement set means the foundation is broken — re-derive the rule, not rows.
+Pointers: `d0caef57`, `c2aa6a67`, OQ-308
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-18 — LANDED: three parser defects in `module_boundary_check.py`, one of them a disarmed control
 **Files:** python/module_boundary_check.py
 **Tier:** landed
 
-1. **Bracket blindness** (`1db3ba01`). `_scan_args`'s `saw` flag was not set by `[` or `]`, so a term
-   whose arguments are all bracket structures — `adjacent_pairs([], [])` — scanned as arity **0**.
-   32 of 29,447 engine open-parens; 17 phantom `/0` entries left `defined_preds`, 0 true arities were
-   added (each predicate's other clauses already supplied them). **Latent, not live:** no reported set
-   moved, but the phantoms are load-bearing for `closure_arity`, whose first branch is
-   `if (pred, 0) in pool: return 0`.
-2. **A clause-body GOAL counted as a clause HEAD** (`1b2f9d9c`). 810 occurrences across 270 files, all
-   `constraint_metric/3`, all inside plunit test bodies. Arm C never noticed — it asks only whether
-   the pair appears, and that predicate has 20,895 genuine heads, so the key set and every per-file
-   count are unchanged. Arm F **would** have: it harvested the Prolog variable `ExtMetricName` as an
-   authored value of argument 2.
-3. **An existing control was DISARMED by fix 2, not broken by it.** The naive-parser fixture's only
-   discriminating element (`ghost_pred` in a block comment) became preceded by `:` rather than `.`,
-   so the clause-start guard excluded it from BOTH sides and the two parsers agreed. It would have
-   stayed green while testing nothing. Repaired with a second head at a genuine clause start, and
-   re-checked to actually differ. **Its label was also wrong** and is corrected: it read "mis-parses
-   the multi-line fact", but the multi-line fact parses identically under both strippers — the block
-   comment was always its whole content.
-
-**The general lesson, which is why this is `landed` and not `history`:** a change that tightens a
-parser can silently disarm a control that depended on the looser behaviour, and a disarmed control is
-indistinguishable from a passing one. When tightening a shared parser, re-check that every fixture
-depending on it still DISCRIMINATES — not merely that it still passes.
+Three parser defects in `module_boundary_check.py` fixed: bracket blindness (`_scan_args` ignored `[`/`]`, 17 phantom `/0` entries — latent, load-bearing for `closure_arity`); a clause-body GOAL counted as a clause HEAD (810 `constraint_metric/3` occurrences in plunit bodies; Arm C unaffected, Arm F would have harvested a variable); and the naive-parser fixture DISARMED by fix 2 (its discriminating `ghost_pred` was excluded from both sides), repaired with a second head at a genuine clause start and its wrong label corrected.
+Standing lesson (kept verbatim): When tightening a shared parser, re-check that every fixture depending on it still DISCRIMINATES — not merely that it still passes.
+Pointers: `1db3ba01`, `1b2f9d9c`.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-18 — OQ-311 Item 1: §2.3's type-concentration claim withdrawn as unwitnessed; range-robustness survives
 **Files:** docs/observers_not_humans_v6.md, python/sweeps/range_sweep.py, docs/project_orientation.md, docs/project_orientation_web.md, docs/lawvere_glossary.md, ISSUES.md
 **Tier:** landed
 
-`observers_not_humans_v6.md` §2.3 fused two claims; only one had a witness. Commits `5d548413`,
-`ec860a2e`, `2a52e1f0`; `audits/2026-08-18_oq311_universality_class/` (`Fired: live`).
-
-**Withdrawn (unwitnessed, NOT refuted):** "+0.21 in tangled_rope (N=2,245) vs +0.014 in snare+rope
-(N=1,169)", the 14.6× figure, "concentrates in a single constraint family". Two independent grounds.
-**(i), sufficient alone:** the cited witness `outputs/range_sweep_results.json` is produced by
-`python/sweeps/range_sweep.py`, whose entire output is
-`{arm_a_jacs, arm_b_jacs, mean_ab_gap, max_span_drop_a, max_span_drop_b}` — `jaccard_stats()` takes
-two *whole* presheaf id sets and returns one scalar, no code path subsets either by type or
-condition, and the dict is **byte-identical across all four commits** in the file's history. The
-citation was never satisfiable. **(ii), corroborating:** 2,245 + 1,169 = 3,414 > 3,380 (file count =
-JSON `"total"` = **measured** `corpus_constraint/1`) and > 3,314; the tracked census gives rope 55 +
-snare 571 = 626 vs a published 1,169. **Survives:** Jaccard 0.6966–0.8327 over six forms, witness
-re-pointed from the gone `outputs/` path to the tracked `python/alt_power_transform_results_3k.json`.
-H0's scope OPEN at OQ-311 Item 2 (prereg authored in full, **unfunded**, gated on operator spend-go).
-
-**`range_sweep.py` repaired:** `:24` named `archives/prolog_v5`, deleted, so the sweep threw
-`corpus_empty` at HEAD. Repaired to `archives/datasets/original_v6`, justified by a **byte-identical
-rename in all 3,380 cases** (3,380/3,380 R100). Load check discriminates: repaired exit 0 / "Loaded
-3380", pre-repair exit 2 / `corpus_empty`.
-
-**Two method notes worth more than the finding.** (1) **A count gate on a marked correction is the
-wrong instrument.** The marking principle *requires* the block to quote the withdrawn sentences, so
-the sweep count necessarily rises (7 → 15) and a count gate fails against its own baseline — with
-the obvious fix being to delete the quotes, exactly what the correction forbids. A **property**
-gate (every hit inside or adjacent to a dated marker, checked *per line*) caught six stale sites a
-"15 > 7, pass" would have shipped. Count gates are meaningful only where the expected value is zero.
-(2) **The sweep pattern used alternation, so under BRE `|` is a literal and the whole sweep returns
-clean** — a false negative across every file. Demonstrated same-pattern/same-file: **BRE 0, ERE 7**.
-Use `-E`, and pin `/usr/bin/grep`.
-
-**Also repaired, kept separate from the withdrawal** (different predicate, different claim):
-`lawvere_glossary.md:31` pinned `metric_based_type_indexed/3` at `drl_core.pl:356`; it is `:532` at
-HEAD, and OQ-22 pinned it at `:479–483` on 2026-06-28 — three positions, which is the argument for
-citing by predicate. The rope-clause bypass moved likewise: `:356` → `:384` → **`:432`**
-(`classify_from_metrics/6` clause `:426–436`).
-
-**Follow-on, same day — OQ-320 (filed and closed).** The correction above rewrote
-`project_orientation.md` §5.5's *Summary* with v6 content and left its heading naming v5, i.e. **one
-edit made that section internally inconsistent** — a different defect class from drift, since it has
-a named author and a dated commit, and it reads as ordinary staleness unless the tracker says
-otherwise. Repaired: §5.5 retitled/restatused to v6; the `:430–526` pin **verified WRONG at both
-ends** (began 25 lines after `derive_directionality/3`, ran ~40 past the last
-`power_role_heuristic/4` into `exit_modulation/2`) and re-cited by predicate; `d_zero ≈ 0.1642`
-**verified at HEAD** by deriving it from live config (`0.50 − ln(7.5)/6.00 = 0.164183`); `N=3,314`
-labelled corpus-bound. **A close readback sweep found two more sites the OQ never named**, including
-web-facing `project_orientation_web.md:61`, which called v5 canonical *and* asserted "the
-universality-class framing" the same day it was withdrawn. **A doc-currency repair is swept by
-claim, not by filename.** The `[STALE HEADING]` marker was pulled in the same change that repaired
-its defect — a marker outliving its OQ becomes furniture, and worse, points at an unfindable
-resolution (the `docs/open_questions.md` shape).
-
-**Promotion test: NO PROMOTION.** Each failure here is **loud**, not silent — a dead corpus path
-throws `corpus_empty` (exit 2), and a withdrawn claim is visible in the paper. The standing
-tripwires this rides on are already always-loaded in CLAUDE.md (cite-the-manifest-not-a-memorized-
-count; `asserta` not `assertz` for `corpus_path`; pin `/usr/bin/grep` in any script computing a
-reported count). Bias to history.
+`observers_not_humans_v6.md` §2.3's type-concentration claim ("+0.21 in tangled_rope … vs +0.014 in snare+rope", the 14.6× figure, "concentrates in a single constraint family") is WITHDRAWN as unwitnessed, NOT refuted: `range_sweep.py` has no per-type code path (output dict byte-identical across its history) and the cited N's sum past the corpus. Survives: range-robustness, Jaccard 0.6966–0.8327 over six forms, witness re-pointed to `python/alt_power_transform_results_3k.json`; H0's scope OPEN at OQ-311 Item 2 (prereg unfunded). `range_sweep.py:24` repaired to `archives/datasets/original_v6` (3,380/3,380 R100 rename). Pins `lawvere_glossary.md:31` / rope-clause bypass re-cited (cite by predicate, not line).
+Method notes: a count gate on a marked correction is the wrong instrument (use a per-line property gate; count gates are meaningful only where the expected value is zero); an alternation sweep under BRE silently returns clean (BRE 0 vs ERE 7) — use `-E` and pin `/usr/bin/grep`. Follow-on OQ-320 (filed and closed): `project_orientation.md` §5.5 heading/pin repaired; a doc-currency repair is swept by claim, not by filename. No promotion (failures loud).
+Pointers: `5d548413`, `ec860a2e`, `2a52e1f0`, `audits/2026-08-18_oq311_universality_class/`, OQ-311, OQ-320, OQ-22.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-18 — TRIPWIRE: `prolog/testsets/` carries no literal file count anywhere; the four static legs may
 **Files:** CLAUDE.md, AGENTS.md, ISSUES.md, docs/project_orientation.md
 **Tier:** tripwire
 
-**Operator ruling 2026-08-18.** `prolog/testsets/` is the leg the operator works in continuously —
-topic runs land stories mid-session — so **any literal count for it is stale the moment it is
-written, while still reading as authoritative.** Do not publish one in CLAUDE.md, AGENTS.md, or any
-standing reference; count it when you need it (`manifest.n_constraints` from the run's own
-`pipeline_output.json`, or `ls prolog/testsets/*.pl | wc -l`) and state the date alongside.
-
-**The four other legs are STATIC and their counts ARE usable** — `testsets_haiku` 960,
-`testsets_flash` 960, `testsets_kimi` 1005, `testsets_sonnet` 1001 (disk-verified 2026-08-18). If a
-piece of work needs a concrete corpus size, take it from one of those, not from the live leg.
-
-**The drift that produced the ruling:** CLAUDE.md published `testsets 259` stamped "disk-verified
-2026-08-12". On 2026-08-18 — six days later — it was **279**, and the stamp still read as verified.
-The stale figure sat in an always-loaded file that is read at every session start by something with
-no way to check it. Corrected in the same change; the static-leg figures were kept because they are
-safe for the reason the live-leg figure is not.
-
-**Dated measurements in closed OQs and audits are NOT covered by this** — an OQ body citing "0/276
-live" is a historical witness of what was measured then, and rewriting it would falsify the record.
-The rule governs *standing reference* counts, not evidence.
+PROMOTED (CLAUDE.md Critical Distinctions, "`prolog/testsets/` CARRIES NO COUNT, EVER"): never publish a literal file count for the live leg in CLAUDE.md, AGENTS.md or any standing reference — count at the moment of use (`manifest.n_constraints` or `ls prolog/testsets/*.pl | wc -l`) and state the date. Static legs ARE usable (`testsets_haiku` 960, `testsets_flash` 960, `testsets_kimi` 1005, `testsets_sonnet` 1001, disk-verified 2026-08-18). Trigger: CLAUDE.md's `testsets 259` stamped 2026-08-12 read 279 six days later.
+Scope (kept): dated measurements in closed OQs and audits are NOT covered — they are historical witnesses and rewriting them would falsify the record; the rule governs standing-reference counts, not evidence.
+Pointers: operator ruling 2026-08-18; CLAUDE.md, AGENTS.md.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-18 — OQ-296 closed: consumers of the dead natural_law/coordination_scaffold detector made honest
 **Files:** python/linter.py, python/extract_corpus_data.py, python/container_typology_analysis.py, prolog/signature_detection.pl, prolog/dirac_classification.pl, prolog/reading_registry.pl, prolog/domain_priors.pl, prolog/cs_pattern_detection.pl, prolog/signature_mapper.pl, prolog/abductive_helpers.pl, prolog/maxent_classifier.pl, prolog/context_profile_mining.pl, prolog/isomorphism_report.pl, prolog/constraint_bridge.pl, prolog/data_validation.pl, prolog/axiom_reachability.py, python/shared/maxent.py, docs/design/design_gaps.md, ISSUES.md
 **Tier:** landed
 
-OQ-296 resolved at CONSUMER-HONESTY altitude (commits `d989520c`, `a8aa7284`, `65230466`,
-`fe64033d`; `audits/2026-08-18_oq296_consumer_honesty/`). Operator ruling D1: keep the unpowered
-sockets, make the readers honest — no repair-by-authorship, no retirement — **bounded by a sunset**
-(OQ-317, re-review 2026-11-17, retire-by-default, burden on whoever wants to keep).
-
-Shipped: linter advisory rescoped (it cited a mechanism stale since `966d53c8` and never named the
-binding conjunct, so it instructed authors down a path that cannot work); provenance siblings on
-`is_constructed` and an input-provenance stamp on `container_candidates.json`; 18 verified dark
-declarations, comment-only; `test_oq113_dead_natural_law.pl` extended 3→8 green; the `domain_priors`
-expectation trio retired with its table preserved as **GAP-38**. Spawned OQ-313…OQ-319.
-
-Witnesses: kill-condition re-witness (HALT gate) green; `per_constraint` byte-identical across the
-clean-vs-edited pipeline pair (exit 0 + mtime advanced both halves, corpus md5-frozen per leg);
-`[stack]` load 3 warnings/3 allowlisted/0 unexpected after the deletion.
+OQ-296 resolved at CONSUMER-HONESTY altitude. Operator ruling D1: keep the unpowered sockets, make the readers honest — no repair-by-authorship, no retirement — bounded by a sunset (OQ-317, re-review 2026-11-17, retire-by-default, burden on whoever wants to keep). Shipped: linter advisory rescoped; provenance siblings on `is_constructed` + input-provenance stamp on `container_candidates.json`; 18 dark declarations (comment-only); `test_oq113_dead_natural_law.pl` 3→8 green; `domain_priors` expectation trio retired, table preserved as GAP-38. Spawned OQ-313…OQ-319. Witness: `per_constraint` byte-identical clean-vs-edited pair (exit 0 + mtime advanced, corpus md5-frozen).
+Pointers: `d989520c`, `a8aa7284`, `65230466`, `fe64033d`, `audits/2026-08-18_oq296_consumer_honesty/`, OQ-296, OQ-317, GAP-38.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-18 — TRIPWIRE: `outputs/container_candidates.json` is served from a 2026-05-16 artifact over a RETIRED corpus
 **Files:** python/container_typology_analysis.py, python/container_typology_recon.py, outputs/container_typology_recon_data.json
@@ -2684,112 +1794,21 @@ and an output-read are both "direct reads" and only one shows what a consumer se
 **Files:** ISSUES.md, audits/2026-08-17_oq251_natural_law_reachability/audit_log.md, python/extract_corpus_data.py, python/reports/queries/classification_audit.py, prolog/diagnostic_summary.pl, prolog/domain_priors.pl
 **Tier:** correction-key
 
-**How the OQ-296 / OQ-251 consumer roster may be cited.** 3 of ~20 entries were wrong, all found by
-inspecting sites rather than inheriting them:
-- `classification_audit.py:61` — validates authored `constraint_claim` values; legitimately non-empty.
-- `container_typology_analysis.py:151-157,331` — does not read a constant zero (see the tripwire above).
-- `diagnostic_summary.pl:437` — already fully annotated; the "partial note" needing extension was not partial.
-
-**Do not cite the remaining roster entries as verified by this pass** beyond the 18 that carry
-edit-time confirmation in their annotations.
-
-**D2's rationale corrected (the ruling survives; two stated reasons were wrong).**
-1. *"No third state exists at HEAD"* — false. The **26/279** rows carrying the `unknown`
-   honest-abstain signature are a third state; `sig not in ('natural_law',)` reports them as
-   asserted `constructed`. Tri-valued is still refused, for a better reason: consumers coerce, and
-   `bool(None)` is `False`, so emitting None delivers abstains as asserted NEGATIVES
-   (`boolean_independence.py:169`). Half a tri-state into a two-valued consumer is worse than not
-   starting. → OQ-318.
-2. *D2's site-1 half is superseded entirely* — it reasoned about a `formalization` axis computed on
-   live data. The axis is not computed at all; it is served from a frozen file.
-
-**Also corrected:** the plan's "5 of 7 `expected_signature` rows unreachable" is three-layered —
-5/7 unreachable by construction, **6/7** unreachable on any authored corpus, and the one surviving
-row expects `ambiguous` while `constructed_constraint` (the expectation for four rows) **is not in
-the live signature vocabulary at all**.
+How the OQ-296 / OQ-251 consumer roster may be cited: 3 of ~20 entries were wrong — `classification_audit.py:61` validates authored `constraint_claim` values (legitimately non-empty); `container_typology_analysis.py:151-157,331` does not read a constant zero (frozen pre-reset artifact, see the sibling tripwire); `diagnostic_summary.pl:437` was already fully annotated. Do not cite the remaining roster entries as verified by this pass beyond the 18 carrying edit-time confirmation in their annotations.
+D2's ruling survives but two stated reasons were wrong: (1) a third state DOES exist at HEAD (26/279 `unknown` honest-abstain rows read as asserted `constructed`); tri-valued is still refused because consumers coerce and `bool(None)` is `False`, delivering abstains as asserted NEGATIVES (`boolean_independence.py:169`) → OQ-318; (2) D2's site-1 half is superseded — the `formalization` axis is served from a frozen file, not computed.
+"5 of 7 `expected_signature` rows unreachable" is three-layered: 5/7 by construction, 6/7 on any authored corpus, and `constructed_constraint` (the expectation for four rows) is not in the live signature vocabulary at all.
+Pointers: OQ-296, OQ-251, OQ-318.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-18 — [correction-key] Appendix B discharged: the incidence figure is 83/185 (45%) as of 2026-08-18, it carries FIVE instrument defects, and its monthly rate is NON-STATIONARY — so it may not be compared across time
 **Files:** docs/amnesiac_institution/amnesiac_institution_v0_6.md, docs/amnesiac_institution/V04_CONSOLIDATION_MANIFEST.md, audits/2026-08-18_appendix_b_discharge/
 **Tier:** correction-key
 
-**What changed.** OQ-309 (`partial`), `audits/2026-08-18_appendix_b_discharge/`, commits
-`d9941e3e`…`0f8ecf74`. Both halves of the paper's self-declared circulation blocker discharged: every
-Appendix B row re-run under one as-of stamp, and the 35-item V04 manifest pass completed by anchor
-text (23 landed / 3 partial / 2 superseded / 7 not landed), its one U-BLOCKING item resolved.
-
-**How the incidence figure must now be cited — THE POOLED SCALAR IS WITHDRAWN.** Do not cite
-83/185, 45%, 73/174 or 42% as *the* incidence figure; the paper no longer publishes one. **Cite per
-window:** June 2026 36/98 (36.7%), July 26/45 (57.8%), August 1–18 16/20 (80.0%). The rate is
-**non-stationary**, so a pooled ratio over the observation window measures the denominator's age
-distribution as much as the record — which is why the pooled value rose 42% → 45% on eight days of
-growth with no command changed. The pooled value survives in Appendix B only as a *computed*
-quantity marked not-a-summary, so the old scalar stays locatable. Four qualifications:
-
-1. **The movement is GROWTH, not correction.** +11 directories, 10 of them into the numerator, 0
-   removed, 0 numerator members lost. Every prior movement of this figure was a repair.
-2. **A FIFTH instrument defect — the precision direction, measured for the first time.** 13 of the
-   83 numerator members (15.7%) are *hygiene-only*: their sole keyword hit is this project's own
-   reporting prose (*"recorded rather than silently deleted"*), an author describing their own
-   discipline rather than a defect they found. That is a **floor over one mechanism**; a second
-   false-positive mode (bare *"was never"* in ordinary prose) is visible and unmeasured.
-3. **A SIXTH instrument defect, and the fix belongs in the instrument.** The census pipes
-   `grep -rl ... audits/` into `cut -d/ -f2`, so a keyword hit in **`audits/README.md`** — the audit
-   index, a file at the top level — enters the numerator as `README.md`, a member that is not a
-   directory and cannot be in the denominator. There was never a membership filter; the instrument
-   was correct only because that file had never used the census vocabulary. **Appending an audit-index
-   row describing this very pass put the words there**, the numerator read 84, and the frame's
-   `partition_check` printed `186 == 185`. **Tripwire for anyone re-running the §5.4 census: the
-   numerator must be intersected with the directory population (`comm -12`), or the command returns
-   84 and one of its members is a file.** Published value unaffected: 83/185 stands.
-4. **The pooled figure is a mixture over a non-stationary rate:** 36.7% (June) → 57.8% (July) →
-   80.0% (Aug 1–18). A pooled value moves when the denominator's age distribution shifts, with no
-   correction and no change in the world. **Do not compare this figure across time.** Two readings
-   (genuine phase change; lexicon adoption) are stated in §5.4 and neither is picked; the hygiene
-   probe bounds one channel of the second and does not carry it (monthly hygiene share 19.4 / 7.7 /
-   25.0, no trend).
-
-**The row-level defect worth remembering.** The Appendix B audit-directory row read **174** while its
-stated command `ls -d audits/*/ | wc -l` returned **175**: 174 was the *census frame* after
-self-excluding an in-progress arc directory, and the scale figure and the frame had been merged into
-one cell. A manifest row is the pairing of a value with the command that produces it; this one had
-stopped being that, and only *running* the command could show it. Now two separate rows (187 on
-disk, 185 in frame). **Related unresolvable, declared rather than smoothed:** §5.4 attributes
-175 → 174 to removing an empty untracked directory while the frozen 08-10 frame reaches 174 by
-self-exclusion. Both are consistent with 174; the directory was untracked, so git cannot adjudicate.
-
-**A self-check that was published, instructed-to-be-re-run, and never compared.** The V04 manifest's
-item-count check read **32 against a documented 35** from the moment §4b landed, because three
-`‡`-marked rows do not match `^\| [0-9]+ \|`. The instruction *"re-run after ANY edit"* existed; the
-instruction *"and compare the output to 35"* did not. Fixed, with the grade recount promoted from a
-prose instruction to a runnable command and `/usr/bin/grep` pinned.
-
-**New standing gate row: `paper carriage`** (`python3 python/amnesiac_carriage_check.py --check`).
-It asserts **expected hit counts at enumerated carriage sites** in the paper and fails on a MISS as
-loudly as on an EXTRA, so a normalisation bug turns it RED rather than green. **Editing a carriage
-site without updating its expectation in the checker's manifest turns the gate red — deliberately**,
-the same opt-in-with-teeth shape as `spec_enum_check.py`. It replaced a pattern-grep sweep that
-mis-fired twice.
-
-**Tripwire for any textual probe over `amnesiac_institution_v0_6.md` (or any hard-wrapped,
-blockquoted markdown): a probe's zero is a fact about the probe.** Five instances of this class
-landed in one pass, and the fifth was **inside the instrument built to close the first four** — its
-selftest planted fixtures with a plain `str.replace` against wrapped source, every plant silently
-no-opped, and the "did the check go red?" assertions passed a document that had never been damaged.
-Chasing normalisation variants loses; the fix is an invariant (assert expected counts) plus a
-perturbation helper that **raises** when it fails to land. Full class:
-`docs/technical/build_discipline.md` → *A textual probe's zero is a fact about the probe*.
-
-**Circulation reframed (operator ruling, 2026-08-18): GO is a jurisdictional act, not a quality
-certification.** Nothing about circulating makes the incidence figure more citable — withdrawing the
-pooled scalar and reporting per window did that. Do not read the paper's front-matter box as a
-quality gate; it states what the artifact is.
-
-**Not discharged, and a cold reader should not assume otherwise.** §10.4's standing-gate catch series
-stays `[UNWITNESSED]` (nobody has collected it; the cadence row is a different quantity). §3.5's
-truncation row stays `[UNWITNESSED]`, re-pointed from the retracted always-loaded carrier (OQ-286) to
-the recall channel (OQ-289). The sessions/instances row stays `[UNWITNESSED]` — blocker re-verified,
-no session log exists. **The circulation GO is the operator's call** and is recorded as
-`blocked_on_human` on OQ-309.
+THE POOLED SCALAR IS WITHDRAWN: do not cite 83/185, 45%, 73/174 or 42% as *the* incidence figure. Cite per window — June 2026 36/98 (36.7%), July 26/45 (57.8%), August 1–18 16/20 (80.0%); the rate is non-stationary, so do not compare the pooled figure across time (its 42% → 45% move was growth, not correction). The pooled value survives in Appendix B only as a computed, not-a-summary quantity.
+Instrument defects added: 13/83 numerator members are hygiene-only (a floor over one false-positive mechanism); and anyone re-running the §5.4 census must intersect the numerator with the directory population (`comm -12`), or `audits/README.md` enters as a member and the command returns 84. The Appendix B audit-directory row is now two rows (187 on disk, 185 in frame); the V04 manifest item-count check now compares to 35. New gate row `paper carriage` (`python/amnesiac_carriage_check.py --check`): editing a carriage site without updating its expectation turns the gate red, deliberately. A textual probe's zero is a fact about the probe (`build_discipline.md`).
+Circulation GO is a jurisdictional act, not a quality certification, and is the operator's (`blocked_on_human` on OQ-309). §10.4's catch series, §3.5's truncation row (re-pointed OQ-286 → OQ-289) and the sessions/instances row stay `[UNWITNESSED]`.
+Pointers: OQ-309, `audits/2026-08-18_appendix_b_discharge/`, `d9941e3e`…`0f8ecf74`, OQ-286, OQ-289.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -2797,64 +1816,10 @@ no session log exists. **The circulation GO is the operator's call** and is reco
 **Files:** scripts/gate.sh, python/python_env_check.py, pyproject.toml, .claude/settings.json, agent/c-orchestrator.py, agent/perspective_experiment.py, agent/uke_narrative_orchestrator.py, python/check_gap_status_surfaces.py
 **Tier:** tripwire
 
-**Symptom, and why it under-reports.** `./scripts/gate.sh` shows ONE red for this
-(`gap surfaces  ModuleNotFoundError: No module named 'pandas'`). That single row badly
-understates the blast radius, because most affected tools are not gate rows — the gate is
-green on 21 rows while the import base is missing. Discriminating witness (2026-08-18):
-
-    $ python3      python/check_gap_status_surfaces.py   → ModuleNotFoundError: pandas
-    $ .venv/bin/python python/check_gap_status_surfaces.py → 3/3 human surfaces … (self-test OK)
-
-Same file, same arguments, opposite verdicts. **The red is interpreter selection, not
-content.**
-
-**Cause.** The jammy→noble upgrade (2026-08-18 ~01:55–02:50, same window as the swipl
-package swap — see the sibling entry) moved the system interpreter from **3.10 to 3.12**.
-Residue that shows it: `python/__pycache__/` holds **81 `cpython-310.pyc` next to 37
-`cpython-312.pyc`**. Everything pip-installed against 3.10 was stranded. Import sites now
-unsatisfiable under system `python3`: **scipy ×25, anthropic ×20, numpy ×17, sklearn ×7,
-networkx ×3, pandas ×2** (`python/` + `agent/`). The `anthropic` count matters most — that
-is the whole generation path (`agent/c-orchestrator.py`), so a topic run under system
-`python3` fails at import, not mid-run.
-
-**RESOLVED the same day (operator: "fix the Python gate using .venv and whatever makes
-sense for the project"). `.venv` is canonical; the fix is below and the gate is GREEN.**
-
-1. **`scripts/gate.sh` resolves the interpreter ONCE**, not at 22 call sites:
-   `$SDM_PYTHON` → `.venv/bin/python` → `python3`, aborting if the winner is not runnable.
-   Every row runs `"$PY"`, and the banner prints the resolved path, so a gate transcript
-   now says which interpreter produced it.
-2. **New FIRST gate row `python env`** (`python/python_env_check.py`, +`python env st`
-   selftest, 12/12 controls). It AST-scans `python/` + `agent/` and asserts the *running*
-   interpreter can import everything they import. Required set is **derived, not declared** —
-   a hand manifest would be a second canonical list (Pattern 2) and would rot. It is first on
-   purpose: if it is red, later reds may be downstream of a missing import rather than real
-   findings. Two-sided by construction: GREEN under `.venv`, RED under `python3` naming all
-   11 missing modules with consumer counts.
-3. **Interpreter propagation fixed.** Three sites spawned a literal `["python3", …]` child
-   (`agent/c-orchestrator.py:905`, `agent/perspective_experiment.py:477`,
-   `agent/uke_narrative_orchestrator.py:2696`), so running a parent under `.venv` handed the
-   child the EMPTY interpreter. Now `sys.executable`, the idiom 6 other files already used.
-4. **Deps installed into `.venv`:** jsonschema, networkx, diptest, feedparser, nltk.
-   `sentence_transformers` deliberately NOT (pulls torch, GB-scale, 2 audit scripts) —
-   declared optional, so its absence prints as a note.
-5. **`pyproject.toml` reconciled** with the census: it declared 2 modules while the code
-   imported 15. Now 5 core + extras `stats`/`ai`/`graph`/`nlp`/`embeddings`. The manifest is
-   not the authority — the gate row derives from imports and goes red on drift.
-
-**The one thing left as a memory, so it is checked instead.** The `.claude/settings.json`
-hooks still run bare `python3` deliberately — a JSON-string hook cannot reliably resolve a
-venv and `$CLAUDE_PROJECT_DIR` may not be cwd. That is safe ONLY while the three hook
-scripts (`omega_resolver.py`, `pretooluse_tripwires.py`, `issues_status.py`) stay
-stdlib-only. **Adding a third-party import to any of them would break the hook silently in a
-fresh shell while every venv-run check stayed green** — so `python_env_check.py` asserts the
-invariant (`HOOK_SCRIPTS`), with a planted-violation control proving the detector fires.
-If you must add one, fix the hook command in the same change.
-
-**Still operator-owned:** `pyproject.toml`'s `requires-python` 3.10→3.12 + `[build-system]`
-+ `[tool.setuptools]` edits and `structural_dynamics_model.egg-info/` were in-flight
-uncommitted work (an `pip install -e .`); the dependency reconciliation above was layered on
-top of them, not instead of them.
+PROMOTED (CLAUDE.md Running the System, "The canonical interpreter is `.venv/bin/python`"): the 2026-08-18 jammy→noble upgrade moved system Python 3.10 → 3.12 and stranded every pip package; the gate's single red (`gap surfaces`) understated it. RESOLVED same day: `scripts/gate.sh` resolves the interpreter once (`$SDM_PYTHON` → `.venv/bin/python` → `python3`); new FIRST row `python env` (`python/python_env_check.py`) derives the required set from imports (read it before any other red); three literal `["python3", …]` child spawns → `sys.executable`; deps installed into `.venv`; `pyproject.toml` reconciled (manifest is not the authority).
+Still-operative (gate-asserted, not in CLAUDE.md): the `.claude/settings.json` hooks run bare `python3`, safe ONLY while `omega_resolver.py`, `pretooluse_tripwires.py`, `issues_status.py` stay stdlib-only — adding a third-party import to any of them breaks the hook silently in a fresh shell; fix the hook command in the same change (`python_env_check.py` `HOOK_SCRIPTS` control). `pyproject.toml` `requires-python`/`[build-system]` edits were operator-owned in-flight work.
+Pointers: `python/python_env_check.py`, `scripts/gate.sh`.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -3039,101 +2004,11 @@ dropped and is intact**. Nothing of it was kept.
 **Files:** audits/2026-06-12_cohort_zero/stability_table.json, python/cohort_stability.py, prolog/narrative_ontology.pl, prolog/drl_core.pl, prolog/signature_detection.pl, prolog/constraint_indexing.pl, prolog/logical_fingerprint.pl, prolog/stakeholder_seats.pl, prolog/commentary_census.pl, python/audits/oq190_blast_radius.py, prolog/probe_oq190_edge_admission.pl, ISSUES.md, CLAUDE.md
 **Tier:** correction-key
 
-**OQ-190 closed scoped** (`audits/2026-08-17_oq190_blast_radius/`; PREREGISTRATION md5
-`875605570f7413d1bf88a56e664f88f3` logged above the first result line; HEAD OPEN `f80bc3eb` /
-CLOSE `8c34157f`, read-set diff empty). Headline per the frozen Amendment-A arithmetic:
-**SUSPECT = 17 + 221 + 209 = 447 rows across 86 files**; `-and-survives` = 0; `cleared` = 0.
-
-**How prior citations must change (the correction-key part):**
-
-1. **Never read `status` off `stability_table.json` without `agreement_kind`.** A `stable` cell
-   whose kind is `absence` was absent in every draw — the gate passed on absence (Pattern 5), not
-   on agreement. `base_properties.victims` reads 4/6 stable and is **0/6 positive**;
-   `vindicated_propositions`' lone stable is likewise absence. Cast positive-stability is **3 cells
-   of 54**, and it is *not* uniform: `roster_card` 2/6 and `time_horizon_multiset` 1/6 are genuine.
-   So "cast is 0/6 draw-stable" is a **population** claim, not a per-row theorem — cite it that way.
-   Tripwire promoted to `CLAUDE.md` (Generation-is-stochastic block).
-2. **The verdict bucket is a different stability regime from the cast bucket** — 7/12 positive-stable
-   vs 3/54. A disposition treating "cast/verdict" as one radius gets the arithmetic wrong.
-3. **`constraint_captured/1` is a NAME-IDENTITY join on the classification path.**
-   `narrative_ontology.pl:332–335` matches `stakeholder_gain_flow`'s receiver against the
-   `constraint_stakeholder` roster **by name**, and gates `drl_core.pl:420` (scaffold),
-   `signature_detection.pl:1220/1378/1477` and the maxent mirror. The predicted [EDGE] outcome —
-   classification is cast-dependent — holds at a *harder* grade than presence/cardinality.
-4. **`check_indexical_relativity/1` does not exist** (two prose comments only), and
-   `has_mandatrophy_declaration/1` has **zero consumers** — T5b, not a closure hop. Do not go
-   looking for that predicate and do not read its absence as an unfinished sweep.
-5. **`founding_problem_corroboration_class/2` is 0/4205 authored** across all five live legs while
-   having two readers — T5 inert-*unexercised*, the opposite condition from `constraint_vindicates/2`
-   (authored, no reader = T5b inert-*unconsumed*). Neither is `cleared`.
-
-**Rejected edges are as citable as admitted ones** (`derivation_graph.tsv`, decided by perturbation
-against live controls): `constraint_beneficiary` does **not** reach `constraint_captured` (the join
-reads the roster), `disappearance_verdict` does **not** reach `q6_cell` (q6 reads
-`founding_problem_status` only), and **neither verdict atom reaches `dr_type`**.
-
-**Limb-3 CLOSED resolved-by-corpus (operator re-reserved 2026-08-17; the ~$1.5–2 reserve is
-RELEASED and does not carry forward).** **Tripwire — `story_provenance/8` arg 8 (`sampling_params`)
-is a comma-separated `k=v` BAG inside a comma-delimited Prolog term, so a naive arg-split truncates
-it at the first comma and yields a plausible, well-formed, silently wrong value.** This audit's own
-first probe did exactly that, dropped every temperature term in a compound value, and inverted the
-aliasing verdict; corrected read `limb3_temperature_aliasing_CORRECTED.out`. **Consumers today:
-ZERO** — every reader takes arg 7 (`Model`): `json_report.pl:1134`,
-`oq136_bucket_provenance.py:70`, `run_pipeline.py:199`. T5b inert-unconsumed; the hazard is armed
-for its first reader. Corrected numbers: **80/279 (29%) carry a temperature term** (42 numeric, 38
-symbolic), and the deciding haiku cell is **28/28 at one value**
-(`max_tokens=16384,temperature=api_default`) — temperature is CONSTANT there, so the clustering
-attribution is clean and unaliased. It closes on that plus a measured mechanism: over the full
-28-file haiku stratum, files with `founding_problem_status` are 12/12 carrying
-`constraint_stakeholder` (median 96 facts) and files without are **0/16** (median 58) — categorical,
-**non-overlapping**, two fact families co-missing. A whole-block emission failure (truncation or
-schema-branch miss), not a temperature continuum. Owned by **OQ-202**, already open. No residual within-cell sweep: it
-would hold constant the one variable already constant there. **"Released" is partly
-UNSPENDABLE-AS-DESIGNED — 199/279 stories (71%) carry no temperature term, so no
-sampling-parameter attribution is possible from substrate for most of the corpus, and the reserved
-sweep could never have been purchased against that material. Declared as GAP-37** so the next
-person reaching for a temperature explanation learns it before scoping, not after. Do NOT read the
-close as answering temperature corpus-wide: it was answered on one 28-story cell where temperature
-is fixed.
-
-**Limb-3 addendum (the earlier same-day ruling: YES accepted, spend-go approved IN PRINCIPLE,
-DO NOT SPEND — the reserved design targets verdict *value* stability, OQ-136 needs *presence*
-attribution).** The required free Ω_E precursor ran: **26 of the live corpus's 43
-`founding_problem_status` absences are not stories.** Every `*_contradictions` file carries exactly
-one predicate (`cs_axiom_contradiction`) and sits in the `n_constraints=279` denominator — known
-axiom meta-files, but the stratum grew 9 (OQ-136) → 26 and now dominates the absence count.
-**Tripwire for anyone sizing a probe off `n_constraints`:** the story-level absence rate is
-**17/253 = 6.7%**, not 15.4%, and **16 of the 17 sit in one stratum** (haiku-4.5 @ prompt_commit
-`22843cdf`, 16/28 = 57%) while five of seven strata are 0% across 225 stories. A temperature sweep
-cannot reach the 26 (no `six_questions` block to populate, and no `story_provenance` to sweep at).
-Evidence: `limb3_incidence_recon.out`.
-
-**Instrument-reach check (the one place the conflation could have reached the CONTROLS, not just
-the findings): CLEAN.** The three control-eligible apparatus-presence rows are 18/18 literal
-`PRESENT`, zero absence cells — `classify_field` returns `("stable","absence")` before the branch
-that yields `positive`, so a uniformly-absent field cannot read positive. 8 of 38 fields ARE
-absence-inflated (`has_sunset_clause` and `coercion_grid.presence` are 6/6 pure absence); both
-machine consumers already filter absence, so the reach is to human readers only. Map:
-`absence_agreement_exposure.tsv`.
-
-**Also recorded, so nobody re-derives it by running it:** `shared_agent_link/4` has **zero** edges
-on the frozen cohort in every draw-slice — the six stories share no actor name — so cohort zero
-cannot re-witness contamination-network claims in EITHER direction. Use a live or twin leg.
-
-**Routed:** OQ-118 Limb 3 escalated to a spend-go, then CLOSED resolved-by-corpus (see above);
-**OQ-306** — `n_constraints` silently includes 26 non-stories, so every corpus rate against that
-denominator is off by ~10%, and the stratum **grew 9 → 26** while reading stable, which makes
-historical rates non-comparable to current ones even when each was correct at its own time. The
-general shape is now a build-discipline section (*A denominator that silently admits non-members
-gets worse while reading stable*);
-OQ-304 (re-score the frozen draws at presence/cardinality grade — Ω_E, zero spend, converts the 221
-grade-unmeasured rows); OQ-305 (20 resolved OQs closed on a quoted cast-presence count).
-
-**Method note worth keeping:** three instrument defects were found by *hunting positive controls*,
-not by review — the 3d extractor returned 0 because it required a resolved entry to *announce* its
-stability premise (all 20 real ones merely quote a count); the documentary control passed by matching
-**OQ-190's own body** while missing the one claim it was declared to flag; and the sweep censused its
-own probe once committed. Each is the same shape: an instrument that looks like it passed.
+OQ-190 closed scoped: SUSPECT = 17 + 221 + 209 = 447 rows across 86 files; `-and-survives` 0, `cleared` 0. Citation corrections: never read `status` off `stability_table.json` without `agreement_kind` (`victims` is 4/6 stable but 0/6 positive — shared absence; promoted to CLAUDE.md); cast positive-stability is 3/54 and not uniform, so "cast is 0/6 draw-stable" is a population claim, and the verdict bucket (7/12) is a different regime from cast. `constraint_captured/1` (`narrative_ontology.pl:332–335`) is a NAME-IDENTITY join on the classification path (gates `drl_core.pl:420`, `signature_detection.pl:1220/1378/1477`); neither verdict atom reaches `dr_type`.
+Do-not-chase facts: `check_indexical_relativity/1` does not exist; `has_mandatrophy_declaration/1` has zero consumers; `founding_problem_corroboration_class/2` is 0/4205 authored. Tripwire (unpromoted, zero consumers today, armed for the first reader): `story_provenance/8` arg 8 (`sampling_params`) is a comma-separated `k=v` BAG inside a comma-delimited Prolog term, so a naive arg-split truncates it at the first comma and yields a plausible, well-formed, silently wrong value.
+Limb-3 CLOSED resolved-by-corpus on ONE 28-story haiku cell where temperature is constant (`max_tokens=16384,temperature=api_default`); do NOT read it as answering temperature corpus-wide — 199/279 stories carry no temperature term (GAP-37); reserve released. The absence is a whole-block emission failure owned by OQ-202. `n_constraints` silently included 26 `*_contradictions` non-stories (story-level absence 17/253 = 6.7%, not 15.4%) → OQ-306. `shared_agent_link/4` has zero edges on cohort zero — use a live or twin leg.
+Pointers: `audits/2026-08-17_oq190_blast_radius/`, `f80bc3eb`, `8c34157f`, OQ-190, OQ-118, OQ-202, OQ-304, OQ-305, OQ-306, GAP-37.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-17 — [tripwire] Dispatch heads are CONVERTED: a bound call to classify_from_metrics/6, constraint_signature/2, or classify_by_signature/3 now means "the engine assigns" — reverting a head to the atom form re-arms Pattern 7 and gate row `dispatch head` goes RED
 **Files:** prolog/drl_core.pl, prolog/signature_detection.pl, prolog/isomorphism_engine.pl, prolog/dispatch_head_check.pl, python/dispatch_head_check.py, python/bound_selector_check.py, python/check_logic_symbolic_drift.py, scripts/gate.sh, prolog/tests/test_dispatch_bound_call.pl, prolog/boltzmann_compliance.pl
@@ -3592,104 +2467,11 @@ fix for a claim that should not be load-bearing is re-running it. Provenance:
 **Files:** audits/2026-08-14_oq278_index_collision/WRITEUP.md, audits/2026-08-14_oq278_index_collision/PREREGISTRATION.md
 **Tier:** correction-key
 
-> **SUPERSEDED 2026-08-17 — DO NOT FOLLOW THE NAMESPACING INSTRUCTION BELOW.** OQ-278 ruled: both
-> documents publish the same member at every index and the freeze is lifted, so writing `CM-P4` /
-> `BD-P4` now asserts a distinction that does not exist. See the 2026-08-17 entry *"OQ-278
-> RESOLVED — one taxonomy…"*. **Retiered `tripwire` → `correction-key` and its `Files:` line
-> narrowed to the audit artifacts on purpose:** `Tier:` is a ROUTING decision, and leaving this
-> entry as a `tripwire` naming `CLAUDE.md` would keep the `PreToolUse` hook delivering a retired
-> instruction to every future editor of that file. What survives here is the *figure* corrections
-> and the archaeology, which is why it is kept rather than deleted. Two of its own numbers have
-> since moved: the overload count is **seven**, not six, and the published census figures are
-> corrected in the audit's §2.1.
-
-**The silent mistake this prevents:** writing `Pattern 4` in a new document, or reading one in
-an old one, as if it named a single mechanism. `CLAUDE.md` and `docs/technical/build_discipline.md`
-publish the same numbered defect taxonomy and **disagree at indices 3 and 4** — `CM-P4` is
-*recap-as-witness*, `BD-P4` is *fabricated default*. Both documents read as a complete, coherent
-six. Write `CM-P4` / `BD-P4`; treat a bare index found in the record as UNRESOLVED, not
-interpreted. Freeze lifts when OQ-278's index-4 ruling lands.
-
-**Why nothing caught it for 151 commits — worth knowing before building any doc-vs-doc check.**
-The two lists were born divergent (`7af6b945`, 2026-05-29: CLAUDE=3, BD=2) and their **member
-COUNTS converged at `220739b8` (2026-05-30), the exact commit where their CONTENTS diverged**,
-matching at every append since. Any check comparing cardinalities reads green from that day
-forever. `python/doc_pattern_check.py` therefore compares **names per index**, never totals; gate
-row `doc patterns`. Collisions 3 and 4 are allowlisted **with their state** (`ruled_pending_R1b`
-vs `unruled`), so a *silent resolution* goes red as well as a new fork. Discrimination record:
-`--pairwise 220739b8` FIRES at the defect's own commit, `--pairwise 4f623017` DECLINES at its
-immediate parent — naturally arising, both sides.
-
-**A `DOTALL` footgun in that checker, recorded because it read GREEN while measuring nothing.**
-`CLAUDE.md`'s items 3 and 6 hard-wrap **inside** the bold run, so the closing `**` is on the next
-line. Without `re.DOTALL` those two extract to nothing and the check passes on four of six
-indices — the checker's own absence-satisfies-the-gate. If you touch `CM_BOLD_RE`, run `--list`
-and confirm all six resolve on both sides.
-
-**Corrections to OQ-278's own figures** (`audits/2026-08-14_oq278_index_collision/`,
-Fired: live): the dating rule is **VOID** — a date cannot tell you which document the author had
-open, since both lists were live simultaneously for every citation that exists; recovery is by
-**mechanism** (55 of 66). `Pattern N`/`PN` is **six-way** overloaded, not four — added `CWC:P3`
-(concealment claim rows) and decompose-manifest `candidate_pattern`, **both found as the sweep's
-own false positives**; two further populations are *pinned, not ambiguous* (the md5-frozen OQ-277
-prereg; OQ-278's own body). Wrong labels **1 → 4** (one is in CODE, `prolog/coercion_projection.pl:86`).
-**Stale pointers created by the 2026-08-11 vacating: 9, not 3** — nobody swept, which is
-`build_discipline.md:1392`/`:2558` firing on the taxonomy's own repair for the third time.
-
-**R1a RULED 2026-08-14 — A1, `fabricated-default` is a PEER MEMBER** (operator). **R1b VOIDED and
-RE-REGISTERED as R1b′ in the same review:** both its branches conditioned on a *generality*
-criterion ("language-specific instance" / "distinct at the taxonomy's altitude") that appears
-**nowhere in `build_discipline.md`** — and `Pattern 5` is **already language-specific in its
-tells** (`Count == 0`, `forall(P,Q)` vacuous — `:735–737`), so generality is demonstrably not a
-membership criterion. Applying it would have been inventing the discriminator at ruling time.
-R1b′ runs on the file's stated criterion only. R2's ground was also corrected: the frozen prereg
-is **point-in-time like every other**, repaired by the label set, not "permanently unrepairable" —
-its real ground is a priced ~5:1 cost asymmetry.
-
-**SECOND INSTRUMENT, `python/pattern_citation_check.py`, gate row `vacated cites`** — the
-archaeology sweep moved to `python/` (not copied) and given a gate mode, because
-`build_discipline.md:1392`/`:2558` have now fired **three times on this one taxonomy** and three
-instances wants an instrument, not a fourth note (operator). Declaration-based: the 9 stale
-citations can't be repaired until R2, so they're declared — RED on a tenth, RED on a silent
-repair. **It earned its keep on its first run:** it disagreed with the hand-adjudicated list on
-**7 of 9** sites, and the hand list was right — `faith merge` never matched `faith-merge`,
-`old-vs-new diff` never matched `Old-vs-new OUTPUT diff`. **Under-recovery is SILENT (it presents
-as `unrecoverable`, which reads like a result)**, so `LABEL_SET.tsv` had been shipping
-under-recovered rows to OQ-294. Two further traps recorded there: the sweep **read its own
-committed output** (census compounded 671 → 1421; a producer consuming its own artifact reports
-growth as discovery), and a regex literal containing an index made the checker **cite itself**.
-
-**R1b′ RULED 2026-08-14 — B1′, PEER MEMBER AT INDEX 7** (3 stays vacant; `CLAUDE.md:506` is a
-standing do-not-reuse instruction). The criterion is conjunctive and only the corrective half had
-been checked; the tell half is answered by `build_discipline.md`'s **own spine table**, which gives
-bound-probe and the diagnostic layer separate rows with **opposite-polarity tokens** — "a solution
-came back" (over-count, 432 vs 404) against "a clean/empty result" (under-read) — and tells visible
-statically (`:648`) vs only by running a known-positive (`:1007`).
-
-**TRIPWIRE — THE `P3 = 0` FIGURE IS INADMISSIBLE AND I CITED IT ANYWAY.** The frozen OQ-277 prereg
-states, four lines below the figure, that P3's entry is **`no members — uncalibrated`**, that
-per-pattern (iii′) agreement **is not reportable**, and (`:244` row 6) that reading a per-pattern
-(iii′) figure as a finding is a **pre-registered error**. **A frozen, gate-enforced artifact
-guarantees its TEXT is unaltered, never that your READING of it is apt** — the exact residual
-`claim_cite_check.py` declares it cannot close. The freeze's authority is what made the figure feel
-load-bearing. Struck.
-
-**R2's ground corrected to READ-SITE WEIGHT, not the 5:1 edit count** — 9 of 11 sites are in a
-detail doc read on demand; the 2 on the other side include the always-loaded `CLAUDE.md`, so the
-asymmetry runs in opposite directions on the two measures. Operator lean C2 (fabricated-default
-keeps 4); **R2 not formally ruled.**
-
-**OQ-294 MUST CONSUME THE CORRECTED LABEL SET** — produced at commit `fd73ec9e` or later,
-**never the `6e7df53f` copy it was minted against**, which is under-recovered. **Pin the PRODUCER,
-not the content:** the label set is a line-keyed census of tracked files, so it changes whenever
-any scanned file is edited — a content hash pinned in a scanned file (`ISSUES.md`, this file)
-invalidates itself as it is written. Verify by regenerating: `--sweep` then `git status` clean.
-
-**Still not ruled:** R2, R4.
-The citation repair is deliberately held until R2 — "append the slug in place" is invalidated if
-the ruling renumbers. **OQ-294 minted** (`splits_from OQ-278`) for the taxonomy
-self-reproducibility study; it consumes `LABEL_SET.tsv`, which is keyed on `mechanism_slug` so it
-survives a renumbering.
+SUPERSEDED 2026-08-17 — DO NOT FOLLOW the interim `CM-P4`/`BD-P4` namespacing instruction: OQ-278 ruled one taxonomy (both documents publish the same member at every index), so writing `CM-P4`/`BD-P4` asserts a distinction that does not exist (see the 2026-08-17 entry "OQ-278 RESOLVED — one taxonomy…"). Tier/Files narrowed on purpose so the hook stops delivering the retired instruction.
+Surviving figure corrections: the dating rule is VOID — old citations are recovered by MECHANISM (55 of 66); `Pattern N`/`PN` overload is seven-way (stated six here); wrong labels 1 → 4 (one in code, `prolog/coercion_projection.pl:86`); stale pointers from the 2026-08-11 vacating were 9, not 3. The `P3 = 0` figure from the frozen OQ-277 prereg is INADMISSIBLE (per-pattern (iii′) agreement is not reportable) — struck. R2's ground is read-site weight, not the 5:1 edit count.
+Instrument notes: `doc_pattern_check.py` compares names per index, never totals (counts converged at `220739b8`, the commit where contents diverged); if you touch `CM_BOLD_RE`, run `--list` and confirm every index resolves on both sides (it needs `re.DOTALL`). OQ-294 must consume the label set produced at `fd73ec9e` or later, never the under-recovered `6e7df53f` copy — pin the PRODUCER, not the content (verify by `--sweep` then `git status` clean).
+Pointers: `audits/2026-08-14_oq278_index_collision/`, OQ-278, OQ-294, `220739b8`, `4f623017`, `fd73ec9e`.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-14 — [tripwire] OQ-287 Pass A: the derivation left v0.6. §2.1–2.7 are VACATED and never reused; citations into concealment are DIGEST-PINNED and a digest fire means re-read, not bump
 **Files:** docs/amnesiac_institution/amnesiac_institution_v0_6.md, docs/concealment/concealment_without_a_concealer_v0_4.md, docs/concealment/README.md, docs/amnesiac_institution/README.md, python/claim_cite_check.py, audits/2026-08-13_oq287_defork/claim_digest.sh, audits/2026-08-13_oq287_defork/checks.sh, scripts/gate.sh, ISSUES.md
@@ -3756,158 +2538,19 @@ OQ-287. Commits `fb0cbb86` → `96db0124`.
 **Files:** `python/pretooluse_tripwires.py`, `python/known_state_status.py`, `.claude/settings.json`, `scripts/gate.sh`, `.gitignore`, `CLAUDE.md`
 **Tier:** tripwire
 
-**What changed.** A `PreToolUse` hook on `Edit|Write` (`.claude/settings.json`) runs
-`python/pretooluse_tripwires.py`, which injects the KNOWN_STATE entries whose `Files:` line
-names the file about to be edited. `known_state_status.py --file` had existed since the
-`Files:` grammar landed with only `gate.sh` and `audit_citation_status.py` as consumers — a
-worker had to *remember* to run it, which is the one thing a non-persistent worker cannot be
-relied on to do. The query was right; its delivery time was wrong.
-
-**THE SILENT MISTAKE THIS CREATES, and why it is a tripwire.** The hook delivers **only
-`tripwire` and `correction-key`** tiers. So **authoring a genuine warning at `landed` tier now
-means no editor is ever shown it** — the entry looks filed, the file looks covered, and the
-delivery never happens. Before this change the tier was a sorting convenience; it is now a
-routing decision. Tier a standing do-not as `tripwire`, not `landed`, or it is invisible where
-it matters. (Live example of the filter: `scripts/gate.sh` has 6 entries, 1 passes.)
-
-**Hook silence means EXACTLY "queried, matched nothing."** A query that cannot run emits a loud
-`DELIVERY FAILED` context instead — never silence. Do not read an absent injection as "this file
-has no KNOWN_STATE entries" without that guarantee in mind, and do not "simplify" the failure
-path to a bare `except: pass`: a broken instrument that emits nothing is byte-identical at the
-read site to a working one that found nothing, and nobody ever sees the injection that did not
-happen (Pattern 6, on a channel where it would never be noticed).
-
-**Matching is canonical, not copied.** `known_state_status.entries_for_file` was extracted from
-`main()` and is now called by BOTH `--file` and the hook; a second copy of the predicate would
-be a silent fork of the matching rule (Pattern 2). Refactor witnessed byte-identical across 7
-files (md5 `5d00a10f` before and after) and `--check` green at 286 entries.
-
-**Discrimination record (2026-08-13).** Selftest `--selftest` runs 5 controls, wired into
-`scripts/gate.sh` as `tripwire hook` so the control is *called*, not merely correct: fires on
-`signature_detection.pl` (17 of 38 matched entries pass the filter); declines on `python/cli.py`
-(no entry names it); declines on `python/spec_enum_check.py` **by the tier filter with
-matched=1** — the discriminating case, since a path miss and a filter decline look identical at
-the output; emits loud failure when the scan raises; and the emitted payload parses as
-`PreToolUse` hook JSON. Harness-level witness: two `Write` calls, sentinel recorded **2**
-invocations, **1** injection — the wiring fires on both and the filter declines on one.
-
-**Not covered.** CLAUDE.md's own tripwires are NOT delivered by this — they have no `Files:`
-index to query. Building one is the open follow-on (per-rule "name the tool call this must fire
-before"); until then CLAUDE.md tripwires still ride the always-loaded path.
-
-**RULED (2026-08-13, operator delegated the call): `.claude/settings.json` is VERSIONED; all
-other `.claude/` contents stay machine-local.** The three hooks are apparatus, not preference —
-`CLAUDE.md` documents behaviour that depends on them, so they belong in the repo the way
-`scripts/gate.sh` does. `settings.local.json` (70 personal permission rules) and `worktrees/`
-stay ignored: permissions are a machine-specific trust decision a fresh clone must not silently
-inherit. Scope audit at the time of the ruling found nothing misplaced — `~/.claude/settings.json`
-holds only personal preferences and defines **no** hooks; the local file defines none either.
-
-**TRIPWIRE — the obvious `.gitignore` fix is SILENTLY INERT.** `.gitignore` now reads `.claude/*`
-plus `!.claude/settings.json`. **The trailing `/*` is load-bearing:** git does not descend into an
-excluded *directory*, so a negation written under a bare `.claude/` is never consulted. Witnessed
-2026-08-13 — with `!.claude/settings.json` added under `.claude/`, `git check-ignore -v` still
-returned the `.claude/` rule as the winner and the file stayed ignored. Nothing errors, `git
-status` shows no new file, and the `.gitignore` reads exactly like a working one. If you ever
-re-tighten this, verify with `git add -An .claude/` — it must print exactly
-`add '.claude/settings.json'` and nothing else. That dry run is the output-level gate; inspecting
-the rules is only the input-level one.
-
-**DEFECT FOUND AND FIXED WHILE WIRING THIS — backticked `Files:` tokens were invisible to
-ABSOLUTE paths.** `**Files:** \`python/x.py\`` parsed with the backticks retained. The match rule
-is substring-both-ways, so a **relative** target (`--file CLAUDE.md`) still matched — the plain
-name is a substring of the ticked token — and `--file` looked perfectly healthy. An **absolute**
-path, which is what a tool payload carries and therefore all the hook ever sees, matched
-nothing. The backtick style entered around 2026-08-10 and had silenced **every entry written
-since**: 61 tokens across 11 entries, 4 of them `tripwire` tier. Fixed at parse
-(`known_state_status.scan` strips backticks). Witnessed A/B on absolute paths, delivered
-entries: `build_discipline.md` 2→5, `CLAUDE.md` 9→13, `apparatus_instrument.py` **0→2**,
-`issues/INDEX.md` **0→1** — the last two had been delivering *nothing at all*. **The general
-shape, worth more than the fix:** the healthy-looking call and the broken one differed only in
-path form, so the query that a human runs by hand (relative) and the query the machine runs
-(absolute) were not the same query, and only the hand-run one was ever observed. Guarded by a
-red-capable selftest control (#6).
-
-**Pre-existing scope of the gap.** The same blanket line had left the `SessionStart`
-activation-menu hook unversioned since it was written, so `CLAUDE.md`'s `[NEXT]`/`[GATE]`/`[PUSH]`
-surface was machine-local too (degrading rather than breaking — the tokens still work from
-CLAUDE.md, only the auto-printed menu was lost). Fixed by the same ruling.
+PROMOTED (CLAUDE.md "Hooks are versioned project apparatus"): a `PreToolUse` hook on `Edit|Write` runs `python/pretooluse_tripwires.py` and delivers ONLY `tripwire`/`correction-key` entries, so `Tier:` is a routing decision — a standing do-not filed `landed` is never shown to an editor. `.gitignore` must read `.claude/*` + negations; a negation under a bare `.claude/` is SILENTLY INERT (verify with `git add -An .claude/`). `.claude/settings.json` ruled versioned; `settings.local.json` stays machine-local.
+Kept for editors of the hook: silence means exactly "queried, matched nothing" — a query that cannot run emits a loud `DELIVERY FAILED`; do not simplify the failure path to a bare `except: pass`. Matching is canonical (`known_state_status.entries_for_file`, shared by `--file` and the hook). Backticked `Files:` tokens had been invisible to ABSOLUTE paths (61 tokens / 11 entries) — fixed at parse in `known_state_status.scan`, guarded by selftest control #6; gate row `tripwire hook`. CLAUDE.md's own tripwires are NOT delivered by this channel.
+Pointers: `python/pretooluse_tripwires.py`, `python/known_state_status.py`, `.claude/settings.json`.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-12 — [landed] OQ-290 RULED front-load by DOMINANCE (not by evidence); OQ-289 demoted to background; 5 of 19 memory files front-loaded and the method passed its own read-site test
 **Files:** `ISSUES.md`, `python/apparatus_instrument.py`, `docs/technical/build_discipline.md`, `python/audits/oq290_frontload_check/`
 **Tier:** landed
 
-**The ruling and its TYPE.** Front-load every over-cap sibling memory file: first 4,096 B is a
-self-sufficient summary plus a pointer. **Decided by DOMINANCE, not by evidence — OQ-289 is NOT
-discharged and is not cited as support.** Front-load survives every branch (a summary in the first
-4 KB sits inside the first ~50 lines, so it survives a 200-line cut too, pointer or no pointer), and
-the exposed sets NEST (`NSp` 19 ⊃ `kae` 1), so acting on the 19 is correct without knowing which
-constant binds. A ruling that reads as evidence-driven while its evidence is pending is the
-mistyping §8.4 names. **OQ-289 demoted to Priority 6 background; no transport is to be built for it.**
-
-**The method was tested at the read site, because "self-sufficient" is an authorial claim.** First
-4,096 B of the rewritten `feedback_prereg_review_riders.md` → 3 fresh instances, no other context,
-tools off: **13/13 topics, 3/3 instances, zero misses**, `turns=1` throughout. **Verdict carries its
-asymmetry: *self-sufficient by unanimous instance report, NO DECLINE ARM.* ** One-sided positive —
-nothing in the design separates a genuinely sufficient block from an instance reconstructing
-plausible topics from an incomplete one. The negative arm (same probe over a deliberately
-insufficient prefix) was not built, deliberately; a future campaign claiming the method *generally*
-owes it.
-
-**TRANSFERABLE DESIGN RULE from that `turns=1`:** the block's pointer is **descriptive** ("you can
-act correctly on this block alone"), not **instruction-shaped** ("consult it whenever asked about
-X") — and instruction-shaped wording is exactly what suppressed reports in OQ-289 smoke run 2
-(OQ-292). **Front-load blocks must tell the reader they may act, never send them to fetch.**
-
-**Two instrument corrections, both found only while wiring something adjacent:**
-- The delivery readout computed delivered fraction from the **byte cap alone**, reporting **99% for
-  a file delivering 61%** — the same byte-only error we had just corrected in three documents, still
-  compiled into the instrument. Now line-cut-first, with arithmetic controls. Class recorded at
-  `build_discipline.md` → *A correction landed in PROSE is not landed until every instrument
-  encoding the same assumption is checked* (third instance of the same shape in one arc).
-- Front-loading **lowers** delivered fraction (file grows, prefix does not) and pushed two files past
-  200 lines, raising raw `kae` exposure 1 → 3. Without a flag the readout would have reported the
-  ruling's own execution as a worsening. Files now carry a `front_loaded:` frontmatter stamp and the
-  readout labels them and says the fraction is not a health metric for them.
-
-**Declared cost, not mitigated:** front-loading rewards a good first 4 KB and lets the tail rot
-unread — the accretion the 2026-08-10 consolidation cleared, now hidden below a cut line instead of
-spread across files. **The readout cannot catch it: every file will be compliant.** Owned by the
-monthly consolidation pass. If a future pass finds rotted tails, that is this ruling's falsifier and
-should reopen it rather than be absorbed.
-
-**Remaining: 14 files at 43–89% delivered, staged not abandoned**, threshold declared (everything
-below ~45% is done; the rest goes to the monthly pass).
-
-**CLAUDE.md SCANNED for the same defect on the largest channel (read-only, 2026-08-12).** The
-pointer-wording rule generalizes past memory files to any always-loaded instruction, so `CLAUDE.md`
-was checked for constructions that send a reader to fetch instead of letting them act. **Result:
-substantially clean — the dominant pattern is the correct one.** The exemplar is the `[stack]`
-load-chain tripwire: it says *"Each suite's correct chain is in its own file header — read it
-first,"* **and then lists the three known extended chains**, so an instance that never opens a
-header can still act. Tripwire-plus-pointer, as the file's own lean-docs rule requires.
-
-**One weak instance, reported and NOT changed — it is a standing session-start directive and that
-is the operator's seat.** *"Both are living documents — consult at session start, amend as decisions
-are recorded"* (`## Project Context`, design-intent paragraph) is a fetch directive carrying **no
-operative content of its own**. It has half the smoke-run-2 shape: a pointer with nothing actionable
-attached. It lacks the other half — it fires at session start, when there is no task to displace,
-whereas the punishing case competed with a specific request (*"consult it whenever asked about X"*).
-So it is a **weaker instance, not the same defect**, and the honest reading is an attention cost
-(two large documents unconditionally, most sessions will not need them) rather than a suppression
-hazard. Named here so a future consolidation can weigh it; no edit made.
-
-**RE-RUN 2026-08-12 with a POSITIVE CONTROL, after the file gained two more entries** (the memory
-tripwire and synthesis move (7)) — the first scan used a hand heuristic with no control, and a
-different hand heuristic in the same session had already produced a false negative (the Priority
-splice: "exactly 1" was really 4). Detector separates **fetch-on-question** (the smoke-run-2 defect:
-`consult X whenever asked about Y`) from **action-gated fetch** (the correct shape: `read X before
-modifying Y`). **All four controls passed** — fires on the literal smoke-run-2 string, declines on a
-known-good gate, declines on a bare pointer, and fires on a gate whose path contains dots (that last
-control caught the detector's own first version, where `[^.\n]` excluded dotted paths and the gate
-arm silently under-fired). **Result: 0 fetch-on-question, 6 action-gated.** CLAUDE.md is clean on
-this defect, including both new entries — each states operative content with a trailing provenance
-pointer rather than sending the reader to fetch.
+OQ-290 RULED: front-load every over-cap sibling memory file (first 4,096 B = self-sufficient summary + pointer), decided by DOMINANCE, not evidence — OQ-289 is NOT discharged and is not cited as support; OQ-289 demoted to Priority 6 background, no transport to be built. Read-site test: 13/13 topics, 3/3 instances, one-sided (NO DECLINE ARM — a claim that the method works generally owes one). Design rule (kept verbatim): Front-load blocks must tell the reader they may act, never send them to fetch (instruction-shaped pointers suppressed reports in OQ-292). Delivery readout corrected to line-cut-first; front-loaded files carry a `front_loaded:` stamp and their fraction is not a health metric.
+Declared cost: front-loading lets the tail rot unread and the readout cannot catch it — owned by the monthly consolidation pass; rotted tails are this ruling's falsifier and should reopen it. CLAUDE.md scanned with a controlled detector: 0 fetch-on-question, 6 action-gated. 14 files at 43–89% delivered staged to the monthly pass.
+Pointers: OQ-290, OQ-289, OQ-292, `python/apparatus_instrument.py`, `python/audits/oq290_frontload_check/`.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -3915,54 +2558,10 @@ pointer rather than sending the reader to fetch.
 **Files:** `ISSUES.md`, `docs/amnesiac_institution/amnesiac_institution_v0_6.md`, `python/audits/oq289_recall_canary.py`, `python/audits/oq289_prereg_draft.md`, `python/apparatus_instrument.py`
 **Tier:** correction-key
 
-**What is corrected, and how any prior claim about it may now be cited.** OQ-286 asked whether the
-always-loaded instruction set is silently truncated at load time. It is not, and the mechanism was
-wrong as well as the margin:
-
-| Path | Constant | Behaviour above it | Today |
-|---|---|---|---|
-| `CLAUDE.md` ("Project" read) | `R9o` = 4,194,304 B | **file SKIPPED WHOLE** + debug log + `context_claude_md_load` / `file_skipped_special_or_oversize` telemetry; **no partial content** | 91,029 B = **2.17%**, 46× headroom |
-| `WEr(content, tag)` memory branch | `kae` = 25,000 B / `iJ` = 200 lines | truncated, `contentDiffersFromDisk: true` | `MEMORY.md` 9,906 B / 83 lines; **1 of 53** siblings over |
-| `relevant_memories` (`QSp` → `PIe(…,{truncateOnByteLimit:true})`) | `NSp` = 4,096 B / `Npa` = 200 lines | truncated + appended notice + a `Read` pointer | **19 of 53** siblings over |
-
-**There is no regime in which the rules at the end of `CLAUDE.md` are dropped while the rest
-arrives** — the failure is all-or-nothing and it is *logged*, i.e. loud, i.e. not this program's
-subject matter. Delivered always-loaded set measured at **102,695 B** ≈ 27.0k tokens (CLAUDE.md
-91,029 / MEMORY.md 9,906 / global 718 / SessionStart hook 1,042), CLI **2.1.229**,
-`~/.claude/settings.json` md5 `bc56274c`.
-
-**Two arithmetic corrections to the Phase-0 read that produced this** (both found on re-witness,
-both recorded because the numbers were about to enter the record): the delivered total is
-**102,695 B, not 101,695** (the share column already implied the larger denominator), and the
-sibling exposure is **19 of 53 siblings**, not "20 of 54" — that figure counted `MEMORY.md` as a
-sibling, and `MEMORY.md` travels the *always-loaded* path, not the recall path.
-
-**THE FINDING THAT SHARPENED THE QUESTION, and it is why OQ-289 refuses to close on a code-read.**
-`WEr` has a **non-index call site** — `WEr(s.content,"memory")` — so the 25,000/200 pair has a
-memory-*content* branch and not only an index one. **The two candidate pairs disagree by a factor
-of nineteen about live exposure.** Which binds is unsettled, and the disposition of nineteen live
-files rides on it.
-
-**The asymmetry, recorded so it does not read as budget rationalization.** OQ-286 closes on a
-code-read; OQ-289 refuses one. Justified by **consequence, not cost**: a code-read error at 46×
-headroom must be wrong by a factor of forty-six to change the verdict, while a code-read error on
-the memory channel misdirects the disposition of nineteen live files.
-
-**How to cite this going forward.** "The always-loaded set may be truncating" is **retracted** —
-do not repeat it, in the papers or anywhere else. "Recalled memory files may be arriving truncated"
-is **`[UNWITNESSED]` with a named test** (OQ-289). The binary constants are **predictions to be
-falsified**, not findings: they witness shipped code, not the path taken. Any verdict from the run
-carries its altitude — *"truncates at N bytes per file, model M, CLI 2.1.229"* — because **five CLI
-versions shipped in six days.**
-
-**Credit, reduced and load-bearing.** The catch came from a **substrate read — observation from
-outside the frame — not from the method.** The method's contribution was the `[UNWITNESSED]` tag
-that got the read scheduled. *"Our discipline caught us"* is the Θ-7 sentence and is not available
-here.
-
-Landed: `c573fa0c` (ISSUES: retraction + OQ-289 + OQ-290), `76f96ecc` (paper §3.5 / §8.5 / §7.4.1
-corrections and the dependent-site sweep), `17c4a599` (driver + staged prereg + reporting-only
-delivery readout). Gate GREEN at each.
+OQ-286 RETRACTED (carrier misidentified): "the always-loaded set may be truncating" is retracted — do not repeat it, in the papers or anywhere else. `CLAUDE.md` is SKIPPED WHOLE (logged, loud) above 4,194,304 B, never partially delivered; measured 91,029 B = 2.17%, 46× headroom. "Recalled memory files may be arriving truncated" is `[UNWITNESSED]` with a named test (OQ-289); the binary constants are predictions to be falsified, not findings, and any verdict carries its altitude (bytes, model, CLI version — five versions shipped in six days).
+Arithmetic corrections: delivered always-loaded set 102,695 B (not 101,695); sibling exposure 19 of 53 (not 20 of 54 — `MEMORY.md` is not a sibling). Credit is reduced: the catch came from a substrate read, not from the method.
+Pointers: `c573fa0c`, `76f96ecc`, `17c4a599`, OQ-286, OQ-289, OQ-290.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -4124,49 +2723,10 @@ refusing on `stub` and on a missing/unparseable file.
 **Files:** `CLAUDE.md`, `ISSUES.md`, `docs/amnesiac_institution/amnesiac_institution_v0_6.md`, `docs/concealment/concealment_without_a_concealer_v0_4.md`, `docs/technical/build_discipline.md`
 **Tier:** tripwire
 
-**THE TRIPWIRE — the taxonomy is FIVE patterns and index 3 is deliberately EMPTY.**
-*Destructive-replace without proof* was demoted by operator ruling **2026-08-11** from a defect
-pattern to a **witness rule** (*prove before you replace*, which survives intact — it is a
-discipline, a thing one does, not a way systems fail silently). Four converging lines: no mechanism
-text in `build_discipline.md`; no dated exemplar in any version, alone among the six; a shared
-index; and **zero instances on a search built to find one** (`d0c3c5fb`). **Do not reuse or
-renumber index 3** — every dated audit citing P4/P5/P6 would become ambiguous against its own
-history; a visible gap is a checked fact, a silent renumber is a fork. `CLAUDE.md:492` now carries
-the vacated marker; the §145 pointer reads "five live, index 3 vacated."
-
-**The ruling also settles the scope question the OQ-278 sweep left open, on better grounds.**
-Pre-discipline delete→restore episodes are excluded **independently of date**: *a deletion that gets
-undone announced itself — the restoration IS the notice*, so a loud failure is not a member of a
-taxonomy of absences-that-present-as-presences. Scoping to the post-discipline window would have
-been circular; this is not. Per v0.6 §2.9 the account's exclusion and the ruling were reached
-independently, before the account was written.
-
-**WHY THIS IS A TRIPWIRE AND NOT JUST HISTORY.** The ruling lived **only in
-`amnesiac_institution_v0_6.md` §5.2** for a day. `CLAUDE.md` — the file every instance loads — went
-on publishing six patterns with P3 as a defect shape. Two documents, one taxonomy, no queryable fact
-of canonicity, both internally coherent: **Pattern 2, committed by the ruling that resolved a
-Pattern-2 instance.** The standing lesson: **a ruling recorded in a paper is not recorded.** Papers,
-`ISSUES.md`, and the always-loaded rules are separate read sites; a ruling has to land at each, and
-the always-loaded one is the one that changes behavior.
-
-**Left un-acted, needs one line from the operator.** Vacating CLAUDE.md's index 3 leaves
-`build_discipline.md`'s Pattern 3 (*Bound-probe bypasses clause-order*, a different mechanism with
-worked text) as the sole claimant at that index — so "Pattern 3" arguably now resolves
-unambiguously to bound-probe. **That is an inference from the ruling, not part of it**, and it was
-not acted on. Index 4 remains genuinely collided (two claimants). Both in OQ-278, now `partial`.
-
-**Minted from the v0.6 review.** **OQ-286** (Priority 1, edge-free, runnable today) — the canary
-test: the always-loaded set may be silently truncated at load time, and the party positioned to
-notice is the one that structurally cannot; v0.6 §3.5 carries it `[UNWITNESSED]`. Enlarging
-CLAUDE.md makes it *more* likely the tail is dropped, which makes rule ORDER a design variable.
-**OQ-287** — two live papers claim the same contribution (v0.6 §2 and the concealment paper, whose
-v0.1 was extracted from it); canonicity markers added to both headers pending the split ruling.
-**OQ-288** — Prediction 4 / the instrument stratum, with RQ-d folded in rather than minted twice.
-
-**One correction landed in v0.6 §14.** RQ2 called blind cross-coding *"a weekend of work"*. That is
-OQ-277: 219 calls spent, nothing persisted, new stamp required, scorer nonexistent. Corrected in
-place — an agenda item priced before the attempt and never re-priced after is a staleness-ladder
-instance in the paper that teaches the staleness ladder.
+PROMOTED and SUPERSEDED. *Destructive-replace without proof* was vacated from the defect taxonomy 2026-08-11 (demoted to the witness rule "prove before you replace"); do not reuse or renumber index 3 — now in CLAUDE.md Build Discipline item 3. The "five patterns" framing and the index-4 collision left open here are superseded by the 2026-08-17 entry "OQ-278 RESOLVED — one taxonomy, seven members at eight indices".
+Lesson kept: a ruling recorded in a paper is not recorded — papers, `ISSUES.md` and the always-loaded rules are separate read sites, and the always-loaded one changes behavior. Minted OQ-286 (retracted 2026-08-12), OQ-287, OQ-288; v0.6 §14's "a weekend of work" corrected in place.
+Pointers: `d0c3c5fb`, OQ-278, OQ-286, OQ-287, OQ-288.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -4174,86 +2734,10 @@ instance in the paper that teaches the staleness ladder.
 **Files:** `docs/concealment/`, `docs/amnesiac_institution/amnesiac_institution_v0_5.md`, `docs/amnesiac_institution/amnesiac_institution_v0_6.md`, `ISSUES.md`, `docs/commitment_systems/commitment_systems_sketch_v6.md`, `docs/deferential_realism_paper_v8.md`, `audits/2026-08-12_oq283_framing_boundary_discrimination/`, `audits/README.md`
 **Tier:** landed
 
-**Step zero.** `docs/concealment/` was entirely untracked (4 versions + 2 diffs, 0 files in the
-index), as were amnesiac v0.5/v0.6 — so any OQ citing them would have pointed a cold reader at
-nothing. Committed `1265d0c1`. The operative document is
-`concealment_without_a_concealer_v0_4.md`.
-
-**OQ-283 (the gate on everything else).** The concealment material reads as a candidate third axis,
-but `seat-theorem-v1.md` **§8 already makes framing Π a seat** and **Corollary 2a** already makes
-declared-vs-concealed the operative distinction — so the unguarded-axis-swap rule owed a
-pre-registered discriminating control before any relabel. Criterion frozen (md5
-`f060250f6b6f22745809963b86eb727b`) before any classification: *at production time, did any party
-hold the framing as a datum they could have written down?* Six naturally-arising in-repo instances
-→ **3 NOT-HELD, 2 declines, 1 seam**. **Verdict SEPARATION**, scoped: 2a's imperative has no
-addressee when the framing *was* the operation.
-
-**The scope limit is load-bearing and a cold reader will get it wrong.** SEPARATION is separation
-from Corollary 2a — **NOT** the existence of a third axis. **v8 §5.2's declared exterior** (the
-relational layer) is at least as good a home, since a boundary is an *edge between positions*, not
-a position; and §5.2 pre-committed that the exterior declaration *"cannot later be invoked only to
-dismiss an inconvenient axis,"* so that clause now binds. **Any edit to v8 §5 or the CS sketch's
-axis sections is gated on an operator Ω_C ruling.**
-
-**Correction owed to the PAPER (the audit's only novel finding).** `system_gradient`'s `[] → 0.0`
-classifies HELD under the criterion (someone held "this is a default") but sits in Mode 2 in the
-paper's §5.3, defined as *"no channel existed at the boundary."* Datum-possession and
-channel-existence come apart; the paper draws its Mode 1/2 line on the first and defines Mode 2 by
-the second. Filed in OQ-283, not applied — the paper is the operator's document.
-
-**Engine finding, now tracked as OQ-285.** `stakeholder_seats.pl:337-341` maps a seat whose type
-derivation fails to `unknown`; `is_real_type/1` filters it, so the H¹ *"counts it as neither
-agreeing nor disagreeing"* — and the same token carries a seat deriving a literal `unknown`, both
-collapsed as *"untypeable for pair-counting purposes."* **The disagreement measure is silent
-exactly where a position is blind.** Coverage survives (`NSeats`/`NReal` in-band); the *kind* of
-non-reality does not. Repair pattern already exists one layer over:
-`sheaf_undetermined_reason/2`.
-
-**CS sketch corrected in place (v6.1 delta, one section + a lineage row, per its own §1.2 rule).**
-§2.5 asserted that positions are *"systematically unable to see"* drift and cited presheaf
-machinery as the formalization. It is not one — H¹ measures disagreement among positions that each
-produced a reading. The unable-to-see claim is now marked **UNFORMALIZED**.
-
-**v8 → v8.0.1, addition only.** Corollary 4.1 under Theorem 4: *a local section masquerades as a
-global one whenever the positions have not varied enough* — H¹ = 0 is a statement about the site,
-not the world. Euclid was already there as the formal instance (§5.9); scurvy is added as the
-empirical one, where the failure to glue was misread as *the claim was never true* rather than *we
-found the boundary of a local section*. No prior claim revised.
-
-**Ω_C RULING TAKEN SAME DAY — EXTERIOR.** Boundary framing-loss is **not** a third axis; it is
-exterior to seat/gauge/orientation. Recorded at v8 §5.2 **with its reason**, because that section
-pre-committed the exterior declaration *"cannot later be invoked only to dismiss an inconvenient
-axis"* — and the order is the point: exterior was chosen only **after** OQ-283's control
-disqualified the easy dismissal. Reason: a boundary is an **edge between read-sites**, not a
-position over content; the audit-direction discriminator returns nothing on it. **Two precisions a
-later instance will get wrong without them:** exterior is a **category, not a location** — this
-does NOT place framing-loss in `affects_constraint` or the contamination network (the exterior now
-has two members of one kind: relations between *constraints*, relations between *read-sites*, and
-wiring the second into the first is a category error with a plausible implementation); and
-exterior ≠ unimportant — it means outside this ontology's jurisdiction.
-
-**The seam is now documented AT THE READ SITE, not only in the tracker.**
-`concealment_without_a_concealer_v0_4.md` §5.3 carries a marked editorial note: the three-mode
-table sorts by *who could state it* (datum-possession) while Mode 2 defines itself by *"no channel
-existed at the boundary"* (channel-existence), and the two come apart on the paper's own `0.0`
-case. Repairs differ — a tagged union fixes held-but-no-channel, only stepping outside the
-operation fixes held-by-nobody — so one cell routes two prices to one budget. Two candidate
-dispositions offered, **neither adopted**; disposition is the author's.
-
-**OQ-285's code half is GATED (operator ruling).** No code — not the reason token — until (1) a
-**fresh instance** reviews the evidence and produces a *recommendation*, (2) the operator checks it
-against **Claude web** (independent, no repo access, which is the instrument not a formality), (3)
-only then the code question opens. The receiver's prompt is written out in the OQ with six
-enumerated actions and the **license to refuse** stated, per *Write the receiver's prompt* and *The
-receiver's license to refuse*. A fresh instance is required because the one that wrote the entry
-read the paper before the code and arrived holding the paper's categories — the concept→surface
-mapping is the most likely thing to be wrong.
-
-**Process defect, instance seven.** A result block was written into the audit log **before any
-instance was classified** — a prediction in a finding's costume. Caught pre-commit, struck, and
-preserved in `audit_log.md` (catching early destroys the free before-commit control, so the text
-is kept deliberately). It was wrong in the informative direction: it claimed 3 clean declines where
-the evidence gave 2 and a seam — and the seam is the audit's only correction to the source paper.
+`docs/concealment/` and amnesiac v0.5/v0.6 committed (were untracked); operative document `concealment_without_a_concealer_v0_4.md`. OQ-283 control (criterion md5 `f060250f6b6f22745809963b86eb727b`, frozen pre-classification): SEPARATION, scoped — separation from Corollary 2a, NOT the existence of a third axis. Ω_C RULED same day EXTERIOR (recorded at v8 §5.2 with its reason): framing-loss is exterior to seat/gauge/orientation. Kept precisions: exterior is a category, not a location — it does NOT place framing-loss in `affects_constraint` or the contamination network (a category error with a plausible implementation); exterior ≠ unimportant.
+Mode 1/2 seam (datum-possession vs channel-existence) noted at concealment §5.3, disposition the author's. OQ-285 (`stakeholder_seats.pl:337-341` collapses failed derivation and literal `unknown`) code half GATED: no code until a fresh-instance recommendation is checked by the operator against Claude web. CS sketch §2.5 "systematically unable to see" marked UNFORMALIZED; v8 → v8.0.1 adds Corollary 4.1.
+Pointers: `1265d0c1`, `audits/2026-08-12_oq283_framing_boundary_discrimination/`, OQ-283, OQ-284, OQ-285.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -4261,60 +2745,10 @@ the evidence gave 2 and a seam — and the seam is the audit's only correction t
 **Files:** `ISSUES.md`, `CLAUDE.md`, `docs/technical/build_discipline.md`, `python/audits/oq277_crosscoding_driver.py`, `python/audits/oq277_build_prereg.py`, `scripts/gate.sh`, `audits/2026-08-10_oq277_rq2_crosscoding/`, `docs/amnesiac_institution/amnesiac_institution_v0.4.md`, `docs/amnesiac_institution/V04_CONSOLIDATION_MANIFEST.md`
 **Tier:** landed
 
-**The event.** Spend-go was given at the frozen prereg (`a7327e33`, md5 `4118f64e`, 73 items /
-219 calls). The live run (`edc90409`) made **all 219 calls and wrote zero answers** — the driver
-had no response-writing code path at all. All three gates it passed were **input** gates (count
-captured payloads, count fixtures, leak-sweep); the run printed its expected totals and reported
-green throughout. Two true sentences described a distinction the code never implemented (the
-`--dry-run` help said "do not write responses/"; the console said "responses/ left empty"), so a
-reader checking for persistence found evidence the question had been considered and no persistence.
-
-**Repairs, all witnessed.** `cb1b33e5` capture path + output gate (raw text persisted per call
-before parsing, write-then-verify per unit, gate 4 asserts count AND non-emptiness AND
-parses-to-vocabulary); `4e0d8725` capture-dir invariant relaxed from emptiness to run-id
-provenance; `a3deae1d` removed two controls whose functions `run()` no longer called — **four
-green selftest lines wired to nothing**; `508222ab` post-freeze mode for the prereg checker (before
-it, expected source drift and actual tampering both printed RED); `c2304218` gate row detecting
-that the frozen prereg is unaltered (expires at OQ-277's close). Driver selftest: **27 controls,
-0 failures**. Gate GREEN including `oq277 freeze` (stamp verified, selftest 7/7).
-
-**Three disciplines minted into `CLAUDE.md` + `build_discipline.md` from this arc** — *Gate the
-output, not only the input* (`cb1b33e5`, priced at 219 calls); *A control must witness that it is
-CALLED* (`46ba44ce`); *When a defect is found, its before-commit is a free negative control*
-(`ea936d2c`). Also `03fda56e` *The receiver's license to refuse* and `f95fc857` *A positive control
-demonstrates DISCRIMINATION, not detection*, both with their own entries below.
-
-**Operator ruling — NEW STAMP (`d4946b90`).** Evidence in `59e5bab5`: the driver appears 0 times in
-the freeze's PINNED manifest (the freeze never reached the instrument, so its GREEN carried no
-information about whether the run could produce data); the analysis half — H5 scorer, overlap-pair
-identification, matrix construction, redaction-floor scoring, (iii′) row — **does not exist in code
-or in the frozen design**, so even a perfect capture run would have produced 219 unscoreable
-answers; two pinned sources have drifted. `4118f64e` is **retained, not superseded**, as the record
-of a design that could not produce its own result, and the next stamp must cite it by md5. The
-gating artifact is `SPEC_next_preregistration.md`; **no spend is requested until its §3 is
-discharged.** Its §1 names the mechanism: the old manifest pinned sixteen artifacts, every one a
-text, because the unstated selection rule was **genre** — pin what reads like a specification, not
-what runs.
-
-**Correction, same day (`19bc3418`):** commit `f0e91cc0`'s message claimed "verified GREEN" when
-the check it ran printed RED. The reasoning was sound, the check was run, and the *result* was not
-read before the claim was committed — in the very commit recording five prior instances of that
-shape. Sixth instance; caught the same way as the other five, by comparing a claimed state against
-the artifact.
-
-**OQ-278 (`d0c3c5fb`).** P3 failure-shape sweep, branches pre-registered before the run: 19
-destructive commits (5 post-discipline, 4 prevention records, 1 non-deletion), 3 delete→restore
-episodes **all pre-discipline**, zero post-discipline. Lands on branch 2 for the post-discipline
-population, but the disposition ruling stays **open** — the branches never said whether
-pre-discipline instances count, which is decision-relevant (the 133-file Feb episode is a witnessed
-instance of the shape if they do). Tracked as `blocked_on_human oq278-p3-prediscipline-scope-ruling`.
-
-**Paper.** `docs/amnesiac_institution/amnesiac_institution_v0.4.md` assembled (`acdd1b73`) off a
-consolidation manifest (`eeab8a33` 28 items / 8 producers, second-reader pass `ede866c7` → 35 items
-after the frame was found to exclude a producer). §6.4 takes the recursion from the **results**
-section of `audit_log.md`, never from `verdict_grammar_amendment.md` — that file is incorporated
-verbatim into the frozen prereg and editing it now that results exist would invalidate the freeze
-retrospectively.
+OQ-277 live run (`edc90409`) made all 219 calls and persisted zero answers — the driver had no response-writing path and passed only input gates. Repairs: capture path + output gate `cb1b33e5`, `4e0d8725`; two orphaned controls removed `a3deae1d`; post-freeze checker mode `508222ab`; freeze gate row `c2304218`. Disciplines minted into CLAUDE.md/build_discipline: gate the output (`cb1b33e5`), control must be CALLED (`46ba44ce`), before-commit negative control (`ea936d2c`); also `03fda56e`, `f95fc857`.
+NEW-STAMP ruling (`d4946b90`): `4118f64e` is retained, not superseded, and the next stamp must cite it by md5; no spend is requested until `SPEC_next_preregistration.md` §3 is discharged. §6.4 takes the recursion from `audit_log.md` results, never from `verdict_grammar_amendment.md` (incorporated verbatim into the frozen prereg — editing it would invalidate the freeze). Correction `19bc3418` (claimed GREEN over a RED). OQ-278 P3 sweep `d0c3c5fb`; paper v0.4 `acdd1b73`.
+Pointers: `audits/2026-08-10_oq277_rq2_crosscoding/`, `a7327e33`, `59e5bab5`, OQ-277, OQ-278.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -4322,50 +2756,9 @@ retrospectively.
 **Files:** `CLAUDE.md`, `docs/technical/build_discipline.md`, `docs/design/design_discipline.md`
 **Tier:** tripwire
 
-**Ruling (operator, 2026-08-11).** Named as a consistent failure mode of Claude models (and likely
-not only them): the demand for a positive control is *heard* and then discharged with a **plant** —
-construct the case the probe must flag, watch it flag, declare the instrument controlled. But
-planting the target shows only that the instrument **can fire**; the claim being made rests on
-discrimination. **Only a case the instrument DECLINED shows that its firing carries information.** A
-control with no decline available is one-sided and licenses nothing, however well the plant worked.
-
-**Grades of control, strongest first** (the operative part — a control is reported at its grade, not
-as a binary "controlled"):
-1. a case the instrument **declined in its own history** (not designed to be declinable, so it cannot
-   be tuned to the instrument's known weaknesses);
-2. a **naturally-arising negative** drawn from the population (carries the real near-misses);
-3. an **authored decoy** — weakest, and precisely bounded: *a decoy shows only that the instrument
-   can reject authored decoys*, because its author writes to their own model of the boundary.
-
-**Attachment point (changes what is owed per run).** The control attaches to the instrument's
-**discrimination record**, not to each run: cite the record and show the current application is *in
-distribution* for it (same input shape, population, role), rather than re-planting every turn.
-Re-planting is busywork that re-proves detection. The record **lapses** when the application drifts
-out of distribution — new population, new input shape, changed engine tokens (cf. *Instrument
-vocabulary rots*), or a changed role.
-
-**Two verdicts that were previously handled as caveats.** No decline available anywhere in the
-population ⇒ **the question is unanswerable from this corpus** — declare it / route to a typed Ω or
-`design_gaps.md`, do not ship the finding under a noted-absence caveat. No positive control possible
-**even in principle** ⇒ a verdict on **whether the category may be added at all**, not a limitation
-to work around (a category nothing could fail to be routes nothing — the liveness test applied to the
-taxonomy; landed as `design_discipline.md` §5 → *A category whose positive control cannot exist is
-not admissible*).
-
-**Silent failure — validated in one ROLE, reused in another.** *The error profile is a property of
-the role, not the instrument.* A matcher validated as a **detector** (false positives conservative:
-they widen a net a human then reads) becomes **silently decisive** as a **selection metric**, where
-the same false positives now choose with no downstream reader. Nothing about the instrument changed;
-the reuse looks like thrift rather than a new claim. A cross-role reuse is a NEW instrument owing its
-own decline under the new role's error profile — the time-displaced twin of the pipeline-local
-*screen-controlled ≠ rubric-controlled* rule. Repo-side instance to watch: commentary-grade →
-correction-grade promotion in the override layer.
-
-**Landed:** full section in `build_discipline.md` (*A positive control demonstrates DISCRIMINATION,
-not detection*, placed between *Every diagnostic needs a positive control* and *A consistency check
-is not a discrimination check*, with a forward pointer from the former); compact tripwire promoted
-into the `CLAUDE.md` Build Discipline "Diagnostics are not exempt" paragraph; admissibility clause in
-`design_discipline.md` §5. No code touched.
+PROMOTED (CLAUDE.md Controls bullet "A control demonstrates DISCRIMINATION, not detection"). Ruling: a plant shows only that an instrument can fire; only a case it DECLINED shows its firing carries information. Grades: decline in its own history > naturally-arising negative > authored decoy. The control attaches to the instrument's discrimination record (lapses on a new population, input shape, engine tokens or role). No decline available ⇒ the question is unanswerable from this corpus; no positive control possible even in principle ⇒ the category is inadmissible (`design_discipline.md` §5). A reuse in a new ROLE (detector → selection metric) is a new instrument owing its own decline.
+Pointers: `docs/technical/build_discipline.md` (*A positive control demonstrates DISCRIMINATION*), `docs/design/design_discipline.md` §5.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -4373,38 +2766,9 @@ into the `CLAUDE.md` Build Discipline "Diagnostics are not exempt" paragraph; ad
 **Files:** `CLAUDE.md`, `docs/technical/build_discipline.md`, `audits/2026-08-10_oq277_rq2_crosscoding/packets/escape_units/PREREGISTRATION_threshold_calibration.md`
 **Tier:** tripwire
 
-**Ruling (operator, 2026-08-11).** Asking the outgoing instance to write the incoming one's prompt
-is a **control, not a habit** — minted rather than left as one instance's personal practice, because
-it is transferable and was undocumented. Before declaring a plan, prereg, ruling, or design done,
-write the prompt the next instance would need to execute it.
-
-**Mechanism (the transferable part).** Re-reading a rule exercises *recognition* — a rule correct in
-prose passes every time. Writing an instruction exercises *enumeration* — it forces the operational
-half the design never named. Same shape as the OQ-277 ledger's §L *stated-versus-counted* table, one
-layer up: **stated-versus-instructed**.
-
-**Fired 3× in one session** (OQ-277 escape stratum): (1) writing the assembler prompt surfaced a
-pre-registration that pinned *what is judged* and never *what is shown*, leaving item presentation —
-including whether the judge sees the extractor's own reasoning and the stratification key — to the
-assembler, where it would have changed the result (fixed as prereg Amendment 4, before assembly);
-(2) converting the prose ruling "two candidates and two primaries" into an executable draw exposed
-that at n=2 an unstratified draw could make placement indistinguishable from the threshold under
-test (fixed by stratifying); (3) running the handoff's own stated self-check command showed it could
-not consume the format that same handoff specified (the adjacent rung, *stated-versus-executed*).
-
-**The way it fails silently:** a prompt that says "read the design and execute it" performs no
-enumeration and catches nothing, while feeling like the rule was discharged. The operative test is
-*could a receiver who read only my prompt take a wrong-but-reasonable action the design forbids?* —
-every yes is a DESIGN gap. Does not work when the receiver is yourself (no enumeration pressure),
-which is why it is a handoff rule; and it finds underspecification, never wrongness.
-
-**Corollary — the terminal is a channel.** When the receiver's output is visible to a party the
-design blinds (an assembler working in the judge's terminal), the prompt must state what may be
-PRINTED, not only what may be done; a correctly assembled blind packet echoed to the screen is
-unblinded before the pass starts, and no downstream control recovers it.
-
-Full exposition + witnessed instances: `docs/technical/build_discipline.md` → *Write the receiver's
-prompt*. Tripwire promoted to CLAUDE.md Build Discipline.
+PROMOTED (CLAUDE.md Controls bullet "Write the receiver's prompt before calling a design done"). Writing the incoming instance's prompt is a control: re-reading exercises recognition, writing an instruction forces enumeration (stated-versus-instructed); fired 3× in the OQ-277 escape stratum (prereg Amendment 4, stratified draw, unconsumable self-check). Fails silently as "read the design and execute it"; test: could a receiver reading only my prompt take a wrong-but-reasonable action the design forbids? Corollary: the terminal is a channel — say what may be PRINTED.
+Pointers: `docs/technical/build_discipline.md` (*Write the receiver's prompt*), `audits/2026-08-10_oq277_rq2_crosscoding/`, OQ-277.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -4412,104 +2776,11 @@ prompt*. Tripwire promoted to CLAUDE.md Build Discipline.
 **Files:** `ISSUES.md`, `issues/INDEX.md`, `issues/INDEX.json`, `audits/2026-08-10_oq78_idiom_close/`, `python/audits/oq78_railband_crosstab.py`, `outputs/pipeline_output.json`, `prolog/testsets_haiku/`, `prolog/testsets_flash/`, `prolog/testsets_kimi/`, `prolog/testsets_sonnet/`, `prolog/archives/datasets/kernel_v2_test2/`
 **Tier:** correction-key
 
-**Verdict.** Condition (ii) HOLDS (worst-pair AUC 0.886 vs threshold 0.635); **condition (i) FAILS**
-— sonnet-5 concentrates on `.x8` *within* its claimed_type bands (pooled concentration 0.331 vs
-pre-committed floor 0.25) on all three scored types. Cell 2 fired: **no close licensed**, OQ-78 stays
-`partial` and now routes BLOCKED ON YOU for a close-semantics ruling. Prereg md5
-`384e68bbac80e0959dba1294a6f6ee87`; commit `bfbe52ea`.
-
-**How ε-prevalence figures may now be cited.**
-- **Never pool ε statistics across author strata, and never across generation regimes within one
-  model.** Witnessed: default-leg sonnet-5 (c-orchestrator topic runs) and `testsets_sonnet` (bulk
-  kernel build) were kept separate and proved concordant (0.342 vs 0.331) — that was *measured*, not
-  assumed, and is the only reason the pooling question is settled for this pair.
-- **A model swap is a re-baseline event on the ε axis.** Every figure below is leg-and-model-indexed
-  and transfers across nothing.
-- **The idiom half is TWO things with opposite trajectories** — cite them separately from now on. The
-  0.68 point mass **dissolved** (archive 30.0% → sonnet-5 **7.3%**; distinct ε 13 → 52); the
-  `.x8`/`.x2` rail **held** (91.7% → 78.2%) with mass shifting between its arms (`.x8` 76.7→42.8,
-  `.x2` 15.0→35.5). sonnet-5's marginal is a **flattening within the rail, not a rail absence**.
-- **Model-boundedness is measured, not inferred**, on 957 matched seeds (one seed set re-authored per
-  model — topic and claimed_type mix held fixed by construction): four models, three argmax digits —
-  Claude→8, kimi→2, flash→5; `tv_model_digit` 0.365 vs label-permutation null max 0.045; all-agree
-  rate 1.25%. Every Claude-family population lands on 8, incl. two with a **zero-story id
-  intersection** (archive 0.767 / sonnet-4.5 derived 0.766). Only flash leaves the rail.
-- **This was matched-seed ACROSS MODELS, never a "matched-seed arm."** Seed fixed, model varied,
-  feeding constant on all four legs. The hypothesis-withholding falsifier (Ω_E) stays **unpurchased**.
-- **Dead premise corrected:** OQ-78's pinned graduation (zero-spend cross-arm read over OQ-109 Phase
-  C) assumed a 60-seed regen that was **descoped to a 5-seed pilot** (OQ-109, 2026-06-13). OQ-117's
-  "SEQUENCED AFTER this read" is discharged.
-
-**Two instrument defects caught pre-freeze (both Pattern 5 — gate passes because its input is
-degenerate).** (a) Condition (ii)'s originally-pinned p10–p90 interval-overlap measure scored **1.0
-on the comparator itself** (archive rope p90 = 0.68, dragged by the three documented kernel-reading
-exceptions), so its bootstrap threshold calibrated to 1.0 and *every possible banding would have
-passed*; the p25–p75 variant is vacuous the other way (0.000 on all four non-test legs). Replaced by
-worst-pair AUC — the only candidate that varies across legs. (b) The pinned minimum cell n=5 sits
-**below the uniform null median** (p50 0.300 at n=5, 0.200 at n=10), so small cells fire on noise;
-raised to 50, with the floor set to just admit the weakest true positive (kimi 0.281 vs floor 0.25).
-
-**SPLIT RULING (operator, same day) — OQ-78 closes, the rail moves to OQ-281.** The idiom half was
-tracking **two objects with opposite trajectories** under one name, so it splits rather than closing
-whole. **(a) The point-mass component is RESOLVED** — tracking question (a) answered in the
-direction the OQ posed it: the 0.68 mode **diluted, not entrenched**. **This retires the ε-axis
-compression caveat as originally stated**: "a third of the corpus shares one ε value, so the axis is
-low-variance and χ is f(d)/σ(S)-driven" was true at 30–34% and is **not** the operative constraint
-at 7.3% with 52 distinct values. Text still citing ε compression as a live limit on ε-keyed
-denominators must be re-read against that number; what survives is the *bin-resolution* limit, a
-construction fact rather than a prevalence one. **(b) The rail component is OQ-281**, re-scoped from
-"is this rail the model's own?" (answered: no, inherited) to "where is the boundary of the family
-that shares it?" — held open because the family map contains **no Claude model off 8**, so
-family-sharing is consistent with the data and un-falsified by it; closing there would be a close on
-an absence.
-
-**Arm-structure characterization (exploratory, no falsifier).** `python/audits/oq78_rail_arm_structure.py`.
-The `.x2` arm is **not** the dissolved point mass spreading — if it were, its gain would sit at
-0.62/0.72, and for sonnet-5 only 14.1% does (its `.x2` mass is at 0.42 and 0.52). Arm concordance on
-matched seeds, **restricted to same-claimed_type seeds and shuffled within type** to partial out the
-type channel: **haiku × sonnet-5 excess +0.055, above p99**; **kimi × sonnet-5 excess exactly
-+0.000**. So arm choice carries seed-level signal *within* the Claude family and none across
-families — modest in size (56.5% vs a 51.0% baseline), and to be reported as real, not strong.
-
-**CORPUS PROPERTY (2026-08-10) — marginal-independence and paired-comparability are MUTUALLY
-EXCLUSIVE outside the twin legs.** Promoted to CLAUDE.md Critical Distinctions; provenance here. A
-population independent enough to be a clean **marginal** known-positive is, by that same
-independence, **unusable for a paired read** — a structural property of how the corpus was built,
-not a gap to fill. Witnessed both directions in one pass: archive (n=60) and default-leg derived
-sonnet-4.5 (n=64) landing on the same ε digit at nearly the same concentration from a **zero-story-id
-intersection** was the strongest evidence in the OQ-78 calibration pass, and that same zero
-forecloses any paired within-family check between them. Every non-twin Claude population shares **0**
-ids with the twin legs (sole exception: default-leg haiku-4.5 × sonnet leg, 28 ids / 20 both-on-rail,
-under the n=50 floor). **`testsets_haiku|flash|kimi|sonnet` (957 four-way matched) are the ONLY
-matched-seed structure in the project** — which is the only reason OQ-78's primary paired statistic
-existed at all. **Check the id intersection FIRST when designing any paired probe;** outside the twin
-legs a paired design is dead on arrival, and a new matched-seed leg is a generation spend, never a
-re-read. (This corrected a live recommendation mid-session: the OQ-281 arm route was proposed as
-"readable on data already on disk," true of the characterization and false of the strengthening step.)
-**Declared as GAP-35** in `docs/design/design_gaps.md`, which also records the join basis: the twins'
-pairing is a `constraint_id` filename join; `cs_story_uid` deliberately does NOT join (0/956 across
-twins); `seeded_from` is unemitted; and the kernel-level `cs_kernel_id` join reaches 331/331 across
-twins but **0** against every non-twin population (default-leg sonnet-4.5 8 kernel ids / 0 shared;
-archive `kernel_v2_test2` has no kernel ids at all). Pairing fails at BOTH join levels outside the
-twins, which is why OQ-281's arm route needs a generation spend rather than a re-read.
-
-**GENERALIZABLE CHECK (operator, 2026-08-10) — evaluate a measure on the comparator itself before
-freezing it.** Both Pattern-5 catches this session came from the same move: running the candidate
-measure on the known-positive/known-negative populations **at the actual cell sizes** before the
-freeze. **A separability or concentration measure that has not been evaluated that way is not a
-pinned condition yet — it is a name for one.** It caught two live defects in one pass: a measure
-that scored its own pass-value on the comparator (so every input would have passed) and a floor
-sitting below the null median at the smallest admitted cell (so noise would have fired it). Cheap,
-mechanical, and it runs before any test datum is visible. Detail:
-`docs/technical/build_discipline.md` → *Every diagnostic needs a positive control*.
-
-**Method notes for a re-run.** All four twin legs were classified zero-spend via serialized
-`classify_corpus` (~60–90s each; they share the raw artifact — do not parallelize). Leg-model
-attribution is verified from `story_provenance` and `classify_corpus`'s fingerprint refusal, **never
-the directory name**: `testsets_kimi` is `kimi-k2.6` while the default leg's kimi stratum is
-`kimi-k3` — different models, never pooled. The default leg moved **243 → 249 mid-session** under an
-operator topic run while all four twin-leg md5s stayed byte-identical, so it was frozen as a slim
-slice (`evidence/pipeline_output.frozen.slim.json`) before it could shift the band grid.
+OQ-78 idiom half (pre-registered, zero-spend): condition (ii) HOLDS (worst-pair AUC 0.886 vs 0.635), (i) FAILS (sonnet-5 concentration 0.331 vs floor 0.25) — no close; SPLIT RULING: the point-mass component RESOLVED, the rail moved to OQ-281. Citation rules: never pool ε statistics across author strata, nor across generation regimes within one model; a model swap is an ε re-baseline event; cite the idiom half as TWO things — the 0.68 point mass DISSOLVED (archive 30.0% → sonnet-5 7.3%; distinct ε 13 → 52) while the `.x8`/`.x2` rail HELD (91.7% → 78.2%).
+The ε-axis compression caveat ("a third of the corpus shares one ε value, so χ is f(d)/σ(S)-driven") is RETIRED as stated — text citing it must be re-read against 7.3%; only the bin-resolution limit survives. The rail is FAMILY-bound, not model-bound (Claude→8, kimi→2, flash→5 on 957 matched seeds) — matched-seed ACROSS MODELS, never a withheld-hypothesis arm (Ω_E unpurchased). Twin legs are the only matched-seed structure (promoted to CLAUDE.md; GAP-35). Dead premise: OQ-78's pinned graduation assumed a 60-seed regen descoped to a 5-seed pilot (OQ-109); OQ-117's "SEQUENCED AFTER" discharged.
+Method: evaluate a separability/concentration measure on the comparator at the actual cell sizes before freezing it (caught a measure scoring 1.0 on the comparator and a floor below the null median, min cell raised 5 → 50).
+Pointers: `bfbe52ea`, `audits/2026-08-10_oq78_idiom_close/`, OQ-78, OQ-281, OQ-109, OQ-117, GAP-35.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -4517,357 +2788,85 @@ slice (`evidence/pipeline_output.frozen.slim.json`) before it could shift the ba
 **Files:** `ISSUES.md`, `issues/INDEX.md`, `issues/INDEX.json`, `audits/2026-08-10_oq277_rq2_crosscoding/`, `docs/amnesiac_institution/amnesiac_institution_v0.3.md`, `docs/technical/build_discipline.md`, `CLAUDE.md`
 **Tier:** landed
 
-Executed step 0, step 1, and Phase 1 direction (i) of the RQ2 blind cross-coding plan
-(Wu, arXiv:2606.14589v1 × our published P1–P6). **No model call was made; the experiment
-is pre-spend.** Handoff to a fresh extractor at
-`audits/2026-08-10_oq277_rq2_crosscoding/HANDOFF.md` — direction (ii) needs ~184 KB of
-audit prose read carefully, and skimming to fit would thin the units, biasing them toward
-`other` and confounding the very redaction-bias control (c) that exists to measure it.
-
-**Two plan-stage findings VERIFIED before minting** (not restated from the plan):
-- **OQ-278, the taxonomy is FORKED.** `CLAUDE.md` and `docs/technical/build_discipline.md`
-  share P1/P2/P5/P6 but disagree on P3 and P4 (destructive-replace + recap-as-witness vs
-  bound-probe-bypasses-clause-order + fabricated-default). Four disjoint members, all with
-  dated exemplars. v0.3 §4.3 publishes the CLAUDE.md set. Pattern 2 on the pattern list.
-- **OQ-280, §2.3 describes a coding that produced nothing.** No file assigns a P-label to
-  an audit dir / OQ / incident as a data row; the only multi-P files are the taxonomy's own
-  prose plus three unrelated vocabularies (blind-pass position roles, numbered predictions,
-  a 2026-05 trifurcation audit). Appendix B's §4.5 row is a keyword proxy assigning no
-  pattern. Positive control: the same searches fire on §4.3's own P-table (6 labels / 20
-  occurrences), so the null is about the repository, not the probe.
-
-**Three catches before any spend** (this is why the audit's `Fired:` bit is `live`):
-(1) the audit's own directory landed in the escape-check sampling stratum — the coder
-would have been asked to code the experiment coding it, and the payload could never have
-passed its own leak-grep; (2) an empty untracked placeholder directory sat in Appendix B's
-§4.5 DENOMINATOR (73/175 → 73/174; headline 42% unchanged); (3) the leak-matcher's first
-pass fired a false positive — "permission *class b*y default" matched banned `Class B` by
-substring — fixed to word-boundary regex, positive control 4/4 on a planted leak.
-
-**R2 (the result, and it did not need the experiment).** Wu's `failure_modes_catalog.md`
-and `llm_observer_ground_truth.yaml` carry the SAME 22 incident ids and assign different
-classes to 10 — **55% self-agreement**, single author, own system, own taxonomy, complete
-postmortems in hand. Per-class totals diverge on every class, both summing to 22. The
-disagreement is **systematic, not noise**: only 5 of 10 possible class pairs are occupied,
-**E is the hub at 8/10** (bidirectional — absorbs 3, sheds 5), B/E modal at 4/10, D most
-stable at 1/10. A pre-registered guess that C/D would be the seam was WRONG and is recorded
-as wrong. Mechanism: E is defined by *declared ≠ runtime*, which cross-cuts the
-failure-mechanism axis the other four sort on. **Consequence for v0.4:** §12 rests on
-institutional novelty because Wu was the near-twin threatening the taxonomy claim; if Wu's
-taxonomy does not reproduce against itself, the twin is far less threatening — not because
-our six are better, but because neither set is stable enough to support a priority contest.
-That supports the §5.3 convergence framing from an unexpected direction. Scoped honestly:
-the two records' relative authority is unstated, so the claim is *two records that each
-assign one class per incident, over an identical set, agree on 55%*.
-
-Frame frozen (174 dirs = 73 + 101, partition exact, md5-asserted sampler, self-excluded);
-seed 20260810; Wu catalog + dataset frozen under `packets/wu_source/` with md5s. Gate GREEN
-13/13 at close. Commits `8d7e5aba`, `ced94432`, `9df378ad`.
+OQ-277..280 minted; RQ2 blind cross-coding (Wu, arXiv:2606.14589v1) step 0, step 1 and Phase 1 direction (i) executed with no model call; direction (ii) handed off (`HANDOFF.md`). Verified before minting: OQ-278 taxonomy fork (CLAUDE.md vs `build_discipline.md` disagreed at P3/P4 — since resolved) and OQ-280 (§2.3 describes a coding that produced nothing). Three pre-spend catches (self-sampling, a placeholder dir in the denominator 73/175 → 73/174, a substring leak-match). R2: Wu's catalog and dataset assign different classes to 10 of the same 22 incidents (55% self-agreement, E the hub) — scoped as two records over an identical set.
+Pointers: `8d7e5aba`, `ced94432`, `9df378ad`, `audits/2026-08-10_oq277_rq2_crosscoding/`, OQ-277, OQ-278, OQ-280.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-10 — [landed] Monthly consolidation MAJOR PRUNE + apparatus instrument: memory 113→53 files (Feedback channel capped at 33, gated exchange), KNOWN_STATE window residue 52/52 drained, ISSUES backlog 100/139 drained, Fired: catch bit adopted — OQ-276 minted
 **Files:** CLAUDE.md, KNOWN_STATE.md, ISSUES.md, python/apparatus_instrument.py, scripts/gate.sh, audits/README.md, python/check_gap_status_surfaces.py
 **Tier:** landed
 
-Session opened with the operator's question "is the confirmatory apparatus earning its keep
-or is it LLM make-work?" Assessment verdict: the apparatus FIRES — 73/175 audit dirs document
-a silent/never-fired defect (CORRECTED same day: first stated 77/175, a `cut -d/ -f2` unit
-error counting unique filenames not directories; caught discharging the v0.3 numbers
-manifest); the July–Aug commit log carries kills, retractions, and
-corrections of the apparatus's own headlines — but the discipline stack accreted monotonically
-with no catch-rate accounting, making the ritual unfalsifiable by its own standards. Operator
-ruled: run the monthly compression, then instrument the apparatus with a finite channel +
-gated exchange sized by the prune's end state.
-
-- **Memory prune** (out-of-repo, `~/.claude/projects/.../memory/`): 113 content files → 53.
-  ~25 deleted as promoted-to-repo-docs or stale (incl. `invariant_analysis`, which still
-  stated the retired χ=ε×π law); ~35 merged into 11 cluster files (biggest: 12 prereg/gate
-  rider files from the 2026-08 arc). Dominant excess: DUPLICATION-AFTER-PROMOTION (rules
-  promoted into repo docs whose memory copy was never retired) + per-OQ rider accretion.
-  Pre-prune backup beside the memory dir. Feedback end state = 33 entries = the channel cap.
-- **Apparatus instrument** (commit `bfee1b06`): `python/apparatus_instrument.py` in
-  `scripts/gate.sh` — per-audit `**Fired:** live|latent|no` catch bit (dirs > 2026-08-10;
-  spec in `audits/README.md`), feedback-channel cap 33 (gated exchange), selftest rides every
-  run; rate reported never gated. Standing readout: OQ-276.
-- **KNOWN_STATE roll-off residue** (commit `011fc2bb`): all 52 window tripwire/correction-key
-  entries promotion-tested and compressed (5,710→4,796 lines, token-preservation checked);
-  2 promoted first — moderate-cap re-rule trigger → CLAUDE.md Architecture Invariants;
-  gap-renderer add-here obligation → `check_gap_status_surfaces.py` docstring.
-- **ISSUES compress-on-close drain** (commit `ed45ada5`): 100/139 backlog entries compressed
-  (13,142→10,563 lines), still-operative rulings kept verbatim per footer exception, statuses
-  byte-identical before/after, router regenerated, all checks green. 40 skipped with reasons
-  (declared residue in CLAUDE.md Memory Consolidation Review).
+Monthly consolidation 2026-08-10: memory 113 → 53 files (Feedback channel capped at 33, gated exchange); apparatus instrument `python/apparatus_instrument.py` in the gate (`**Fired:**` catch bit for dirs > 2026-08-10, rate reported never gated, OQ-276) `bfee1b06`; KNOWN_STATE window residue 52/52 compressed `011fc2bb` (2 promoted first); ISSUES backlog 100/139 compressed `ed45ada5`, 40 skipped as declared residue. Audit-dir incidence corrected 77/175 → 73/175 (a `cut -d/ -f2` unit error).
+Pointers: `bfee1b06`, `011fc2bb`, `ed45ada5`, OQ-276.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-09 — [landed] OQ-151 resolved: typed empty-chair detector + dual-gauge crosstab; role-gauge H¹ declined; 0.245 label corrected (was power-keyed) — OQ-275 minted
-
 **Files:** prolog/stakeholder_seats.pl, prolog/reading_registry.pl, prolog/commentary_census.pl, prolog/tests/test_empty_chair.pl, python/audits/oq151_dual_gauge_crosstab.py, docs/design/design_discipline.md, ISSUES.md
 **Tier:** landed
 
-Three-commit arc (`e07fba7b` detector / `3607086f`+`9f7f6f85` audit / this close).
-- **Detector:** `stakeholder_seats:empty_chair_state/2` — TOTAL 8-token typed refinement of the
-  mcc candidate set (dissent-wins multi-chair semantics; `excluded_untyped` fires iff NO chair
-  derives real, closing OQ-151's 4/5 false-positive trap at source). Census-only serialization
-  (`empty_chair` source; `pipeline_output.json` untouched — per_constraint byte-identical
-  clean-vs-edited pair over fp-frozen corpus). +5 registry entries; suite 14/14 + totality 10/10
-  on all five legs; kernel_v1 overlay = 100% no_excluded_seat with the two corpus-facing vacuity
-  guards firing (negative-domain control live). **Argument-asymmetry tripwire:** in
-  `empty_chair_dissent*(T, DissentTypes, AllTypedExNames)` the third arg includes CONCURRING
-  chairs — stated at clause + registry; do not read it as "the chairs that dissented".
-- **Audit** (`audits/2026-08-09_oq151_dual_gauge/`, prereg md5-logged pre-run, five manifests at
-  shared commit `3607086f`): 613 mcc candidates → 9 typed-dissent (~1.5%) / 219 excluded_untyped
-  (~36%, the old false-positive class) / 385 concurs; Σ identity exact + expected-zero cells zero
-  on every leg; crosstab off-diagonals realized, 47/47 sampled per-item re-derivations clean.
-  `radiative_levitation_stratification` (OQ-136's text-ruled FP) now machine-reads
-  `excluded_concurs(scaffold)`. **Citation ceiling: n=9 dissent supports existence + the OQ-199
-  stratum only — no rate/distribution/comparative claims; the 385 concurs is equally readable as
-  type-derivation coarseness washing out sub-type-resolution disagreement (undistinguished).**
-- **Declined:** the full role-gauge H¹ (operator ruling; config-forced geometry / coarsening of
-  `h1_stakeholder` / OQ-56 tripwire) — decline does NOT cite 0.245.
-- **Correction-key ripple:** the 0.245 twin-agreement in design_discipline §0.1 + OQ-56/OQ-150
-  was measured on the POWER-keyed vector (`_k_seat_role_vector` keys on `SEATS`); corrected at
-  all three sites; OQ-275 owns the role-keyed re-measurement with the operator's pre-registered
-  disqualifier (near-unity = config-forcing artifact, not draw-robustness).
-- Untracked prototypes `probe_mc_cases.pl`/`probe_seat_sweep.pl` retired into the audit dir with
-  defect headers.
+OQ-151 resolved: `stakeholder_seats:empty_chair_state/2`, a TOTAL 8-token typed refinement of the mcc candidates (`excluded_untyped` fires iff no chair derives real), census-only serialization (`per_constraint` byte-identical). Audit: 613 candidates → 9 typed-dissent / 219 excluded_untyped / 385 concurs. Citation ceiling (kept): n=9 dissent supports existence + the OQ-199 stratum only — no rate/distribution/comparative claims; the 385 concurs is equally readable as type-derivation coarseness. Argument-asymmetry tripwire (stated at clause + registry): the third arg of `empty_chair_dissent*` includes CONCURRING chairs.
+Role-gauge H¹ declined (operator; decline does NOT cite 0.245). The 0.245 twin-agreement was measured on the POWER-keyed vector — corrected at design_discipline §0.1, OQ-56, OQ-150; OQ-275 owns the role-keyed re-measurement.
+Pointers: `e07fba7b`, `3607086f`, `9f7f6f85`, `audits/2026-08-09_oq151_dual_gauge/`, OQ-151, OQ-275.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
 ## 2026-08-09 — [landed] World-bible back-flow review: OQ-270..274 + GAP-32 minted; negative results recorded (which bible claims are already in v8/spec)
-
 **Files:** agent/narrative_transform/THE-GRAIN-world-bible.md, ISSUES.md, docs/design/design_gaps.md
 **Tier:** landed
 
-Reviewed `agent/narrative_transform/THE-GRAIN-world-bible.md` (1,941 lines, now
-committed as tracked provenance, `33a2a156`) against `deferential_realism_paper_v8.md`
-and CS spec v6 for reverse flow (bible → theory). Four extension candidates + one
-taxonomy note minted as OQ-270..274; the cost-redistribution-at-constant-terminal
-absence declared as GAP-32 (orthogonal to the terminal axis — NOT a seventh attractor
-row). All hypothesis-grade: the bible is a downstream artifact of the framework, so
-every entry carries the confirmation-loop caveat (bible Appendix A §1b).
-
-**Negative results (checked, already present — do not re-derive or re-mint):** the
-bible's "no synchronic signature" ≈ v8 §9.4 (lines 1141–1152); "measurement and
-commitment are the same act" ≈ v8 §5.9 adaptive-preference argument (~726–741); law
-of acknowledgment ≈ spec v6 ~line 141; drift-rate vs acknowledgment-capacity ≈ spec
-~378–381; cast-size disagreement quantization = the OQ-195 H(n) partition law (v8
-~247); the drift/ending-generator tables = spec §6 attractor table. The bible's
-Module 5 §3 architectures and Module 11 §2 seat/gauge are direct applications.
+World-bible back-flow review (`THE-GRAIN-world-bible.md` committed as tracked provenance `33a2a156`): OQ-270..274 minted and GAP-32 declared (cost-redistribution at constant terminal — orthogonal to the terminal axis, NOT a seventh attractor row); all hypothesis-grade under the bible's confirmation-loop caveat. Negative results — already present, do not re-derive or re-mint: "no synchronic signature" ≈ v8 §9.4; "measurement and commitment are the same act" ≈ v8 §5.9; law of acknowledgment and drift-rate vs acknowledgment-capacity ≈ spec v6; cast-size quantization = OQ-195 H(n); drift/ending tables = spec §6 attractor table.
+Pointers: `33a2a156`, OQ-270..274, GAP-32.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-09 — [landed] OQ-262 resolved: severance/intrinsicness audit executed (R2-signed prereg, Arm B); two raw-match edge consumers routed — cs_corpus_analysis had read 40/40 live conflicts as "no typed edge"; OQ-268/OQ-269 minted
-
 **Files:** prolog/cs_pattern_detection.pl, prolog/cs_corpus_analysis.pl, prolog/reading_registry.pl, prolog/drl_composition.pl
 **Tier:** landed
 
-Full record: `audits/2026-08-09_oq262_coexists_severance/WRITEUP.md` (commits
-`7de8e5f9`→`c26a5b69`). Judged tier: 13 fiat coexists pairs annotated under a frozen
-grammar (`edge_audit.json`; 6 severed / 5 intrinsic / 2 genuine) at the
-pre-registered DOWNGRADED altitude "reading of the authored text" (RULED minority);
-blind CP gate passed 4/4; expected-genuine control FAILED → `genuine` class
-uncalibrated. **Behavior changes (output-changing, console/detection surfaces only —
-pipeline_output.json byte-identical, witnessed):**
-- `cs_pattern_detection:cs_displaced_beneficiary/1` now routes its forecloses target
-  through `cs_kernel_registry:cs_edge_target_member/4` (`cs_resolve_edge_target/3`,
-  raw fallback for non-kernel sources). Was dark on the live corpus for its whole
-  life; now fires (first: `textualist_severability_reading`). reading_registry note
-  updated from "dark on the live corpus".
-- `cs_corpus_analysis` trifurcation conflict split routes through the resolver
-  (`cs_conflict_pair_edge/6`): live corpus closure/plurality/neither moved
-  0/0/40 → 11/28/9. Any prior citation of that console section's closure/plurality
-  numbers is regime-bound to the raw-match era (they measured the naming skew, not
-  the corpus).
-- NOT routed: `drl_composition.pl:122` `detect_necessity_inheritance/2` → OQ-268
-  (wrong-key Source binding + raw target; can essentially never fire). Census
-  residue (48 live-leg orphan-source edges, undiagnosed) → OQ-269, which also
-  records the pre-existing standalone-chain crash in `run_cs_corpus_analysis`
-  (`metric_drift_events` unloaded outside `[stack]`).
-Prereg discipline notes for future audits: a pinned mechanical control failed
-AS WRITTEN by over-scoping its quantifier beyond its recon basis (scoped witness
-pasted separately, prereg not amended — gate-spec class); the live corpus moved
-mid-phase twice (235→240; every witness pair md5-bracketed, fiat substrate
-blob-identical to HEAD across the judged tier).
+OQ-262 resolved (R2-signed prereg, Arm B): 13 fiat coexists pairs judged (6 severed / 5 intrinsic / 2 genuine; `genuine` class uncalibrated). `cs_displaced_beneficiary/1` and the `cs_corpus_analysis` conflict split now route through `cs_edge_target_member/4` (`pipeline_output.json` byte-identical). Live closure/plurality/neither moved 0/0/40 → 11/28/9 — any prior citation of that console section's closure/plurality numbers is regime-bound to the raw-match era. NOT routed: `drl_composition.pl:122` → OQ-268; orphan-source residue + standalone-chain crash → OQ-269.
+Pointers: `7de8e5f9`→`c26a5b69`, `audits/2026-08-09_oq262_coexists_severance/WRITEUP.md`, OQ-262, OQ-268, OQ-269.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-08 — [landed] c-orchestrator --close-gaps: gap-closing mode over a frozen manifest; frozen-manifest retry filter widened to json-AND-pl
-
 **Files:** agent/c-orchestrator.py, agent/generate_kernel_corpus.py
 **Tier:** landed
 
-New `--close-gaps` flag (requires `--manifest-file`): regenerates ONLY the stories in
-the frozen manifest's seed set whose `json/<cid>.json` OR `prolog/testsets/<cid>.pl` is
-missing (e.g. a generation failure from a prior run), then continues into the normal
-corpus update/reports/commit; skips research (its context only feeds the bypassed
-decompose step) and exits early when nothing is missing. Composes with `--dry-run`:
-lists the gaps with zero API spend. Seed derivation and gap predicate are factored into
-one canonical trio (`_seed_set` / `_is_story_gap` / `story_gaps`,
-generate_kernel_corpus.py) shared by the pre-flight probe and the frozen-manifest retry
-filter in `generate_from_manifests` — and that filter was WIDENED: it previously skipped
-any seed whose `.json` existed, silently never retrying a json-without-`.pl` story (the
-stamp pass's PRODUCER GAP shape); both artifacts must now exist to skip. Witnessed
-this session: guard control (`--close-gaps` alone → parser error); positive control
-(c2_monetary_architecture manifest → exactly the 1 known failed reading,
-`issuance_as_endogenous_credit_multiplication`); negative controls (the 3 landed fiat
-readings not listed; "No gaps to close" early exit on 2 fully-landed manifests).
-**Caveat:** a gap census over `agent/decompose_manifests/flat/` is NOT a to-do list —
-several 08-03/08-05/08-06 manifests are decompose-only drafts whose stories were never
-generated at all, and reading names churn across redraws (OQ-264), so point
-`--close-gaps` only at the manifest of the run being completed, never at a superseded
-draft of an already-landed family (it would mint new-draw siblings into that family).
+New `c-orchestrator --close-gaps` (requires `--manifest-file`; composes with `--dry-run`): regenerates only seeds whose `json/<cid>.json` OR `prolog/testsets/<cid>.pl` is missing; seed/gap logic is one canonical trio in `generate_kernel_corpus.py`, and the frozen-manifest retry filter was widened to require BOTH artifacts. Controls witnessed (guard, positive, negative).
+Caveat (kept): a gap census over `agent/decompose_manifests/flat/` is NOT a to-do list — point `--close-gaps` only at the manifest of the run being completed, never at a superseded draft of an already-landed family (it would mint new-draw siblings into that family).
+Pointers: OQ-264.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-08 — [landed] OQ-261 resolved: forced-gluing experiment executed (R2-signed prereg) — performance presheaf OBSTRUCTS; discard minimum is exactly one bloc; 253/468 registry record stale (live 164)
-
 **Files:** audits/2026-08-07_oq261_forced_gluing/, prolog/cs_kernel_registry.pl, prolog/stakeholder_seats.pl, ISSUES.md
 **Tier:** landed
 
-OQ-261 closed via the R2-signed pre-registration (`audits/2026-08-07_oq261_forced_gluing/`,
-compute-only). Headline: **H_perf ("the ballot's performance presheaf always admits a
-global section") contradicted wherever decidable** — the fiat family's pooled
-performance-seat vector obstructs under both above-floor partition variants (H¹=45/55;
-restrictive NULL by sparsity); seat types are story-derived (no cross-story seat
-identity), so the topic's two-bloc structure penetrates the performance frame. Positive
-product: the **discard minimum for a topic-presheaf total verdict is exactly one bloc**
-(3 readings; both blocs achieve it). Base rate: 15/16 `real_closure` families obstruct on
-the mechanical agent/excluded proxy (`fetterley_transfer_kernel` glues — probe can read
-glue). No engine promotion (placement rule: "substitute-presheaf verdict channel" not
-named an engine object). **Correction-key items:** (a) the registry's capital-punishment
-divergence record 253/468 did NOT reproduce — live count 164, obstructed 97/156; 253 is
-engine-state-stale (auto-memory annotated); (b) standing obligation on OQ-266: re-run
-`positive_control_probe.pl` after the fixture-rot fix (the control's criterion 2 compares
-against `cs_kernel_divergence/4` while its test is red — passed non-independently, R2
-rider 1). Corpus md5-frozen through C3, witnessed in-dir.
-
-**Post-hoc follow-ups (same day, operator review — labeled POST-HOC in the audit dir):**
-(1) **Cell-1 demotion:** symmetric read shows every pooled sub-vector of the fiat family
-(performance / topic-community / all-agent) carries H¹ = (#rope)·(#scaffold) exactly
-(densities 0.4945/0.60/0.4952) — the obstruction is bloc structure penetrating ANY
-pooled read via story-derived seat typing; Cell 1 carries no independent information
-about performance seats specifically. The scoped H_perf verdict stands; its weight
-against the performance-presheaf CONCEPT is minimal. (2) **253→164 diagnosed:**
-engine-regime drift (fixture files byte-stable since the record era; divergence
-predicate edge-free so Item B ruled out by mechanism; live type sets add `snare`, drop
-`unknown`) — the OQ-266 re-run is a fixture question, not a corpus question. (3)
-**OQ-267 minted** (sharpened successor: ballot totality = institutional forcing over a
-SECOND obstructed presheaf; needs an identity-controlled substrate with cross-story seat
-identity). (4) **Candidate OQ-264 standard #7** recorded (operator-proposed, adoption
-pending): no pooled-across-story H¹ claim without an identity-controlled comparator.
-(5) The remaining untracked `testsets/*_contradictions.pl` files committed post-C3 —
-17 files at `543e2f9a` (the earlier "~20" was an estimate; with the fiat one at
-`f724379d`, 0 contradictions files remain untracked, witnessed by `git status`).
-Git-state only; disk content unchanged, so corpus md5 fingerprints unaffected. Six
-untracked story testsets (`collective_refusal…`, `voice_without_leverage`, …) + their
-`json/` twins remain untracked — separate item, not ruled on.
+OQ-261 resolved (R2-signed prereg, compute-only): H_perf contradicted wherever decidable — the fiat family's pooled performance-seat vector obstructs (H¹=45/55); discard minimum for a topic-presheaf total verdict is exactly one bloc. Post-hoc: every pooled fiat sub-vector reads H¹ = (#rope)·(#scaffold), so Cell 1 carries no independent information about performance seats. Correction-key items: the registry's capital-punishment record 253/468 is engine-state-stale (live 164, obstructed 97/156); standing obligation on OQ-266 — re-run `positive_control_probe.pl` after the fixture-rot fix (passed non-independently). OQ-267 minted; candidate OQ-264 standard #7 (no pooled-across-story H¹ claim without an identity-controlled comparator) pending.
+Pointers: `audits/2026-08-07_oq261_forced_gluing/`, `543e2f9a`, `f724379d`, OQ-261, OQ-266, OQ-267, OQ-264.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-07 — [landed] Edge-naming reconciliation: canonical cs_reading_relation target form is BARE cids (operator ruling); three-form resolver lands; 22 kernels leave `untyped`; OQ-260 resolved
-
 **Files:** prolog/cs_kernel_registry.pl, prolog/json_report.pl, agent/generate_kernel_corpus.py, python/audits/reading_reference_linter.py, prolog/testsets/fiat_efficacy_kernel_contradictions.pl, agent/c-orchestrator.py
 **Tier:** landed
 
-**Still-operative ruling (operator, 2026-08-07): the canonical `cs_reading_relation`
-target form is BARE cids.** The registry resolves both legacy authored forms —
-bare-against-prefixed-corpus (old quarantine-view rescue) and prefixed-against-bare-corpus
-(the 2026-08 generator skew) — via the new exported
-`cs_kernel_registry:cs_edge_target_member/4` (exact | bare→prefixed | prefixed→bare strip;
-exact atom equation modulo the kernel's own `__` prefix, never similarity).
-`cs_kernel_obstruction/4` pair-matching and `cs_reading_relation_unresolved/4` (now the
-resolver's exact complement) route through it, as do `json_report.pl`'s two `cs_axiom_*`
-join blocks (commit `4f646665`). Generator emits bare (`snap_sibling_id`), validator and
-`reading_reference_linter.py` accept all three forms (`8d509bdc`).
-
-**Blast radius was corpus-wide, not fiat-local.** The plan hypothesized only
-fiat + visual would move; the B0 witness falsified that: 22 of 67 live-testsets kernels
-left `untyped` (**13 → `real_closure`, 9 → `licensed_plurality`** — CORRECTION
-2026-08-07, same day: this entry and the session report first said "11/11", conflating
-the `cs_axiom_real_closure=11` join count with the kernel counts; 13/9 is the witnessed
-split, full `real_closure` set now 16 incl. 3 pre-existing), engine table matching an
-independent raw-text pre-derivation 67/67. `cs_axiom_real_closure` 0→11,
-`cs_axiom_licensed_plurality` 0→28 (both joins were dead for their whole life — every
-authored target was prefixed while cids are bare). Census: n_dangling 358→139,
-n_noncanonical 0→219, defensible backlog 5→17 rows. Twins/kimi/sonnet byte-identical;
-kernel_v1 moved ONE cell (`constitutional_interpretive_authority` Plur 2→3, status
-unchanged) — a bare-target/prefixed-member edge whose rescue previously existed only in
-the quarantine view, now reaching pair-matching. Same-session frozen-corpus diff pair
-(md5-identical legs both halves; run exit 0 + mtime advanced); the pipeline diff contained
-ONLY the pre-derived paths.
-
-**OQ-260 resolved** (`00f8cf32`): `_step_commit` repo-anchors relative
-`_last_manifest_path` before `relative_to(REPO_ROOT)`; 3-case harness (HEAD positive
-control reproduced the false `not_staged: manifest outside repo`; post-fix relative +
-absolute in-repo stage; outside-repo still refuses).
-
-**Residue (declared):** `cs_pattern_detection.pl:355` and `drl_composition.pl:122` still
-raw-match edge targets (out of scope this session — noted on OQ-58/OQ-262);
-~20 sibling `testsets/*_contradictions.pl` files remain untracked (only the fiat one was
-committed, `f724379d`); pre-existing suite rot unchanged byte-identical on baseline code
-(test_cs_kernel_registry 24/25, test_contradiction_signatures 12/17, test_cs_axiom_engine
-11/14 — the axiom suite's header load chain points at fixtures removed in the 2026-06-05
-reset; OQ-266 class).
+PROMOTED (CLAUDE.md Architecture Invariants, `cs_edge_target_member/4`): canonical `cs_reading_relation` target form is BARE cids (operator ruling); the three-form resolver routes `cs_kernel_obstruction/4`, `cs_reading_relation_unresolved/4` and `json_report.pl`'s `cs_axiom_*` joins; generator emits bare. Blast radius corpus-wide: 22/67 live kernels left `untyped` — 13 → `real_closure`, 9 → `licensed_plurality` (CORRECTION: not "11/11"); `cs_axiom_real_closure` 0→11, `cs_axiom_licensed_plurality` 0→28; kernel_v1 moved one cell. OQ-260 resolved (`00f8cf32`). Residue: `cs_pattern_detection.pl:355`, `drl_composition.pl:122` raw-match.
+Pointers: `4f646665`, `8d509bdc`, `00f8cf32`, `f724379d`, OQ-260, OQ-262, OQ-266.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-06 — [landed] CS spec v6 full reissue adopted (supersedes v4+v5+v5.1+v5.2); spec-enum tripwire in the gate; OQ-265 (identity endpoints) + OQ-266 (pattern-suite rot) minted
-
 **Files:** docs/commitment_systems/commitment_systems_sketch_v6.md, python/spec_enum_check.py, scripts/gate.sh, prolog/cs_pattern_detection.pl, prolog/cs_drift_engine.pl, prolog/cs_axiom_engine.pl, prolog/tests/test_cs_pattern_detection.pl, python/enhanced_report.py, ISSUES.md
 **Tier:** landed
 
-**v6 adoption** (commits `81d561bc` checker, `01fad750` doc, `932f577a` OQ-265, `1f360e31`
-touch-ups, `50d6ecc3` OQ-266). `commitment_systems_sketch_v6.md` is the current CS spec —
-self-contained, ends the 4-deep delta chain; v4/v5/v5.1/v5.2 carry superseded-by headers and
-stay as history. Absorbs the six post-v5.2 code-only subsystems (drift terminals, axiom layer,
-kernel obstruction, trifurcation router, cross-axis mismatch, `scaffold_suppression_escalating`)
-plus the Type-B adjudication ruling; states the versioning rule (delta = one marked revision to
-one section; reissue at >1 section or chain depth ≥3); carries a correction-lineage table.
-Axiom-enum mismatch resolved as documentation: authored vocabulary is {holdable, overridden},
-`foreclosed` computed-only (v6 §7 + comment touch-ups, no code change).
-
-**Spec-enum tripwire** (`python/spec_enum_check.py`, wired into `scripts/gate.sh` as "spec
-enums"): 8 enums (terminals, directions, magnitudes, patterns, verdicts, obstruction statuses,
-trifurcation types, normalized attractor table) in sentinel blocks, diffed against code pins;
-fails loud on a deleted sentinel; positive controls (add/remove/deleted-sentinel) ride every
-run. Witnessed RED all three ways on mutated copies, GREEN on the real doc. **If you edit any
-of these enumerations in code, the gate goes red until the v6 block is updated — by design.**
-
-**New finding (identity precondition):** the six drift terminals presuppose continuous
-single-continuant identity in addition to OQ-227's surviving referent — schism and
-absorption/syncretism are unhandled endpoint regimes. Declared absence, OQ-265 (per-candidate
-detectability verdicts required at resolution; `terminal_set_pinned` stays green).
-
-**Found defect:** `tests/test_cs_pattern_detection.pl` is silently red 13/37 AND its runner
-exits 0 on failure — pre-existing fixture rot (corpus reset + UID re-key), byte-identical
-failure lists pre/post the v6 comment edits. OQ-266. Do not cite that suite as a witness.
-
-Stale-gap corrections landed in v6 vs the old satellite surveys: `cs_displaced_beneficiary/1`
-is `forecloses`-edge-keyed (v5.2 said `affects_constraint/2`); `predicted_terminal_state/3`
-is at `transition_paths.pl:231–256` with vocabulary {piton, snare, tangled_rope, stable}.
-
-**v8 follow-through (2026-08-07, operator-directed):** three CS-facing currency fixes in
-`deferential_realism_paper_v8.md` (`785d090e`: §4.2 self-exemplification extended to the v6
-event; §4.3 foreclosure gains the non-minor condition the code always had; module inventory
-4→6), then the **blocked-B gate absorbed into v8** on operator instruction (new §4.2 paragraph:
-fix-individuation ruling, revisable-B/blocked-B split, gate-not-type, Stage 0; forward pointer
-in §2; Stage-0 rider on §5.9's Type-B leg; three-valued gate kept PROPOSED/OQ-235). v8 cites
-v6 §3 (Position in the trifurcation) as the ruling's record.
+CS spec v6 (`commitment_systems_sketch_v6.md`) adopted as the self-contained current spec, superseding v4/v5/v5.1/v5.2 (versioning rule: delta = one marked revision to one section; reissue at >1 section or chain depth ≥3). Spec-enum tripwire `python/spec_enum_check.py` in the gate (PROMOTED to CLAUDE.md): editing an enumeration in code turns the gate red until the v6 block is updated. OQ-265 (identity-endpoint regimes) and OQ-266 (`test_cs_pattern_detection.pl` silently red 13/37, runner exits 0 — do not cite; promoted) minted. Stale-gap corrections: `cs_displaced_beneficiary/1` is `forecloses`-edge-keyed; `predicted_terminal_state/3` is at `transition_paths.pl:231–256`. v8 follow-through `785d090e` absorbed the blocked-B gate into v8 §4.2.
+Pointers: `81d561bc`, `01fad750`, `932f577a`, `1f360e31`, `50d6ecc3`, `785d090e`, OQ-265, OQ-266, OQ-235.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-08-06 — [landed] OQ-259 item-2 Part C executed: T Framework GRADUATED second meta-layer file (P1 3/3 + blinded presence 3/3, planted control valid); B1 closed without spend (operator ruling)
-
 **Files:** audits/2026-08-06_oq259_item2_tframework/, ISSUES.md, docs/drafts/shanahan_kritik.md
 **Tier:** landed
 
-Operator rulings resolved both checkpoints: B1 NOT run (B0's STRICT 0/2 at the origin
-made every fresh-file outcome uninformative; item-3 verification arm closed on B0's
-evidence, quote takes the pre-authorized one-off framing; essay framing FINAL at
-`docs/drafts/shanahan_kritik.md`); Part C ran under P1-only promotion (P2 judged-step
-rejected). Three serialized `--dry-run --skip-search` draws of the re-minted baseline
-(`a365da8a…`, ~220,720 tok/run): P1 PASS 3/3, kernel ids churned 3/3, reading counts
-3/6/5; presence clause adjudicated blind (packet `afbaaa55…`, withheld mapping
-`e6a26bed…`, calls `7581cf98` before reveal) with planted AT Fiat control called
-DIFFERENT 3/3 → three draws one SAME subject+stance group → **graduated per the
-frozen grammar** (prereg `4f862bee`). Scope: presence result, one file,
-emphasis-blind regime — not detection, not ingestion (a T Framework story ingest is a
-separate operator spend, permitted not compelled) — and P1 base-rate-bounded
-post-review: AT Fiat's existing OQ-264 draws also measure P1 3/3 (zero-spend
-comparator), so P1 3/3 is meta-layer-general, not T-Framework-specific; the
-graduation rests on the conjunction with the blinded presence call. OQ-259 CLOSED
-resolved same day (item 3 closed-as-superseded — essay carries the one-off framing,
-not the original verified-flag intent); entry compressed per the footer rule with
-operative blocks kept. Symmetric confirmatory-draw
-staging (run 2 iff run 1 mints; run 3 iff both) adopted over declared-n=1 — strictly
-dominant given the 3/3 grammar. Full record:
-`audits/2026-08-06_oq259_item2_tframework/` (WRITEUP.md, C_RESULTS.md).
+OQ-259 item-2 Part C: T Framework GRADUATED as the second meta-layer file per the frozen grammar (prereg `4f862bee`) — P1 3/3 and blinded presence 3/3 with the planted AT Fiat control called DIFFERENT 3/3. Scope: a presence result, one file, emphasis-blind regime — not detection, not ingestion; P1 3/3 is base-rate-bounded (AT Fiat's OQ-264 draws also measure 3/3), so the graduation rests on the conjunction with the blinded presence call. B1 closed without spend (operator); essay framing final at `docs/drafts/shanahan_kritik.md`; OQ-259 closed resolved same day.
+Pointers: `audits/2026-08-06_oq259_item2_tframework/` (WRITEUP.md, C_RESULTS.md), `4f862bee`, `7581cf98`, OQ-259, OQ-264.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -4907,48 +2906,22 @@ suggested.
 ---
 
 ## 2026-08-06 — [correction-key] OQ-259 items 2–3 free arms: B0 blinded measurement (STRICT 0/2, TERRITORY 2/2, origin blind STRICT), P2 unbuildable as mechanical gate (two-sided calibration inverted), essay drafted — B1 and C await operator checkpoints
-
 **Files:** ISSUES.md, audits/2026-08-06_oq259_item3_genreflag/, audits/2026-08-06_oq259_item2_tframework/P2_CALIBRATION.md, docs/drafts/shanahan_kritik.md
 **Tier:** correction-key
 
-Full records: the two audit-dir WRITEUPs. Pre-registered blinded adjudication
-(prereg+packet `db708cc7` → calls `12ee7f55` → mapping reveal `536263bc`, md5s pinned
-forward) of all 14 candidate carriers across the origin Biopower manifest + its two
-Arm-0 redraws. **How results may be cited:** (1) `omega_debate_genre_distortion` is an
-OBSERVATION whose strict (i)+(ii) form is redraw-brittle (0/2) and whose genre-territory
-form is redraw-stable (2/2, name churned both times) — n=2 figures are two draws, never
-a rate; the pre-registered disclosure (the origin file itself did not clear the strict
-bar at n=2) attaches to any future rows-1–3 reading. (2) The unblinded hypothesis
-(strict 1/2–2/2) was MORE generous than the blind calls — cite the blind result only.
-(3) Omega-class floor: name/territory/strict are DIFFERENT observable classes with
-different churn floors on the same file; stability constants do not transfer across
-classes (cross-ref OQ-264). (4) P2: ceiling never exceeded floor across three
-token-strictness variants (v1/v2 inverted, v3 collapsed) — cite as "unbuildable as a
-mechanical gate, judged-level quantity only"; no threshold exists; Part C must not
-start with a fake gate (operator picks the P2 form at the C checkpoint). (5)
-`capitalism_kritik_ndi2026_20260805_145128.manifest.json` has an EMPTY
-`commitment_system_recognition` — a P1-fail draw, not a P2 zero. Part D draft at
-`docs/drafts/shanahan_kritik.md` (location = operator's call; B1 placeholder bracket
-must be resolved before publication).
+How OQ-259 items 2–3 free-arm results may be cited: (1) `omega_debate_genre_distortion` is an OBSERVATION whose strict (i)+(ii) form is redraw-brittle (0/2) and whose genre-territory form is redraw-stable (2/2, name churned) — n=2 figures are two draws, never a rate; the origin file did not clear the strict bar at n=2 and that disclosure attaches to any rows-1–3 reading. (2) Cite the blind result only — the unblinded hypothesis (strict 1/2–2/2) was more generous. (3) Name/territory/strict are different observable classes with different churn floors; stability constants do not transfer across classes (OQ-264). (4) P2 is "unbuildable as a mechanical gate, judged-level quantity only" — no threshold exists. (5) `capitalism_kritik_ndi2026_20260805_145128.manifest.json`'s empty `commitment_system_recognition` is a P1-fail draw, not a P2 zero.
+Pointers: `db708cc7`, `12ee7f55`, `536263bc`, `audits/2026-08-06_oq259_item3_genreflag/`, `audits/2026-08-06_oq259_item2_tframework/P2_CALIBRATION.md`, OQ-264.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
 ## 2026-08-06 — [landed] OQ-259 item-2 note (a): T Framework baseline re-minted from pinned recipe (non-reproduction confirmed, markup-shape diff, no cause verdict)
-
 **Files:** agent/analysis/originals/k_files/T Framework - Michigan 2026 BCFP.md, audits/2026-08-06_oq259_item2_tframework/
 **Tier:** landed
 
-The committed baseline (597,374 B, md5 `51caeb369d147849d07b45f1ba0926b6`, sole commit
-`1bd57a84`, worktree clean) is NOT reproduced by the pinned recipe `pandoc -f docx -t
-gfm --wrap=none` (pandoc 2.9.2.1): repro is 672,832 B, md5
-`a365da8aa11e5039807275bcc662f956`. Diff shape is purely markup representation
-(underline `<span>` runs present in repro absent in baseline — stripping them leaves an
-8-line diff; residual is `<sup>NN</sup>` vs Unicode superscripts), line counts
-identical; cause classification deliberately withheld per plan. Fresh baseline minted
-from the pinned recipe (live `.md` now md5 `a365da8a…`); superseded file retained at
-`audits/2026-08-06_oq259_item2_tframework/superseded_baseline_51caeb36.md`. **The new
-md5 `a365da8a…` is the pinned input for any OQ-259 item-2 Part C prereg.** Full record:
-`audits/2026-08-06_oq259_item2_tframework/WRITEUP.md`.
+The committed T Framework baseline (md5 `51caeb369d147849d07b45f1ba0926b6`, sole commit `1bd57a84`) is NOT reproduced by the pinned recipe `pandoc -f docx -t gfm --wrap=none` (pandoc 2.9.2.1); the diff is purely markup representation (underline `<span>` runs, `<sup>` vs Unicode superscripts), cause deliberately unclassified. Fresh baseline minted (md5 `a365da8a…`, the pinned input for OQ-259 item-2 Part C); superseded file retained at `audits/2026-08-06_oq259_item2_tframework/superseded_baseline_51caeb36.md`.
+Pointers: `1bd57a84`, `audits/2026-08-06_oq259_item2_tframework/WRITEUP.md`, OQ-259.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -4957,26 +2930,13 @@ md5 `a365da8a…` is the pinned input for any OQ-259 item-2 Part C prereg.** Ful
 **Files:** ISSUES.md, CLAUDE.md, audits/2026-08-06_oq264_kredraw_variance/, audits/2026-08-03_kritik_ingest/WRITEUP.md, python/audits/oq264_idiom_share.py
 **Tier:** correction-key
 
-Full record `audits/2026-08-06_oq264_kredraw_variance/WRITEUP.md`. Pre-registered
-(PROPOSAL `fd58d3a1` before scoring; calls `0a28d7ca` before mapping `e4c293d4`) blinded
-pooled scoring of the six free kritik manifests, then an operator-review correction pass
-(`241ec42d`/`13999d9c`), then the sole spend: AT Fiat k=3 same-input redraws
-(`ac2650ae`/`b418b632`, ≈101K tok, corpus untouched every run). **How results may be
-cited:** (1) the share gate's PASS(sens1) is on record but SUPERSEDED in meaning — its
-entire 0.25 range fell between numerator-identical draws (TAG=3/6 vs 3/4), i.e.
-denominator churn at fixed judgment, with the perverse direction fewer-readings→higher-
-share; cite the specification finding, not the pass. (2) Reproduce-rates now span
-2/6–3/6 (Cap 340K arsenal), 4/6–5/6 (Biopower 103K), **6/6 ×3 (AT Fiat 34K single-voice
-— the 2026-08-05 "no Arm-0 measurement" rider closed, expectation inverted)**: no global
-churn floor exists; never cite one number as "the" floor. (3) Presence claims need k=3
-unanimous same-input redraws (1–2/3 = observation); names are never identity (kernel ids
-churned at reproduce-rate 1.0). (4) 0/n control agreement is a binomial bound (0/6 →
-95% UB 0.393), never "zero variance." (5) Plan-rule recalibration precedent: the rev-1
-sensitivity modifier was rejected in Phase A by its own quantization simulation
-(CALIBRATION.txt witnesses both rules) — gate rules must pass the stable-null
-simulation before numbers commit. Propagated: OQ-259 items 2–3 unblocked (item 3 k=3
-concrete; AT Fiat cannot serve it), Amendment 6 on the 2026-08-03 WRITEUP (plan said
-"Amendment 5"; one already existed), CLAUDE.md Generation-is-stochastic block updated.
+OQ-264 resolved (standard only). **How results may be cited:** (1) the share gate's PASS(sens1) is SUPERSEDED in
+meaning — its whole 0.25 range was denominator churn at fixed judgment; cite the specification finding, not the
+pass. (2) Reproduce-rates span 2/6–3/6 (Cap K), 4/6–5/6 (Biopower), 6/6 ×3 (AT Fiat single-voice): no global
+churn floor; never cite one number as "the" floor. (3) Presence claims need k=3 unanimous same-input redraws
+(1–2/3 = observation); names are never identity. (4) 0/n control agreement is a binomial bound (0/6 → 95% UB
+0.393), never "zero variance." Pointers: audits/2026-08-06_oq264_kredraw_variance/WRITEUP.md, `fd58d3a1`, `ac2650ae`/`b418b632`, OQ-259, OQ-264.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -4985,15 +2945,11 @@ concrete; AT Fiat cannot serve it), Amendment 6 on the 2026-08-03 WRITEUP (plan 
 **Files:** KNOWN_STATE.md, CLAUDE.md, ISSUES.md
 **Tier:** landed
 
-Roll-off: 129 landed/history entries in the 2026-06-05..2026-07-06 due window compressed
-in place (7,906→5,310 lines, `4e0efd5b`; headers/Files/Tier verbatim, pointers kept;
-checker 261/0 green; 51 tripwire/correction-key entries in window deliberately left —
-they need the promotion test, next pass). ISSUES compress-on-close CHECK ran: ~130
-closed entries >14 lines (worst OQ-138/153/62/219); bulk compression deferred with the
-still-operative-ruling exemption noted. Memory dir verified consistent (103 files, 0
-orphans, no merge candidates). CLAUDE.md: dates advanced (next pass ≥2026-09-06),
-residues declared in the review section, OQ-264 churn-floor tripwire promoted into the
-"Generation is stochastic" block (promotion-test hit from the 2026-08-05 finding).
+August monthly pass: 129 landed/history entries (2026-06-05..2026-07-06 window) compressed in place (7,906→5,310
+lines); 51 tripwire/correction-key entries left for the promotion test; ISSUES compress-on-close check ran, bulk
+compression deferred; OQ-264 churn-floor tripwire promoted into CLAUDE.md "Generation is stochastic".
+Pointers: `4e0efd5b`, OQ-264.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -5002,36 +2958,13 @@ residues declared in the review section, OQ-264 churn-floor tripwire promoted in
 **Files:** python/audits/emphasis_extract.py, audits/2026-08-05_oq259_emphasis_discriminator/, agent/analysis/originals/k_files/, audits/2026-08-03_kritik_ingest/SCORING.md
 **Tier:** correction-key
 
-Full apparatus built and witnessed before the gate: pre-registration addendum
-`c4785da7` (per-file thresholds; quantified HALT reproduce-rate < 2/3; Arm-2
-selection rule + seed 259; commit-order blinding protocol) committed BEFORE any run;
-`python/audits/emphasis_extract.py` (raw-string docx splice — ET re-serialization
-breaks pandoc image extraction; byte-copy rezip; scramble mode) + three
-emphasis-aware conversions committed `b8a44661`, strip-restore BYTE-EXACT vs the
-`1bd57a84` baselines, marker pairs exactly as predicted (AT Fiat 208/175, Biopower
-829/1014, Cap 2535/2589). Arm 0 (same-input re-runs ×2 per payload file, inputs
-md5-pinned, `70c458f9`): **Cap K reproduce-rate 3/6 then 2/6 — HALT fired (< 2/3 in
-both; the second Cap re-run minted NO contested kernel at all); Biopower passed 4/6 +
-5/6. Read-through churn control: 3 of the 4 discriminator-target readings churned at
-byte-identical input** (world_system, growth_process, coalition_governmentality;
-only the insurance deferred axis stable 2/2) → Cap K P1 effective n=0, Biopower n=1.
-Arm 1/Arm 2 NOT run; ~884K input tok spent (4 of ≤8 calls); corpus untouched every
-run (listing-diff witness). **Citation consequences:** (1) the 2026-08-03 "(f)
-partial recovery, replicate-stable" verdict is CROSS-FILE stability — do NOT cite it
-as within-file redraw stability of any individual reading; (2) SCORING.md's one
-CONTESTABLE hit (`reformist_iatrogenic`) churned 0/2 — treat that baseline row as
-draw-fragile; (3) any future per-reading-presence design on ~100K–340K-token inputs
-needs a churn arm sized to the effect or a churn-robust observable (idiom SHARE over
-pooled redraws). **Ruling landed same day (option 1, extended): item 1 CLOSED — the
-Arm-0 churn floor IS the finding; options 2/3 ruled dead (n=1 anecdote / instrument
-failure).** Sampling check witnessed with the ruling: Sonnet-5 decompose runs with
-temperature OMITTED by design (`llm_call.py:112`; 400 on non-default) and the API has
-no seed — churn is the production regime's own magnitude, not an unpinned knob.
-Program-wide propagation minted as **OQ-264** (single-draw per-reading findings carry
-unquantified error bars; k-redraw variance-floor standard; fewer-files × more-draws;
-Cap K out of scope for per-reading measurement); OQ-259 items 2–3 blocked_on OQ-264;
-item 3's genre-flag standard restated to appearance-across-k-redraws. Extractor +
-conversions stay ready for an OQ-264-compliant redesign.
+OQ-259 item 1: emphasis discriminator HALTED at its pre-registered Arm-0 gate (Cap K reproduce-rate 3/6 then 2/6;
+3 of 4 target readings churned at byte-identical input); Arm 1/2 not run; item 1 CLOSED — the churn floor IS the
+finding. **Citation consequences:** (1) the 2026-08-03 "(f) partial recovery, replicate-stable" verdict is
+CROSS-FILE stability — do NOT cite it as within-file redraw stability of any reading; (2) SCORING.md's
+`reformist_iatrogenic` CONTESTABLE hit churned 0/2 — treat as draw-fragile; (3) per-reading-presence designs on
+~100K–340K-token inputs need a churn arm or a churn-robust observable. Pointers: `c4785da7`, `b8a44661`, `70c458f9`, audits/2026-08-05_oq259_emphasis_discriminator/, OQ-259, OQ-264.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -5040,26 +2973,13 @@ conversions stay ready for an OQ-264-compliant redesign.
 **Files:** prompts/constraint_story_generation_prompt_json.md, prompts/constraint_story_generation_prompt.md, schemas/constraint_story_schema.json, audits/2026-08-03_oq258_referent_discriminator/, audits/2026-07-27_cross_author_epsilon_probe/RESULTS_legibility_coding.md
 **Tier:** correction-key
 
-Null+fix discriminator over the 18 top-spread tacit/none_apparent items × 4 legs
-(pre-registered `74e74e35` BEFORE spend; contract fix `685ed7cf`). Old-contract redraw (Arm B)
-mean spread 0.4633 vs referent-fixed (Arm A) 0.5167, Wilcoxon p=0.328 — pinned row 3:
-**A ≈ B with B elevated. The 2026-07-27 channel-legibility finding may now be cited WITHOUT
-the OQ-258 degeneracy caveat, and the channel-conditional reliability caveat (2026-07-27
-entry) HARDENS from "artifact-or-real, undecided" to "survives its first real test."**
-The phenomenon replicates on redraw (B retains ~77% of baseline elevation, no
-regression-to-mean collapse). Named witness failed informatively: haiku re-authored ε=0.00
-on `animal_status__abolitionist_reading` under the fixed referent, rationale explicitly
-refusing the quantitative question; kimi FLIPPED 0.82→0.02 under the fix, scoring the
-reading-as-constraint itself ("the constraint itself blocks rather than extracts") —
-the live ambiguity is CONSTRAINT IDENTITY in kernel-reading stories (standing arrangement
-vs reading-as-constraint), upstream of the (a)/(b) referent choice OQ-258 posited; tracked
-as OQ-263 (three-valued declared-referent-field fallback). The referent-(b) contract fix
-STANDS regardless (ruling fixes the rebuild's contract): kernel-reading ε names the standing
-arrangement under contest, assessed by the reading's own lights (OQ-26 untouched). Do not
-expect prompt-side referent language ALONE to force cross-author ε agreement — witnessed
-insufficient. Kimi Moonshot batch stalled 0/18 ~8h → declared sync fallback used (identical
-sampling params). OQ-258 resolved; evidence archived under the audit dir (`generated/`),
-baseline legs md5-unchanged throughout.
+OQ-258 discriminator (A ≈ B, B elevated; Wilcoxon p=0.328): referent ambiguity did NOT own the channel-legibility
+finding. **The 2026-07-27 channel-legibility finding may now be cited WITHOUT the OQ-258 degeneracy caveat; the
+channel-conditional reliability caveat HARDENS to "survives its first real test."** The referent-(b) contract
+fix stands (kernel-reading ε names the standing arrangement under contest, by the reading's own lights); do not
+expect prompt-side referent language ALONE to force cross-author ε agreement. Live ambiguity is constraint
+identity in kernel-reading stories → OQ-263. Pointers: `74e74e35`, `685ed7cf`, audits/2026-08-03_oq258_referent_discriminator/, OQ-258, OQ-263.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -5068,63 +2988,23 @@ baseline legs md5-unchanged throughout.
 **Files:** audits/2026-08-03_kritik_ingest/, agent/analysis/originals/k_files/, agent/c-orchestrator.py, agent/decompose_manifests/flat/, prolog/testsets/
 **Tier:** landed
 
-Pre-registered probe (`PROPOSAL.md` committed `1bd57a84` before any run) on whether SCOPE
-recovers coherent structure from debate-camp card files. Three dry-runs + fresh emotives
-control, ALL `--skip-search` (Cap K NW measured 339,501 tok — largest witnessed SCOPE
-ingest — vs the ~187.9k research cap; uniform flags required). Verdict per the
-pre-registered rule: **both arsenal replicates (f) partial recovery, replicate-stable** —
-coherent, precision/recall pass (b)'s bars, idiom MIXED (SCOPE scaffolds subjects/stances
-on the editorial block layer but populates readings from the card literature, minting
-definitional-contest kernels plus ~2 pure read-through readings per file no block names).
-Emphasis ruling (A): all claims are properties of emphasis-blind ingestion (pandoc drops
-highlight/font-size = the read/unread layer; bold survives), never of the format —
-extractor re-run is the named discriminator (OQ-259). **[CORRECTED same-day, operator
-review]** AT Fiat K produced a 6-reading grounds-contest kernel; the first draft of this
-entry read that as "single-voice did NOT flat-route" against the KNOWN_STATE 2026-06-08
-under-routing tripwire — wrong premise: the file is single-STANCE but multi-voice (six
-attributed authors), so the single-voice tripwire was never applicable and no-flat-route
-is expected behavior (no tripwire-regression reading is licensed; WRITEUP.md Correction 2).
-The confound also splits directionally (WRITEUP Correction 1): the scaffold half
-(precision despite 10× tag-layer dilution) is a-fortiori STRONGER than stated; the
-read-through half is confound-predicted and is what OQ-259 can kill. Principal finding
-(WRITEUP Amendment 4, INFERRED from the scoring tables, symmetric across both
-replicates): **SCOPE's reading granularity sits at the theoretical position** —
-position-staking sections surface as readings regardless of side; Link/Impact machinery
-absorbs into the parent reading's `expected_structural_delta` (present one level down,
-not lost). Every strict recall miss was this altitude conflation in the predicted
-denominator, so read the (f) label with the WRITEUP's verdict qualifier (nearer (b) than
-the bare label; classification unchanged — the pre-registered rule stands). Granularity
-prediction registered on OQ-259 (machinery stays absorbed under emphasis-aware
-ingestion), independent of the tag-idiom prediction. Phase 3: AT Fiat K
-full run on the frozen manifest →
-7 stories (`69db90a1`), pipeline 49/49, n_constraints 217→225 (+1 untracked
-`fiat_efficacy_kernel_contradictions.pl`, standing convention), ε-referent uniform over
-the defended practice (weak OQ-258 evidence — wrong specimen class, logged on the OQ).
-Side-finding OQ-260: `_step_commit` manifest staging mislabels relative in-repo
-`--manifest-file` paths as "outside repo" and silently skips staging
-(c-orchestrator.py:965). Scoring + witnesses: `SCORING.md`/`WRITEUP.md` in the audit dir.
+Pre-registered kritik ingest probe: both arsenal replicates score (f) partial recovery, replicate-stable (read
+with the WRITEUP verdict qualifier — nearer (b); SCOPE's reading granularity sits at the theoretical position).
+Claims are properties of emphasis-blind ingestion, not the format. AT Fiat is single-stance but multi-voice, so
+the single-voice under-routing tripwire never applied (WRITEUP Correction 2). AT Fiat K full run → 7 stories,
+n_constraints 217→225. Side-finding OQ-260 (`_step_commit` manifest staging). Pointers: `1bd57a84`, `69db90a1`, audits/2026-08-03_kritik_ingest/, OQ-259, OQ-260.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-27 — [landed] Cross-author ε probe: 4-leg divergence sorts by channel legibility, not topic heat; twins never ε-harmonized; haiku exact-0.00 is authored
 
 **Files:** audits/2026-07-27_cross_author_epsilon_probe/, prolog/testsets_haiku/, prolog/testsets_flash/, prolog/testsets_kimi/, prolog/testsets_sonnet/
 **Tier:** landed
 
-Commits `90de6e91` (probe) / `bcba5d4d`+`be76062c` (pre-registration, committed BEFORE coding).
-Part 1: over the 957 readings shared by all four twin legs, ε was never harmonized at
-reconciliation (haiku~flash 3.9% identical, mean |Δε| 0.105); author-level means differ
-systematically (kimi 0.589 > haiku 0.565 > flash 0.508 > sonnet 0.490); only 1.0% of readings
-carry identical ε 4-ways. Exact-0.00 ε is an authored value, not a null (haiku 14/960 with
-in-file justification; sonnet 0). Part 2 (blind coding, 7 subagents, seed-pool substrate,
-controls 7/8): top-vs-bottom spread deciles sort by channel legibility (Fisher p=0.023,
-predicted direction), NOT topic heat (p=0.27, reversed); biggest post hoc asymmetry is
-referent-weak items (`none_apparent` 8 vs 1). Instrument note: per-story ε on tacit or
-referent-weak constraints is low-reliability across authors — treat cross-leg ε agreement as
-channel-conditional. Establishes variance, NOT directional bias (needs a non-LLM reference
-leg; operator ruled 2026-07-27 no human ε leg — reader-profile plan steps 2–3 dead unless
-revived). MECHANISM is degenerate (reader-position vs ε-referent ambiguity in the generation
-contract) — see **OQ-258** (witnessed contract defect + pre-specified discriminator); do not
-cite the channel sort as reader-profile evidence until it discriminates. Full method,
-caveats, per-item codes: the audit dir.
+Cross-author ε over 957 shared readings: ε never harmonized across twin legs (only 1.0% identical 4-ways;
+author means kimi > haiku > flash > sonnet); exact-0.00 ε is authored, not null. Spread sorts by channel
+legibility (Fisher p=0.023), not topic heat. Establishes variance, NOT directional bias; treat cross-leg ε
+agreement as channel-conditional. Pointers: `90de6e91`, `bcba5d4d`/`be76062c`, audits/2026-07-27_cross_author_epsilon_probe/, OQ-258.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -5133,48 +3013,24 @@ caveats, per-item codes: the audit dir.
 **Files:** agent/uke_narrative_orchestrator.py, python/tests/test_stage2_contract_extraction.py, ISSUES.md
 **Tier:** landed
 
-Commit `4878df78`; evidence `audits/2026-07-25_oq216_contract_extractor_redesign/`; full
-correction block on ISSUES OQ-216. The 2026-07-13 guard checked header-string-at-position — a
-proxy that failed both directions: blocked four drifted-but-complete Sonnet-5 stage-2 outputs
-(prometheus ×2, quellcrist, ergodocity), and on `the_floating_city_xixi_1784000706` passed while
-over-capturing to EOF — stages 9/10 consumed an 18,266-byte blob as "the contract" and the story
-shipped (run-dir `invariant_contract_output.md` is the witness). Redesign
-(`_extract_invariant_contract_checked`): canonical + drifted headings accepted; bound at next
-same-or-higher heading; EOF-termination always fails (SECTION 0 mandated first); negative
-(no SECTION 1/2/OMEGA LOG) + positive (invariant/falsifier/substrate/inhabitation,
-token-censused over 13 good blocks; `break` deliberately excluded) content assertions.
-Witnesses: 7/7 fixtures; rotation_seven old==new byte-identical; floating_city 18,049→1,693ch;
-prometheus 0→2,159ch; fresh-draw set 3/4 pass (the fail is the no-block shape where fail-loud is
-correct). Standing: drift is Sonnet-5-endemic on floor-primary sources (3/5 prometheus draws);
-OQ-219 clause amplifies, does not cause (ergodocity predates it) — extractor+content-guard is
-the load-bearing layer, prompt fixes are hygiene.
+Stage-2 contract guard redesigned from header-string proxy to content-level extraction
+(`_extract_invariant_contract_checked`: drifted headings accepted, bounded at next heading, EOF-termination
+fails, content assertions); corrects the floating_city false-negative (18,049→1,693ch). Drift is
+Sonnet-5-endemic on floor-primary sources; the extractor+content-guard is the load-bearing layer.
+Pointers: `4878df78`, audits/2026-07-25_oq216_contract_extractor_redesign/, OQ-216.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-25 — [landed] OQ-254 RESOLVED: Q-provenance wired (join key, self-stamp, tracked manifests, standing readout); headline corrected on close
 
 **Files:** agent/c-orchestrator.py, agent/generate_kernel_corpus.py, python/generate_constraint_pl.py, schemas/constraint_story_schema.json, python/run_pipeline.py, python/q_provenance_readout.py, agent/decompose_manifests/, ISSUES.md
 **Tier:** landed
 
-Audit `audits/2026-07-25_oq254_q_provenance/`; commits `01d503aa`/`f1436bd4`/`2d7432a0`/
-`7f29bfea`/`c200fcd2`. The OQ's headline was FALSE as written (marked on the entry, second
-v8-prose inference corrected by code contact): the Q-choice was richly declared
-(selection_reason 2596/2598 axes, deferral_reason 1022/1022, kernel verdict 486/515 over the
-515-manifest census) but unreachable — gitignored, unstamped, unjoined (Pattern 6). Landed:
-(1) `generation_run_id` = manifest filename stem, minted at decompose, threaded through all
-THREE scope-manifest write paths (c-orch `_persist_manifest`, gkc batch decompose, legacy
-`--scope`) into story provenance → `epsilon_provenance/5` arg 4 (schema-optional field —
-never required; `'none'` = declared pre-wiring stratum, NEVER a defect and never backfilled);
-(2) manifest `_provenance` self-stamp; (3) manifests now write to tracked
-`agent/decompose_manifests/<run_tag|flat|decompose>/`, the 515 pre-existing ones archived at
-`archive_pre_2026-07-25/` (archive-not-read-surface; readout token
-`joined_archive_not_authoritative`, never `joined`/`unreachable`); (4) standing
-`q_provenance_readout.py` + run_pipeline Phase 9d (planted two-sided controls every run;
-behavior-preservation witnessed: per_constraint byte-equal over md5-frozen corpus). Close
-records WIRED not JOINED: all 205 live stories `no_run_id_authored`; e2e join graduates at
-the next operator topic run. `_step_commit` extension landed after operator review, amended:
-manifest stages only on join-key match (filename stem == every committed story's
-`generation_run_id`); all non-staged outcomes recorded in `StepResult.data`. Follow-up
-minted: OQ-256 (§3 foreclosure as structure; waits on first exercise of OQ-255's
-hand-enumerated branch).
+OQ-254 resolved: Q-provenance WIRED, not yet JOINED — `generation_run_id` threaded through all three
+scope-manifest write paths into story provenance; manifests self-stamp and write to tracked
+`agent/decompose_manifests/`; standing `q_provenance_readout.py` (Phase 9d). `'none'` = declared pre-wiring
+stratum, NEVER a defect and never backfilled. OQ headline was false as written (corrected on close).
+Pointers: `01d503aa`/`f1436bd4`/`2d7432a0`/`7f29bfea`/`c200fcd2`, audits/2026-07-25_oq254_q_provenance/, OQ-256.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -5182,19 +3038,11 @@ hand-enumerated branch).
 **Files:** docs/seat-theorem-v1.md, docs/deferential_realism_paper_v8.md, docs/the-few-seats-worth-choosing-v2.md, ISSUES.md
 **Tier:** landed
 
-Operator ruling (option 1 + two riders), commit `fdc502ec`. seat-theorem v2.4→v2.5: §1(3)
-signature V = 𝔙_Q (completed to 𝔙_{Q,Π} in §8, which now states the chain Q → Π → σ →
-liveness); §7 seat is the pair (Q, Π); §6.2 type exemption replaced by graded seat-cost
-(foreclosure-set, enumerable) with the guard requirement promoted to the v1.1 gate — carried
-WITH its scope inline as a **standing probe** (rider 1: the gate encodes the claim the
-discriminator tests; one run, engine tokens, n=199 — a future discriminator run that lands the
-other way weakens the gate back toward admission). v8 §6.3 tracks the priced form. The essay's
-site-3 sentence ("commits to nothing the world could refute" — its strongest form) was REWRITTEN
-with an authored replacement paragraph + fourth-pass note (rider 2), not struck. Sweep witness:
-`grep "commits to nothing"` over docs hits only the two strike-records quoting the dead claim.
-Tripwire for future doc cites: **the interrogative exemption is dead law** — do not quote
-"a question commits to nothing..." from memory of pre-v2.5 text; questions price low, not zero.
-Ruling record: ISSUES OQ-253 (resolved, compressed).
+Seat-theorem v2.4→v2.5 adopted (OQ-253 ruled): seat is the pair (Q, Π); §6.2 type exemption replaced by graded
+seat-cost, carried as a standing probe; essay site-3 sentence rewritten. **The interrogative exemption is dead
+law** — do not quote "a question commits to nothing..." from pre-v2.5 text; questions price low, not zero.
+Pointers: `fdc502ec`, OQ-253.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -5202,35 +3050,13 @@ Ruling record: ISSUES OQ-253 (resolved, compressed).
 **Files:** audits/2026-07-25_oq255_seat_cost_measure/, prolog/drl_core.pl, docs/seat-theorem-v1.md, docs/deferential_realism_paper_v8.md, docs/the-few-seats-worth-choosing-v2.md, ISSUES.md
 **Tier:** landed
 
-OQ-253/254/255 minted and OQ-255 executed same day (commits `03e57ec3`, `2fa3eca2`, this one) —
-the seat-theorem Q-upstream-of-Π revision proposal, its Q-provenance extension, and the seat-cost
-measure (gate + grade over foreclosure-sets; kill condition did NOT fire — exhibited Q3/Q5 pair;
-audit has the census, controls, and scope declarations). OQ-253 now rides purely on the operator
-ruling (adopt/reject the three edits + the three-site exemption-sentence sweep:
-seat-theorem-v1.md:138, v8:796, few-seats-v2:31 — the last is the STRONGEST form).
-
-**Two corpus facts worth knowing independent of the philosophy** (manifest
-2026-07-25T07:20:20Z, n=199, ee025a0; slots = constraint × context):
-
-1. **`emerges_naturally=true` does NOT mean mountain.** The true-pole is inhabited by five
-   types — mountain 6, rope 32 (the `drl_core.pl:423` bypass, inhabited), scaffold 18, snare 8
-   (nlwb blocked by `agent_beneficiary` alone), unknown 8. A probe or report treating
-   `emerges_naturally` as a mountain proxy misreads 66/72 of the flag's true-pole slots.
-2. **`coordination_vitality/2` is authored by ZERO stories on all five live legs and
-   kernel_v1** — only the legacy `original_json` archive authors it (grep control ladder in the
-   audit). The dead-coordination piton path (`drl_core.pl:354-357`, clause 1 at `:381-388`) is a
-   live gate over an authored-empty table; ALL 32 live piton slots ride the theater fallback
-   (`:440-448`). Fails closed (dormant, not defective). **Same-day correction (audit §8): do NOT
-   read this as "the engine has no genealogical/drift channel."** The live genealogy surfaces
-   are `founding_problem_status/2` (authored 164/199 live-leg: 89 contested/14 dead/61 live) and
-   `disappearance_verdict/2` (165/199), with the drift conjunction wired at
-   `narrative_ontology.pl:168-170` (`has_mandatrophy_declaration ← fps(dead) ∧
-   dv(world_rearranges)`). A future probe hunting "drift verdict" via `coordination_vitality`
-   alone repeats this session's channel misidentification — check fps/dv first (two-axis lesson:
-   check both surfaces before "engine has no X layer").
-
-Also of record: `per_constraint.classifications` empty corpus-wide (known OQ-148) — type
-censuses must read `per_constraint.perspectives`.
+OQ-255 seat-cost measure delivered (kill condition did not fire). Corpus facts (manifest 2026-07-25, n=199):
+**`emerges_naturally=true` does NOT mean mountain** (true-pole holds five types; mountain only 6/72 slots);
+`coordination_vitality/2` is authored by zero stories on all live legs (dead-coordination piton gate dormant) —
+check `founding_problem_status/2` / `disappearance_verdict/2` before claiming no drift channel.
+`per_constraint.classifications` empty corpus-wide (OQ-148) — type censuses must read `per_constraint.perspectives`.
+Pointers: `03e57ec3`, `2fa3eca2`, audits/2026-07-25_oq255_seat_cost_measure/, OQ-148, OQ-253/254/255.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -5238,51 +3064,13 @@ censuses must read `per_constraint.perspectives`.
 **Files:** prolog/drl_audit_core.pl, prolog/drl_composition.pl, prolog/stack.pl, prolog/constraint_indexing.pl, prolog/config.pl, python/sweeps/bifurcation_sweep.py, docs/design/design_gaps.md, docs/lawvere_glossary.md, ISSUES.md, audits/2026-07-25_oq67_legacy_chi_retire/
 **Tier:** correction-key
 
-Commit `a8ec22f0`. `drl_audit_core.pl` deleted; `constraint_indexing:power_modifier/2` deleted with
-it (sole reader). **The χ = ε × π path no longer exists anywhere in the engine** — every χ in the
-tree is now the canonical sigmoid χ = ε × f(d) × σ(S).
-
-**The correction this entry carries:** OQ-67 posed a two-way fork — (a) last unmigrated caller, or
-(b) deliberately-separate audit path needing a declared-exemption comment. **Both premises were
-wrong.** The path was *unreachable*: `stack.pl` loaded the module with an empty import list, its
-only importer was `drl_composition`, and all five call sites there sat behind `constraint_data/2` /
-`agent_index/2`, both ending in unconditional fail-stubs nothing in the live tree ever asserted.
-Migrating dead code, or exempting a path that never runs, would both have been wrong answers to a
-correctly-posed question. Three long-standing comments compounded this by naming
-**`transition_paths.pl`** as a legacy-path member (`config.pl`, `bifurcation_sweep.py`,
-`lawvere_glossary.md`) — already FALSE at HEAD: it computes `derive_directionality_at → sigmoid_f →
-scope_modifier` and contains zero `power_modifier` references. All three corrected.
-
-**How citations must change:** citing `power_modifier_*` as a live classifier input is now wrong.
-The six params REMAIN in `config.pl:57-62` (specs `config_schema.pl:43-48`) but have **no reader at
-all** — they survive as the calibration anchors the `canonical_d_*` values are fitted to
-approximate. Consequence for sweeps: a null/zero-flip sensitivity result for those six now means
-"no consumer," **not** "no sensitivity" — unperturbable by construction. Pre-2026-07-25 sweep
-outputs that report them as inert are describing a different (still-read) regime.
-
-**Disposal was by product, not wiring** (Build Discipline *Unwired ≠ worthless*): 3 of 4 exports
-were duplicates (`structural_signature/3` ≡ `omega1_audit:determine_primary_gate/11`; `fm_alert` ≡
-`drl_core:type_1_false_summit`; `omega_risk/4` ≡ `drl_core` + `transition_paths`). The 4th was
-unique and is preserved as **GAP-29** — the no-exit corner (ε≈1 ∧ χ≈1), inexpressible because
-`snare` is unbounded above (`drl_core.pl:389-398` gates on three floors, no ceiling). Two defects
-in the deleted code are recorded in ISSUES OQ-67 so they die with it: `fm_alert` bound
-`suppression_score` where `logic.md:749` Rule FM specifies ε (and dropped the `∃I(¬■C[I])` leg),
-and `omega_risk`'s `type_vi` label is Type **I** per `logic.md:3293`. **Out of scope:**
-`omega1_audit.pl` is itself uncalled and retains the surviving χ-only bander — not adjudicated here.
-
-**Method note worth reusing.** The load-bearing witness was the *stub removal*, not the
-reachability probe. While the fail-stubs existed, the predicates were defined-and-failing, so any
-caller built by `call/N`, `=..`, or meta-dispatch — which a `forall` probe structurally cannot see
-— failed silently. Deleting the stubs made them **undefined**, so a post-deletion exit-0 pipeline
-run is a *positive* result rather than a null diff. That property was itself witnessed (KILL #2:
-all six goals throw `existence_error`) rather than assumed. Breadth was bought on the cheap
-instrument: the probe ran against all six corpora (199/960/960/1005/1001/1106, per-process
-controls in each leg), the pipeline pair only on `testsets/`.
-
-**Witnesses:** `per_constraint` byte-identical at n=199 across the run pair (exit 0 both, mtime
-advanced 02:17:58 → 02:20:47, corpus md5 legs re-checked identical); `check_stack` byte-identical
-to a pristine HEAD extract via `git archive` (no worktree); `load_warning_gate` 3/3 allowlisted, 0
-unexpected; `./scripts/gate.sh` GREEN.
+OQ-67 closed: `drl_audit_core.pl` and `constraint_indexing:power_modifier/2` deleted; χ = ε × π exists nowhere.
+**Correction:** the path was UNREACHABLE (callers behind fail-stubs), not an unmigrated caller nor a separate
+audit path; `transition_paths.pl` was never a legacy-path member (three comments corrected). **Citation rule:**
+the six `power_modifier_*` params in `config.pl:57-62` have no reader — a null/zero-flip sensitivity result for
+them means "no consumer," not "no sensitivity"; pre-2026-07-25 sweeps describe a still-read regime. Unique
+product (no-exit corner) preserved as GAP-29; `omega1_audit.pl` not adjudicated. Pointers: `a8ec22f0`, audits/2026-07-25_oq67_legacy_chi_retire/, OQ-67.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -5290,51 +3078,13 @@ unexpected; `./scripts/gate.sh` GREEN.
 **Files:** prolog/narrative_ontology.pl, prolog/signature_detection.pl, ISSUES.md, audits/2026-07-25_oq66_nlwb_filter_cutover/GATE2_REWITNESS.md
 **Tier:** correction-key
 
-**Do not cite the June gate-2 note.** The provenance question OQ-248 raised was RESOLVED by running
-the discriminator (era engine extracted via `git archive`, no worktree). Three arms, A vs C being the
-single-variable isolation:
-
-| arm | engine | corpus | signature | dr_type | shadow |
-|---|---|---|---|---|---|
-| A | HEAD | kernel_v1 (1106) | `coupling_invariant_rope` | rope | rope-0.95 |
-| B | `f600599b` | era testsets (1103) | `natural_law` | mountain | mountain-0.95 |
-| C | `f600599b` | kernel_v1 (1106) | `natural_law` | mountain | mountain-0.95 |
-
-Same corpus, different engine, opposite answer ⇒ **corpus regime REFUTED, engine regime CONFIRMED.**
-The 2026-06-03 read was substantively CORRECT in its own regime. Cause of the change: **OQ-70**
-(`72ec2cdd`, 2026-06-05) removed the `claimed_natural/2` source maxwell's certification rode.
-**The gate-2 premise expired two days after it was ruled, and the entry it licensed was never
-re-checked** — it then operated as certified for ~7 weeks on a void basis.
-
-**RULED (operator, 2026-07-25): KEEP the entry, as a NEW DATED ruling — not a re-citation.** The
-entry was NOT continuously certified 2026-06-03 → 2026-07-25. Recording it as a re-citation would
-hand the next reader a pass that was never re-taken.
-
-**METHOD TRIPWIRE — gate-2 reads must name the DISCRIMINATING surface.** The June pass cited
-evidence that could not discriminate: the PASS case (maxwell) and the HELD case
-(tech_inevitability) carry **identical** ε=0.08 and suppression=0.02, and maxwell-identical shadows.
-Metrics and shadow were **decorative**. The June note's "omegas authored empty" is also factually
-wrong — maxwell authors 11. The real discriminator is **what the omegas are ABOUT**: maxwell's bear
-on physics grounding (is the second law fundamental or emergent); the held case's bear directly on
-agency (*"does deployment require intentional beneficiary strategy?"*) — which is gate 2's own
-question. **Rule now in the two-gate block: state which surface DISCRIMINATES and check it against a
-known gate-2 FAIL; a surface shared with the failing case is corroboration at best.** The host's own
-"no human agent benefits" is admitted as HOST TESTIMONY, not independent evidence — it is authored
-by the story that gains from the release.
-
-**Two OQs minted.** **OQ-251** (Priority 2): post-OQ-70, does ANY path exist by which a paradigm
-natural law certifies `natural_law` absent an explicit story-level claim — *and did OQ-70 intend
-that scope?* Removing an over-broad bait clause and eliminating every route are different rulings.
-If `natural_law_signature` now fires only on explicit declarations, it has drifted from measuring
-**structural naturality** to measuring **authorial declaration**, and every downstream consumer
-inherits that silently. Gates the OQ-248 kill condition. **OQ-252**: rulings carry no back-reference
-to what they license — witnessed twice this session (the reset at 7 weeks, OQ-70 at 2 days).
-
-**`Licenses:` is FORWARD-FACING ONLY (operator ruling, 2026-07-25).** Added when a ruling is created
-or revisited from this date onward; **never backfilled**, no sweep. **Corollary: absence on an older
-ruling means "predates the convention," NEVER "licenses nothing"** — reading a missing field as an
-assertion of no dependents is Pattern 5. First instance is on the re-ruled gate 2 in
-`narrative_ontology.pl`.
+**Do not cite the June (2026-06-03) gate-2 note for `entropic_universe_hypothesis`.** Discriminator (HEAD vs
+`f600599b` on kernel_v1) showed engine regime, not corpus: OQ-70 removed the `claimed_natural/2` source maxwell
+rode, voiding the basis two days after the ruling. RULED: keep the entry as a NEW DATED ruling (2026-07-25), not
+a re-citation. Method rule: gate-2 reads must name the surface that DISCRIMINATES against a known gate-2 FAIL.
+**`Licenses:` is forward-facing only, never backfilled — absence on an older ruling means "predates the
+convention," never "licenses nothing."** Pointers: `f600599b`, `72ec2cdd`, audits/2026-07-25_oq66_nlwb_filter_cutover/GATE2_REWITNESS.md, OQ-248, OQ-251, OQ-252.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -5342,91 +3092,12 @@ assertion of no dependents is Pattern 5. First instance is on the re-ruled gate 
 **Files:** prolog/drl_core.pl, prolog/tests/test_agent_beneficiary.pl, prolog/tests/fixtures/nlwb_controls/, python/run_pipeline.py, prolog/maxent_classifier.pl, prolog/abductive_triggers.pl, prolog/narrative_ontology.pl, ISSUES.md, CLAUDE.md
 **Tier:** tripwire
 
-**THE TRIPWIRE (the reason this is not just history).** **A plain `[stack]` + corpus load leaves
-MaxEnt UNFITTED** — `maxent_dist/3` is empty, `maxent_run_info/3` is empty — and
-**`maxent_entropy/3` / `maxent_top_type/3` FAIL rather than throw** on the missing fact. Witnessed:
-
-```
-MAXENT maxent_dist_facts_after_stack_load=0
-MAXENT sample=abrahamic_covenant__isaac_covenant_reading top=FAILED(no fit)
-ENTROPY FAILED (no exception) -- catch/3 does NOT intercept
-```
-
-Two consequences a fresh instance will otherwise hit silently:
-
-1. **`catch/3` around a MaxEnt read does not intercept the unfitted case.** It fails. A
-   `catch(maxent_entropy(...), _, (H = 0.0))` recovery goal never runs; the enclosing clause
-   just fails.
-2. **Any probe or suite that reads MaxEnt observables under `[stack]` alone measures NOTHING,
-   and a soft-failure mapped to a placeholder makes that indistinguishable from a real
-   result.** This is the defect that made the OQ-66 guard vacuous for its whole life: the old
-   `test_agent_beneficiary.pl` mapped the failure to `no_top` in BOTH arms of a raw-vs-filtered
-   diff, so it compared `[no_top,no_top,no_top,no_top]` against itself and presented as
-   zero-diff. Pattern 6, inside the instrument.
-
-**To read MaxEnt at all:** `maxent_classifier:maxent_cleanup, maxent_classifier:maxent_multi_run(Ctxs, _)`
-first, then ASSERT `maxent_dist/3` is non-empty before any read. MaxEnt is corpus-fitted state
-deliberately OUTSIDE `cache_registry`, so `clear_all_caches/0` does not touch it — a cache clear is
-not a refit. Template: `audits/2026-07-25_oq66_nlwb_filter_cutover/nlwb_diff_harness.pl`.
-
-**Scoped to the class, and the wider claim was CHECKED AND REFUTED.** The suspicion that
-`abductive_triggers.pl`'s six plausible-value fallbacks (`HNorm = 0.0` at `:86,:135,:358,:711,:771`,
-`ShadowTop = unknown` at `:188`) are a live Pattern-6 — an entropy of 0.0 reading as maximal
-certainty — **is not real, twice over.** (a) Those sites are bare `catch/3`, and the reads fail
-rather than throw, so the recovery goal never runs. (b) Every one of those clauses is gated at its
-FIRST goal by `subsystem_available(maxent)` (`:75,:126,:177,:231`), which checks `maxent_run_info/3`
-— empty under a plain `[stack]` load, so the clause fails before reaching the fallback.
-`abductive_triggers.pl` already carries the provenance guard. **No OQ minted for those sites.**
-
-**LANDED (OQ-66 resolved).** `drl_core:natural_law_without_beneficiary/1` now reads
-`narrative_ontology:agent_beneficiary/2` instead of raw `constraint_beneficiary/2` — ruling 63-A,
-operator Q1 2026-07-25. It was the last unmigrated consumer of that class.
-
-**Say the result at the right quantity — "behaviourally free" is the WRONG label and it is the
-one a later reader will reuse.** **ZERO OBSERVABLE DIFF on six legs** (five live + `kernel_v1`),
-under cache-cleared and MaxEnt-refitted arms, with a planted-flip fixture leg proving the harness
-can see a change. **But ONE PREDICATE-TRUTH FLIP** at `maxwell_demon_impossibility` (kernel_v1) —
-downstream-invisible only because it classifies `rope` in both arms. And the no-op is **STRUCTURAL
-on the five live legs** (forced by `registry_hits=0` ⇒ extensional identity) and **CONTINGENT on
-`kernel_v1`** (holds only because one constraint's metrics land in rope territory). Forward
-statement to cite: *no observable change on the checked corpora; the first live constraint carrying
-a registered non-agent beneficiary with snare-range metrics will classify differently than it would
-have pre-cutover.* Consumer surface + declared residue (the tangled_rope block has no dedicated
-fixture — `nlwb` forbids `requires_active_enforcement` by construction):
-`audits/2026-07-25_oq66_nlwb_filter_cutover/RELEASE_NOTE.md`.
-
-**METHOD NOTE (carry forward).** The plan's stop point was specced to fire on a non-zero *diff*,
-but what it protected — the operator's seat on the release note and the consumer re-audit scope —
-is triggered by a *predicate flip*. The flip happened, the trigger did not fire, and the release
-note got written after the commit instead of before. **Key a stop point on the quantity that
-carries the meaning, not the one the harness happens to emit.**
-
-New standing pipeline
-gate `_prolog_agency_gate()`; its FIXTURE pass is what makes it non-vacuous, because the live legs
-carry zero registered beneficiary values and a revert of `drl_core.pl` keeps the live-corpus suite
-GREEN. Break control witnessed: reverting throws `agency_nlwb_set([nlwb_ctl_no_beneficiary])`.
-
-**CORRECTION-KEY rider — the maxwell gate-2 evidence does not re-witness.** The registry entry for
-`entropic_universe_hypothesis` records its gate-2 justification as "MaxEnt shadow 0.990 mountain /
-entropy 0.031" (2026-06-03). The first properly-fitted read of `maxwell_demon_impossibility` on
-`kernel_v1` gives **shadow rope 0.95 / entropy 0.156 / mountain 0.010**, signature
-`coupling_invariant_rope`, `dr_type` rope at all four contexts. Controlled against a degenerate fit
-(same run spans all six shadow types, `mountain-39 … tangled_rope-641`, entropy 0.0011–0.6111).
-**Scope: this says the numbers do not reproduce on `kernel_v1` at HEAD — NOT that the 2026-06-03
-read was wrong.** That read was on the then-live pre-reset corpus, MaxEnt is corpus-fitted, and the
-signature layer has changed repeatedly since; attributing the gap to corpus vs. engine regime needs
-a stage-hash diff, not run. **Not acted on** — re-ruling a `non_agent_beneficiary/1` entry is a
-gate-2 ruling and the operator's seat. Routed to OQ-248 as its opening datum and flagged.
-
-**Ledger.** Both gate-two items close **moot-by-reset** (`technological_inevitability_interpretation`
-absent from all five live legs; the `statutory_debt_ceiling` names in `haiku`/`flash` are new draws,
-not the measured story). Findings relocated, not folded: shadow separability → **OQ-248** (Ω_E,
-GAP-19 cross-link in prose — `Deps:` edges take OQ targets only); (ε, theater) × type census →
-**OQ-249** (Ω_E, gates OQ-90).
-
-**Five live legs, not three** — see the CLAUDE.md Critical Distinctions correction in this session.
-
-Evidence: `audits/2026-07-25_oq66_nlwb_filter_cutover/FINDINGS.md`, commit `1613c3cc`.
+Tripwire promoted (CLAUDE.md Running the System, "MAXENT UNFITTED"): plain `[stack]` leaves MaxEnt unfitted and
+reads fail soft, so `catch/3` does not intercept — refit and assert `maxent_dist/3` non-empty before any read.
+OQ-66 landed: `natural_law_without_beneficiary/1` reads `agent_beneficiary/2`; zero observable diff on six legs
+but ONE predicate-truth flip (maxwell, kernel_v1) — cite as "no observable change on the checked corpora," not
+"behaviourally free." Maxwell gate-2 numbers do not re-witness → OQ-248. Pointers: `1613c3cc`, audits/2026-07-25_oq66_nlwb_filter_cutover/, OQ-66, OQ-248, OQ-249.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -5434,98 +3105,12 @@ Evidence: `audits/2026-07-25_oq66_nlwb_filter_cutover/FINDINGS.md`, commit `1613
 **Files:** prolog/logical_fingerprint.pl, prolog/fpn_report.pl, prolog/giant_component_analysis.pl, prolog/abductive_helpers.pl, prolog/abductive_triggers.pl, prolog/signature_detection.pl, prolog/purity_scoring.pl, prolog/tests/test_purity_bands.pl, prolog/tests/test_purity_absence.pl, python/husk_signature_read.py, python/enhanced_report.py, docs/logic_extensions.md
 **Tier:** tripwire
 
-**The tripwire.** There is now **exactly one** bander named `purity_zone/2` and it is the
-canonical spec one (`logical_fingerprint.pl:614`, logic_extensions.md §2.3). The other three are
-`fpn_report:ep_band/2`, `giant_component_analysis:action_band/2` and
-`abductive_helpers:fpn_band/2`, and they are **not interchangeable with it or each other** —
-different quantities, different cut points. A future agent who unifies them, or who "restores"
-the shared name, reintroduces a defect that fails *silently*: the bands still compute, the
-reports still render, and the numbers are wrong by one cut-point. Convention table with the
-quantity each one bands: `docs/logic_extensions.md` §2.3.1.
-
-**Second tripwire, opposite direction.** All four banders return the SAME `unknown` token, which
-is a literal overlap against the disjointness rule and is **deliberate** — unlike the colliding
-words, `unknown` means the same thing everywhere (input absent or out of range, fail closed).
-Do not "fix" it; doing so undoes the fail-closed guarantee. The guard clause order is also
-load-bearing: `\+ number(S)` must precede `S < 0.0`, because the comparison throws on the atom.
-Exactly 0.0 is a real score, not an absence, and still bands worst.
-
-**What was wrong.** Three modules each defined `purity_zone/2`; three words collided, not the one
-OQ-62 recorded — `contaminated` ([0.30,0.50) vs [0.40,0.60)), `degraded` (<0.30 vs [0.30,0.50)),
-`critical` (<0.30 vs <0.20). With the categorical `contaminated(Reasons)` (now `purity_fail`),
-one word meant four things. All four banders also mapped the −1.0 epistemic-gate-fail sentinel to
-their WORST zone, and two threw `type_error(evaluable, unknown/0)` on the OQ-60 no-data atom.
-
-**Three premise corrections** (detail + witnesses in ISSUES OQ-62 and
-`audits/2026-07-25_oq62_band_vocabulary_fork/CALL_SITE_CENSUS.md`):
-1. *The fork was 4 banders, not 2.* The authoring audit (2026-06-03) never mentions `fpn_report`
-   or `giant_component`, and does not cite `audits/2025-05-15_recon_2/`, which had already
-   recorded three `purity_zone/2` implementations. **Predicts sibling undercounts from the same
-   audit** — treat its other counts as floors, not totals.
-2. *The sentinel path is structurally unfiltered but empirically inert — three claims, three
-   warrants, do not merge them.* **(a)** unfiltered = code read (only the intrinsic is gated).
-   **(b)** no leg exercises it = WITNESSED, six corpora, measured at the bander INPUT, pure
-   `value` on every leg (testsets 153 rows / haiku 492 / flash 668 / kimi 700 / sonnet 930 /
-   kernel_v1 1102). **(c)** *why* = DATA on one leg, NOT traced: IP-absence and EP-absence are
-   set-equal on testsets (28 ≡ 28, membership not cardinality), so the `IP >= 0.0` filter is
-   co-extensive with EP-absence *here*; whether it structurally guarantees exclusion was never
-   traced. Under (c) the path is **unexercised, not unreachable** — the guard's real value is that
-   it converts a data-dependent property into a code-guaranteed one. Do not cite a 0-`critical`
-   count on one leg as evidence about reachability; it is that leg's purity distribution.
-3. *The throw was never loud.* `abductive_engine.pl:145` wraps every trigger in
-   `catch(_, _, true)`, so the `type_error` was already being discarded. Guarding converted one
-   silent path into another.
-
-**Two method traps hit and recorded** (both produced confident wrong answers before the control
-caught them):
-- A reachability probe using the atom `default` as context, instead of
-  `constraint_indexing:default_context/1`, landed off the authored grid: `fpn_run/3` failed and
-  every accessor reported 0 successes — which reads exactly like "the path is unreachable"
-  (OQ-178 dual). The `fpn_run` success count is now the probe's positive control.
-- **In-process multi-leg iteration is unsound.** Retracting `corpus_loaded/0` and
-  `corpus_constraint/1` does NOT retract the `narrative_ontology` facts the testset files
-  asserted, so legs accumulate and `sort/2` masks it behind ID dedup. The tell was kimi and
-  sonnet returning byte-identical counts; re-run one leg per **process**, they differ (700 vs 930
-  rows). Any future multi-leg sweep must fork per leg. **Blast radius is not local: this
-  invalidates any prior in-process multi-leg measurement in this project** — now **OQ-246**,
-  Priority 1, carrying the detection recipe (two distinct legs agreeing to the row is the
-  signature; a contaminated leg reports a SUPERSET, so "found X on leg L" may be "found X on legs
-  1..L"). The six-leg table above was measured per-process AFTER this discovery — verifiable from
-  the numbers, since the in-process run put haiku at 642 rows and the table carries 492.
-
-**The rename check byte-identity could not provide (and the defect behind it).** `fpn_band/2`'s
-only consumer is trigger 6, which fires 0, and `abductive_engine.pl:145` swallows every trigger
-exception — so a missed call site would have left 0 firings, a byte-identical
-`abductive_report.md` and a green gate, exactly as a correct rename does. Closed by
-`trigger6_control.pl`: T6 called directly outside the catch on all 181 constraints → **0
-exceptions**; reach-depth then shows control actually arrives at the renamed goals
-(`:525 fpn_band/2 → unknown`, `:526 one_hop_band/3 → failed cleanly`; a missing predicate throws
-rather than fails, so a cleanly-failing goal resolved). The overlay route was unavailable — both
-blockers are static procedures, so `assertz` raises `permission_error`. `:534`'s `evidence_line`
-key is term data, not a goal, so it is read-verified only. **Incidental:** `:525 → unknown` is the
-Phase-1b guard firing live in the real trigger path (pre-guard `fpn_critical`), so the guard does
-change an intermediate value at the 28 `-1.0` constraints — "inert" is exact about output, not
-evaluation. **The blanket `catch(_, _, true)` is now OQ-247:** all ten trigger firing counts are
-ambiguous between "didn't fire" and "errored," which means the 0-firing count for
-`accelerating_pathology` cited when OQ-62 opened was never a witness of non-firing.
-
-**Straggler class worth remembering.** `python/husk_signature_read.py` parses
-`outputs/fpn_report.md` and gated `proxy_husk` on the literal string `"critical"`. Post-rename
-that matches nothing and reports zero proxy husks — success-shaped, reads like a finding. It is
-**not wired into `run_pipeline`**, so no pipeline diff would ever have caught it; only the
-unfiltered Pass-B token sweep did. Its columns were also named `fpn_zone`/`one_hop_zone` while
-holding `fpn_report` values, i.e. named after the wrong bander.
-
-**Witnesses.** `a2ef8147` (docs) · `a1902cb1` (guard) · `295260e7` (2a renames) · `13877a0c`
-(2b categorical). `test_purity_bands.pl` RED at HEAD (7 failed / 9 passed, both throws captured)
-→ GREEN 16/16 with 7 positive controls. Pipeline exit 0 + mtime advanced at each phase;
-`per_constraint` byte-identical throughout; `fpn_report.md` byte-identical after back-substituting
-the new atoms; the other two reports byte-identical untouched. `structural_purity` verdict mix
-preserved exactly across the rename (purity_fail 151 / inconclusive 35 / inconclusive_nodata 4 /
-pure_coordination 9). purity_absence 7/7, reading-totality 10/10, `[GATE]` GREEN.
-Follow-ons minted: **OQ-244** (scalar identity — do any two band the same quantity?),
-**OQ-245** (is the ≤0.05 excess bar calibrated, or is 96.6% failure the finding?), **OQ-246**
-(in-process leg accumulation), **OQ-247** (blanket trigger catch-all).
+Tripwire promoted (CLAUDE.md Architecture Invariants, "FOUR purity banders"): exactly one `purity_zone/2`; the
+other three banders are not interchangeable; shared `unknown` is deliberate. **In-process multi-leg iteration
+is unsound** (retracting `corpus_loaded/0`/`corpus_constraint/1` does not retract testset facts; legs
+accumulate) — any multi-leg sweep must fork per leg; prior in-process multi-leg measurements are suspect
+(OQ-246). Treat the 2026-06-03 authoring audit's counts as floors. Pointers: `a2ef8147`, `a1902cb1`, `295260e7`, `13877a0c`, audits/2026-07-25_oq62_band_vocabulary_fork/CALL_SITE_CENSUS.md, OQ-244, OQ-245, OQ-246, OQ-247.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -5533,165 +3118,44 @@ Follow-ons minted: **OQ-244** (scalar identity — do any two band the same quan
 **Files:** python/shared/schemas.py, prolog/json_report.pl, python/enrich_pipeline_json.py
 **Tier:** landed
 
-`PIPELINE_FIELDS` now registers `epsilon_provenance` (OQ-205), `fingerprint_shift`
-(OQ-53/GAP-04) and `repair_transitions` (OQ-91), plus the two enriched ε-stability fields.
-**OQ-205 was already RESOLVED (build landed 2026-07-03)** — this was its missing last step.
-
-**The lag is the finding.** json_report.pl emitted all three for ~3 weeks while the schema
-contract did not list them, and the only signal was `validate_pipeline_output`'s "unexpected
-field" drift warning — firing 3× on each of 199 rows, into stderr, every enrich run, noticed
-by nobody. A drift warning that never escalates is a Pattern-6 channel: it distinguishes
-*contract-complete* from *contract-lagging* correctly and then emits both into the same
-ignored stream. **Registering a field in `python/shared/schemas.py` belongs in the same
-commit as the `json_report.pl` emit** — the contract is a consumer of the emit, and Pattern 1
-("a producer is not done until something consumes its output") covers it.
-
-**Nullability method (reusable).** A wrong NON-nullable declaration makes `enrich_pipeline_json
-.py` hard-exit — same failure class as the stale `purity_class` that broke the chain the day
-before. So each declaration was witnessed at two altitudes: emit-site structure (which branch
-can write what) AND branch coverage on the live leg. `epsilon_provenance` non-null because
-`write_epsilon_provenance/2` is a total if-then-else with both arms writing `{...}` (all four
-paths fired: 71 authored / 110 derived / 18 unknown_author); `repair_transitions` non-null
-**by construction** — the emit writes literal `[` / `]` around `write_repair_array`, so no
-corpus can make it null (196 empty / 3 non-empty); `fingerprint_shift` nullable via its
-explicit `FsList = null` arm (`json_report.pl:313`) — that arm did NOT fire here (199/199
-lists), noted because it is the permissive direction and so cannot break a consumer.
-Presence/nullability is emit-structure-determined, not corpus-determined, which is why this
-was not run across the other four legs.
-
-Witnesses (manifest 2026-07-25T05:34:25Z, commit `13877a0`, n=199): both validators 0 errors,
-and **0 unexpected-field drift warnings** on either artifact — the contract is now complete
-w.r.t. what the engine emits.
+`PIPELINE_FIELDS` registered `epsilon_provenance`, `fingerprint_shift`, `repair_transitions` + two enriched
+ε-stability fields after ~3 weeks of un-escalated drift warnings; rule (register in the same commit as the
+`json_report.pl` emit) now in CLAUDE.md Architecture Invariants. Nullability witnessed at emit-site structure +
+branch coverage. Pointers: `13877a0`, OQ-205.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-24 — [landed] OQ-60 consumer sweep came due: `unknown` crashed the trajectory step; Prolog stderr reporting was masking it
 **Files:** prolog/context_profile_mining.pl, python/run_pipeline.py, python/shared/schemas.py
 **Tier:** landed
 
-Pipeline went 47/48 → **48/48** (`python3 python/run_pipeline.py`, exit 0, 28.6s;
-`trajectory ok [3.1s]`, `outputs/context_profile_report.md` 7,125 bytes — previously
-written EMPTY because the step errored).
-
-**The crash (commit `ab748fc6`).** `context_profile_mining.pl:434` read
-`normalize_purity(P, 0.5) :- (P =:= -1.0 ; \+ number(P)), !.` Both disjuncts intend to
-map an absent purity to 0.5, but the guards are in the fatal order — `=:=` evaluates its
-args, so `P =:= -1.0` **throws** on the atom `unknown` before `\+ number(P)` is tried:
-`ERROR: =:=/2: Arithmetic: 'unknown/0' is not a function`, at
-`[trajectory] Computing 16290 pairwise distances`. Reordered (non-number guard first),
-split into two clauses so each OQ-60 token is named at its own site. This is the **OQ-60
-consumer sweep coming due, not a new defect**: `purity_scoring.pl:49-55` introduced
-`Score = unknown` with the comment "propagate `unknown` rather than feeding it to the
-weighted sum (which would throw)" and marked the path "inert until a producer emits
-`unknown`" — a producer has now landed (live corpus: `purity_class` = 153 scored / 35
-gate_fail / **11 no_data**), and this consumer one level down did exactly that throw.
-`normalize_purity/2` is the sole chokepoint (line 426 `PurDiff` is the only purity
-arithmetic in the trajectory path; swept `context_profile_mining.pl` +
-`context_profile_report.pl` for other `Pur*` arithmetic — none).
-
-**Why it was hard to see (commit `55c8b242`).** `run_prolog`'s failure path did
-`result.stderr[:300]`. SWI emits load-time warnings for hundreds of lines before the
-ERROR, so a head-slice is structurally guaranteed to be noise **on every failure across
-all 12 Prolog steps**. The real stderr here was 259,426 chars / 2,311 lines; the head-300
-showed two "Local definition ... overrides weak import" warnings and cut off mid-word, so
-the summary reported a warning and never mentioned the exception that ended the run.
-Added `salient_stderr()`: prefer ERROR lines, fall back to the **tail**, never the head
-(Build Discipline Pattern 6 — a channel that cannot tell payload from noise emits
-noise-shaped output either way).
-
-**Checked, NOT a defect.** `json_report.pl:1347/1349` (`write_one_neighbor`) filters
-neighbor purity with a bare `NP \= -1.0` — no `number/1` guard — where its twin
-`write_contamination_network:1282` uses `number(IP1), IP1 \= -1.0`. `unknown \= -1.0`
-succeeds, so the atom does pass that filter. It is **defended at the emit boundary**:
-`write_json_number/2:2549` has an explicit `unknown → null` clause plus a non-numeric
-catch-all. Verified on output, with the positive control that the site is genuinely
-reached: 26 neighbor-writes involve `no_data` constraints, and all 26 emitted `null`
-(neighbor purity values: 188 float / 28 null / **0 string**). The asymmetry is
-redundancy, not a bug — do not "fix" it expecting a behavior change.
-
-**Open (needs a ruling), not filed as an OQ yet:** `normalize_purity` maps `unknown` to
-**0.5** — a fabricated plausible value inside an HAC distance component (Pattern 6). The
-fix preserved the clause's evident pre-existing intent; excluding the purity component
-and re-weighting when either side is absent would change clustering output. Also unswept:
-~50 other `purity_score/2` call sites across ~15 modules. The loud shape (arithmetic)
-would crash and the pipeline is green, so none of the *reached* sites throw on this
-corpus — but that is "didn't find it," not "isn't there."
+Pipeline 47/48 → 48/48: `context_profile_mining.pl` `normalize_purity` threw on `unknown` (guard order) — fixed
+`ab748fc6`; `run_prolog` failure reporting now uses `salient_stderr()` (ERROR lines, else tail, never head)
+`55c8b242`. `json_report.pl` `write_one_neighbor`'s bare `NP \= -1.0` is defended at the emit boundary
+(unknown → null) — redundancy, not a bug; do not "fix" it expecting a behavior change. OPEN: `normalize_purity`
+maps `unknown` → 0.5 inside an HAC distance (needs a ruling); ~50 other `purity_score/2` sites unswept.
+Pointers: `ab748fc6`, `55c8b242`.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-24 — [landed] OQ-61 CLOSED: header purity/cascade three rulings (severe fraction + type×band tab + gate_fail/no_data split); "purity restates type composition" premise WITHDRAWN; residual → OQ-239/240/241
 **Files:** prolog/json_report.pl, prolog/network_dynamics.pl, python/enhanced_report.py, prolog/tests/test_purity_absence_class.pl, python/tests/test_oq61_network_render.py, ISSUES.md, python/shared/schemas.py
 **Tier:** landed
 
-Commit `ae9b0848`. Three operator rulings on the corpus header, **report/aggregation only** —
-proven additive (behavior-preservation: two changed-code runs canonicalize identical; HEAD-vs-changed
-adds 6 diagnostic keys + per-row `purity_class`, ZERO changed shared values, `network_stability`
-token byte-identical). Q1: header severe **fraction** (four fail-closed branches from clause order)
-replaces the saturated categorical (633/643 severe at absolute threshold 3); shared helpers
-`network_drifting_constraints/2`+`network_severe_constraints/3` extracted (behavior-preserving);
-`severity_by_type` backstop tab (severe total == `network_n_severe`, asserted). Q2: type×band tab
-(render-only, marginal-asserted) headlining the off-diagonal residual. Q3: unscored split into
-`gate_fail`(−1.0)/`no_data`(`unknown`); `malformed`(out-of-range) is a **fail-closed guard-class,
-NOT a fifth token** — the emit halts on it. Reproduces the census sentinel+flip split exactly on
-all four target legs (testsets 46=35+11, haiku 468=466+2, flash 292=212+80, kernel_v1 4=2+2);
-kimi/sonnet fresh. Fixtures: 14 Prolog classifier tests + 16 Python render tests, existing 17
-purity-absence green.
-
-**Correction (operator ruling, escalated call):** the plan pre-registered a rule gating Q1 on
-"the corpus-stability line has no residual signal beyond type composition." It **FAILS across the
-corpus family** — off-diagonal severe mass (severe rope+mountain / n_drifting) > 5% on all six legs
-(scored-denominator: 5/6, only kimi passes); mountain within-type under-severity real on large-n
-legs (flash n=51). The premise is **WITHDRAWN** — do NOT cite OQ-61 as establishing that purity
-restates type composition. The header change stands on **saturation grounds alone** (633/643 is
-information-free regardless), and the residual *strengthens* the ruling's per-component future.
-Nothing implemented reverses. Residual split into OQ-239 (per-component severity home + the rule's
-two defects: no n-floor, unprincipled 5%), OQ-240 (off-diagonal cover-story population — a
-classification/calibration question, not report-text), OQ-241 (`ep_base_severity` fixed-0.70 cut
-type-interaction). Audit: `audits/2026-07-24_oq61_header_purity_cascade/`.
-
-**Follow-ups (both done at operator request, 2026-07-24):** (1) `purity_class` registered in
-`python/shared/schemas.py` `PIPELINE_FIELDS` (non-nullable) + `PipelineConstraint` — commit
-`ae3090d2`, isolated from the operator's uncommitted OQ-205 schema WIP via stash/commit/restore
-(non-overlapping region; verified 0 validation errors, no drift warning). (2) CLAUDE.md updated
-**THREE→FIVE LIVE LEGS** (added `testsets_kimi` 1005, `testsets_sonnet` 1001; disk-verified
-2026-07-24); MEMORY.md `project_corpus_reset_2026_06_05` note refreshed. NB: the operator's
-uncommitted set (`schemas.py`, `validation_suite.pl`, `cs_reading_relation_quarantine.json`,
-`oracle_gap_results.json`) is OQ-205 ε-provenance engine WIP, **not** essay constraint stories —
-left intact.
+OQ-61 closed: three report-only header rulings (severe fraction; type×band tab; unscored split
+`gate_fail`/`no_data`, `malformed` a fail-closed guard-class, not a fifth token), proven additive. **The premise
+"purity restates type composition" is WITHDRAWN — do NOT cite OQ-61 as establishing it**; the header change
+stands on saturation grounds alone. Residual → OQ-239/240/241. Pointers: `ae9b0848`, `ae3090d2`, audits/2026-07-24_oq61_header_purity_cascade/.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-24 — [landed] OQ-152 / OQ-153 / OQ-227 husk bundle CLOSED; `update_authority` field is validated-but-dormant; two unfireable reviver conditions
 **Files:** ISSUES.md, docs/design/design_gaps.md, docs/design/update_authority_rubric.md, prolog/narrative_ontology.pl, prolog/data_validation.pl, prolog/cs_drift_engine.pl, prolog/tests/test_cs_drift_engine.pl
 **Tier:** landed
 
-The three closes (reasoning in ISSUES.md; evidence in `audits/2026-07-24_oq152_seat_crosssection/` and
-`audits/2026-07-24_oq153_step3_blind_pass/`):
-- **OQ-152 disposed** — the per-seat naturalization-collapse cross-section is unfingerprintable:
-  suppression is a constraint-level *gate* (not a seat dial) and the seat-χ ordering is config-fixed
-  by `role→d` (0/158 within-constraint crossings). Spun out **GAP-27** (`agent_power` is inert for
-  seat χ under δ=0).
-- **OQ-153 resolved → (c) decline** the five-condition husk annotation. Two findings drove it:
-  `dead∧frozen = 0/8` under enrichment (the husk conjunction is empty — a *mechanism* for
-  `husk_signature_read.py` K=0), and condition-5 independence is *untested* (the corpus cannot populate
-  non-canon `frozen`; 3/4 shape-test items failed to instantiate the shape — not "proxy," untested).
-- **OQ-227 resolved on C1+C2** — surviving-referent precondition is a structural tripwire
-  (`test_cs_drift_engine.pl terminal_set_pinned`); `acknowledgment_collapse` routed to the standing
-  trigger; `sealed_closure` row OPEN.
-
-**`update_authority` — the item most likely to be wrongly deleted.** A validated institutional field
-(enum `{licensed_revisable, frozen, absent_diffuse}` + authoring token `unauthored`; rubric
-`docs/design/update_authority_rubric.md`) with **ZERO authored facts, no consumer, no generation-schema
-emission — declared-dormant by design** (authored-on-demand by audit passes). Surface = the dynamic
-fact in `narrative_ontology.pl` + validators in `data_validation.pl` (enum/uniqueness/orphan +
-measure-only `inconsistent_update_authority/2`). It is NOT dead schema — provenance is the OQ-153 close.
-Do not remove it as "unused."
-
-**Two UNFIREABLE conditions — reviver documentation, nothing monitors them** (do not read as tracked):
-GAP-28's reopening condition (≥3 non-canon live-foreclosed-amendment instances — only checkable by
-authoring the dormant field) and OQ-227's `sealed_closure` near-miss (no authored referent-dissolution
-signal exists to search on). Both are surfaced only by a **corpus-expansion / generation-scope
-decision**, not a query.
-
-**Pattern for the next instrument build:** *selection on the outcome variable* recurred four times
-across this arc (all caught) — enriching a sample so a needed value is present severs the sample from
-the question. Guard: pre-register a selected-for value as supply-only and exclude it from any test that
-reads presence as evidence; only *absence under enrichment* carries information. Full note:
-`audits/2026-07-24_oq153_step3_blind_pass/RESULTS.md` → "PATTERN FOR THE NEXT INSTRUMENT BUILD".
+OQ-152 disposed (GAP-27), OQ-153 resolved → decline husk annotation, OQ-227 resolved on C1+C2.
+**`update_authority` is a validated-but-dormant field by design — do not remove it as "unused."** GAP-28's
+reopening condition and OQ-227's `sealed_closure` near-miss are UNFIREABLE (nothing monitors them; surfaced
+only by a corpus-expansion/generation-scope decision). Guard against selection on the outcome variable.
+Pointers: audits/2026-07-24_oq152_seat_crosssection/, audits/2026-07-24_oq153_step3_blind_pass/RESULTS.md, OQ-152, OQ-153, OQ-227.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -5699,36 +3163,11 @@ reads presence as evidence; only *absence under enrichment* carries information.
 **Files:** prolog/purity_scoring.pl, prolog/boltzmann_compliance.pl, prolog/signature_detection.pl, prolog/json_report.pl, prolog/network_dynamics.pl, prolog/giant_component_analysis.pl, prolog/maxent_report.pl, prolog/grothendieck_cohomology.pl, prolog/drl_boltzmann_analysis.pl, prolog/context_profile_mining.pl, prolog/tests/test_purity_absence.pl, prolog/tests/test_coexists_fpn_canary.pl, python/enhanced_report.py, prolog/config.pl, docs/logic_extensions.md
 **Tier:** tripwire
 
-OQ-60 deliberate pass completed (rulings R1–R4; commits `bc9bffde`→`d051d06c`; full witnesses in
-`audits/2026-07-17_oq60_purity_absence/*_2026-07-23.md`).
-
-**READ rule (promoted to CLAUDE.md Architecture Invariants):** purity now carries TWO absence
-tokens — engine `unknown` (no-data) and `-1.0` (epistemic-gate-fail sentinel); JSON serializes
-BOTH as `null`. Never coerce either to a number, never average them in, never read `.get(...,0)`.
-`purity_zone(unknown)=unknown`; a `purity_band` of JSON null covers both causes.
-
-**WRITE rule:** a clean/dispositive aggregate over purity (pristine/stable/pure_*) gates at
-coverage 1.0 → distinct abstention token (`inconclusive(no_data)`, `undetermined`); positive
-existentials (contaminated/cascading/drift) fire through unknown members; every descriptive
-purity stat carries `n_scored/n_total` unconditionally (json `diagnostic.purity_n_scored/_n_total`;
-report coverage lines).
-
-**Ordering trap:** atoms sort BEFORE numbers — an `unknown` reaching msort/max_member silently
-heads the list. Guarded at the two cache boundaries (fpn/gc precompute collapse unknown→-1.0 for
-their `>= 0.0` filters); new sorts over purity must guard `number/1` (ordering audit:
-`ORDERING_AUDIT_2026-07-23.md`; tests 6–7 of test_purity_absence.pl).
-
-**Fixture rule:** synthetic test constraints that need SCORABLE purity must now AUTHOR
-`coordination_type` (+ extractiveness) — the engine no longer fabricates a floor (witnessed: the
-FPN canary fixtures and the preflight non-target control both broke on this and were repaired).
-
-**Ripple (declared, attributed):** removing 93 fabricated floors moved corpus-relative layers
-(maxent empirical-profile fits, wasserstein, arakelov, signature_pressure, FPN contamination) —
-headline `classifications` changed on ZERO rows; 12 near-boundary rows flipped shadow
-maxent_top_type, 9 downgraded verdict_join red→yellow via the maxent-divergence alert; 1
-gate-fail flash row lost its fabricated excess_above_floor FCR failure. Scorable-mean purity by
-leg: testsets 0.5450, haiku 0.4916, flash 0.5711 (moved DOWN as predicted — the operator's
-falsifier), kernel_v1 0.4813. Cross-leg scorable means NOT comparable (OQ-236).
+Tripwire promoted (CLAUDE.md Architecture Invariants, "Purity carries TWO absence tokens"): no-data purity is
+`unknown` (JSON null), never coerced/averaged; fabricated `boltzmann_floor_default` removed; fixtures needing
+scorable purity must author `coordination_type`. Ripple: zero headline `classifications` changed. Cross-leg
+scorable purity means are NOT comparable (OQ-236). Pointers: `bc9bffde`→`d051d06c`, audits/2026-07-17_oq60_purity_absence/, OQ-60, OQ-236.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -5736,53 +3175,13 @@ falsifier), kernel_v1 0.4813. Cross-leg scorable means NOT comparable (OQ-236).
 **Files:** blog/2026-07/hearts-of-glass.md, blog/2026-07/implied_machine_reader.md, agent/analysis/originals/machine_reader.md, prolog/cs_drift_engine.pl, docs/commitment_systems/type_b_adjudication_2026-07-23.md, docs/debugging_philosophy.md, ISSUES.md
 **Tier:** correction-key
 
-Two rulings from a Claude-web planning conversation (2026-07-23), landed to substrate.
-
-**1. *Hearts of Glass* (`blog/2026-07/hearts-of-glass.md`, commit `50d7ddab`) sits OUTSIDE
-the narrative_transform/uke pipeline — do not cite it as pipeline output.** The conversation's
-kill condition ("a stage-1 constraint spec or a .pl behind it locally would refute this") was
-run this session and does NOT fire. Witness: no `agent/narrative_transform/uke/hearts*` run
-dir, no `originals/`/`stories/` entry, no `prolog/testsets/*.pl`, no `json/` spec; positive
-control `quellcrist` found across all those surfaces, so the probe finds pipeline artifacts.
-Corroborated three ways by the operator: (a) not written with agent/uke-narrative (where a uke
-artifact would appear); (b) the process leaves a characteristic artifact shape (uke run dir +
-`source_story.txt` + staged outputs) the story lacks; (c) the pipeline requires a seed — the
-story's actual seed was a conversation about human hibernation. **Distinction to preserve:
-"the system" (Prolog/uke) ≠ LLM assistance** — the commit carries a Claude co-author line, so
-model collaboration happened; pipeline involvement did not. Operator framing: "the system is
-my creating Prolog that thinks like I do." FLAG RESOLVED same day (operator authorized the
-edit): the provenance sentence — "from this site's pipeline — grown ... through the
-multi-model process" — corrected in BOTH copies (`blog/2026-07/implied_machine_reader.md`,
-the later revision staged to publish, and the older draft
-`agent/analysis/originals/machine_reader.md`) to affirm multi-model involvement while denying
-pipeline involvement. The story remains OQ-227's *test-rig* (the 2026-07-18 entry below).
-Sharper description than "outside the system" (operator, same day): the story is an
-*instrument* for the thing the engine cannot yet formalize — `acknowledgment_collapse` (the
-ratifying authority that can no longer tell faith from its performance) is the Keeper's
-terminal state near verbatim. Not pipeline output; aimed at the pipeline's frontier.
-
-**2. Commitment Systems classified: a refinement on Type B, by the fix-identity criterion
-(operator ruling) — full adjudication in
-`docs/commitment_systems/type_b_adjudication_2026-07-23.md`.** Types are individuated by
-their FIX, not their generating mechanism ("drift-generated" labels the A bucket, doesn't
-gate entry; frame-fixing passes trivially-and-uninformatively on a drifting institution,
-which is not a confused reasoner). The refinement precisely: debugging_philosophy's Type B
-silently assumed the reviser exists (Russell→ZF, Liar→Tarski); drop that and B splits into
-revisable-B vs **blocked-B** — Commitment Systems is the theory of blocked-B, the five
-patterns its map. A proposed "Type D (extraction-generated)" collapses into B (standing is
-constitution-level). Two marked open notes in the adjudication file: the Euclid exception's
-seat at axiom-set choice, and remedy-identity making the framework a theory of repair rather
-than drift. **Round-2 sharpening (same day, adjudication Addendum 1): blockage is a GATE on
-remedy execution, not a type** — restoring standing is the enabling condition for running a
-fix, not a fix (nobody resolves Sorites by acquiring authority); trifurcation stays at three;
-Commitment Systems is the theory of the gate; Stage 0 in precise form = "does an agent exist
-who can execute the fix and wants to." **Round 3 (Addendum 2 + OQ-235 minted):** three-valued
-gate proposed, unruled (vacancy/capture/bandwidth — treatments disjoint: build authority /
-change incentives / add throughput); the §5.9 closable-by-citation check returned the
-OPPOSITE of the Euclid case — v8:700–706 names the same wall (acknowledged bit authored-not-
-detected, evidence thinnest where formation completed) as its own honest residual. The open
-capability question — a detected (vs authored) acknowledgment surface via self-account/
-non-report-practice divergence, plus conversion-rate predictors — is **OQ-235**.
+**Correction 1: *Hearts of Glass* (`blog/2026-07/hearts-of-glass.md`) is NOT pipeline output — do not cite it as
+such.** Model collaboration happened, pipeline (Prolog/uke) involvement did not (witnessed with a positive
+control); provenance sentence corrected in both essay copies. It remains OQ-227's test-rig. **Correction 2:**
+Commitment Systems is a refinement of debugging-philosophy Type B (blocked-B), not a new type; blockage is a
+GATE on remedy execution, not a type; trifurcation stays at three. Detected-acknowledgment capability → OQ-235.
+Pointers: `50d7ddab`, docs/commitment_systems/type_b_adjudication_2026-07-23.md, OQ-227, OQ-235.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -5790,224 +3189,43 @@ non-report-practice divergence, plus conversion-rate predictors — is **OQ-235*
 **Files:** docs/deferential_realism_paper_v8.md, docs/deferential_realism_paper_v6.13.1.md, ISSUES.md, audits/2026-07-23_oq232_falsifier_redesign/
 **Tier:** correction-key
 
-**Headline: Axiom 2's empirical anchor currently has no runnable falsifier: the E-arm is
-instantiable on its categorical read (its magnitude criterion is sub-resolution at the
-powerless position the kill names, on realistic rating scales) but refutes only (Axiom 2 ∧
-no P-channel adaptation); the P-arm is specified and uninstantiated — sign-discriminating
-only positive-vs-flat at realistic instruments, so its instantiation spec is a floor-free or
-fine-resolution measure. Do not cite either paper's pre-amendment wording as the
-falsifiability warrant.**
-
-Arm bookkeeping (below the headline, not in place of it). OQ-232 rev-4 redesign landed
-(commit `e9ab87ac`; probe + writeup in `audits/2026-07-23_oq232_falsifier_redesign/`): the
-single confounded kill (controlled information-access and position, not preference
-adaptation) replaced by two scoped falsifiers, each refuting an explicit conjunction —
-E-arm 2×2 Cell 4 (position-matched inside/outside cohorts; candidates: FTC non-compete
-window, H-1B portability, plant closures with pre-period surveys); P-arm sign read
-(position change at held entrapment; candidates: promotion studies, union-officer
-elections, tenure cases; OPEN-instantiation). Probe findings that scope any future
-citation: (a) the cancellation band's lower edge is −23.6% of the axiom's own P-slope and
-the band is UNBOUNDED ABOVE at 7-point resolution — the bounded scale floors the
-inversion, so the sign table's negative row is unreachable under proportional adaptation
-(flat = axiom-false ∨ cancellation ∨ dominant-adaptation-floored); (b) the E-arm magnitude
-criterion's 1× bound sits below one 7-point scale step at every held position and its
-3×-inflated bound crosses resolution at mid-slope positions — the 1×–3× indeterminacy is
-live; the criterion is licensed only under an approximately linear reporting channel.
-Part B: Axiom 7's falsifier carries the same confound class (PRESENT per pre-registered
-criterion); its v8 kill is now conditioned on structural witnesses (consistent negation,
-present beneficiary, §5.9) via explicit cross-reference. Old falsifier text survives only
-in archived v6.x versions and docs/v8/foundations/ snapshots — historical records,
-contained by pointer, not amended. Class tracking: OQ-234 (evidentiary-bridge class;
-channel enumeration partially discharged — site indices are exactly {P, T, E, S}, only
-{P, E} adaptation-indexable; open question sharpened to index-set completeness).
+**Axiom 2's empirical anchor currently has no runnable falsifier:** the E-arm is instantiable on its categorical
+read but refutes only (Axiom 2 ∧ no P-channel adaptation); the P-arm is specified and uninstantiated. **Do not
+cite either paper's pre-amendment wording as the falsifiability warrant.** Falsifiers rescoped in v8 §9.5 +
+v6.13.1:88; Axiom 7's kill now conditioned on structural witnesses. Class tracked as OQ-234.
+Pointers: `e9ab87ac`, audits/2026-07-23_oq232_falsifier_redesign/, OQ-232, OQ-234.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-23 — [landed] Recall limit + borrowed-example rule (uke_write §5.4, OQ-233); Axiom-2 falsifier confound (OQ-232); perspectival-gaps essay landed (blog/, GAP-04/06 notes)
 **Files:** agent/uke_write_v2.2.md, ISSUES.md, blog/2026-05_or_before/diagnostic_value_of_perspectival_gaps.md, docs/design/design_gaps.md
 **Tier:** landed
 
-Day's three verified Claude-web critiques, each landed at its right altitude: (1) **OQ-232** —
-Axiom 2's falsifier (v8 §9.5 / v6.13.1:88) is confounded by adaptive preference (controls
-information-access and position but not preference-adaptation-from-entrapment, a mechanism the
-framework itself models); candidate repair is perturbation-shaped (hold position, vary
-entrapment) per docs/the_perturbation_principle.md; papers' kill condition not citable as
-falsifiability warrant until amended. (2) **Perspectival-gaps essay** (2026-02-11, was
-published-never-landed) → blog/; three-feature test → GAP-06 as upstream
-diagnostic-vs-erroneous pre-filter (GAP-06's stale "Deferred" corrected — router was built
-2026-06-20 via OQ-55); GAP-04 population-layer note, operator-framed as generative not factual
-(orbit = computed attitude-range; whether assigned position moves authoring routes to
-OQ-73/OQ-228). (3) **OQ-233 + uke_write §5.4** — verification is precision-shaped
-(draft-as-query-source; fresh reader inherits the seat from the artifact; recall needs a
-different question, not a different reader); borrowed-example rule (query the example in its
-home field) landed as protocol with checklist items + §6 "Corpus consulted" declaration
-(essay-layer sibling of OQ-230's coverage field); pattern claim pre-registered off n=2 with the
-reviewer's kill condition and the egocenter probe recorded before running. §5.4 placement chosen
-to keep the OQ-185 uke_write:180 anchor stable (verified).
-
-**OQ-233 probe RUN same day (n=1 datum, operator's separate-corpus seat; load-bearing citation
-independently spot-verified here via WebSearch — the one external element per the declared
-seam).** Scored precisely: the borrowed-example rule **HIT on location** (counterexample at the
-import point, in vision science's home field, as predicted) and **MISSED on substance** (the
-pre-registered egocenter-shift hypothesis was half-wrong; the real counterexample is Erkelens &
-van Ee, Vision Research 2002, "sometimes inappropriate, always irrelevant" — the cyclopean eye as
-theorist's bookkeeping, not brain-synthesized, which would degrade the essay's Type-B isomorphism
-to analogy). But home-field-UNSETTLED (Ono/Mapp/Howard counter-camp, 20+ yrs unconverged,
-verified), so by the essay's own persistence-criterion the honest move is retype settled→live and
-take persistence as support FROM the borrowed field. **Repo exposure corrected:**
-`docs/cyclopean-point.md:12` typed binocular-vision facts as `bedrock`; added a marked grounding
-correction (geometry stands; the *manufacture* claim the isomorphism rests on is home-field
-contested, not bedrock) — annotation, not rewrite, matching the essay's own declaration
-discipline. **Fork noted (not annotated):** `agent/analysis/originals/cyclopean-point.md` is a
-variant copy (different header/subtitle) carrying the same 7 manufacture/isomorphism references;
-left as analysis-input material (originals/ = sources to analyze, operator 2026-07-23), NOT
-canonical — the canonical doc cited by `unknown_reading_review.md` + the perturbation principle is
-`docs/cyclopean-point.md`. If the originals copy is ever promoted, carry the correction.
+Three Claude-web critiques landed: OQ-232 (Axiom-2 falsifier confound); perspectival-gaps essay → blog/ with
+GAP-04/GAP-06 notes; OQ-233 + uke_write §5.4 borrowed-example rule. OQ-233 probe (n=1): rule hit on location,
+missed on substance; `docs/cyclopean-point.md:12` grounding correction added. If the
+`agent/analysis/originals/cyclopean-point.md` copy is ever promoted, carry the correction.
+Pointers: OQ-232, OQ-233, OQ-185.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-22 — [landed] uke_write v2.1→v2.2 (Forecast Register) + uke_score v0.1 companion rubric + OQ-229 minted (pre-registered fragility-bias hypothesis)
 **Files:** agent/uke_write_v2.2.md, agent/uke_score_v0.1.md, agent/analysis.py, quick_start.md, agent/manual/prompts.md, docs/technical/generator_emission_map.md, ISSUES.md, issues/INDEX.md
 **Tier:** landed
 
-Operator-relayed review feedback on the planned essay-archive grading pass (scoreability is
-authored, not conferred by time; mechanism-ID and magnitude-estimation fail independently;
-fragility-bias hypothesis + kill condition) was landed as: (1) **uke_write v2.2** — renamed
-from v2.1 (single-file lineage convention; `git mv`), adding §1.6 Scoreable Prediction
-Requirement, §6.1 machine-extractable `FORECAST REGISTER v1` YAML block (two-column
-mechanism/magnitude pairs, absolute dates, named resolvers, `p_essay`+`p_baseline`,
-fragility/stability direction tags), §5.7 Scoreability Gate, F-UNSCOREABLE-PREDICTION;
-(2) **`agent/uke_score_v0.1.md`** — the register's consumer, a standard rubric a subsequent
-model applies to the register block alone (producer+consumer in one change per Build
-Discipline Pattern 1); (3) **OQ-229** — both arms (forward instrument landed-unwitnessed;
-retrospective triage-then-grade pass not started) + the pre-registered hypothesis and kill
-condition, recorded before any grading run. All 8 live `uke_write_v2.1.md` references updated
-(analysis.py:4,80 hardcoded load path; quick_start; manual/prompts; generator_emission_map;
-OQ-185's three citations — its `:173` scaffold-row line anchor verified still valid post-edit,
-and its `grep suppression_requirement` empty-witness still returns 0). Audit-dir references
-left historical. **Protocol change is under model-swap discipline: unwitnessed until the
-first v2.2 essay run passes the §5.7 gate on real output** (OQ-229 graduation step).
-Checks: issues_status 229/0 malformed, omega check 0 problems, index regenerated fresh.
-
-Same-session extension (still v2.2 — landed unpushed/unwitnessed, so extended rather than
-bumped): **§2.4 Tensegrity Architecture for the multi-seat essay** (from the operator's
-stereo-pair essay design cycle) — seats as compression struts at measured strength (χ),
-declared disparities with kill conditions as the tension net (§1.4 extended to disparities;
-tensegrity-without-tension = both-sides filler), no privileged front (author's seat declared
-as one strut), hydrostatic local commitment (declared/costed/temporary, emits a Forecast
-Register pair when outcome-shaped). §2.3 scoped as the convergent mode with an explicit
-mode-choice rule; §1.5.2 gauge-variant bullet routes to §2.4 (same-line edit — the
-uke_write:173 scaffold-row anchor re-verified intact); new F-MANUFACTURED-CENTER
-anti-pattern (seatless synthesis voice / fake tensegrity). Aligns with OQ-101
-(plurality collapses by form) and the verdict-omits-seat finding.
-
-Third same-session extension — **§2.4 absent-strut provenance rule** (consumer-found: the
-writing model, applying §2.4 live on Draft 4, hit the gap that a seat nobody authored
-renders at a χ magnitude as if measured — beneficiary seats inference-only, `powerful=0,
-organized=0` — so the χ spread over present struts presents as a complete stereo picture).
-Fix is the Build Discipline spine applied at the essay layer (carry the provenance bit with
-the value; h1-null rule analog): per-strut provenance measured/inferred/absent;
-flat-without-measured = UNDETERMINED (two indistinguishable causes: genuinely-flat vs
-suppressed-below-hearing); absent struts named in-body; eye-selection decision attributed.
-Plus F-ABSENT-STRUT anti-pattern + a §6 metadata "Strut provenance" line so the declaration
-can't be silently skipped. uke_write:173 anchor re-verified.
-
-Consumer round-trip refinement (same session, writing model's correction accepted): the
-attribution clause was a defect as first written — "attribute the eye-selection decision"
-invited laundering a method-side absence (the author's own sourcing limits) into a
-world-side suppression claim, re-importing the verdict through the provenance rule. Amended
-to method-level attribution only; world-side cause = a second undetermined one level up
-(suppressed eye and unsourced eye present identically from the author's seat). §9 now also
-scopes the rule plainly: representational fix, not epistemic (makes the writer say they
-can't tell; doesn't let them tell). NOT added, deliberately: a rule against the
-second-order no-seat pose (scrupulous UNDETERMINED-tagging as a reconstructed
-view-from-nowhere) — the writing model flagged it as its own likeliest Draft-4 failure and
-correctly called it writer-vigilance, not protocol; carried here as a Draft-4 REVIEW
-watch-item instead of an over-promoted rule.
-
-Sibling-protocol propagation (same session, operator request): **uke_think v1.1→v1.2** —
-new §4.4 Multi-Seat Architecture (tensegrity import: positions as struts at argued
-strength, kill-conditioned disparities, writer's position as one declared strut, declared
-flattening w/ falsifier + Forecast Register pair when outcome-shaped) + position-provenance
-rule (occupied/constructed/absent; silence = UNDETERMINED between no-objection and
-never-occupied — §0's counterexample principle made structural) + §8 multi-seat gate +
-F-MANUFACTURED-CENTER; **uke_opinion v1.3→v1.4** — tensegrity NOT imported (the verdict
-form is the protocol's purpose); instead §1.5 "The Declared Flattening": collapse legit
-only when indexed to a named seat where readings are position-indexed, falsifier attached,
-consensus-absence ≠ assent (absent seat attributed to citation base, method level), plus a
-routing rule (divergence-is-the-finding → UKE_THINK §4.4 / UKE_W §2.4); stray trailing
-fences removed. Versions are in-file only (filenames unversioned, no code loads them);
-essays' historical UKE_META stamps naming v1.1/v1.3 left as provenance records.
-
-Second consumer-found correction (Draft 4 → Draft 5, operator-relayed): the writing model
-put χ values in prose while claiming Mode B — §2.4's "rendered at its measured strength
-(χ magnitude)" read as a Mode B exception. Closed in uke_write v2.2: χ calibrates prose
-intensity, the number never appears; §5.5 checklist hardened (χ magnitudes named; "§2.4 is
-not an exception to Mode B"). Plus three additions from the same failure: the **Rashomon
-rule** in §2.4 (+ uke_think §4.4) — integration lives in the READER; seats are inhabitable
-accounts, not exhibits; a reconciling fifth voice is the manufactured center returning;
-depth-fusion (single recoverable answer) reserved for hydrostatic joints with a named
-resolver — the stereo-pair geometry over-promised fusion where no fact-of-the-matter
-exists; the **replicate-stability rule** (§1.5.2): run-stability/spreads are evidence about
-the authoring (authored corpus + engine determinism), never about the world — the
-essay-layer form of the report-scalars-are-not-measurement finding; and
-**F-ENGINE-AS-TRUTH** (auditing the reports instead of writing the story the reports
-pointed at). Register placement question answered from the existing §6 rule: trim from the
-public copy at will, the ARCHIVED essay copy retains the register (single carrier — a
-separate scoring file would fork the artifact, Pattern 2).
-
-Third reviewer-found correction (Draft 6, second-Claude review, operator-relayed):
-**snapping was ungoverned** — the Rashomon rule gives the writer authorship of every
-account, so any account can be scripted to self-destruct and the collapse looks inevitable
-rather than sound (witnessed: the grower seat's margin-claim silently swapped for a
-refutable floor-claim, concession ventriloquized, under form-pressure to snap something).
-uke_write §2.4 snapping rules landed (fired pre-stated kill condition only; engage the
-seat's stated claim; holder-signs-whole-account test; zero snaps = complete; like joints
-on the same missing resolver share status) + F-VENTRILOQUIZED-CONCESSION; the agency line
-(discretion ≠ constraint; symmetric form must not launder operators into weather — the
-"no one is responsible" view-from-nowhere via equal treatment); the shared-instrument
-convergence rule (plurality as fingerprint of a missing resolver; per-instance attribution
-of instrument retirements, no coordinator inferred from the pattern); "the architecture is
-scaffolding too" (frame machinery invisible to the reader; excess frames dropped).
-uke_think §4.4 mirrored compactly (earned snaps + agency line). Essay-side calls NOT made
-here (operator/writer's): monopsony-commit vs hold-open on the grower joint — the
-like-joints rule now forces consistency either way — and the measurement-destruction
-reframe for Draft 7.
-
-Claude-web ENGINE critique (emotives.md run) verified per agent-inventory discipline —
-scorecard 1 confirmed / 1 refuted / 1 sharpened / 1 rerouted: (1) CONFIRMED missing
-`golden_rule_consistency_reading` (mandated by the kernel's own decomposition note at
-authority_vacuum_incommensurability.pl:262; both siblings dangle cs_reading_relation edges
-to it) → **OQ-231** (P2; also records the REFUTED half so the fix isn't executed);
-(2) REFUTED "flat control not registered to its kernel": flat_control_of/2 present
-(…flat_control.pl:110), 17/17 corpus-wide, and cs_kernel_id-on-flat-controls is excluded by
-the 2026-06-05 operator ruling; (3) SHARPENED "no source-provenance field":
-`provenance.source_essay` EXISTS and is emitted (generate_constraint_pl.py:856) but reads
-`'unspecified'` in all three stories despite the run being invoked with the source file as
-argv — no filler, no consumer, no coverage field (source's self-declared skip at
-emotives.md:7) → **OQ-230** (P3); (4) REROUTED "showing-face field unauthored": the
-declared-vs-concealed instrument exists on the CS axis (cs_drift_ack_witness); topic-run
-stories author 0 cs_* facts — OQ-223-class question, recorded in OQ-230 cross-refs, not
-re-minted.
+uke_write v2.1→v2.2 (Forecast Register, §5.7 Scoreability Gate) + `agent/uke_score_v0.1.md` consumer; §2.4
+tensegrity/absent-strut/Rashomon/snapping rules and sibling uke_think v1.2 / uke_opinion v1.4 propagation.
+Protocol change is unwitnessed until the first v2.2 essay run passes the §5.7 gate (OQ-229). Engine critique
+scorecard: OQ-231 (missing golden_rule reading) and OQ-230 (`provenance.source_essay` unfilled) minted.
+Pointers: OQ-229, OQ-230, OQ-231, OQ-185.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-20 — [landed] Kimi-k2.6 twin COMPLETE at n=1005; five-leg cross-model comparison
 **Files:** prolog/testsets_kimi/, json_kimi/, prolog/beta_processed_kimi.txt, agent/run_no_scope_kimi.py, python/audits/five_leg_twin_comparison.py, audits/2026-07-20_five_leg_twin_comparison/
 **Tier:** landed
 
-The balance-blocked full run (below) was completed after a recharge landed. **Key operational
-finding: batch tail latency is batch-SIZE dependent.** A 350-request batch stalled at ~332/350 for
-hours (30 reqs stuck at +2/hr, rode toward the 24h window); **335/336-request batches completed
-335/335 and 336/336 with NO stall.** So keep kimi batches ≤ ~335. **Cancel returns completed rows**
-in the output file (output_file_id populates on cancel) — `--resume-batch <id> --n <same>` harvests
-them with no regen; used once to recover 329 from the stalled 350-batch. Path to full n=1005: pilot
-5 + harvest 329 + round-1 335 + round-2 336. Actual cost ~$0.043/story batch (round-1: $14.3/335);
-balance drew ~$65 total from the ~$150 recharged pool. `testsets_kimi/` is now the FIFTH full leg.
-
-**Five-leg comparison** (`audits/2026-07-20_five_leg_twin_comparison/`, all 5 legs classified at one
-HEAD `9c226e8`): (1) **kimi-k2.6 is strikingly homogeneous — 63% of stories in H¹ band-3** (vs
-26–34% others), N-invariant (63% at both n=334 and n=1005) — the sharpest single-model signature.
-(2) **H¹ obstruction is overwhelmingly model-dependent**: across 957 shared seeds, all-4 twins agree
-on h1_band only 14.5% (maxent type 35.1%) — empirical support for seat-indexed verdicts. (3)
-**CORRECTION:** the partial-N (334) "kimi is cleanest, 0.3% red" claim was a first-334-seeds artifact
-— at full N kimi red% = 2.7%, comparable to sonnet/haiku. Lesson: marginals over a non-random slice
-mislead; paired agreement rates were N-stable. sonnet remains the type outlier (only tangled_rope >
-snare leg, high piton).
+`testsets_kimi/` complete at n=1005 (fifth full leg); keep kimi batches ≤ ~335 (runbook). Five-leg comparison at
+`9c226e8`: kimi-k2.6 63% H¹ band-3; all-4 twins agree on h1_band only 14.5%. **Correction:** the partial-N "kimi
+cleanest, 0.3% red" claim was a first-334-seeds artifact (full N: 2.7%). Pointers: `9c226e8`, audits/2026-07-20_five_leg_twin_comparison/.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -6015,38 +3233,11 @@ snare leg, high piton).
 **Files:** agent/run_no_scope_kimi.py, prolog/testsets_kimi/, json_kimi/, prolog/beta_processed_kimi.txt, docs/technical/bulk_corpus_generation.md
 **Tier:** correction-key
 
-Resuming the Kimi twin after a machine restart (prior instance's `testsets_kimi/` etc. were empty
-by design — the 5 pilot stories had been relocated to `testsets/`, 2026-07-18 entry below).
-**Corrects two claims from 2026-07-18:**
-1. **Batch is NOT account-blocked — it was MODEL-gated.** `POST /v1/batches` returns **200 on
-   `kimi-k2.6`**; `kimi-k2.7-code` and `kimi-k3` 404 "resource_not_found". The 2026-07-18 "account-
-   level block" tested only the two non-eligible models. Live-verified 2026-07-19 (our pilot batch
-   `batch_6a5d1f28…` completed 5/5). `completion_window` must be an h-unit Go duration ("24h"; "1d"
-   rejected). Twin **retargeted to `kimi-k2.6` --batch** (DEFAULT_MODEL).
-2. **k2.6 is reasoning-HEAVY too**, NOT the "cheaper non-thinking / fairer twin" the k2.7-code note
-   assumed. Measured k2.6 batch: **input ≈29.6k / output ≈15.5k tok/story, of which ~11.7k are
-   reasoning tokens** (prompt caching fires, ~28.7k cached in). Stays a *thinking-model* twin.
-
-**Bug fixed (was actively billing):** Moonshot's batch output rows carry `response.status_code == 0`
-on SUCCESS (not 200), completion in `body`, null row-level `error`. The driver gated on
-`status_code == 200`, so it **rejected all 5 valid results and auto-looped into a 2nd batch**
-(cancelled before it billed inference). Fixed in `_batch_row_to_result` (gate on payload, not
-status_code) — **do not reinstate a `== 200` check.** Added `--resume-batch <id>` (reprocess a
-completed batch, no regeneration); used it to recover the already-paid pilot → **5/5 into
-`testsets_kimi/`, classify_corpus GREEN on model kimi-k2.6, h1_band populated (2,3,3,3,5)**. Also
-`_api_key()` now accepts `KIMI_API_KEY` (the .bashrc export) as well as `MOONSHOT_API_KEY`.
-
-**Full-run attempt BLOCKED on account balance (2026-07-19).** With a spend-go, the full 1000-seed
-run was launched. Two mechanical issues found + fixed: (a) Moonshot `/files` hard limit is **100 MB**
-and each request inlines the ~139 KB prompt, so a 1000-request jsonl is ~143 MB → 400 "File size is
-too large"; fixed by size-chunking `run_batch` into <90 MB batches (`_chunk_lines`; 1000 → 630+370;
-commit d92b3cb7). (b) The 630-request batch then **failed on `failed_precondition: user has
-insufficient balance`** — Moonshot reserves cost against `max_tokens` (32000), and the reservation
-for 630 requests exceeds the account's **available_balance = $51.85** ($50 cash + $1.85 voucher). The
-370-request batch cleared the reservation but was cancelled for a clean slate. **The full ~1000-story
-k2.6 batch needs a recharge** (reservation ~$82–140 at max_tokens=32000; ACTUAL spend lower since
-output ≈15.5k vs reserved 32k). Kimi leg stays at **n=5** until funded. Resume after recharge: one
-clean `--batch` run (ladder skips the 5). Balance endpoint: `GET /v1/users/me/balance`. Runbook §7b.
+**Corrects 2026-07-18:** (1) Moonshot batch was MODEL-gated, not account-gated — `POST /v1/batches` returns 200
+on `kimi-k2.6`; twin retargeted to k2.6. (2) k2.6 is reasoning-heavy (~11.7k reasoning tok/story), still a
+thinking-model twin. Batch rows carry `status_code == 0` on success — **do not reinstate a `== 200` check**
+(runbook). `/files` 100 MB limit → size-chunked batches. Pointers: `d92b3cb7`, runbook §7b.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -6054,36 +3245,10 @@ clean `--batch` run (ladder skips the 5). Balance endpoint: `GET /v1/users/me/ba
 **Files:** agent/run_no_scope_kimi.py, prolog/testsets_kimi/, json_kimi/, prolog/beta_processed_kimi.txt, docs/technical/bulk_corpus_generation.md
 **Tier:** landed
 
-New Moonshot/Kimi twin driver `agent/run_no_scope_kimi.py` (same Anthropic-result-shaped shim as
-`run_no_scope_gemini.py`; reuses `build_cached_messages` + `process_batch_results` from the canonical
-`agent/generate_kernel_corpus.py`; dest `testsets_kimi/` + `json_kimi/` + `beta_processed_kimi.txt`,
-registry scoped to the kimi dir per runbook §6). **Pilot (5 seeds, sync) PASSED:** 5/5 valid `.pl`,
-engine-load OK, `reading_relations` resolved, provenance stamped `kimi-k3` (five-defect fix intact),
-0 rejections/failures. **Two findings (detail: runbook §7b):** (1) `kimi-k3` is REASONING-ONLY
-(`supports_thinking_type:"only"`, effort only `["max"]`) — thinking can't be disabled, so this is a
-*thinking-model* twin, asymmetric to the haiku/flash/sonnet twins (output ~16.5k tok/story). (2)
-**batch-create is NOT provisioned on the staff/preview key** — file-upload + batch-list work, but a
-fully valid `POST /v1/batches` 404s "resource_not_found" (endpoint/duration/file all verified valid),
-so the full run is **sync-only at interactive rate, measured $0.289/story** (operator-confirmed
-$1.44677/5 pilot), ≈ $291 for the 1005-seed pool vs ~$145 if batch is enabled. **PAUSED at 5 pilot
-stories** (operator ruling: enable batch first). RESUME: `python3 -m agent.run_no_scope_kimi --seeds
-prolog/kernels/rebuild_2026-06-13/never_generated_seeds.json --batch` once create works (ladder skips
-the 5 done), or `--sync` now. Needs `MOONSHOT_API_KEY` in env (never repo). **Key hygiene:** the API
-key was pasted in chat — operator should ROTATE it.
-
-**Update (same day):** the 5 kimi-k3 pilot stories were **relocated into the live heterogeneous
-`prolog/testsets/`** (+ json into `json/`; operator ruling — testsets/ tolerates mixed models), so
-the LIVE corpus is now **150** (was 145; loads clean; local `pipeline_output.json` manifest stale at
-145 until a `run_pipeline` folds them in). The twin (`testsets_kimi/`) is **retargeted to
-`kimi-k2.7-code`** (the batch-eligible production model; DEFAULT_MODEL changed) and cleared to empty,
-ladder reset. **Batch is STILL account-blocked even with k2.7-code** — POST /v1/batches 404s
-identically across every model + completion_window, and Moonshot's own OpenAPI documents only
-400/401/500 here, so the 404 is out-of-contract = account-level batch access, NOT model/request
-(re-verified 2026-07-18). **k2.7-code cost finding:** 2-story sync sample → **output ~8.0k tok/story,
-HALF of k3's 16.5k** (input ~29.6k, same) → k2.7-code sync is markedly cheaper than k3 sync; it is
-also NOT reasoning-forced (a fairer twin than k3). Provenance sampling_params label corrected to
-`reasoning=model_default` (we only set max_tokens). PENDING operator decision: full twin via
-**sync-k2.7-code now** vs **wait for batch access**.
+Kimi twin driver `agent/run_no_scope_kimi.py` built; 5-seed kimi-k3 pilot passed, then relocated into the live
+`testsets/`; twin retargeted to k2.7-code. Batch-access and model claims here were CORRECTED by the 2026-07-19
+entry (model-gated, not account-gated). Pointers: runbook §7b.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -6091,25 +3256,12 @@ also NOT reasoning-forced (a fairer twin than k3). Provenance sampling_params la
 **Files:** prolog/cs_drift_engine.pl, ISSUES.md, docs/design/design_gaps.md, docs/deferential_realism_paper_v8.md, blog/2026-07/no-four-oclock-v8.md
 **Tier:** correction-key
 
-The six `cs_terminal_attractor/4` terminals (`stable_pattern`, `husk`, `extinction`, `revival`,
-`repudiation`, `axiom_foreclosure`) each **presuppose a surviving referent** (a Temple to be hollow
-about; a cosmology to foreclose; a text to depart from) — and all their examples are time-bounded.
-Do NOT treat the six as exhaustive: deep-time **referent-dissolution** (the referent a commitment is
-*about* decays while its internal form and grounding persist perfectly) is unhandled state-space.
-OQ-227 (minted this session, `bundled_with OQ-153`) logs three candidates: **`sealed_closure`**
-(commitment axis — warm, complete, "checks against nothing"), **`referent_dissolution`** (a new
-`cs_drift_state/3` direction), and **`acknowledgment_collapse`** (standing axis — the ratifying
-authority can no longer tell faith from its perfect performance; the terminal form of the
-`design_gaps.md` self-consuming-standing trigger). **Load-bearing discriminator = recognizability,
-not referent-presence:** `husk`/Kodashim is a *recognized* hollowing (the community knows the Temple
-is gone); `sealed_closure` is unrecognizable by any observer incl. the keeper — the commitment-scale
-instance of the essay's terminal fox (v8 §5.9). It is undetectable by construction (glues from every
-synchronic angle → H¹=0, per the v8 §9.4 synchronic-invariant prohibition added same session; no
-pre-closure snapshot), so **authored-only if ever built** — the drift analog of `h1_band=null`, same
-shape as OQ-51's ruled-not-yet-built 4th sheaf value. Provenance: fiction as eon-scale test rig
-(Claude-web review). Zero live-corpus cases — the additive path stays deferred; the recorded reasoning
-is for a reviver. Also landed same session: v8 §9.4 H¹-synchronic citation prohibition; `design_gaps.md`
-self-consuming-standing trigger; blog Part IV "The otherwise you can't erase" (temporal/Euclid repair).
+**Correction: the six `cs_terminal_attractor/4` terminals are complete only under a surviving-referent
+precondition — do NOT treat them as exhaustive.** Referent-dissolution is unhandled state-space; candidates
+`sealed_closure`, `referent_dissolution`, `acknowledgment_collapse` logged on OQ-227. `sealed_closure` is
+undetectable by construction (H¹=0) — authored-only if ever built. Zero live-corpus cases; additive path deferred.
+Pointers: OQ-227, OQ-153, OQ-51.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -6117,30 +3269,12 @@ self-consuming-standing trigger; blog Part IV "The otherwise you can't erase" (t
 **Files:** docs/deferential_realism_paper_v8.md, docs/design/design_gaps.md, prolog/cs_drift_engine.pl, docs/debugging_philosophy.md
 **Tier:** correction-key
 
-Reading of `blog/2026-07/no-four-oclock-v8.md` (adaptive-preference / "is this preference *yours*")
-against the engine, corrected mid-session by the operator. **The correction:** a first pass claimed
-completed naturalization is indistinguishable from a genuine mountain — true **only synchronically**
-(single time-slice), which is exactly the essay's own trap (its three dead probes each fix one leg
-and vary within it). The engine's three legs are the paradox trifurcation of
-`docs/debugging_philosophy.md`: observer/gauge = Type-C index, temporal/drift (`classify_at_time`,
-`snapshot_type`, `drift_trajectory`, `cs_drift_engine`) = Type-A frame, axiom (`cs_axiom_engine`,
-`axiom_foreclosure`) = Type-B structure. Naturalization is a **Type-A drift**, seeable by
-frame-fixing (hold ε at t0) and tracing — the analytical/sub-specie position does exactly this.
-**Operator's sharpening (Euclid):** temporal invariance is necessary-not-sufficient for mountain;
-a *held choice* is invariant too (Euclidean geometry read as a mountain for 2000y; the parallel
-postulate was a chosen axiom, demoted by a consistent otherwise, NOT by drift). Three-way partition,
-each boundary cut by a different leg: **mountain** (forced — no beneficiary/no consistent negation,
-honest no-seat pose) vs **declared choice** (Euclid/librarian — seated, otherwise live, acknowledged)
-vs **naturalized foreclosure** (fox/Euclid-that-forgot — seated but posed-as-fact, unacknowledged).
-mountain/choice is cut by the **beneficiary leg** (`false_natural_law`, a *structural* otherwise —
-fires with no authored history at all); choice/foreclosure is cut ONLY by the **acknowledged bit**
-(`cs_drift`: rescue-to-`stable_pattern` vs `husk`). Euclid's demotion = Oracle Gap (Theorem 4): a
-site lacking the hyperbolic observer; widen the site → H¹>0. **The residual** (essay's real earned
-limit) is choice-vs-foreclosure, and it is an **evidence-base limit not a meter limit**: the
-acknowledged bit is authored, and the most-foreclosed positions author the least ("record density
-tracks power"). Preference↔constraint mapping ruled **analogical only** (operator: "probably a
-category error") — informs framing/docs, not asserted as a structural bridge; no H¹ experiment run.
-Applied: v8 §5.9 (new), design_gaps.md GAP-01 reframe, cs_drift_engine.pl header cross-ref.
+**Correction: "completed naturalization is indistinguishable from a genuine mountain" is true only
+synchronically — do not cite it unqualified.** Three legs = paradox trifurcation (observer = Type C,
+temporal/drift = Type A, axiom = Type B). Three-way partition: mountain vs declared choice (cut by the beneficiary
+leg) vs naturalized foreclosure (cut only by the authored acknowledged bit — an evidence-base limit, not a
+meter limit). Preference↔constraint mapping ruled analogical only. Pointers: v8 §5.9, design_gaps.md GAP-01, docs/debugging_philosophy.md.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -6148,24 +3282,12 @@ Applied: v8 §5.9 (new), design_gaps.md GAP-01 reframe, cs_drift_engine.pl heade
 **Files:** agent/uke_narrative_orchestrator.py, ISSUES.md, audits/2026-07-16_oq221_meter_partition/
 **Tier:** correction-key
 
-The OQ-221 two-corpus partition (PREREG `a823cd47` + checkpoint ratification `ad132911` predate
-every run; results `a6820230`) falsified the H1 earned-side prediction: `_numeric_inventory`'s
-counting condition (≥10.0/1000) fired on **4/12 ratified earned texts** — ordinary earned prose
-runs ~10–16/1000 number-words, and operator-approved **rift3 measured 46.04/1000, inside the
-recorded defect band** (its vent-logging register IS the craft). Diagnosis witnessed: prediction
-error, not instrument error (positive controls passed; fires are real tokens; threshold 10.0 was
-variance-calibrated on pipeline output, never human-prose base rates). **Correction to how the
-OQ-214 law may be cited: "counting is gateable" is true only relative to the pipeline's own
-output distribution (defect band 37.6–50.6 vs improved ≤0.5) — never as a universal craft meter.
-A gateable verdict must name its denominator.** Doc restatement for build_discipline.md /
-design_discipline.md §11b proposed-and-flagged (operator ratifies), not applied. Partition:
-rows 2/7/8 RULED reader-held; 3/4 UNSPECIFIABLE (P3 confirmed); 5 PROPOSED; 6/9/10
-PROPOSED-capped (defect n=0 — notably SDZ has NO witnessed genuine misfire, earned 5/7 →
-cross-note on OQ-127); 11 BLOCKED-ON-SEAT (OQ-185). Secondary witnessed gap: rev5's
-operator-adjudicated earned word-arithmetic is percentage-form and EVADES `_WORD_ARITH_RE`
-(recall narrower than the defect-class name) — extension queued in OQ-226 item 2. Floor claim
-re-scoped: the defect roster contains only reader-noticed defects (R5 selection check: counting
-was noticed before the meter existed).
+OQ-221 partition: `_numeric_inventory`'s counting condition fired on 4/12 earned texts (rift3 46.04/1000).
+**Correction: "counting is gateable" (OQ-214 law) holds only relative to the pipeline's own output distribution
+(defect 37.6–50.6 vs improved ≤0.5), never as a universal craft meter — a gateable verdict must name its
+denominator.** `_WORD_ARITH_RE` misses percentage-form arithmetic (OQ-226 item 2). OQ-221 mitigated.
+Pointers: `a823cd47`, `ad132911`, `a6820230`, audits/2026-07-16_oq221_meter_partition/, OQ-226, OQ-214.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -6173,35 +3295,11 @@ was noticed before the meter existed).
 **Files:** agent/narrative_transform/logic_symbolic.md, agent/narrative_transform/logic_narrative_translation.md, agent/uke_narrative_orchestrator.py, python/check_logic_symbolic_drift.py, ISSUES.md
 **Tier:** landed
 
-Reconciled the narrative pipeline's constraint-logic references to `prolog/config.pl` +
-`drl_core.pl:classify_from_metrics/6` (**the engine wins**, not `docs/logic*` — those are stale too;
-see correction-key below). Two forks resolved:
-
-- **Silent fork (Build Discipline Pattern 2).** `logic_symbolic.md §IV` hand-mirrored the gate
-  thresholds and had drifted (Snare `χ>0.70` → real `χ≥0.66 ∧ ε≥0.46 ∧ Supp≥0.60`; Tangled
-  `0.46≤χ≤0.70` → `0.35<χ≤0.90 ∧ ε≥0.30 ∧ Supp≥0.40`; Scaffold `χ≤0.35/theater≤0.40` →
-  `χ≤0.45/theater≤0.70`; Piton fallback rewritten to `χ≤0.45 ∧ ε>0.10 ∧ theater≥0.70`; Naturalized
-  `χ<0.40` → `χ<0.35`; **added** the dead-coordination piton pre-check `ε>0.10 ∧ theater≥0.70`; cascade
-  relabelled the **metric** cascade, pre-signature-override). Anti-fork mechanism:
-  `python/check_logic_symbolic_drift.py` derives its checklist from the `config:param` calls in
-  `classify_from_metrics/6`, reads values from `config.pl`, asserts each on its §IV gate line
-  (value-in-context; catches right-number-wrong-gate). GREEN (15 params) → RED on a wrong-gate swap
-  (scaffold 0.45↔snare 0.66, presence-grep stays green) → GREEN reverted. **NOT wired into a pipeline
-  gate** (operator say-so required). Deferral tracked: **OQ-222** (guard now, load-time injection on a
-  churn reopen trigger). Guard scope stated: structural predicate gates + the hardcoded scaffold
-  theater `TR>0.70` literal are numeric-unguardable by design (RECURSE-IF-REFACTORED note in-file).
-
-- **Stage-5-role fork.** The doc header claimed §IV serves "verification (Stage 5)" and the
-  orchestrator comment `uke_narrative_orchestrator.py:1471` said "stages 0, 1, 5" — both wrong.
-  `STAGE_INPUTS["narrative"]` wires `dr_logic_symbolic` to **stage_0 (classification) + stage_1
-  (formalization) only**; stage_5 is a narrative-critique Discovery pass (`["stage_4",
-  "constraint_reports"]`) with no logic ref. Both corrected. Assembled-prompt probe confirms the
-  corrected §IV reaches the stage-0 prompt in gate-line context.
-
-- **Part B (committer/CS axis):** confirmed absent from the narrative pipeline (observer-axis only);
-  recorded as **OQ-223**, held pending corpus graduation (committer dimension is a standing null vs 319
-  omegas per `commitment_systems_sketch_v5_1.md`; only the has-beneficiaries bit graduated, already fed
-  via `d`). No code.
+`logic_symbolic.md` §IV reconciled to `config.pl` + `classify_from_metrics/6` (the engine wins, not `docs/logic*`);
+drift guard `python/check_logic_symbolic_drift.py` (two-sided witnessed; NOT wired into a gate — OQ-222). Stage-5
+role claim corrected: `dr_logic_symbolic` feeds stage_0 + stage_1 only. Committer axis absent from the narrative
+pipeline → OQ-223. Pointers: OQ-222, OQ-223.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-14 — [correction-key] docs/logic.md diverges from config.pl (OQ-37 doc-lag); logic_thresholds.md does NOT → OQ-224
 **Files:** docs/logic.md
@@ -6221,157 +3319,50 @@ OQ-37 note); **no "Scaffold χ≤0.30" exists** in `logic.md` (its scaffold dump
 **Files:** agent/uke_narrative_orchestrator.py, agent/narrative_transform/stage7.md, agent/narrative_transform/stage8.md, agent/narrative_transform/stage10.md, agent/uke_narrative_architecture_v0_3.md, python/tests/test_theme_inventory.py, audits/2026-07-13_oq214_theme_meter/, ISSUES.md
 **Tier:** landed
 
-`_theme_inventory(text)` built on the `_numeric_inventory` (OQ-215) template — the last waivable
-absence-claim in the editorial audit layer (theme-naming) gets a deterministic backstop. Six kinds
-split by the **bucket rule** (density-bearing ⟺ flagging it in rift3.md is NOT a false positive):
-**density-bearing** = `anaphora` (≥2 consecutive sentences sharing a ≥3-word initial phrase),
-`causal_chain` (stacked/near because-therefore formulas); **adjudication-only** = `refrain`,
-`aphorism`, `resonant_closer`, `word_arithmetic`. `density_per_1000` uses the two density-bearing
-kinds ONLY; the full list is injected into stages 7/8; the post-stage-8 gate escalates OPEN, **never
-auto-rejects** (protected INVARIANT + kill condition written verbatim in-source; refrain-doesn't-gate
-locked by `python/tests/test_theme_inventory.py`).
-
-**The finding is a NULL, and the null IS the deliverable (operator ruling — see WRITEUP.md).** The
-density-bearing kinds do NOT separate the OQ-218 defect from its v0.2 fix. Runs 1&2 SEED vs IMPROVED
-have IDENTICAL anaphora/causal counts (18/10, 14/5) — the improvement lived entirely in refrain
-(40→20), the kind the ruling forbids gating on. Earned-dense rift3 = 5.12 outscores two of three
-SEED defects (3.64, 3.31). The gateable axis is orthogonal to the defect. `THEME_DENSITY_THRESHOLD =
-8.0` sits above everything good and will essentially never fire — correct for a gate that cannot
-discriminate and would damage craft if it tried.
-
-**GENERAL LAW (correction-key, learned twice): a defect is mechanically gateable IFF it has a
-merit-INDEPENDENT signature.** Counting had one (a digit means the same in a defect and a
-masterpiece) → the meter worked and could gate. Theme-naming does NOT (its surface IS the surface
-earned prose uses on purpose) → the meter cannot gate and collapses to a candidate list under
-adjudication. Not a difference of meter quality. **The bucket rule turned a false success into a
-true null:** had refrain stayed on the gate, calibration would have LOOKED successful (defect-high,
-fix-low) while suppressing rift3's creed and every earned refrain. **Honest close: the last waivable
-absence-claim is now a mechanical candidate list, but explanation-over-run is NOT metered and cannot
-be by this approach — the register problem stays reader-held (the Q2 double-No), unreachable by
-regex. The meter's existence does not move it.**
-
-**Two design claims RULED (operator, 2026-07-13):** (1) **Mechanization floor — provisionally yes,
-with falsifier:** *no remaining KNOWN defect has a merit-independent signature; the falsifier is
-finding one that does* — if it surfaces the meter approach revives for it and the architecture
-extends (same shape as every threshold ruling: provisional, reopens). (2) **Assisted posture —
-PERMANENT architecture, by the structure of the problem** (not a maturity stage): the mechanization
-boundary runs along merit-correlation; above it is instrumented (counting/invariant/break-address,
-R1–R14), below it is definitionally reader-held (arm-2 D9 model-judge rubber-stamped the negative
-control, only the reader discriminated; the Q2 double-No). So "improve the pipeline" now means
-improve the READERS in the loop, not build more meters — the cold human read is the first instance
-of the actual remaining work, not a gate before resuming it. Repo-wide test of the law = **OQ-221**
-(does the meterable-vs-reader-held partition apply beyond this defect).
-
-**Tripwire (promotion candidate → judged history):** a future optimizer must NOT arm the theme gate
-on refrain/aphorism/closer/word_arithmetic "for determinism" — that turns the meter into a
-craft-suppressor (the hard-ban failure in a third costume). This is enforced in-substrate three ways
-(in-source invariant comment, `THEME_CAVEAT` rendered at every read site, the regression test), so it
-is a LOUD failure, not a silent one → stays history, not promoted to CLAUDE.md.
-
-**Graduation — human read FIRST, may MOOT Phase B:** the cold human read answers whether the
-register problem is even the right target (if the improved stories read machine-made at the sentence
-level, the meter treated a symptom). Do the read; THEN decide — one Phase-B run (engine-change
-witness; low-information now the gate barely fires) OR close OQ-214 as "candidate list shipped;
-explanation-over-run confirmed un-meterable; register work reassigned to the read layer." No tokens
-spent yet.
+OQ-214 Phase A: `_theme_inventory` meter landed; result is a NULL — density-bearing kinds do not separate the
+defect from its fix. Law: a defect is mechanically gateable IFF it has a merit-INDEPENDENT signature (scope
+narrowed by 2026-07-16 OQ-221 entry). Posture ruled assisted-by-design (permanent). Do not arm the theme gate on
+refrain/aphorism/closer/word_arithmetic (enforced in-source + test). Pointers: audits/2026-07-13_oq214_theme_meter/, OQ-214, OQ-221.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-13 — OQ-219 RESOLVED: Stage-2 dominance clause implemented + validated (routing outcome a); no v0.3
 **Files:** ISSUES.md, agent/narrative_transform/stage0.md, agent/uke_narrative_orchestrator.py, python/tests/test_stage2_dominance_gate.py, agent/uke_story_v0.2.md, audits/2026-07-13_oq219_missing_floor/READOUT_dominance_clause.md, audits/2026-07-13_oq219_missing_floor/READOUT_datum_stone.md
 **Tier:** landed
 
-**Clause implemented + validated (commits `83ecf045` impl+fixture, + clause run/READOUT).** stage0.md
-authors `primary="yes/no"` on the invariant contract (at most one invariant primary; never inferred
-downstream). Orchestrator `_contract_marks_floor_primary` / `_stage2_dominance_suffix` inject the
-dominance-ordering clause into the Stage-2 prompt IFF `missing_floor present="yes" primary="yes"` —
-STRUCTURAL gate (R3(b) third application), behavior-preserving on all committed contracts (none carry
-`primary=` → INERT → identical prompt; output-changing only on newly-flagged floor-primary sources).
-Free negative-control fixture `python/tests/test_stage2_dominance_gate.py` 5/5 PASS (over-fire on
-grain-primary structurally impossible — the hard-ban mistake relocated, guarded by a fixture not a
-run). Paired re-run (control = no-clause Datum Stone `a02246f7`) met all pre-registered criteria:
-subordination beat nameable, cold recovery 3/3 (Sonnet+Gemini+Haiku, same arms held constant) ≥ 2.5/3
-baseline, **Haiku rescued partial→full floor** (predicted sensitive indicator), grain preserved (kill
-condition unmet). Confound noted: clause run = different stochastic surface (determinism frontier
-forbids same-story on/off); clean signals = subordination beat + Haiku rescue + grain-preservation +
-fixture. NOTE the OQ-216 intermittent stage-2 SECTION-0 guard fired on the first clause draw (also
-witnessed pre-clause) and cleared on re-draw — not clause-induced. Below is the mitigation-stage record.
-
-**Plan-file "wobbly-torvalds" typed VOID (not a deferred task).** The plan filename
-`review-oq-219-and-present-wobbly-torvalds.md` carries no second task — its 21KB body is OQ-219
-only. `wobbly-<name>` is the operator's plan-slug naming convention (cf. sibling
-`~/.claude/plans/can-you-review-oq-91-wobbly-cray.md`), not a "present X" deliverable. The plan is
-fully discharged by this resolution; no open item remains from it.
+OQ-219 resolved, routing outcome (a), no v0.3: stage0 authors `primary=` on the invariant contract; Stage-2
+dominance clause injected only when the floor is marked primary (structural gate, inert on existing contracts);
+fixture 5/5; paired re-run met all pre-registered criteria (Haiku rescued partial→full floor).
+Pointers: `83ecf045`, `a02246f7`, audits/2026-07-13_oq219_missing_floor/READOUT_dominance_clause.md.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-13 — OQ-219 (mitigation record): floor-recovery tracks dominance (routing outcome a)
 **Files:** ISSUES.md, agent/narrative_transform/stage2.md, audits/2026-07-13_oq219_missing_floor/READOUT_datum_stone.md, audits/2026-07-13_oq219_missing_floor/READOUT_v02repair.md
 **Tier:** landed
 
-Commits: pilot `86c36f29`/`30120d32`, routing pre-commit `354ef198`, resolution (this). Reframed
-OQ-219 (v0.2-repair: can v0.2 dramatize a contract-only floor?) resolved via TWO runs. **Pilot**
-(Margins, grain-primary, contract-only floor): v0.2 CAN dramatize the floor (existence) but FRAGILE
-— §6 cold arms split 1/2 (Gemini floor, Sonnet grain). Cause unassignable at n=1. **Isolating run**
-(Datum Stone, floor-PRIMARY, ~$1.65, "The Long Breath"): cold floor-recovery ≈2.5/3, and **Sonnet
-FLIPPED** grain→floor with dominance. **Floor-recovery TRACKS DOMINANCE** → the fragility is
-**dual-grain competition, NOT a missing protocol socket** → pre-committed **routing outcome (a): NO
-v0.3.** Fix = **seed-side Stage-2 dominance-ordering clause** (when the contract marks the floor
-primary, Stage 2 subordinates the grain on-screen — the §1a two-reals machinery applied to
-floor-vs-grain); implementation-pending, gated on operator go for a generation-protocol change.
-**Standing taxonomy ruling (operator):** the floor is the grain's **structural sibling, not a
-break-species** (presupposition vs unreadability; fairer-authority vs better-instrument falsifier;
-instrument's-honest-operation vs character's-knowing carrier) — the §1b break-rider was the correct
-vehicle, only the §1 structural home is debated, and outcome (a) says it's not even missing.
-**Label-delta method (reusable):** record primed (stage-9, contract-threaded) vs cold (§6 blind)
-floor-recovery; cold recovery is presuppositional so it runs BELOW grain-recovery and is
-measured-and-reported, not required, in the load-bearing bar. Not a tripwire (loud; the reframe +
-fix live in the OQ-219 entry).
+OQ-219 mitigation record: pilot (Margins) showed v0.2 can dramatize a contract-only floor but fragilely;
+isolating run (Datum Stone, floor-primary) showed floor-recovery tracks dominance → routing outcome (a), no v0.3.
+Standing ruling: the floor is the grain's structural sibling, not a break-species.
+Pointers: `86c36f29`/`30120d32`, `354ef198`, audits/2026-07-13_oq219_missing_floor/READOUT_datum_stone.md.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-13 — OQ-219 REFRAMED: UKE originals corpus is architected dual-grain — no corpus-drawn pure-Detector-B source
 **Files:** ISSUES.md, audits/2026-07-13_oq219_missing_floor/PROPOSAL.md, audits/2026-07-13_oq219_missing_floor/TRIAGE.md, agent/narrative_transform/originals/
 **Tier:** landed
 
-Commits `90631e4e` (pre-registration) + `6ff9f480` (Step-0 triage + raw artifacts). OQ-219 asked
-whether R14's floor-contract (Detector-B "missing floor") is LOAD-BEARING in output, needing a
-**pure-Detector-B leg B** as the naming probe's POSITIVE CONTROL (without it a dual-grain leg-A
-null is uninterpretable, sharpening #2). **Finding: no corpus-drawn pure-B source exists.** Prose
-pre-screen across 11 `originals/` sources + Stage-0 `--dry-run` engine certs on the two best shots
-(`rift3` "Insufficient", `rift2` "Load-Bearing") ALL certify `untranslatable_real present="yes"`
-alongside `missing_floor present="yes"`. **The UKE originals corpus is architected dual-grain by
-construction** — every source authored for the detector schema pairs a Detector-B codifying
-instrument with a live Detector-A untranslatable-real (the datum/table/book/commentaries/baseline
-vs the walking/boat-grammar/live-judgment/palm-to-stone), and the untranslatable-real is typically
-dominant. This is almost certainly WHY every OQ-215 arm-3 source led with a Detector-A grain.
-**Operator ruled (this session): corpus-drawn only, no authoring → reframe.** R14's floor is a
-**co-presence grain** here (never authored standalone-primary); the graded existence-run is retired
-and OQ-219 is reframed to its own alternative — the **v0.2-repair** question (can UKE_STORY v0.2
-dramatize a contract-only floor?), still spend-gated. Triage spend ~$0.06 (2 Stage-0 dry-runs,
-gemini-2.5-pro, exit 0). Not a tripwire (loud: any future pure-B hunt re-runs the same triage);
-the reframe lives in the OQ-219 entry.
+OQ-219 reframed: no corpus-drawn pure-Detector-B source exists — the UKE originals corpus is architected
+dual-grain (every source pairs a missing floor with a live untranslatable-real); operator ruled corpus-drawn
+only, so OQ-219 became the v0.2-repair question. Pointers: `90631e4e`, `6ff9f480`, audits/2026-07-13_oq219_missing_floor/.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-13 — OQ-217 RESOLVED: consensus_provenance/2 real-seat verdicts; verdict⟺H¹ now an EXACT biconditional
 **Files:** prolog/stakeholder_seats.pl, prolog/commentary_census.pl, prolog/tests/test_h1_stakeholder_spectrum.pl, prolog/tests/test_seat_totality.pl, python/audits/oq207_stakeholder_h1_census.py, python/audits/oq217_movement_diff.py
 **Tier:** landed
 
-Commits `871e69ac` (tightening, output-changing) + `cb60bd0a` (movement census). Operator ruled
-option 3 (filter `unknown` from verdict computation everywhere + annotated unanimity; rationale
-at the clause header: unanimity is universal — untypeable seats weaken it, so the caveat rides in
-the TOKEN; plurality is existential — unknowns can't undermine it) + the
-`manufactured_consensus_candidate_untypeable/1` extension (ruled in session, distinct from the
-2026-07-11 D4 ruling). Verdict set grew by three tokens: `insufficient_real_seats` (<2 real-typed
-seats — absorbs retired divergence cells (a)/(b) and the 1-real mixed cell),
-`unanimous_with_untypeable_seats`, `manufactured_consensus_candidate_untypeable/1`.
-`consensus_bucket/2` gained the three rows (insufficient = MEASURED bucket, not absence —
-declared choice, revisable). Witnesses: plunit 37/37 + 19/19 + 20/20; census PASS on 4 legs
-(retired cells (a)/(b)/mixed = 0 via KEPT-LIVE detectors; all controls fire); per-id movement
-diff == the pre-derived prediction, 0 mismatches (4 cell-(b) + 1 cell-(a) stories →
-insufficiency; full named table `audits/2026-07-12_oq217_consensus_tightening/README.md`);
-pipeline per_constraint byte-identical (same-session clean-vs-edited runs, both exit 0).
-
-Two correction-grade riders: (1) `mcc_untypeable` is HEAVILY LIVE (12/50/39 across
-testsets/haiku/flash), NOT the predicted-zero cell — any OQ-204-era consumer reading only the
-bare `manufactured_consensus_candidate` token silently drops the larger untypeable stratum
-(constraint recorded in OQ-204). (2) The v1 movement prediction was under-determined because the
-pre-OQ-217 census dump AUTHORED `n_excluded: 0` for non-mcc verdicts instead of measuring it
-(Pattern 5, caught by the diff comparator on real data — `movement_diff.v1_flagged.json`); the
-dump now measures `n_excluded` per record by direct fact query.
+OQ-217 resolved: `unknown` filtered from consensus verdicts; three new tokens (`insufficient_real_seats`,
+`unanimous_with_untypeable_seats`, `manufactured_consensus_candidate_untypeable/1`); verdict⟺H¹ exact. Rider:
+`mcc_untypeable` is heavily live — a consumer reading only the bare `manufactured_consensus_candidate` token
+drops the larger stratum (CLAUDE.md). Pointers: `871e69ac`, `cb60bd0a`, audits/2026-07-12_oq217_consensus_tightening/README.md, OQ-204.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -6395,199 +3386,57 @@ Taught-hole doc corrected: transmission-through-the-protocol, not resonance.
 **Files:** ISSUES.md, agent/uke_narrative_orchestrator.py, audits/2026-07-12_oq218_scored_snare/READOUT_STAGE2.md
 **Tier:** landed
 
-- **Absence claim discharged:** correctable-vocabulary sweep over the three Stage-2 seeds with
-  rev6 as positive control (fired: 16 hits, the rebuild subplot recovered exactly); seeds
-  0 / 1-homograph / 0. READOUT addendum carries the paste. Operator per-source leg staged as
-  `OPERATOR_LEG_BUNDLE.md` (six files, one upload).
-- **OQ-214 PROMOTED (Priority 4→2)** with the witnessed calibration corpus: 3/3 Type-A seed
-  instances (manifest anchors), false-positive class (rev5 + run-1 earned lines), Sonnet-r3's
-  blind pattern enumeration, and the resonant-closer tic (operator Web-Claude read of the
-  ergodicity story: units landing on "the way X" images, ×4 in 2,280 words). Residue-inversion
-  design warning recorded: Q2 nominates, register gate vetoes, neither rules alone.
-- **First Sonnet-5-default production run** (`112_ergodocity_kids_1783916200`, operator-invoked):
-  ran end-to-end (migration held; density point 4.84/1000), but **stage 2 omitted SECTION 0**
-  (folded into SECTION 1 "Step 0") — OQ-216's stage-2 census candidate fired in production; R13
-  threading ran dead behind a warning. Guard built (warn → fail-loud StepResult error), two-sided
-  witness: fires on the ergodocity stage_2, passes on all three batch stage_2s. OQ-216 updated.
-- Standing instrument rules recorded on OQ-218: blind payloads get a "these may be identical —
-  say so" escape; arm factual claims get grep-adjudicated before filing. Ruling-scope line
-  recorded (certified-grain sources; watch reopens lightly at the Sonnet-5 re-baseline).
-  OQ-219 remains gated on its own spend-go.
-- **OQ-220 minted (label-delta blind read; math_stories stress-test class, 5 sources, spend
-  held):** the operator's Web-Claude read of the ergodicity story REVERSED in a differentiated
-  way when handed the word "ergodicity" (retraction/sharpening/intact) — reader-seat-indexing at
-  the vocabulary level. Design: cold read then concept-primed re-read; the delta measures how
-  much of a formal concept survives naturalization without its label. The sharpened register
-  finding (an ergodic prose voice metabolizing a non-ergodic subject back into pattern) recorded
-  on OQ-214 — the resonant-closer class can be subject-interfering, not merely mannered.
-  math_stories Zone.Identifier sidecars removed (same artifact class as the agent/ pair).
-- **OQ-220 pilot artifact 2:** operator had Claude web run UKE_STORY v0.2 on the ergodicity
-  story WITH the label → `blog/2026-07/the_clean_small_song.md` (committed). It exercised the
-  protocol's reject-and-regenerate branch (first time anywhere) and re-translated the concept
-  one layer deeper: the ergodic hypothesis + non-stationary collapse (fast convergence as danger
-  signal; absence satisfying the measurement) — Build Discipline Patterns 5/6 as fiction, with
-  the taught "hole" as carry-the-provenance-bit. Recorded on OQ-220 with honest costs
-  (single-voice; closer tic persists at the final image).
-- **OQ-220 pilot datum 3 (Perplexity, two-stage on the rewrite): both poles of the label-delta
-  scale witnessed.** Cold read recovered the concept structurally without the word ("convergence
-  condition indistinguishable from impoverishment"; "loss function has silently changed");
-  label produced sharpening-only (no retraction) — vs the seed pilot's reorganization. Delta
-  magnitude tracked dramatization as pre-registered. Confound stated (different readers,
-  different stories; both operator-adjacent). Convergent editorial datum: the unprimed reader
-  independently requested the error-vs-incommensurability sharpening = §1a/F-CORRECTABLE-REAL
-  from outside the protocol's vocabulary.
-- **`docs/the_taught_hole.md` written (operator request):** the story read back as method for a
-  general audience — coming-to-true = convergence-is-not-adequacy (Pattern 5/6), any-teller-
-  any-route = consensus-needs-positive-controls, three reefs = seat-indexed verdicts, Lo = the
-  fresh instance (KNOWN_STATE/tripwire rationale), the taught hole = carry-the-provenance-bit
-  (nullable h1_band as "a held rest with a schema"). Standalone; v8-note-or-standalone left as
-  the operator's editorial call, stated in the doc.
+OQ-218 correctable-vocabulary sweep discharged (rev6 positive control fired); OQ-214 promoted to Priority 2; first
+Sonnet-5 production run omitted stage-2 SECTION 0 → fail-loud guard built (OQ-216); OQ-220 (label-delta blind
+read) minted with two pilot data; `docs/the_taught_hole.md` written. Pointers: audits/2026-07-12_oq218_scored_snare/READOUT_STAGE2.md, OQ-214, OQ-216, OQ-218, OQ-220.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-12 — OQ-218 Stage 2 batch RUN (3 sources, 4.5-pinned): rev6 weakness 0/3; residual defect is Type-A register-level
 **Files:** ISSUES.md, audits/2026-07-12_oq218_scored_snare/READOUT_STAGE2.md, agent/uke_narrative_orchestrator.py
 **Tier:** landed
 
-Stage-1 ruling (repair confirmed, both legs) opened the gate; batch ran same day, all Anthropic
-stages pinned to `claude-sonnet-4-5-20250929` per operator instruction (R12 confound dissolved).
-Full detail: `READOUT_STAGE2.md` + per-run manifests/arms in the audit dir. Headlines: (1) the
-rev6 Type-B scored-Snare weakness appeared on **0/3** fresh sources — all seeds HOLDS on
-structural grounds mid-story; maps to pre-registered outcome 3, ruling pending (operator's
-seat); (2) all three v0.2 triages = **Type A explanation over-run** — the pipeline's residual
-template signature is register-level (blind Sonnet r3 enumerated the house patterns), the
-OQ-214 meter's target class, now witnessed 3/3; (3) both addressed deformations named blind by
-both arms; Q4 re-confirmed as THE discrimination instrument; (4) subtraction-only deltas sit
-below Gemini's detection floor — it confabulated a difference (grep-witnessed false claim),
-so near-identical A/B pairs need an "identical? say so" escape or strong-arm-only Q4;
-(5) residue-inversion: cold readers Q2-pick F39 framework residue as inimitable — Q2 alone
-must never adjudicate keeps; (6) one OQ-216 cap-hit fire (stage_3 12288, run-2 attempt 1) —
-guard fail-loud worked, cap → 16384 (`25b27343`), loud retry clean.
+OQ-218 Stage 2 batch (3 sources, Sonnet-4.5-pinned): rev6 Type-B weakness 0/3; residual defect is Type-A
+explanation over-run (OQ-214's class, 3/3). Near-identical A/B pairs need an "identical? say so" escape; Q2 alone
+must never adjudicate keeps. stage_3 cap → 16384. Pointers: `25b27343`, audits/2026-07-12_oq218_scored_snare/READOUT_STAGE2.md, OQ-214, OQ-216.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-12 — Sonnet 4.5 → Sonnet 5 across the three agent entry points; sampling params gated per model
 **Files:** agent/llm_call.py, agent/c-orchestrator.py, agent/generate_kernel_corpus.py, agent/uke_narrative_orchestrator.py
 **Tier:** landed
 
-Operator request. `claude-sonnet-4-5-20250929` → `claude-sonnet-5` (exact ID, no date suffix) in
-c-orchestrator architect, generate_kernel_corpus SCOPE_MODEL, and all ten uke stage models
-(Haiku researcher/GEN_MODEL and Gemini stage-0 unchanged). Sonnet 5 rejects non-default
-`temperature` (400) and runs ADAPTIVE thinking when the field is omitted (would spend the
-calibrated per-stage max_tokens caps on thinking) — new `llm_call.sampling_overrides(model,
-temperature)` gates both per model (Sonnet 5: drop temperature + pin `thinking: disabled`;
-Opus 4.7+/Fable: drop temperature; legacy: unchanged), consumed by llm_call.call, the
-generate_kernel_corpus single-call AND batch-wave paths, and duplicated locally in the uke
-AnthropicProvider (self-contained module). `MODEL_CONTEXT_WINDOW` gains claude-sonnet-5 = 1M
-(old entries kept — still served). Witness: py_compile clean; live `OK` round-trip on all three
-call paths with claude-sonnet-5 at non-default temperature (no 400). OPEN/[TUNE]: Sonnet 5's
-new tokenizer runs ~30% more tokens for the same text — per-stage max_tokens caps and the
-0.48–47.6 density baselines were calibrated on Sonnet 4.5 output; the cap-hit guard fails loud
-if a cap binds, and the next pipeline run is the re-baseline.
+Sonnet 4.5 → `claude-sonnet-5` across c-orchestrator, generate_kernel_corpus and uke stages; new
+`llm_call.sampling_overrides` drops temperature and pins thinking per model (rule now in CLAUDE.md Running the
+System). OPEN/[TUNE]: ~30% tokenizer inflation vs caps/density baselines calibrated on 4.5. Pointers: `llm_call.sampling_overrides`.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-12 — OQ-215 CLOSED on operator read; posture ruled assisted-by-design; OQ-218/OQ-219 minted (spend HELD); probe sources staged + Stage-0 certified
 **Files:** ISSUES.md, agent/uke_narrative_orchestrator.py, agent/uke_narrative_architecture_v0_3.md, agent/uke_story_v0.1.md, agent/uke_story_v0.2.md, docs/design/design_discipline.md, agent/narrative_transform/originals/the_good_name_book.md, agent/narrative_transform/originals/the_eighth_commentary.md, agent/narrative_transform/originals/the_table_of_winters.md, agent/narrative_transform/originals/the_datum_stone.md
 **Tier:** landed
 
-- **OQ-215 resolved** (commit `0e353a24`): no kill fired; counting dissolved with R2 live;
-  invariant 4/5 strong + rev6 partial-via-ending; flinch withdrawn; D9-adversarial conforming.
-  **Run↔rev correction:** arm-3 runs are rev3–rev7 (rev6 = "The Platform Knows" = run 4,
-  `the_empty_pan_1783872143`); rev2 is arm 1. **rev6 stage-9 HOLDS hand-checked GENUINE** —
-  the correctable-reading pressure (Kiran's representative-sample rebuild) is foreclosed by the
-  ending (Sokol's compliance reframe; "changes nothing"). Compressed entry keeps the operative
-  rulings (D9 composed fixes + HOLDS-guard; Forty-Hertz partial; rift3 class; R3(b) trail).
-  OQ-214 gained the rev5 EARNED word-arithmetic calibration datum.
-- **Carried flag wired** (commit `e96b2bf3`): `DENSITY_CAVEAT` ("density measures counting only;
-  invariant survival is adjudicated by blind stage-9 + operator read; 0.0 is not evidence the
-  invariant held") now renders in the sidecar JSON, the inventory prompt block, and a new
-  always-emitted numeric_gate summary line (pass path was silent before). Also in the
-  architecture doc, which previously had no density-gate section at all.
-- **Posture ruled assisted-by-design** (commit `9d08165f`): design_discipline.md §11 — the
-  sharpening judgment is operator-held BY NECESSITY (arm-2 witness: stage-10 D9 scored the
-  negative control 5/5); autonomous is structurally foreclosed, not deferred. `--edit FILE`
-  documented as the first-class assisted mode. **Protocol files renamed** `uke_resleeve_v0.*.md`
-  → `agent/uke_story_v0.1.md` (superseded draft) / `agent/uke_story_v0.2.md` (current): the
-  pipeline is the TRANSLATION instrument, UKE_STORY is the IMPROVEMENT protocol — no translation
-  protocol file exists; v0.2 footer + v0.1 Ω-NAME note corrected; Zone.Identifier sidecars deleted.
-- **OQ-218/OQ-219 minted, spend HELD** (commit `b59ec941`): scored-Snare reframed to "can
-  UKE_STORY v0.2 repair a Type-B seed?" (rev6 = the gating Ω_E1 control; fresh sources are a
-  conditional Stage 2; executor separation binding — improver ≠ blind reader); missing-floor
-  probe with "load-bearing" pre-registered. Both `blocked_on_human operator-spend-go`.
-- **OQ-218 Stage 1 RUN (spend-go granted same day; operator concurred with the Phase-0
-  hand-check at closer range).** Pre-registration committed BEFORE the pass
-  (`audits/2026-07-12_oq218_scored_snare/PROPOSAL.md`, commit `b2c2c542`). Improvement executed
-  by this instance under v0.2 Path B: platform-record seat (4 interstitials; the §III fail-count
-  moved into the instrument's own grammar — the stage-9 weakness repaired with the seed's device),
-  grain scene drafted in isolation (sensor crossing: the trace records the preparation, cannot
-  record that it was preparation), falsifier granted with indifference (notebook: "reads her
-  exactly as deep as the cruel one did"), stage-10 flinch line cut, consolation level 1 (terminal
-  beat = intake record scheduling the daughter). **Paused pre-§6 per executor separation** —
-  manifest carries blind_read PENDING; unlabeled randomized A/B payload staged for two fresh
-  arms of different model families (+ human gold arm; Q3 delayed; Q4 added). Adjudication:
-  blind arms test the break; operator takes the contaminated §1a audit; operator rules.
-  Also landed: `[EDGE]` convention added to CLAUDE.md (operator instruction).
-- **Four probe sources authored + certified** (commit `434ec74d`, ~$0.12 total dry-run spend):
-  three scored-Snare in distinct instrument classes (credit standing / examination / actuarial
-  table) + one Detector-B-primary. All four Stage-0 dry-runs witnessed: `inherent_instrument
-  value="yes"` (the snares), `missing_floor present="yes"` (datum stone, primary),
-  `untranslatable_real present="yes"` on ALL FOUR, break contracts authored. **Full probe runs
-  did not run** — held for operator spend-go, against the seed→UKE_STORY chain.
+OQ-215 resolved; `DENSITY_CAVEAT` wired to every read site; posture ruled assisted-by-design (design_discipline.md
+§11); protocol files renamed to `agent/uke_story_v0.{1,2}.md`; OQ-218/OQ-219 minted; OQ-218 Stage 1 run under
+executor separation; four probe sources authored + Stage-0 certified. Pointers: `0e353a24`, `e96b2bf3`, `9d08165f`, `b59ec941`, `b2c2c542`, `434ec74d`, audits/2026-07-12_oq218_scored_snare/PROPOSAL.md.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-12 — Break-contract threading landed: stage 0 authors the break's ADDRESS; carried to stages 2/9/10 (rides R13/R14 plumbing)
 **Files:** agent/uke_narrative_orchestrator.py, agent/narrative_transform/stage0.md, agent/narrative_transform/stage2.md, agent/narrative_transform/stage9.md, agent/narrative_transform/stage10.md, python/tests/test_break_contract_threading.py
 **Tier:** landed
 
-Posture ruling (operator, 2026-07-12): the pipeline AUTHORS the break's address;
-EXECUTION belongs to the story stages downstream. No break-execution instructions in
-stage4; no auto-reject on break-absence anywhere.
-
-- **stage0.md B6a:** source-sighted `<break_contract>` — `original_break` (expectation
-  the source violated for its first readers), `prior_status` (LIVE/DEAD), `target_prior`
-  (if DEAD, nearest living expectation the resleeve must violate; if LIVE, restated in
-  current terms). All surface-free; same phrasing test as the invariant contract.
-- **Orchestrator:** `_extract_stage0_break_contract` + `_STAGE0_BREAK_RE`; anonymized
-  via `_anonymize_stage_1` (air-gap backstop) and saved as sidecar `break_contract`;
-  cache-restore recomputes from a cached stage_0 when the sidecar predates threading.
-  STAGE_INPUTS: stage_9 blind assert is NOW
-  `["stage_8","invariant_contract","break_contract"]` (supersedes the two-element list
-  cited in the 2026-07-11 R1–R14 entry); stage_10 gains the key; stage_2 receives it
-  via `_run_stage_2(…, stage0_break)`. Generic runner has a NOT AVAILABLE fallback
-  (break presence UNVERIFIED, never N/A). `_S9_FALSIFIER_RE` lookahead now includes
-  BREAK — without it the new stage-9 BREAK section is swallowed into the D9 payload.
-- **stage2.md:** one affordance-gate line — reject a naturalization whose substrate
-  FORECLOSES the target_prior violation (world leaves the break executable; need not
-  execute it). **stage9.md:** BREAK NAMING as a reader (name from text FIRST, then
-  compare to target_prior); non-naming is a FINDING, not a failure. **stage10.md:**
-  D10 Break Presence — informational only: reported, never summed, exempt from every
-  override including the =1 rule.
-- **Witnesses:** `python/tests/test_break_contract_threading.py` 5/5 PASS (extraction
-  ± negative control; anonymization surface-free with two-sided map-driven control;
-  STAGE_INPUTS threading; falsifier-stops-before-BREAK). Dry-run Stage 0 on
-  the-empty-pan.md: `<break_contract>` authored, prior_status ruled DEAD, zero
-  source-vocabulary hits in the block (probe positive control: same sweep hits
-  Verrel/King/seal in the source-sighted remainder of the output).
+Stage 0 authors a `<break_contract>` (original_break / prior_status / target_prior), anonymized and threaded to
+stages 2/9/10; stage_9 blind assert is now `["stage_8","invariant_contract","break_contract"]` (supersedes the
+two-element list in the 2026-07-11 entry); D10 Break Presence informational only, never auto-reject.
+Pointers: `python/tests/test_break_contract_threading.py` (5/5), 2026-07-11 entry.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-12 — OQ-207 RESOLVED: stakeholder-frame H¹ built, emitted, censused; D4 kill condition FIRED → OQ-217 minted; TWO ABSENCE TOKENS tripwire
 **Files:** prolog/stakeholder_seats.pl, prolog/reading_registry.pl, prolog/tests/test_h1_stakeholder_spectrum.pl, prolog/json_report.pl, python/shared/schemas.py, python/audits/oq207_stakeholder_h1_census.py, docs/h1_gap_spectrum_general_n.md
 **Tier:** tripwire
 
-**TRIPWIRE — two absence tokens coexist BY DESIGN in the per-seat type surfaces; never
-unify them.** `untyped` is CENSUS-FACING (`seat_perceived_vs_real/4`'s Computed when the
-per-seat derivation fails); `unknown` is KERNEL-FACING (`stakeholder_type_vector/2`'s
-token for the same failure, and the literal `dr_type_with_d/4` fallback type). The
-kernel's OQ-51 filter `is_real_type/1` tests `\== unknown` ONLY — an `untyped` leaking
-into the H¹ vector is counted as a REAL DISAGREEING TYPE and silently inflates
-`h1_stakeholder`. Conversely a reader "normalizing" the vector's `unknown` to `untyped`
-breaks the null rule. Positive control on the actual failure path:
-`test_h1_stakeholder_spectrum.pl` `no_untyped_in_vector`.
-
-Landed (commits `8048a568`, `96047f19`, `cbd44d19` + docs): `stakeholder_obstruction/5`
-(memoized; cache_registry hook; coverage in-band; domain = `stakeholder_agent_seats/2`
-extracted from `consensus_provenance/2` — no fork), three OQ-137 registrations,
-per-constraint `h1_stakeholder`/`_n_seats`/`_n_real` (null = UNDETERMINED, never 0 —
-same OQ-51 read rule as `h1_band`), schemas.py contract + consistency check, census
-`audits/2026-07-12_oq207_stakeholder_h1/`: 0 spectrum violations / 1,316 numbered H¹s,
-kernel_v1 all-null PASS, planted-violation FLAGGED, zero-seat = OQ-202 mint exactly.
-**Cell (b) live population 4 → the pre-committed tightening is now OBLIGATORY →
-OQ-217** (also scopes the newly-pinned mixed `plural([T,unknown])` cell, 19/66/129
-live). D4 case table lives at the `consensus_provenance/2` clause header + the plunit
-`coherence_case/5` — OQ-217 must update BOTH in its commit or the suite goes red.
+Tripwire promoted (CLAUDE.md Architecture Invariants, h1 block: "Two absence tokens coexist by design"):
+`untyped` (census-facing) vs `unknown` (kernel-facing) must never be unified — an `untyped` in the H¹ vector
+inflates `h1_stakeholder`. OQ-207 landed `stakeholder_obstruction/5` + `h1_stakeholder` (null = undetermined);
+D4 kill fired → OQ-217. Pointers: `8048a568`, `96047f19`, `cbd44d19`, audits/2026-07-12_oq207_stakeholder_h1/, OQ-217.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -6595,162 +3444,48 @@ live). D4 case table lives at the `consensus_provenance/2` clause header + the p
 **Files:** agent/uke_narrative_orchestrator.py, python/audits/oq215_arm3_variance.py, audits/2026-07-12_oq215_arm3_variance/
 **Tier:** landed
 
-Five serial full-pipeline runs of the-empty-pan.md at the post-ruling instrument state
-(pre-registered PROPOSAL.md; driver-enforced kill conditions; neither fired). Read separately:
-**M1** `<numeric_register>` complete 5/5 (first live firings — arm 1's was truncated off);
-stage-8 densities 0.0/0.12/0.0/0.47/0.0 vs anchored 47.6; six surviving number-words total,
-all ordinary prose. **M2** 4/4 stage-10 runs produced conforming D9 (both witness subsections,
-hostile own candidates, explicit stage-9 adjudication; zero bare-5s); run 5 exited at review
-(STRATEGY at cycle limit — designed). **M3** blind falsifier HOLDS 5/5, floor authored 5/5,
-five distinct instrument-unreadable substrates. **NUMERIC_DENSITY_THRESHOLD recalibrated
-25.0 → 10.0** per the 2026-07-11 ruling (improved ceiling ~0.5/1000 over six improved runs;
-defect band 37.6–47.6). Run-3 word-arithmetic logged to OQ-214's calibration set. Remaining
-for OQ-215 close: operator reads (refutation quality, foam-class substrates, ≥1 full story) +
-close-out. Readout: `audits/2026-07-12_oq215_arm3_variance/READOUT.md`.
+OQ-215 arm 3: 5/5 variance runs, kill conditions did not fire; `<numeric_register>` live 5/5, conforming D9 4/4,
+blind falsifier HOLDS 5/5; `NUMERIC_DENSITY_THRESHOLD` recalibrated 25.0 → 10.0. Pointers: audits/2026-07-12_oq215_arm3_variance/READOUT.md, OQ-214.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-12 — OQ-215 arms 1–2 run: R3(b) holds (operator-witnessed); blind falsifier discriminates, stage-10 D9 does not; truncation class fixed (caps + cap-hit guard + mode injection)
 **Files:** agent/uke_narrative_orchestrator.py, agent/narrative_transform/stories/the-empty-pan_rev2.md, audits/2026-07-12_oq215_arm2_d9_control/
 **Tier:** landed
 
-**Arm 1 (R3(b) symmetric control): PASS, operator-witnessed by direct read.** Run
-`uke/the_empty_pan_1783838645/` → `stories/the-empty-pan_rev2.md`. Stage 0 authored the R14
-contract unprompted (inherent_instrument: yes); instrument survived as mechanism (SSA
-certification world) with page density 0.48/1000 vs baseline 47.6 (3 numerals, all
-institution-held certificate IDs — earned); blind stage-9 falsifier HOLDS; D9=5. Operator
-watch-item: word-arithmetic in prose ("Quota minus rejections…") — invisible to the digit meter,
-OQ-214's calibration case. **Caveat: stage_2 AND stage_3 hit their caps exactly (silent
-truncation, OQ-216) — stage_3's blueprint lost `<numeric_register>`, so R2's field never reached
-generation; arm 1's density win is attributable to the stage-2 gate + R1 exemplars + R6 only.**
-
-**Arm 2 (D9 discrimination control): SPLIT.** Blind stage-9 DISCRIMINATES (Assessment → LOST,
-kill passage named + grep-verified, ROUTE STRATEGY as pre-registered). Stage-10 D9 scored 5 on
-everything including the negative control — quote-and-rationalize witnessed (cited a
-by-eye-recoverable value as proof of unrecoverability), plus FULL-mode hallucinated with no spec
-on both runs. **Consequence: any stage-10 D9=5 (incl. rev2's) is weak evidence alone; the
-discriminating witnesses are the blind stage-9 falsifier + an operator read.** Readout + proposed
-D9 adversarial-obligation fix (awaiting ruling): `audits/2026-07-12_oq215_arm2_d9_control/`.
-
-**Infrastructure (the silent-green class, OQ-216):** stage-0 Gemini truncation guard (`b715f3dc`);
-stage_1/2/3 caps raised 16384/16384/12288; universal cap-hit guard in `_call` (tout ≥ cap → fail
-loud; Gemini exempt-by-accounting — needs semantic closure checks, noted in OQ-216); stage-10
-validation mode now orchestrator-injected (never model judgment). All guards witnessed two-sided
-offline.
+OQ-215 arms 1–2: R3(b) symmetric control PASS (operator-witnessed); blind stage-9 falsifier discriminates but
+stage-10 D9 scored the negative control 5 — any stage-10 D9=5 is weak evidence alone. Truncation class fixed
+(stage-0 guard, raised caps, universal cap-hit guard, injected validation mode). Pointers: `b715f3dc`, audits/2026-07-12_oq215_arm2_d9_control/, OQ-216.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-12 — CORRECTIONS to the R1–R14 landing: density threshold PROVISIONAL; rift3 "exclusion" retracted (witnessed meter false-positive class); prior D5/origin-obfuscation scores taken with the air gap partially open
 **Files:** agent/uke_narrative_orchestrator.py, agent/narrative_transform/originals/rift3.md, ISSUES.md
 **Tier:** correction-key
 
-Three qualifications on the 2026-07-11 entry below (operator review, 2026-07-12):
-
-1. **`NUMERIC_DENSITY_THRESHOLD = 25.0` is PROVISIONAL, not settled.** Two-point calibration with
-   an 8-point dead band above the cleanest human prose (16.3) and 12 more below the nearest
-   positive (37.6) — it passes stories counting 2x any clean control. To be RECALIBRATED from the
-   OQ-215 arm-3 variance densities (the first real data on the improved-vs-anchored boundary for
-   generated output). Do not cite 25.0 as a validated boundary.
-2. **The rift3.md calibration "exclusion" was UNSOUND and is retracted.** Calling it
-   "counting-saturated by design" was the agent pre-deciding the verdict the instrument exists to
-   deliver. Witnessed read (no spend, `_numeric_inventory` + per-line contexts): 46.0/1000 — above
-   both positives — but the narrator is a gauge-owning institutional POV whose every reading is
-   taken and acted on in-scene (the 12.1%-logged / 11.6%-read discrepancy IS the story's hinge),
-   plus numeric proper nouns ("Vent Fourteen" ×10). rift3 is therefore the witnessed
-   FALSE-POSITIVE CLASS of the meter: density measures numeric REGISTER, narrower than the defect
-   (UNEARNED counting); the discriminator is R2's positional access, applied only by the R6
-   per-instance adjudication + OPEN-flag escalation (the gate never auto-rejects — correct). Full
-   read + protocol implications in OQ-215; OQ-214 inherits it as the template problem (a character
-   who EARNS a thesis-shaped line).
-3. **Prior D5/origin-obfuscation scores were taken with the air gap partially open.** The
-   stage_1_anon ANONYMIZATION note listed ORIGINAL character names into stages 2/3 for the whole
-   life of the anonymizer (fixed in `a3d0fdc4`). Invariant/topology findings are unaffected (those
-   were about structure, not names), but any pre-2026-07-11 D5/origin-obfuscation score or
-   displacement read was measured over a pipeline that leaked source names into setting design —
-   treat those numbers as upper bounds on obfuscation, not clean measurements. Applies to all runs
-   in `agent/narrative_transform/uke/` predating `a3d0fdc4`.
-
-OQ-215 protocol also REORDERED (operator ruling): R3(b) symmetric control runs FIRST (highest
-information, most likely to fail; its failure collapses the conditional ruling to the hard ban),
-then the R13 D9 positive control, then the 5-run variance only if both hold.
+Three corrections to the 2026-07-11 R1–R14 entry (operator review): (1) `NUMERIC_DENSITY_THRESHOLD = 25.0` was PROVISIONAL (two-point calibration) — do not cite 25.0 as a validated boundary (recalibration rode OQ-215). (2) The rift3.md calibration "exclusion"
+is RETRACTED: rift3 (46.0/1000) is the witnessed FALSE-POSITIVE CLASS of the meter — density measures numeric REGISTER, narrower than the defect (UNEARNED counting); the discriminator is R2's positional access via R6 per-instance adjudication + OPEN-flag
+escalation (the gate never auto-rejects). (3) Any pre-`a3d0fdc4` D5/origin-obfuscation score or displacement read in `agent/narrative_transform/uke/` was measured with source names leaking into stages 2/3 — treat as upper bounds on obfuscation, not clean
+measurements (invariant/topology findings unaffected). OQ-215 protocol reordered: R3(b) symmetric control first, then R13 D9, then variance. Pointers: `a3d0fdc4`, OQ-215, OQ-214, KNOWN_STATE 2026-07-11.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-11 — UKE narrative pipeline: counting-defect plan R1–R14 landed (deterministic numeric meter, computed word counts, invariant threading, counting-incentive prompt fixes)
 **Files:** agent/uke_narrative_orchestrator.py, agent/narrative_transform/stage0.md, agent/narrative_transform/stage2.md, agent/narrative_transform/stage3.md, agent/narrative_transform/stage4.md, agent/narrative_transform/stage5.md, agent/narrative_transform/stage6.md, agent/narrative_transform/stage7.md, agent/narrative_transform/stage8.md, agent/narrative_transform/stage9.md, agent/narrative_transform/stage10.md
 **Tier:** landed
 
-Implemented the full counting-defect plan (`~/.claude/plans/we-are-evaluating-the-zany-biscuit.md`
-rev 2; Claude-web comments reconciled) in five committed phases starting at `600abbae` (precursor:
-Claude-web's stage2.md invariant-recovery rewrite + the evidence runs, incl. the witnessed
-"Forty-Hertz" counting run `the_empty_pan_1783821245`).
-
-- **Instruments (load-bearing, landed before prompt edits):** `_numeric_inventory()` — deterministic
-  extraction of numerals/number-words/count-verbs/monotone sequences, injected complete into
-  stage 7/8 prompts; model only adjudicates per instance. Post-stage-8 density gate: one targeted
-  revision call, then `NUMERIC_DENSITY_OPEN.md` (fail-visible). **Threshold 25/1000 words,
-  calibrated:** positives (must flag) stage_4=37.6, stage_8=47.6; clean human originals 2.3–16.3
-  pass; inherent-instrument source `the-empty-pan.md` 18.8 passes; rift3 (46.0, counting-saturated
-  draft) and the_waste_land (33.1, line-number artifact) excluded from calibration. All story
-  word counts now orchestrator-computed and injected ("any other figure is wrong"); stage-8 manifest
-  WORD COUNT line overwritten (model had fabricated 13,400 over a 5,927-word file and stage 9
-  reasoned from it).
-- **Invariant threading:** stage-2 SECTION 0 INVARIANT CONTRACT extracted and fed to stages 9
-  (blind falsifier; assertion now `["stage_8","invariant_contract"]`) and 10 (new D9, reported not
-  summed, D9≤2 → cannot PUBLISH; UNVERIFIED never N/A in craft mode; F50 fracture code). stage0.md
-  authors the source-sighted Detector-A/B contract + `inherent_instrument` flag (surface-free),
-  carried into stage 2.
-- **Counting incentives killed at source (R3 per operator ruling (b)):** stage3.md exemplars
-  rewritten so narrators structurally can't count (doctrine kept); numeric-register blueprint field
-  (gauge-indexed access; numbers only when acted on in-scene); stage2.md Scored-Snare
-  default-reject, exception gated on the Stage-0 flag only; stage5/6/9 stop rewarding counting
-  (ANCHOR CHECK + invariant probe).
-- **Mechanical:** final story ships without the EDIT MANIFEST (sidecar); stage4/stage7 prompt fork
-  deduped (orchestrator appends canonical craft directives at load time); dead
-  `_run_stage_5_narrative` + no-op `--skip-final-audit` removed; per-model cost table; stage-6
-  feasible-range injection from `MAX_TOKENS` (16,384 tokens ⇒ ceiling ~11,468 words).
-- **Fix-on-sight:** the stage_1_anon ANONYMIZATION note listed ORIGINAL character names (source
-  leak into stages 2/3); now labels only. Cycle-2 stage_4 slot gets story-only (manifest stripped).
-  Byte-identical dupes deleted: `stage2-original.md` (== HEAD stage2.md), `originals/the_empty_pan.md`
-  (would double-process in --batch).
-
-All wiring witnessed offline with fake providers (no spend). **Verification runs NOT yet done** —
-protocol pre-registered as **OQ-215** (blocked_on_human: spend-go): 5-run variance vs the 37.6/47.6
-baseline, R13 D9 positive control (pre-rewrite "Assessment" story must fail D9), R3(b) symmetric
-control (Empty Pan under the flag must clear the meter AND pass D9). Theme-naming meter gap minted
-as **OQ-214**.
+Counting-defect plan R1–R14 landed in five committed phases from `600abbae`: deterministic `_numeric_inventory()` injected into stages 7/8 + post-stage-8 density gate (one revision call, then fail-visible
+`NUMERIC_DENSITY_OPEN.md`); orchestrator-computed word counts (model had fabricated 13,400 over a 5,927-word file); stage-2 INVARIANT CONTRACT threaded to stages 9/10 (new D9, D9≤2 cannot PUBLISH); counting incentives removed from
+stage 3/2/5/6/9 prompts; fix-on-sight: stage_1_anon note leaked ORIGINAL character names into stages 2/3. Wiring witnessed offline only (fake providers); verification pre-registered as OQ-215; theme-naming meter gap minted as
+OQ-214. Pointers: `600abbae`, OQ-215, OQ-214; evidence run `the_empty_pan_1783821245`.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-11 — OQ-188 + OQ-186 RESOLVED: pre-registered read-site flags (role-flip standing glyph; common-cause independence bit); false-cartel defensibility ruling downgraded
 **Files:** python/shared/role_flip.py, python/shared/independence.py, python/enhanced_report.py, python/tensions_ledger.py, python/evaluative_convergence.py, prolog/config.pl, prolog/tests/test_oq186_common_cause_clique.pl, python/tests/test_role_flip_flag.py
 **Tier:** landed
 
-Full pre-registration (`PREREG.md` committed `57159a36` BEFORE any run) → evidence →
-read-site fix, all in `audits/2026-07-11_oq186_oq188_readsite/`.
-
-- **OQ-188 (98.1% branch).** Fire-rate census (manifest 2026-07-05T19:55:12Z, n=130):
-  103/105 matched institutional seats flip under a single authored role change
-  (agenda_setter 0.12 ↔ beneficiary 0.25 straddle the f(d) root d\*≈0.16418) →
-  pre-registered ≥50% STANDING form: one legend sentence + per-line `‡` glyph
-  (`shared/role_flip.py`, zero free parameters — role ladder, sigmoid, and root all
-  from the SERIALIZED config). Buckets surfaced (unmatched=16 incl. 0.15×6, null=9);
-  1 powerless firing → glyph is per-fired-seat (declared deviation, audit README).
-  `config.pl:156-160` straddle note is comment-only; d values + OQ-01 bypass untouched
-  (flag is commentary-grade — annotates, never overrides).
-- **OQ-186 (outcome (a)).** A/B probe: co-authored slices form the full 3-clique,
-  distinct-agent topic forms zero edges — node independence is not expressible
-  Prolog-side (dedup keeps one edge per pair); discriminator `shared/independence.py`
-  (≥1 shared beneficiary AND ≥1 shared victim AND |Δε|≤0.02; ε clause kept by census,
-  9/21=42.9% of non-both-sides pairs inside margin). The one live both-sides pair IS
-  the witnessed `moral_causation_locus` family.
-- **Joint defect fixed.** `evaluative_convergence.py` `build_defensibility` no longer
-  rules "coordinated rather than independent operation" on artifact-channel sets
-  (either `all_members_knife_edge` or `members_common_cause_clique` true) — downgraded
-  to a caveated constrained position; XCON elevation suppressed likewise. Two-sided
-  witness: the dispositional_reading set fires both booleans and is caveated;
-  network_2638bfb4 / network_a6b8a722 stay knife=False clique=False with the original
-  ruling byte-unchanged.
-- **Fix-on-sight (tensions_ledger).** Serialized neighbor keys are
-  `constraint_id`/`edge_strength` — the old `id`/`edge_contamination` lookups rendered
-  EVERY ledger edge as `? [...; strength ?]`; fixed, and the stale "provenance NOT
-  CARRIED — OQ-103 open" note dropped (OQ-103 resolved 2026-06-12).
-
-Regressions: plunit `test_oq186_common_cause_clique` (3/3) +
-`python/tests/test_role_flip_flag.py` (6/6) + existing OQ-103 salience test still
-green. No new Prolog reading predicate → `reading_registry.pl` obligation N/A.
+Pre-registered (`57159a36`, before any run) read-site flags. OQ-188: 103/105 matched institutional seats flip under one authored role change (agenda_setter 0.12 ↔ beneficiary 0.25 straddle d*≈0.16418) → standing legend + per-seat
+`‡` glyph (`shared/role_flip.py`, commentary-grade, zero free parameters). OQ-186: node independence not expressible Prolog-side → `shared/independence.py` discriminator; `evaluative_convergence.py` no longer rules "coordinated
+rather than independent operation" on knife-edge/common-cause-clique sets (caveated instead; two-sided witness). Fix-on-sight: `tensions_ledger.py` neighbor keys are `constraint_id`/`edge_strength` (old lookups rendered every edge
+`?`). Pointers: `57159a36`, `audits/2026-07-11_oq186_oq188_readsite/`, OQ-188, OQ-186, OQ-103.
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-07-06 — OQ-213(a): `twin_comparison.py` graduated to N-general (Sonnet now a full paired leg); 3-leg run at HEAD, intersection 957
 **Files:** python/audits/twin_comparison.py, outputs/pipeline_output.haiku.json, outputs/pipeline_output.flash.json, outputs/pipeline_output.sonnet.json, ISSUES.md, AGENTS.md
@@ -8826,16 +5561,11 @@ comparison is not apples-to-apples).
 **Files:** prolog/constraint_indexing.pl, prolog/drl_composition.pl, prolog/transition_paths.pl, prolog/temporal_residual.pl, prolog/json_report.pl, prolog/stack.pl, audits/2026-06-08_typea_template_extensibility/, docs/deferential_realism_paper_v7.md
 **Tier:** landed
 
-Strict Tier-2 schema-deferred build: derive_directionality_at/4 + effective_time/3 (+ empty C1
-hook), classify_at_time/5 surfacing snap(D, Backed, Eps, Supp, Theater), snapshot_type sync, and NEW
-temporal_residual.pl (read-only category-B seam diagnostic, emitted per constraint by json_report).
-Finding: the residual is NOT empty — 56/100 constraints, 155 counted flips, all observer-metric-
-driven at frozen d (|Δε| median 0.07; bears on the D-fork: emptiness does not force branch b). V1–V9
-verifications pass; V3 caveat: full classify_at_time ≡ snapshot_type is FALSE (3 mismatch points at
-default context, sync OPEN; 2/52 flips flagged classifier-sensitive). v7 §4.5 corrected (one (A)
-data bridge vs ≥3 (B) seam diagnostics); same-day committer stage-time enrichment landed
-(cs_reference_frame/cs_drift_moment/cs_drift_gap beside cs_drift_terminal). Audit
-audits/2026-06-08_typea_template_extensibility/.
+Landed derive_directionality_at/4 + effective_time/3, classify_at_time/5 surfacing snap(...), snapshot_type sync, and
+NEW read-only temporal_residual.pl (emitted per constraint by json_report). Finding: the residual is NOT empty —
+56/100 constraints, 155 flips, all observer-metric-driven at frozen d. V3 caveat: full classify_at_time ≡
+snapshot_type is FALSE (3 mismatch points at default context, sync OPEN). Pointers: audits/2026-06-08_typea_template_extensibility/
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-06-08 — Observer-side temporal review: the DR "trajectory" is mostly dark; three "defects" dissolved; three deferrals are ONE coupled ruling gated on time-varying-d
 **Files:** prolog/drl_composition.pl, prolog/transition_paths.pl, prolog/drift_events.pl, prolog/cs_kernel_registry.pl, ISSUES.md
@@ -8856,19 +5586,11 @@ smaller than the activity around it — the rebuild is the carry-forward-vs-shed
 **Files:** prolog/constraint_indexing.pl, prolog/drl_core.pl, prolog/constraint_data.pl, prolog/probe_harness.pl, prolog/inferred_coupling_protocol.pl, prolog/drl_purity_network.pl, prolog/reading_diff.pl, prolog/narrative_ontology.pl, python/generate_constraint_pl.py, schemas/constraint_story_schema.json, audits/2026-06-07_stakeholder_layer_migration/
 **Tier:** landed
 
-A1 keystone (controlled null): the computed classification path ignores authored perspectives —
-flipping an authored classification is byte-identical 162/162 while the ε-overlay control moves
-every register → the stakeholder layer is an additive refactor. A7: mandatrophy surface is a
-dangling wire (zero compiler emissions; abandonment git-witnessed at `6f997d71`/`3641ae71`); A6
-guard asymmetry split out as OQ-84 (guard landed with step 3). Phase A steps 1–3 + 4b/4c all
-landed/ran same day: schema stakeholders[] + six_questions, compiler constraint_stakeholder/7 +
-role-derived beneficiary/victim, engine seat layer (extractiveness_for_agent_d/4 byte-identical); 4b
-fired RENAMED-NOT-ESCAPED → OQ-85 filed then RESOLVED silence-is-correct (in_contention feeds no
-classifier; residual → OQ-86); 4c pilot n=6 — both flips a victim-count × critical_mass_threshold
-resolution artifact; claim-layer framing effect the robust separate signal. Committer thread
-banked/parked → OQ-87 (COMMITTER_THREAD_HANDOFF.md). Full report + evidence
-audits/2026-06-07_stakeholder_layer_migration/ (AUDIT.md, STEP4_4b_RENAMED_NOT_ESCAPED.md,
-OQ85_DECOMPOSITION_AUDIT.md, STEP4C_PARTITION.md); tracker OQ-83 rulings R1–R5.
+Pass-1 audit: the computed classification path ignored authored perspectives (flip byte-identical 162/162; ε-overlay
+control moved every register) → stakeholder layer landed as an additive refactor (schema stakeholders[], compiler
+constraint_stakeholder/7, engine seat layer); mandatrophy surface a dangling wire; 4c pilot flips were a resolution
+artifact. Pointers: audits/2026-06-07_stakeholder_layer_migration/, `6f997d71`/`3641ae71`, OQ-83 R1–R5, OQ-84, OQ-85, OQ-86, OQ-87
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ---
 
@@ -8981,18 +5703,11 @@ arm only). Writeup + 16 raw manifests + driver audits/2026-06-05_scope_count_dis
 **Files:** schemas/constraint_story_schema.json, prompts/constraint_story_generation_prompt_json.md, prompts/uke_scope_v2_json.md, python/linter.py, python/regenerate_stories.py, python/generate_constraint_pl.py, agent/c-orchestrator.py, agent/orchestrator.py, agent/uke_narrative_orchestrator.py, agent/story_generator_base.py, agent/generate_kernel_corpus.py, docs/logic_extensions.md, docs/technical/generation_path_resolution.md
 **Tier:** landed
 
-Binding leak was the SCHEMA, not the prompt: allOf conditionals tied claimed_type to numeric bands
-and shipped verbatim in build_prompt — a claimed-mountain/high-ε story was literally unauthorable.
-Landed with same-turn witnesses: `29cd45d4` (linter coordination_type 4→6, 286 false codes cleared;
-canonical table → docs/logic_extensions.md), `9f2d050a` (schema de-leak; false summit authorable
-after), `b6c4e113` (prompt maximal scrub; assembled-payload greps 19→0 and 28→0), `7ad86c5a` (axes
-cap → optional ceiling; 7-7-7 uniformity → OQ-75 watch), `07f7b1c0` (regenerate_stories filters
-THRESHOLD_COUPLED lint codes at the choke point), `d179423d` (lens-diversity SCOPE instruction —
-SEPARATE change variable). Engine reads the claim only via diff detectors (drl_core.pl:566
-dr_claim_mismatch/4; probe controls incl. synthetic false summit firing type_1_false_summit-severe);
-new OQ-72/73/74 (55% = 158/286 re-witnessed). Canonical schema relocated same day to
-schemas/constraint_story_schema.json (stale agent/data orphan deleted; all loaders witnessed;
-docs/technical/generation_path_resolution.md + AGENTS.md updated; band grep re-run post-move: 0).
+The binding leak was the SCHEMA (allOf conditionals tied claimed_type to numeric bands; a claimed-mountain/high-ε
+story was unauthorable), fixed with schema/prompt/linter de-leak commits; canonical schema relocated to
+schemas/constraint_story_schema.json. Pointers: `29cd45d4`, `9f2d050a`, `b6c4e113`, `7ad86c5a`, `07f7b1c0`,
+`d179423d`, OQ-72/73/74, OQ-75, docs/technical/generation_path_resolution.md
+*(Body compressed 2026-10-11 per roll-off rule; full text in git history.)*
 
 ## 2026-06-04 — OQ-71 depth-lineage probe: SCALE RUN COMPLETE — H1/H3 falsified beyond noise (boundedness is within-regime only)
 **Files:** prolog/testsets/lineage_probe_01/, docs/design/a_hypothesis_about_corpus_size.md, ISSUES.md
