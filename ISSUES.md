@@ -11503,7 +11503,7 @@ investigations ledger (below) is adopted to make it reachable. **Routed out of B
 2026-08-20** via the `blocked_on_condition` dep below — the menu was re-asking every session for
 a ruling declared not ripe, inviting exactly the premature read the standing prohibition forbids.
 **Priority:** 5
-**Deps:** blocked_on_condition next monthly consolidation pass (2026-09-10) re-reads the live counts — watcher: the apparatus_instrument.py `apparatus` gate row (both channels printed every run); ruled 2026-08-23 that no literal rate, floor, or verdict is published in prose — the principle is stated and readers are referred to the current counts
+**Deps:** blocked_on_condition next monthly consolidation pass (2026-11-11) re-reads the live counts — watcher: the apparatus_instrument.py `apparatus` gate row (both channels printed every run); ruled 2026-08-23 that no literal rate, floor, or verdict is published in prose — the principle is stated and readers are referred to the current counts
 
 ### Ruling (2026-08-19) — the ledger, its criterion, and the pre-committed reading
 
@@ -11729,6 +11729,19 @@ increase, which should dictate what stays in versus what is pointed to."* Applie
   the CLAUDE.md/`build_discipline.md` split (CLAUDE.md → Memory Consolidation Review, 2026-08-23).
 
 The OQ stays open as a standing instrument, routed by `blocked_on_condition` to the monthly re-read.
+
+### Consolidation re-read (2026-10-11) — dated reading, not a citable rate
+
+Witness: `.venv/bin/python python/apparatus_instrument.py --check`, 2026-10-11, after this pass set
+the three missing 2026-09-15 bits: `catch-rate 41L/1l/1n of 43 bits (43 of 92 writeups carry one)`;
+`ledger 1 open / 56 closed, 20 no`. The two channels still disagree in the predicted direction
+(writeup channel ≈ all `live`; ledger channel reaches `no` on roughly a third of closes), so the
+2026-08-23 principle stands unchanged and no verdict is drawn. Two housekeeping changes: the watcher's
+WAKE text no longer says "ruling RIPE, surface to the operator" (that ruling was made 2026-08-23 — a
+line that keeps re-asking a settled question trains readers to ignore it), and this entry's Deps date
+moves to the next pass. The three new bits were set by this session, not by the audits' authors
+(addendum §4 self-assignment residual: they are scored on each audit's own question per the
+2026-08-23 rule, with justifications on each `Fired:` line for spot-checking).
 
 ---
 

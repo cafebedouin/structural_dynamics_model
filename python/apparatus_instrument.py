@@ -328,9 +328,12 @@ def oq276_wake(bits_no: int, ledger_no: int, n_closed: int) -> str | None:
     REPORTING ONLY — never a problem, never the return code."""
     total_no = bits_no + ledger_no
     if total_no > 0:
+        # The value ruling this once woke was MADE (operator, 2026-08-23: standing
+        # instrument, counts re-read at each monthly consolidation pass, no rate or
+        # verdict published), so the message states that rather than re-asking.
         return (f"OQ-276 WAKE: `Fired: no` recorded ({bits_no} writeup / "
-                f"{ledger_no} ledger) — the deferred value ruling is RIPE; "
-                "surface to the operator (blocked_on_condition, ISSUES OQ-276)")
+                f"{ledger_no} ledger) — ruled 2026-08-23 as a standing instrument; "
+                "re-read both channels at the monthly consolidation pass (ISSUES OQ-276)")
     if n_closed >= OQ276_ZERO_NO_THRESHOLD:
         return (f"OQ-276 WAKE: {n_closed} ledger lines closed with zero `no` "
                 "anywhere — the delivery-vs-selection question is answerable; "
