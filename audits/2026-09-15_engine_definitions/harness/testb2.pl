@@ -3,7 +3,6 @@
 % Same scoring vector as ../../2026-09-15_engine_testb_claim/harness/testb.pl. Overrides are
 % asserta'd on config:param/2 BEFORE the corpus loads (perturb.py's overlay dialect).
 :- use_module(config).
-:- initialization(preload, now).
 preload :-
     current_prolog_flag(argv, Argv),
     ( Argv = [_, _ | Overrides] -> true ; Overrides = [] ),
@@ -12,6 +11,7 @@ preload :-
           ( config:param(P, Old) -> true ; Old = '<absent>' ),
           retractall(config:param(P, _)), asserta(config:param(P, V)),
           format(user_error, "override ~w: ~w -> ~w~n", [P, Old, V]) )).
+:- initialization(preload, now).   % must FOLLOW the definition: a `now` directive runs at its own line
 :- [stack].
 :- use_module(probe_harness).
 :- use_module(cache_registry).

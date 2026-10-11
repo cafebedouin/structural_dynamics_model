@@ -1,0 +1,67 @@
+=== t0_live_baseline
+constraints=263 overlay rows=1578 errors=0
+== controls 1+2 (self-diff, restore): violations=0
+== control 3 (OQ-122 reproduction on radiative_levitation_stratification): seats same=True signature false_summit_mountain->false_summit_mountain type_1 fires baseline=2 after=0
+== control 3b (type_1 stops under non-mountain overlay): checked=110 violations=0
+== control 4 (S3 type_5 invariant): violations=0
+   K1 count: 46 (constraint,overlay) pairs over 30 constraints of 263
+   by (claim_from -> claim_to): {('tangled_rope', 'rope'): 12, ('tangled_rope', 'mountain'): 8, ('mountain', 'rope'): 4, ('mountain', 'tangled_rope'): 3, ('mountain', 'snare'): 3, ('mountain', 'scaffold'): 3, ('mountain', 'piton'): 3, ('rope', 'mountain'): 3, ('scaffold', 'mountain'): 1, ('rope', 'tangled_rope'): 1}
+   K2 pairs: 423 over 231 constraints
+   K3 violations: 0
+=== t1_live_piton0
+constraints=263 overlay rows=1578 errors=0
+== controls 1+2 (self-diff, restore): violations=0
+== control 3 (OQ-122 reproduction on radiative_levitation_stratification): seats same=True signature false_summit_mountain->false_summit_mountain type_1 fires baseline=2 after=0
+== control 3b (type_1 stops under non-mountain overlay): checked=110 violations=0
+== control 4 (S3 type_5 invariant): violations=0
+   K1 count: 16 (constraint,overlay) pairs over 4 constraints of 263
+   by (claim_from -> claim_to): {('mountain', 'rope'): 3, ('mountain', 'tangled_rope'): 3, ('mountain', 'snare'): 3, ('mountain', 'scaffold'): 3, ('mountain', 'piton'): 3, ('piton', 'rope'): 1}
+   K2 pairs: 423 over 231 constraints
+   K3 violations: 0
+=== t1b_live_piton0_fcr0
+constraints=263 overlay rows=1578 errors=0
+== controls 1+2 (self-diff, restore): violations=0
+== control 3 (OQ-122 reproduction on radiative_levitation_stratification): seats same=True signature false_summit_mountain->false_summit_mountain type_1 fires baseline=2 after=0
+== control 3b (type_1 stops under non-mountain overlay): checked=110 violations=0
+== control 4 (S3 type_5 invariant): violations=0
+   K1 count: 16 (constraint,overlay) pairs over 4 constraints of 263
+   by (claim_from -> claim_to): {('mountain', 'rope'): 3, ('mountain', 'tangled_rope'): 3, ('mountain', 'snare'): 3, ('mountain', 'scaffold'): 3, ('mountain', 'piton'): 3, ('piton', 'rope'): 1}
+   K2 pairs: 423 over 231 constraints
+   K3 violations: 0
+=== t5_sonnet_baseline
+constraints=1001 overlay rows=6006 errors=0
+== controls 1+2 (self-diff, restore): violations=0
+== control 3b (type_1 stops under non-mountain overlay): checked=170 violations=0
+== control 4 (S3 type_5 invariant): violations=0
+   K1 count: 261 (constraint,overlay) pairs over 241 constraints of 1001
+   by (claim_from -> claim_to): {('tangled_rope', 'rope'): 102, ('tangled_rope', 'mountain'): 85, ('rope', 'mountain'): 23, ('snare', 'rope'): 13, ('mountain', 'rope'): 5, ('scaffold', 'mountain'): 4, ('mountain', 'tangled_rope'): 4, ('mountain', 'snare'): 4, ('mountain', 'scaffold'): 4, ('mountain', 'piton'): 4}
+   K2 pairs: 1505 over 901 constraints
+   K3 violations: 0
+=== t5_sonnet_piton0
+constraints=1001 overlay rows=6006 errors=0
+== controls 1+2 (self-diff, restore): violations=0
+== control 3b (type_1 stops under non-mountain overlay): checked=170 violations=0
+== control 4 (S3 type_5 invariant): violations=0
+   K1 count: 11 (constraint,overlay) pairs over 3 constraints of 1001
+   by (claim_from -> claim_to): {('mountain', 'rope'): 2, ('mountain', 'tangled_rope'): 2, ('mountain', 'snare'): 2, ('mountain', 'scaffold'): 2, ('mountain', 'piton'): 2, ('tangled_rope', 'rope'): 1}
+   K2 pairs: 1505 over 901 constraints
+   K3 violations: 0
+=== post_live
+constraints=263 overlay rows=1578 errors=0
+== controls 1+2 (self-diff, restore): violations=0
+== control 3 (OQ-122 reproduction on radiative_levitation_stratification): seats same=True signature false_summit_mountain->false_summit_mountain type_1 fires baseline=2 after=0
+== control 3b (type_1 stops under non-mountain overlay): checked=110 violations=0
+== control 4 (S3 type_5 invariant): violations=0
+   K1 count: 3 (constraint,overlay) pairs over 3 constraints of 263
+   by (claim_from -> claim_to): {('mountain', 'rope'): 3}
+   K2 pairs: 403 over 231 constraints
+   K3 violations: 0
+=== post_sonnet
+constraints=1001 overlay rows=6006 errors=0
+== controls 1+2 (self-diff, restore): violations=0
+== control 3b (type_1 stops under non-mountain overlay): checked=170 violations=0
+== control 4 (S3 type_5 invariant): violations=0
+   K1 count: 2 (constraint,overlay) pairs over 2 constraints of 1001
+   by (claim_from -> claim_to): {('mountain', 'rope'): 2}
+   K2 pairs: 1493 over 901 constraints
+   K3 violations: 0

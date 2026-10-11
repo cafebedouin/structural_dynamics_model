@@ -1,0 +1,24 @@
+constraints=1001 changed(any seat or signature)=124 type-changed=124 signature-changed=0
+by seat: {'powerless': 124, 'moderate': 124, 'institutional': 124, 'analytical': 124}
+type transitions:
+   169  piton -> unknown
+   120  piton -> rope
+   118  piton -> tangled_rope
+    82  piton -> scaffold
+     4  rope -> tangled_rope
+     3  piton -> snare
+signature transitions:
+
+first 12 changed (id | claim | analytical pre->post | seats pre->post | sig pre->post):
+  acceptable_risk_energy__expected_value_dominant      tangled_rope  piton       ->tangled_rope piton/piton/piton/piton -> tangle/tangle/rope/tangle  false_ci_rope->false_ci_rope
+  acceptable_risk_energy__option_value_preserving      tangled_rope  piton       ->tangled_rope piton/piton/piton/piton -> tangle/tangle/rope/tangle  false_ci_rope->false_ci_rope
+  acceptable_risk_for_energy__comparative_risk_dominan tangled_rope  piton       ->unknown      piton/piton/piton/piton -> unknow/unknow/rope/unknow  false_ci_rope->false_ci_rope
+  acceptable_risk_for_energy__expected_value_dominant  rope          piton       ->unknown      piton/piton/piton/piton -> unknow/unknow/rope/unknow  false_ci_rope->false_ci_rope
+  ai_alignment_priority__integrated_reading            tangled_rope  piton       ->unknown      piton/piton/piton/piton -> unknow/unknow/rope/unknow  false_ci_rope->false_ci_rope
+  ai_governance_legitimacy__democratic_pluralist_readi scaffold      piton       ->unknown      piton/piton/piton/piton -> scaffo/scaffo/scaffo/unknow  false_ci_rope->false_ci_rope
+  ai_governance_legitimacy__market_libertarian_reading mountain      piton       ->scaffold     piton/piton/piton/piton -> scaffo/scaffo/scaffo/scaffo  false_ci_rope->false_ci_rope
+  anthropological_record__indigenous_epistemology_read tangled_rope  piton       ->tangled_rope piton/piton/piton/piton -> tangle/tangle/rope/tangle  false_ci_rope->false_ci_rope
+  basic_law_interpretive_authority__popular_constituti tangled_rope  piton       ->unknown      piton/piton/piton/piton -> unknow/unknow/rope/unknow  false_ci_rope->false_ci_rope
+  basic_law_interpretive_boundary__balanced_contestati tangled_rope  piton       ->unknown      piton/piton/piton/piton -> unknow/unknow/rope/unknow  false_ci_rope->false_ci_rope
+  beta_designation_doctrine__severity_carve_out_readin tangled_rope  piton       ->unknown      piton/piton/piton/piton -> unknow/rope/rope/unknow  false_ci_rope->false_ci_rope
+  biblical_divine_nature__unitarian_reading            tangled_rope  piton       ->tangled_rope piton/piton/piton/piton -> tangle/tangle/rope/tangle  false_ci_rope->false_ci_rope
