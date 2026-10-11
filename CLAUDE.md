@@ -88,8 +88,8 @@ orchestrates, reports, and gates; essays come out the other end (cafebedouin.org
 paper: **`docs/deferential_realism_paper_v8.md`** (its closing Appendix states the current
 state plainly); repo tour: `README.md`.
 
-Prolog+Python research infrastructure: ~125 Prolog modules, ~120 Python analysis scripts (as
-of 2026-07-02). The live corpus (`prolog/testsets/`) was RESET 2026-06-05 and is
+Prolog+Python research infrastructure: ~125 Prolog modules, ~140 Python analysis scripts (as
+of 2026-10-11). The live corpus (`prolog/testsets/`) was RESET 2026-06-05 and is
 being rebuilt from scratch under the de-leaked generation pipeline (KNOWN_STATE 2026-06-05) —
 cite the pipeline manifest for its size, never a memorized count. All previous corpora live under
 `prolog/archives/datasets/`. Correctness and reproducibility matter most; model provenance (which
@@ -378,6 +378,11 @@ and the loader takes the first solution, so a plain `assertz('testsets_flash')` 
 default and is **silently ignored** — you load the default `testsets` and the count looks
 successful (witnessed 2026-06-13: a twin-corpus overlay loaded 44 instead of 960 with no error).
 This is also how the `testsets_haiku/` / `testsets_flash/` twin corpora are loaded for comparison.
+**One leg per PROCESS — never iterate legs inside one swipl session (OQ-246, open).** Retracting
+`corpus_loaded/0` + `corpus_constraint/1` does NOT retract the `narrative_ontology` facts the
+previous leg asserted, so legs accumulate; overlapping twin ids make `sort/2` dedup the union into a
+plausible count. The tell is two distinct legs reporting byte-identical statistics; check
+`corpus_constraint` count against the leg's on-disk file count before trusting anything downstream.
 
 **Confirmation:** after `load_all_testsets`, `corpus_loaded/0` is asserted and
 **`corpus_loader:corpus_constraint/1`** holds one fact per loaded testset (id = file base name) —
@@ -893,7 +898,9 @@ passed on absence (Pattern 5); filter on `agreement_kind` before citing any stab
 (`audits/2026-08-17_oq190_blast_radius/stability_positive_grade.tsv`).
 
 **Pre-computed values live in `outputs/pipeline_output.json`** (H¹, Arakelov heights, MaxEnt
-distributions, classifications). Read from there; do not recompute from scratch.
+distributions, per-context types). Read from there; do not recompute from scratch. **Per-context
+types come from `per_constraint.perspectives` — `per_constraint.classifications` is EMPTY
+corpus-wide (OQ-148, open)**, so a census over it reads `[]` as "no classifications" silently.
 
 ## Math Employed in the Prolog Engine
 
@@ -981,7 +988,8 @@ binds is what OQ-289 runs); an over-limit file arrives truncated with a `Read` p
 follow-through is unwitnessed. **When merging, front-load each cluster file with a self-sufficient
 summary in its first 4 KB**, and do not treat "merged, index shorter" as finished.
 `python3 python/apparatus_instrument.py --check` prints the delivered-fraction table (reporting
-only until OQ-290 rules). Provenance: KNOWN_STATE 2026-08-12; the retracted CLAUDE.md-truncation
+only; OQ-290 RULED 2026-08-12 for front-loading — the instrument counts files carrying the
+`front_loaded:` frontmatter stamp, and every over-cap file should carry one). Provenance: KNOWN_STATE 2026-08-12; the retracted CLAUDE.md-truncation
 claim is OQ-286 — do not re-mint it.
 
 The same monthly pass covers:
@@ -998,10 +1006,10 @@ The same monthly pass covers:
   premise has changed; this is the symmetric counterpart to the promotion test (promotion adds,
   this removes/refreshes).
 
-**Last full review: 2026-08-10. Interval: monthly.** If today is on or after **2026-09-10**,
+**Last full review: 2026-10-11. Interval: monthly.** If today is on or after **2026-11-11**,
 prompt the user to run a consolidation pass before starting the requested work, then update both
-dates. The 2026-08-10 pass was the major prune (memory 113→53 files; KNOWN_STATE window residue
-drained 52/52; ISSUES backlog drained 100/139) and installed the apparatus instrument: **the
+dates. What each pass did lives in KNOWN_STATE (2026-08-10 major prune; 2026-10-11 roll-off +
+compress-on-close + memory front-load). The 2026-08-10 pass installed the apparatus instrument: **the
 memory Feedback channel is capped at 33 entries (gated exchange — retire one to admit one) and
 every consolidation pass reads the rolling Fired: catch rate (OQ-276)**, both enforced/reported
 by `python3 python/apparatus_instrument.py --check` in the gate.
@@ -1014,11 +1022,14 @@ demotes them to the case-law file or the instrument in the same change. The out-
 demotion pass that made this ruling (2026-08-23; KNOWN_STATE 2026-08-23) also discharged
 residue (b) (header restored) and (c) (first catch-rate reading taken; OQ-276 RULED the same day
 — principle stated, readers referred to the live `apparatus` gate row, no rate or floor published;
-it stays a standing instrument re-read each monthly pass). **Declared residue for the 2026-09-10 pass:** (a) 40 borderline ISSUES entries left
-uncompressed (30 pre-compressed pointer-blocks; 7 fresh Aug-2026 closes — OQ-151/258/259/260/
-261/262/264 — whose bodies are still-operative rulings); (d) the memory files themselves were
-NOT re-consolidated on 2026-08-23 (54 files, channel 33/33 — at cap); (e) KNOWN_STATE roll-off
-for entries older than 30 days was not run on 2026-08-23.
+it stays a standing instrument re-read each monthly pass). **Declared residue for the 2026-11-11
+pass** (detail: KNOWN_STATE 2026-10-11): (a) closed ISSUES entries deliberately left long because
+their operative rulings ARE the body — re-check only those whose ruling has since been superseded;
+OQ-34's range also swallows the `## Wiring-Gap Census stubs` section header and a stray
+OQ-34 resolution paragraph (move the paragraph back, untouched so far); (b) four
+`audits/2026-09-15_*` WRITEUPs lack their `**Fired:**` line (`audit writeup` + `apparatus` rows
+RED) — the authoring session's bit to set; (c) `apparatus` reports an OQ-276 WAKE (`Fired: no`
+recorded) — the deferred value ruling is ripe for the operator.
 
 ## Audit Methodology
 

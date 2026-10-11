@@ -45,6 +45,55 @@ End-of-Session Documentation Review), not in CLAUDE.md.
 
 ---
 
+## 2026-10-11 — [landed] Monthly consolidation pass: KNOWN_STATE roll-off, ISSUES compress-on-close, memory front-load, two CLAUDE.md promotions
+**Files:** KNOWN_STATE.md, ISSUES.md, CLAUDE.md, AGENTS.md, issues/INDEX.md, python/pattern_citation_check.py, .claude/agents/repo-blind-reviewer.md, .claude/skills/plan-review/SKILL.md
+**Tier:** landed
+
+**Preceded by a prompt audit of the session config** (`be51aa362`): stale facts and
+self-contradictions fixed in CLAUDE.md/AGENTS.md/plan-review/repo-blind-reviewer (venv rule now binds
+the file's own `python3` commands — `python3 -m agent.generate_json_haiku` failed under system python;
+reviewer default `opus` → `sonnet` so the different-model rule holds for Opus sessions; post-ruling
+incidence literals removed).
+
+**Roll-off (`202a4f165`):** 223 entries over 10 lines reviewed; 100 compressed (verdict + pointers +
+marker), 42 tripwires kept because their warning is not in CLAUDE.md, 79 already compact, 2 kept for
+unpromoted standing rules. Witness: `known_state_status --check` 351/0 before and after. The compression
+removed 3 `bound-probe` cites, so `pattern_citation_check` KNOWN_STATE count 7 → 4 (`b2b736070`).
+**Compress-on-close (`b2b736070`):** 161 closed entries over target; 68 compressed, 52 kept because the
+operative ruling IS the body, 30 already short, 11 almost all multi-line Status. Witness: parsed field
+lines identical as a set; issues_status 389/0; omega check 0; menu header identical; index fresh.
+Method: parallel drafting agents wrote replacement blocks to scratch, one deterministic splice applied
+them, refusing on header mismatch, a dropped parsed field, or a foreign `##` header inside an entry's
+range (OQ-34's range contains the `## Wiring-Gap Census stubs` header — left untouched, declared residue).
+**Memory:** 53 → 51 files (OQ-23 recon deleted — it said NOT to fix at `compute_edge_contamination/7`,
+which is where the resolved fix landed; memoize merged into the architecture quick map); 5 stale facts
+corrected (core.md and drl_audit_core.pl gone; v8 is canonical; OQ-110 ruled; a dead plan pointer); 14
+over-cap files front-loaded, so instrument reads 19/19 over-cap files front-loaded; channel 32/33.
+Backup: `~/.claude/projects/.../memory_pre_consolidation_backup_20261011.tar.gz`.
+**Promoted to CLAUDE.md:** one-leg-per-process (OQ-246, Corpus Loading); `per_constraint.classifications`
+is EMPTY corpus-wide — read `perspectives` (OQ-148; witnessed on the live leg, manifest
+2026-08-25T17:53:01Z: classifications 0/291 non-empty, perspectives 291/291). Stale "reporting only until
+OQ-290 rules" corrected (ruled 2026-08-12). Declined (bias to history): the tail-mint footer tripwire
+(delivered by the edit hook), `story_provenance/8` arg-8 bag (zero consumers), OQ-49/308/320 rules.
+**Gate after the pass:** the same pre-existing reds as before — `audit writeup` + `apparatus` (four
+`audits/2026-09-15_*` WRITEUPs lack `**Fired:**`), `sunset` (1 due), `ledger grammar` (4 RUNS rows with
+empty `post-impl gaps:` > 7 days). Apparatus catch rate read: 38 live / 1 latent / 1 no of 40 bits;
+OQ-276 WAKE is ripe for the operator. Residue declared in CLAUDE.md Memory Consolidation Review.
+
+## 2026-10-11 — [tripwire] `llm_call.sampling_overrides` mis-routes the newer model families — a generator swap to Sonnet 5.5 / Opus 5 / Opus 5.5 400s on the first call
+**Files:** agent/llm_call.py, agent/c-orchestrator.py
+**Tier:** tripwire
+
+`sampling_overrides` (`agent/llm_call.py:121`) tests `model.startswith("claude-sonnet-5")`, which also
+matches `claude-sonnet-5-5` and sends `thinking: {type: "disabled"}`, which Sonnet 5.5 rejects with a 400
+(it takes `between_tools` or adaptive). `claude-opus-5` / `claude-opus-5-5` match no prefix, so they
+receive `temperature`, which both reject with a 400. Source: Anthropic API reference via the claude-api
+skill (2026-10); NOT exercised — no API call was made. Loud, not silent, and no current generator uses
+these models (researcher `claude-haiku-4-5`, architect `claude-sonnet-5`, `c-orchestrator.py:126–127`).
+Fix when a swap is planned, not before: match exact model families and give Sonnet 5.5 / Opus 5.x their
+own branch (omit sampling params; thinking adaptive or `between_tools`). Under CLAUDE.md, a model swap is
+an engine change and needs a full structurally-gated run.
+
 ## 2026-08-26 — [landed] Mine-the-14-legs ruling: OQ-346 → `future`; kimi regime made EXPLICIT in the driver; the retarget class swept (1 file, tested absence elsewhere)
 **Files:** ISSUES.md, agent/run_no_scope_kimi.py, audits/2026-08-25_oq342_section9_hard_seed_read/driver_capability_sweep.md
 **Tier:** landed
