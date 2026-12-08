@@ -30,7 +30,7 @@ from agent.story_generator_base import _load_context_file, REPO_ROOT
 @dataclass
 class StepResult:
     step: str
-    status: str         # success | error
+    status: str         # success | truncated | error
     data: Any = None
     error: str = ""
     tokens_in: int = 0
@@ -111,6 +111,8 @@ class EditorialAnalysisPipeline:
             kwargs["system"] = system_instruction
 
         response = self._call_with_retry(client, **kwargs)
+        # A max_tokens stop is a cut-off document that reads as a finished one.
+        self._last_truncated = response.stop_reason == "max_tokens"
         return (
             self._extract_text(response),
             response.usage.input_tokens,
@@ -135,6 +137,15 @@ class EditorialAnalysisPipeline:
             except anthropic.APIError:
                 raise
 
+    _last_truncated = False
+
+    def _ok_status(self) -> str:
+        return "truncated" if self._last_truncated else "success"
+
+    def _trunc_note(self) -> str:
+        return (f" -- TRUNCATED at max_tokens={self.MAX_TOKENS}; output is cut off"
+                if self._last_truncated else "")
+
     # -- Editorial pass ----------------------------------------------------
 
     def _run_editorial_pass(self, essay: str, name: str, protocol_key: str) -> StepResult:
@@ -151,8 +162,8 @@ class EditorialAnalysisPipeline:
             return StepResult(step=name, status="error", error=str(e),
                               duration_s=time.time() - t0)
 
-        self._progress(name, f"Done ({tout} tokens out)")
-        return StepResult(step=name, status="success", data=text,
+        self._progress(name, f"Done ({tout} tokens out)" + self._trunc_note())
+        return StepResult(step=name, status=self._ok_status(), data=text,
                           tokens_in=tin, tokens_out=tout,
                           duration_s=time.time() - t0)
 
@@ -182,14 +193,18 @@ class EditorialAnalysisPipeline:
             return StepResult(step="revision", status="error", error=str(e),
                               duration_s=time.time() - t0)
 
-        self._progress("revision", f"Done ({tout} tokens out)")
-        return StepResult(step="revision", status="success", data=text,
+        self._progress("revision", f"Done ({tout} tokens out)" + self._trunc_note())
+        return StepResult(step="revision", status=self._ok_status(), data=text,
                           tokens_in=tin, tokens_out=tout,
                           duration_s=time.time() - t0)
 
     # -- Full run ----------------------------------------------------------
 
-    def run(self, essay_text: str, subject: str) -> Path:
+    def run(self, essay_text: str, subject: str) -> tuple[Path, bool]:
+        """Returns (output_dir, ok). ok is False if any step errored or truncated."""
+        if not essay_text.strip():
+            raise SystemExit("analysis: essay text is empty -- nothing to review")
+        _get_client()      # fail BEFORE creating an output dir if the SDK/key is missing
         timestamp = int(time.time())
         output_dir = REPO_ROOT / "agent" / "narrative_transform" / "uke" / f"{subject}_{timestamp}"
         output_dir.mkdir(parents=True, exist_ok=True)
@@ -205,16 +220,22 @@ class EditorialAnalysisPipeline:
         for name, protocol_key in EDITORIAL_PASSES:
             result = self._run_editorial_pass(essay_text, name, protocol_key)
             steps.append(result)
-            if result.status == "success":
+            if result.status != "error":
                 (output_dir / f"{name}_output.md").write_text(result.data, encoding="utf-8")
                 editorial_results[name] = result.data
             else:
                 editorial_results[name] = f"[PASS FAILED: {result.error}]"
 
-        # Revision pass
-        result = self._run_revision(essay_text, editorial_results)
+        # Revision pass -- skipped when no editorial pass produced feedback: a
+        # revision against four "[PASS FAILED]" stubs is spend with nothing to apply.
+        if any(s.status != "error" for s in steps):
+            result = self._run_revision(essay_text, editorial_results)
+        else:
+            self._progress("revision", "Skipped: every editorial pass failed")
+            result = StepResult(step="revision", status="error",
+                                error="skipped: no editorial feedback")
         steps.append(result)
-        if result.status == "success":
+        if result.status != "error":
             (output_dir / "revised_essay.md").write_text(result.data, encoding="utf-8")
 
         # Summary
@@ -230,7 +251,7 @@ class EditorialAnalysisPipeline:
         print(f"{'TOTAL':<12} {'':8} {total_in:>8} {total_out:>8} {total_dur:>6.1f}s")
         print(f"\nOutput: {output_dir}")
 
-        return output_dir
+        return output_dir, all(s.status == "success" for s in steps)
 
 
 # ---------------------------------------------------------------------------
@@ -243,6 +264,8 @@ def _slugify(text: str) -> str:
 
 
 def main():
+    from agent.venv_bootstrap import ensure_venv
+    ensure_venv()      # system python3 has no anthropic; re-exec under .venv
     parser = argparse.ArgumentParser(description="Editorial Analysis Pipeline")
     parser.add_argument("essay_path", nargs="?", help="Path to essay file (or use stdin)")
     parser.add_argument("--subject", "-s", help="Slug for output directory name (default: derived from filename)")
@@ -266,7 +289,9 @@ def main():
         parser.error("Provide an essay file path or pipe essay text on stdin")
 
     pipeline = EditorialAnalysisPipeline()
-    pipeline.run(essay_text, subject)
+    _, ok = pipeline.run(essay_text, subject)
+    if not ok:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

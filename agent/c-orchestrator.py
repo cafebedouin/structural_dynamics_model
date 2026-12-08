@@ -1201,6 +1201,8 @@ class DRAuditOrchestrator:
 # ---------------------------------------------------------------------------
 
 def main():
+    from agent.venv_bootstrap import ensure_venv
+    ensure_venv()      # system python3 has no anthropic/scipy; re-exec under .venv
     parser = argparse.ArgumentParser(description="DR Audit Pipeline")
     parser.add_argument("topic", nargs="?", help="Topic text (or use --input-file / stdin)")
     parser.add_argument("--input-file", "-f", help="Read topic from file")
