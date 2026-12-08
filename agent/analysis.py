@@ -22,6 +22,7 @@ if str(root_path) not in sys.path:
     sys.path.insert(0, str(root_path))
 
 from agent.story_generator_base import _load_context_file, REPO_ROOT
+from agent import llm_call
 
 # ---------------------------------------------------------------------------
 # Data class
@@ -36,19 +37,6 @@ class StepResult:
     tokens_in: int = 0
     tokens_out: int = 0
     duration_s: float = 0.0
-
-# ---------------------------------------------------------------------------
-# Anthropic client helper
-# ---------------------------------------------------------------------------
-
-_anthropic_client = None
-
-def _get_client():
-    global _anthropic_client
-    if _anthropic_client is None:
-        import anthropic
-        _anthropic_client = anthropic.Anthropic()
-    return _anthropic_client
 
 # ---------------------------------------------------------------------------
 # Editorial passes
@@ -66,8 +54,13 @@ EDITORIAL_PASSES = [
 # ---------------------------------------------------------------------------
 
 class EditorialAnalysisPipeline:
-    MODEL = "claude-sonnet-4-5-20250929"
-    MAX_TOKENS = 8192
+    # claude-sonnet-4-5-20250929 was retired 2026-11-30 (404). Same model as
+    # c-orchestrator MODELS["architect"].
+    MODEL = "claude-sonnet-5"
+    MAX_TOKENS = 16384            # editorial passes (reports)
+    # The revision re-emits the WHOLE essay, so its cap scales with the input:
+    # a 79KB essay is ~20k tokens and was guaranteed to truncate at 8192.
+    REVISION_MAX_TOKENS = 48000
 
     def __init__(self, progress_callback: Callable[[str, str], None] | None = None):
         self._progress = progress_callback or (lambda step, msg: print(f"[{step}] {msg}"))
@@ -97,20 +90,22 @@ class EditorialAnalysisPipeline:
         temperature: float = 0.3,
         max_tokens: int | None = None,
     ) -> tuple[str, int, int]:
-        client = _get_client()
+        client = llm_call.get_client()
         if max_tokens is None:
             max_tokens = self.MAX_TOKENS
 
         kwargs: dict[str, Any] = {
             "model": self.MODEL,
             "max_tokens": max_tokens,
-            "temperature": temperature,
+            # Sonnet 5 rejects temperature and, with thinking unset, spends
+            # max_tokens on adaptive thinking -- the shared rule handles both.
+            **llm_call.sampling_overrides(self.MODEL, temperature),
             "messages": [{"role": "user", "content": prompt}],
         }
         if system_instruction:
             kwargs["system"] = system_instruction
 
-        response = self._call_with_retry(client, **kwargs)
+        response = llm_call.call_with_retry(client, **kwargs)   # streams large caps
         # A max_tokens stop is a cut-off document that reads as a finished one.
         self._last_truncated = response.stop_reason == "max_tokens"
         return (
@@ -119,31 +114,13 @@ class EditorialAnalysisPipeline:
             response.usage.output_tokens,
         )
 
-    @staticmethod
-    def _call_with_retry(client, max_retries: int = 3, **kwargs):
-        import anthropic
-        for attempt in range(max_retries):
-            try:
-                return client.messages.create(**kwargs)
-            except (
-                anthropic.RateLimitError,
-                anthropic.InternalServerError,
-                anthropic.APIConnectionError,
-            ) as e:
-                if attempt == max_retries - 1:
-                    raise
-                wait = 2 ** attempt * 2
-                time.sleep(wait)
-            except anthropic.APIError:
-                raise
-
     _last_truncated = False
 
     def _ok_status(self) -> str:
         return "truncated" if self._last_truncated else "success"
 
     def _trunc_note(self) -> str:
-        return (f" -- TRUNCATED at max_tokens={self.MAX_TOKENS}; output is cut off"
+        return (" -- TRUNCATED at max_tokens; output is cut off"
                 if self._last_truncated else "")
 
     # -- Editorial pass ----------------------------------------------------
@@ -187,6 +164,7 @@ class EditorialAnalysisPipeline:
                 prompt=prompt,
                 system_instruction=self.protocols["uke_write"],
                 temperature=0.7,
+                max_tokens=self.REVISION_MAX_TOKENS,
             )
         except Exception as e:
             self._progress("revision", f"Failed: {e}")
@@ -204,7 +182,7 @@ class EditorialAnalysisPipeline:
         """Returns (output_dir, ok). ok is False if any step errored or truncated."""
         if not essay_text.strip():
             raise SystemExit("analysis: essay text is empty -- nothing to review")
-        _get_client()      # fail BEFORE creating an output dir if the SDK/key is missing
+        llm_call.get_client()      # fail BEFORE creating an output dir if the SDK/key is missing
         timestamp = int(time.time())
         output_dir = REPO_ROOT / "agent" / "narrative_transform" / "uke" / f"{subject}_{timestamp}"
         output_dir.mkdir(parents=True, exist_ok=True)
