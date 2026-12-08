@@ -45,6 +45,41 @@ End-of-Session Documentation Review), not in CLAUDE.md.
 
 ---
 
+## 2026-12-07 — [landed] HANDOFF: SubQ Savant 1.4 leg (`testsets_subq/`) IN FLIGHT — direct API, streaming; free window ends 2026-12-13
+**Files:** agent/run_no_scope_stealth.py, docs/technical/bulk_corpus_generation.md, python/shared/corpus_legs.py, python/module_boundary_check.py, python/corpus_census_check.py
+**Tier:** landed
+
+**What is running.** A new model leg over the standard 1005-seed pool
+(`prolog/kernels/rebuild_2026-06-13/never_generated_seeds.json`), model `subq-savant-1.4`
+(Subquadratic; NOT on OpenRouter), prompt `e03e2210e` (same as the August redraw legs), into
+`prolog/testsets_subq/` + `json_subq/` + `prolog/beta_processed_subq.txt`, raw bodies under
+`outputs/no_scope_runs_subq/responses/`, log `outputs/no_scope_runs_subq/full_run_2026-12-07.log`.
+Driver change: commit `c637d7889` (`--provider subq`: `api.subq.ai/v1`, `SUBQ_API_KEY`,
+`store: false`, no OpenRouter attribution headers).
+
+**Witnessed 2026-12-07.** (1) A NON-streaming Savant request never returns: the first pilot sat
+through two 1200 s read timeouts with nothing persisted — SubQ requests therefore STREAM (SSE) and
+are reassembled into the non-streaming shape; do not turn that off. (2) Streaming pilot 1/1 OK in
+279 s, `finish_reason` stop, input 30,873 (30,848 cached) / output 16,618 tok of which 12,295
+reasoning, cap 65,536. (3) `classify_corpus('testsets_subq', 'pipeline_output.subq.json',
+'subq-savant-1.4')` GREEN at n_stories 1 (`b0a1219`, dirty). The pilot story (the one request
+sent before `store: false` was added) is `constitutional_text_authority__living_constitutionalist_reading`.
+
+**Regime.** Thinking-ON leg at the model default (docs say `high`, cannot be disabled, temperature
+fixed at 1 — docs claims, [UNVERIFIED] by request; `--reasoning-effort` is refused under this
+provider rather than sent in an unverified shape). Stamped `reasoning=model_default`.
+
+**To resume if the run died** (the ladder makes it idempotent; one driver at a time, and no prompt
+edits while it runs): `.venv/bin/python -u -m agent.run_no_scope_stealth --seeds
+prolog/kernels/rebuild_2026-06-13/never_generated_seeds.json --provider subq --model
+subq-savant-1.4 --leg-name subq --n 0 --workers 8` (SubQ allows 10 concurrent requests). Free
+pricing ends 2026-12-13 per subq.ai/pricing; after that it is $0.10 / $0.50 per 1M in/out.
+
+**Owed once it lands** (runbook §7c registration order): count `.pl` on disk; manual OQ-58
+integrity sweep; `classify_corpus` on the full leg; commit `testsets_subq/` + `json_subq/` + the
+ladder; register in `module_boundary_check.CORPUS_DIRS` → `corpus_legs.LIVE_LEGS` →
+`corpus_census_check.STAMPED_FILE_COUNTS` → census `--repin` (operator-authorized) → runbook §7d.
+
 ## 2026-10-11 — [landed] Monthly consolidation pass: KNOWN_STATE roll-off, ISSUES compress-on-close, memory front-load, two CLAUDE.md promotions
 **Files:** KNOWN_STATE.md, ISSUES.md, CLAUDE.md, AGENTS.md, issues/INDEX.md, python/pattern_citation_check.py, .claude/agents/repo-blind-reviewer.md, .claude/skills/plan-review/SKILL.md
 **Tier:** landed
