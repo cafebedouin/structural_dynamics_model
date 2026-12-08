@@ -61,6 +61,8 @@ DEFAULT_MODEL = "stealth/ox-alpha"
 # for `max`-effort reasoning without letting a runaway trace run to the provider ceiling.
 MAX_OUTPUT_TOKENS = 65536
 SYNC_WORKERS = 5
+STREAM_READ_TIMEOUT = 300        # streaming providers: max silence between SSE lines
+STREAM_DEADLINE = 1800           # streaming providers: wall-clock cap on one request
 HTTP_TIMEOUT = 1200              # max-effort reasoning stories can run >10 min (kimi-k3 pilot: 3/5 > 600s)
 
 # Stealth destinations (pair-by-filename with the other twins; separate ladder + json)
@@ -91,24 +93,56 @@ def apply_leg(name="stealth", suffix=""):
     PROVENANCE_SOURCE = f"no_scope_rebuild_{leg}"
 
 
+# Providers (2026-12-07). The driver speaks OpenAI-compatible /chat/completions, so a vendor's
+# own endpoint is a base URL + key env var away. `attribution` = send OpenRouter's optional
+# HTTP-Referer / X-Title app-label headers (OpenRouter only — never to another vendor).
+# `reasoning_param` = whether the OpenRouter-shaped `reasoning` body object may be sent; a
+# provider whose reasoning request shape is unverified runs at model default and REFUSES an
+# override rather than sending a field it may silently ignore.
+PROVIDERS = {
+    "openrouter": {"base_url": BASE_URL, "key_env": "OPENROUTER_API_KEY",
+                   "attribution": True, "reasoning_param": True, "extra_body": {},
+                   "stream": False},
+    # SubQ (Subquadratic) direct API. Docs read 2026-12-07: subq-savant-1.4 reasons by default at
+    # `high` and cannot be turned off; temperature is fixed at 1 (any other value 400s); send
+    # max_tokens (not max_completion_tokens); 10 concurrent requests per org — keep --workers <= 8.
+    "subq": {"base_url": os.environ.get("SUBQ_BASE_URL", "https://api.subq.ai/v1"),
+             "key_env": "SUBQ_API_KEY", "attribution": False, "reasoning_param": False,
+             # per-request no-retention flag, as ../ergo_logic/tools/api_seat.py sends it
+             "extra_body": {"store": False},
+             # NON-streaming Savant requests never return (witnessed 2026-12-07: one pilot request
+             # sat 2 x 1200 s read-timeouts with nothing persisted); ergo_logic streams it too.
+             "stream": True},
+}
+PROVIDER = PROVIDERS["openrouter"]
+
+
+def apply_provider(name):
+    global PROVIDER, BASE_URL
+    PROVIDER = PROVIDERS[name]
+    BASE_URL = PROVIDER["base_url"]
+
+
 def _api_key():
-    k = os.environ.get("OPENROUTER_API_KEY")
+    k = os.environ.get(PROVIDER["key_env"])
     if not k:
-        raise SystemExit("Set OPENROUTER_API_KEY in the environment.")
+        raise SystemExit(f"Set {PROVIDER['key_env']} in the environment.")
     return k
 
 
 def _headers():
     # HTTP-Referer / X-Title are OpenRouter's optional app-attribution headers (no effect on
     # routing or billing; they label the app in the OpenRouter dashboard).
-    return {"Authorization": f"Bearer {_api_key()}", "Content-Type": "application/json",
-            "HTTP-Referer": "https://github.com/cafebedouin/structural_dynamics_model",
-            "X-Title": "structural_dynamics_model"}
+    h = {"Authorization": f"Bearer {_api_key()}", "Content-Type": "application/json"}
+    if PROVIDER["attribution"]:
+        h.update({"HTTP-Referer": "https://github.com/cafebedouin/structural_dynamics_model",
+                  "X-Title": "structural_dynamics_model"})
+    return h
 
 
 def _body(seed, static, model, reasoning_effort=None, temperature=None):
     body = {"model": model, "messages": build_messages(seed, static),
-            "max_tokens": MAX_OUTPUT_TOKENS}
+            "max_tokens": MAX_OUTPUT_TOKENS, **PROVIDER["extra_body"]}
     if reasoning_effort == "off":
         body["reasoning"] = {"enabled": False}   # models whose reasoning is OPTIONAL (glm-5.2, nemotron-3)
     elif reasoning_effort:
@@ -131,6 +165,59 @@ def _persist(cid, payload):
         json.dumps(payload, indent=1, ensure_ascii=False), encoding="utf-8")
 
 
+def _post_stream(body, cid):
+    """POST with stream=true (SSE) and assemble the NON-streaming response shape, so every check
+    downstream (finish_reason, provider error, _extract, persistence) is the one code path.
+    Returns (status_code, assembled dict | None, error text). State is local (thread-safe). A
+    stream that ends without a finish_reason assembles with finish_reason None and is therefore
+    refused by the caller exactly like a truncation. STREAM_DEADLINE bounds the whole request:
+    the read timeout alone does not, because keepalive lines reset it."""
+    body = dict(body, stream=True, stream_options={"include_usage": True})
+    content, reasoning_chars, finish, usage, model, err = [], 0, None, None, None, None
+    t0 = time.time()
+    with requests.post(f"{BASE_URL}/chat/completions", headers=_headers(), json=body,
+                       timeout=(60, STREAM_READ_TIMEOUT), stream=True) as r:
+        if r.status_code != 200:
+            return r.status_code, None, r.text
+        for raw in r.iter_lines(decode_unicode=True):
+            if time.time() - t0 > STREAM_DEADLINE:
+                raise requests.Timeout(f"stream exceeded {STREAM_DEADLINE}s wall deadline "
+                                       f"({sum(map(len, content))} content chars so far)")
+            if not raw or not raw.startswith("data:") or raw.strip() == "data: [DONE]":
+                continue
+            try:
+                ev = json.loads(raw[5:])
+            except ValueError:
+                continue
+            model = ev.get("model") or model
+            if ev.get("usage"):
+                usage = ev["usage"]
+            if ev.get("error"):
+                err = ev["error"]
+            for ch in ev.get("choices") or []:
+                d = ch.get("delta") or {}
+                if d.get("content"):
+                    content.append(d["content"])
+                reasoning_chars += len(d.get("reasoning_content") or d.get("reasoning") or "")
+                if ch.get("finish_reason"):
+                    finish = ch["finish_reason"]
+    out = {"model": model, "usage": usage, "_streamed": True, "_reasoning_chars": reasoning_chars,
+           "_elapsed_s": round(time.time() - t0, 1),
+           "choices": [{"message": {"content": "".join(content)}, "finish_reason": finish}]}
+    if err is not None and not content:
+        out = {"error": err, "_streamed": True}
+    return 200, out, ""
+
+
+class _Resp:
+    """requests.Response-shaped view of an assembled stream, so _one_sync has one body."""
+    def __init__(self, status_code, payload, text):
+        self.status_code, self._payload, self.text = status_code, payload, text
+
+    def json(self):
+        return self._payload
+
+
 # --------------------------------------------------------------------------
 # SYNC transport — parallel /chat/completions
 # --------------------------------------------------------------------------
@@ -138,8 +225,11 @@ def _one_sync(seed, key, cid, static, model, reasoning_effort, temperature, cost
     body = _body(seed, static, model, reasoning_effort, temperature)
     for attempt in range(3):
         try:
-            r = requests.post(f"{BASE_URL}/chat/completions", headers=_headers(),
-                              json=body, timeout=HTTP_TIMEOUT)
+            if PROVIDER["stream"]:
+                r = _Resp(*_post_stream(body, cid))
+            else:
+                r = requests.post(f"{BASE_URL}/chat/completions", headers=_headers(),
+                                  json=body, timeout=HTTP_TIMEOUT)
             if r.status_code == 200:
                 resp = r.json()
                 _persist(cid, resp)  # raw datum first, before any parse
@@ -334,8 +424,20 @@ def main():
                     help="model leg name: testsets_<name>/ (glm, nemotron, ...); pair with --model")
     ap.add_argument("--leg-suffix", default="",
                     help="append to the leg name for a same-model redraw / regime sibling")
+    ap.add_argument("--provider", default="openrouter", choices=sorted(PROVIDERS),
+                    help="API endpoint: openrouter (default) or a vendor's own OpenAI-compatible "
+                         "API (subq = api.subq.ai, key SUBQ_API_KEY). Pair with --model/--leg-name.")
     args = ap.parse_args()
+    apply_provider(args.provider)
+    if not PROVIDER["reasoning_param"] and args.reasoning_effort:
+        raise SystemExit(f"--reasoning-effort is not wired for provider {args.provider!r} "
+                         "(request shape unverified); run at model default.")
+    if args.provider != "openrouter" and args.model == DEFAULT_MODEL:
+        raise SystemExit(f"--provider {args.provider} needs an explicit --model.")
+    if args.provider != "openrouter" and args.leg_name == "stealth":
+        raise SystemExit(f"--provider {args.provider} needs an explicit --leg-name.")
     apply_leg(args.leg_name, args.leg_suffix)
+    print(f"  provider: {args.provider} ({BASE_URL})")
     print(f"  leg: {STEALTH_TESTSETS.relative_to(REPO_ROOT)} | provenance_source={PROVENANCE_SOURCE}")
     run(args)
 
