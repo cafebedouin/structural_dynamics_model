@@ -1,0 +1,59 @@
+RATER B common readings 917
+label counts {'fixity': {1: 147, 0: 706, -1: 64}, 'locus': {0: 741, 1: 118, -1: 58}, 'categorical': {1: 120, 0: 704, -1: 93}, 'continuity': {0: 797, 1: 65, -1: 55}, 'suspicion': {0: 827, 1: 57, -1: 33}, 'hybrid': {0: 835, 1: 82}} clean 357
+
+T1 TRANSFER  r_heldout (null95) R2 | n readings, kernels
+eps         all   4 axes             +0.327 (+0.084) R2 +0.107 | 908 322
+eps         all   suspicion[+ctrl]   +0.341 (+0.076) R2 +0.116 | 908 322
+eps         all   hash[-ctrl]        -0.172 (+0.063) R2 -0.008 | 908 322
+   per model, 4 axes: {'flash': (0.351, 0.083), 'haiku': (0.316, 0.08), 'sonnet': (0.33, 0.092), 'stealth': (0.226, 0.094)}
+eps         clean 4 axes             +0.206 (+0.128) R2 +0.039 | 328 120
+eps         clean suspicion[+ctrl]   +0.170 (+0.085) R2 +0.028 | 328 120
+eps         clean hash[-ctrl]        -0.113 (+0.108) R2 -0.004 | 328 120
+   per model, 4 axes: {'flash': (0.215, 0.117), 'haiku': (0.256, 0.138), 'sonnet': (0.219, 0.12), 'stealth': (-0.11, 0.119)}
+supp        all   4 axes             +0.381 (+0.075) R2 +0.145 | 908 322
+supp        all   suspicion[+ctrl]   +0.320 (+0.076) R2 +0.103 | 908 322
+supp        all   hash[-ctrl]        -0.093 (+0.061) R2 -0.007 | 908 322
+supp        clean 4 axes             +0.309 (+0.130) R2 +0.093 | 328 120
+supp        clean suspicion[+ctrl]   +0.132 (+0.099) R2 +0.017 | 328 120
+supp        clean hash[-ctrl]        +0.052 (+0.110) R2 +0.002 | 328 120
+payer_share all   4 axes             +0.274 (+0.078) R2 +0.075 | 896 319
+payer_share all   suspicion[+ctrl]   +0.274 (+0.078) R2 +0.075 | 896 319
+payer_share all   hash[-ctrl]        -0.039 (+0.063) R2 -0.003 | 896 319
+payer_share clean 4 axes             +0.161 (+0.123) R2 +0.021 | 328 120
+payer_share clean suspicion[+ctrl]   +0.122 (+0.096) R2 +0.015 | 328 120
+payer_share clean hash[-ctrl]        -0.142 (+0.112) R2 -0.005 | 328 120
+drift       all   4 axes             +0.255 (+0.105) R2 +0.065 | 897 321
+drift       all   suspicion[+ctrl]   +0.332 (+0.080) R2 +0.110 | 897 321
+drift       all   hash[-ctrl]        -0.186 (+0.059) R2 -0.009 | 897 321
+drift       clean 4 axes             +0.159 (+0.124) R2 +0.018 | 325 119
+drift       clean suspicion[+ctrl]   +0.098 (+0.111) R2 +0.009 | 325 119
+drift       clean hash[-ctrl]        +0.054 (+0.107) R2 +0.002 | 325 119
+
+T2 PORTABILITY  eps displacement per +1 step of each axis (multi-axis OLS incl. suspicion), by domain
+all {'fixity': '+0.053 [+0.017,+0.087]', 'locus': '+0.045 [+0.011,+0.075]', 'categorical': '+0.062 [+0.035,+0.089]', 'continuity': '-0.117 [-0.161,-0.072]', 'suspicion': '+0.206 [+0.170,+0.237]'}
+  law          kernels  93 {'fixity': 0.027, 'locus': 0.022, 'categorical': 0.034, 'continuity': -0.152, 'suspicion': 0.175}
+  history_culture kernels  60 {'fixity': 0.051, 'locus': 0.035, 'categorical': 0.117, 'continuity': -0.146, 'suspicion': 0.242}
+  religion     kernels  52 {'fixity': 0.121, 'locus': 0.108, 'categorical': 0.114, 'continuity': -0.119, 'suspicion': 0.08}
+  politics     kernels  37 {'fixity': -0.031, 'locus': 0.069, 'categorical': 0.045, 'continuity': 0.131, 'suspicion': 0.248}
+  economy      kernels  35 {'fixity': -0.038, 'locus': 0.025, 'categorical': 0.128, 'continuity': -0.108, 'suspicion': 0.213}
+  science_tech kernels  26 {'fixity': -0.024, 'locus': 0.066, 'categorical': 0.062, 'continuity': -0.272, 'suspicion': 0.201}
+  health_ethics kernels  19 too few
+  leave-one-DOMAIN-out r, 4 axes 0.281
+
+T3 HYBRID LAW  hybrid minus mean of its non-hybrid siblings; null = which sibling is called hybrid
+rater      all   eps         kernels  67 dev -0.086 CI [-0.122, -0.052] null95|dev| 0.050 | between-poles 0.54 null 0.34 95% 0.43 | model signs [-1, -1, -1, -1]
+rater      all   supp        kernels  67 dev -0.100 CI [-0.139, -0.064] null95|dev| 0.056 | between-poles 0.52 null 0.35 95% 0.45 | model signs [-1, -1, -1, -1]
+rater      all   payer_share kernels  66 dev -0.030 CI [-0.052, -0.007] null95|dev| 0.027 | between-poles 0.45 null 0.34 95% 0.44 | model signs [-1, -1, -1, -1]
+rater      all   drift       kernels  66 dev -0.046 CI [-0.066, -0.027] null95|dev| 0.024 | between-poles 0.32 null 0.35 95% 0.45 | model signs [-1, -1, -1, -1]
+rater      clean eps         kernels  24 dev -0.056 CI [-0.098, -0.014] null95|dev| 0.060 | between-poles 0.62 null 0.36 95% 0.50 | model signs [-1, -1, -1, -1]
+rater      clean supp        kernels  24 dev -0.077 CI [-0.121, -0.033] null95|dev| 0.068 | between-poles 0.50 null 0.36 95% 0.50 | model signs [-1, -1, -1, -1]
+rater      clean payer_share kernels  24 dev -0.025 CI [-0.055, 0.004] null95|dev| 0.036 | between-poles 0.46 null 0.35 95% 0.50 | model signs [-1, -1, -1, -1]
+rater      clean drift       kernels  24 dev -0.023 CI [-0.043, -0.003] null95|dev| 0.026 | between-poles 0.29 null 0.36 95% 0.50 | model signs [-1, -1, -1, -1]
+name-regex all   eps         kernels  61 dev -0.028 CI [-0.074, 0.017] null95|dev| 0.053 | between-poles 0.51 null 0.33 95% 0.43 | model signs [-1, -1, -1, -1]
+name-regex all   supp        kernels  61 dev -0.030 CI [-0.072, 0.013] null95|dev| 0.058 | between-poles 0.57 null 0.34 95% 0.44 | model signs [-1, -1, -1, -1]
+name-regex all   payer_share kernels  60 dev +0.009 CI [-0.016, 0.034] null95|dev| 0.028 | between-poles 0.37 null 0.34 95% 0.45 | model signs [-1, 1, 1, -1]
+name-regex all   drift       kernels  60 dev -0.017 CI [-0.042, 0.012] null95|dev| 0.025 | between-poles 0.25 null 0.35 95% 0.45 | model signs [1, -1, -1, -1]
+name-regex clean eps         kernels  21 dev -0.010 CI [-0.047, 0.027] null95|dev| 0.062 | between-poles 0.67 null 0.33 95% 0.52 | model signs [-1, -1, -1, 1]
+name-regex clean supp        kernels  21 dev -0.033 CI [-0.077, 0.01] null95|dev| 0.068 | between-poles 0.62 null 0.35 95% 0.52 | model signs [-1, -1, -1, -1]
+name-regex clean payer_share kernels  21 dev -0.006 CI [-0.045, 0.032] null95|dev| 0.039 | between-poles 0.33 null 0.35 95% 0.52 | model signs [-1, 1, 1, -1]
+name-regex clean drift       kernels  21 dev -0.006 CI [-0.029, 0.018] null95|dev| 0.024 | between-poles 0.29 null 0.35 95% 0.52 | model signs [1, -1, 1, -1]

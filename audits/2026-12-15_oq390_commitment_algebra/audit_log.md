@@ -11,3 +11,5 @@ Rater's own caveat: less deliberation per row in later part01/part02 rows; near-
 
 ## Rater A (opus) labels landed 2026-12-15T11:08:58Z, analysis NOT run
 c2c9f84d99d89bef0777273134a50679  audits/2026-12-15_oq390_commitment_algebra/labels_A.tsv
+run A exit 0 2026-12-15T11:12:53Z
+run B exit 0 2026-12-15T11:15:21Z
