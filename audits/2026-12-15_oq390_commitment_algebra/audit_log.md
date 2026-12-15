@@ -65,3 +65,4 @@ a545322599c25368953090883d09c6b4  audits/2026-12-15_oq390_commitment_algebra/inc
 61855f84a68da9b7f41423966c51516c  audits/2026-12-15_oq390_commitment_algebra/incidence/table_sonnet.tsv
 1797ebaa7fa3346fbb6bffa070a1fddf  audits/2026-12-15_oq390_commitment_algebra/incidence/table_subq.tsv
 40de9babbbe7986c8a6cf9298cad8626  python/audits/oq390_incidence_pilot.py
+incidence run done, post-hoc followup run after reading it; CLOSE 2026-12-15T15:15:30Z

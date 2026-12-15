@@ -51,7 +51,8 @@ Drafted 2026-12-15 from the readings' one-line claims. No stakeholder table or m
 - **Observers:** survive: child, teacher, parent. Made by a reading: the struggling reader as the standard case.
 
 ## 6. quantum_formalism: ONE SWAP, closest to the parallel postulate
-- The standard predictions and their confirmed statistics are the same for all three. [background]
+- No experiment done so far tells the three apart. [background] (Corrected 2026-12-15: the draft said the predictions are the same.
+  Collapse and many-worlds differ in principle, beyond foreseeable technology; `incidence/SOURCES.md`.)
 - Between measurements the wavefunction evolves by the same equation. [background]
 - An experimenter finds one definite result. [background]
 - **Swap:** what happens at measurement (collapse / branching / particles had positions all along).

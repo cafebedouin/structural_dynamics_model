@@ -19621,10 +19621,15 @@ between its poles, or pay a toll? Outcomes are fixed in `PREREGISTRATION.md`.
 the clean stratum. Four axes proposed by the SubQ seat from anonymous numbers pass on held-out contests, narrowly on ε.
 Swapping the reading flips a same-named party between payer and beneficiary well above the redraw floor.
 
-**Next, in order.** (1) For a few dozen contests, write down what EVERY reading accepts: without it "swap one commitment, hold
-the rest" is undefined. What counts as shared is a seat's judgement, so the operator rules on a sample first (ten drafted 2026-12-15: `SHARED_GROUND_DRAFT.md` in the audit dir, rulings G1-G3 plus one per contest pending). (2) Another vendor
-codes the same frozen `seat_axes.json`. (3) Label each record as describing the arrangement its reading wants or condemns, with
-the stakeholder table hidden, and rerun the flip test. Regenerating seeds without `expected_structural_delta` waits on (2) and is
+**Incidence pilot (same day; WRITEUP, second pass).** Treating a commitment as a condition on positions, blind answers to "what does
+this commitment do to you?" predicted role movement above chance but below the power baseline and below a blind direct guess, so the
+frozen verdict is FAIL. How parties move is well shared across model families, which stereotype explains as well as structure does.
+
+**Next, in order.** (1) Label each record as describing its reading in force, or the world where it is not honoured, with the
+stakeholder table hidden, and rerun the flip test: the pilot's clearest misses sit there. (2) Ask two separate questions per party,
+what the commitment does to it and what it gets or pays; do not map one onto the other (being bound did not look like paying for strong parties, post hoc).
+(3) Another vendor codes the same frozen `seat_axes.json`. (4) Extend the ten shared-ground lists (`SHARED_GROUND_DRAFT.md`;
+rulings G1-G3 accepted 2026-12-15, per-contest "rule on" items still open). Regenerating seeds without `expected_structural_delta` waits on (3) and is
 a spend that needs the operator's go.
 
 ---

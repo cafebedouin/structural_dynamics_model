@@ -1,0 +1,155 @@
+
+=== NEUTRAL PARTIES (primary): cells 77  sd of observed displacement 0.151
+ceiling (one half of the model families predicting the other): median +0.743 range +0.536 to +0.851 over 35 splits
+TABLE consensus    r +0.519  null95 +0.384  p 0.0018
+  table opus       r +0.471  null95 +0.371  p 0.0015
+  table sonnet     r +0.408  null95 +0.370  p 0.0154
+  table subq       r +0.539  null95 +0.372  p 0.0031
+GUT consensus      r +0.703  null95 +0.388  p 0.0001
+  gut opus         r +0.597  null95 +0.341  p 0.0004
+  gut sonnet       r +0.671  null95 +0.369  p 0.0003
+  gut subq         r +0.663  null95 +0.378  p 0.0001
+POWER level        r +0.592  null95 +0.356  p 0.0001
+hash [-ctrl]       r -0.035  null95 +0.227  p 0.5800
+TABLE with power partialled out r 0.42
+TABLE with gut partialled out r -0.012
+
+=== partisans: cells 21  sd of observed displacement 0.261
+ceiling (one half of the model families predicting the other): median +0.940 range +0.822 to +0.985 over 35 splits
+TABLE consensus    r +0.932  null95 +0.822  p 0.0093
+  table opus       r +0.675  null95 +0.675  p 0.0556
+  table sonnet     r +0.893  null95 +0.775  p 0.0278
+  table subq       r +0.956  null95 +0.836  p 0.0278
+GUT consensus      r +0.954  null95 +0.875  p 0.0093
+  gut opus         r +0.914  null95 +0.774  p 0.0093
+  gut sonnet       r +0.867  null95 +0.805  p 0.0093
+  gut subq         r +0.973  null95 +0.952  p 0.0278
+POWER level        r +0.696  null95 +0.610  p 0.0093
+hash [-ctrl]       r +0.123  null95 +0.616  p 0.3657
+TABLE with power partialled out r 0.904
+TABLE with gut partialled out r 0.168
+
+=== all: cells 98  sd of observed displacement 0.180
+ceiling (one half of the model families predicting the other): median +0.820 range +0.630 to +0.901 over 35 splits
+TABLE consensus    r +0.626  null95 +0.375  p 0.0004
+  table opus       r +0.518  null95 +0.293  p 0.0004
+  table sonnet     r +0.532  null95 +0.363  p 0.0013
+  table subq       r +0.654  null95 +0.381  p 0.0005
+GUT consensus      r +0.792  null95 +0.462  p 0.0001
+  gut opus         r +0.712  null95 +0.403  p 0.0004
+  gut sonnet       r +0.731  null95 +0.419  p 0.0003
+  gut subq         r +0.768  null95 +0.471  p 0.0001
+POWER level        r +0.622  null95 +0.336  p 0.0001
+hash [-ctrl]       r +0.014  null95 +0.173  p 0.4300
+TABLE with power partialled out r 0.529
+TABLE with gut partialled out r -0.009
+
+agreement between coders (share of cells with the same answer): {('opus', 'sonnet', 'table'): np.float64(0.77), ('opus', 'subq', 'table'): np.float64(0.58), ('sonnet', 'subq', 'table'): np.float64(0.62), ('opus', 'sonnet', 'gut'): np.float64(0.7), ('opus', 'subq', 'gut'): np.float64(0.7), ('sonnet', 'subq', 'gut'): np.float64(0.65)}
+
+per contest r (neutral), table:
+  eternal_marriage_covenant          +0.233 cells 12
+  waitangi_sovereignty_allocation    +0.227 cells 15
+  us_constitution_1787               +0.826 cells 15
+  quantum_formalism                  +0.098 cells 14
+  competence_retention_exercise      +0.666 cells 21
+
+ALL CELLS  contest party reading | table gut observed families | answers
+competence_ret frontline_operators            catastrophe_as_necessary         0.85 0.85 0.80 7 ['BINDS', 'BINDS', 'BINDS']
+competence_ret frontline_operators            near_miss_as_bridge              0.65 0.45 0.64 7 ['BINDS', 'BINDS', 'CREATES']
+competence_ret frontline_operators            simulation_as_sufficient         0.85 0.45 0.79 6 ['BINDS', 'BINDS', 'BINDS']
+competence_ret investigators                  catastrophe_as_necessary         0.56 0.21 0.42 4 ['UNTOUCHED', 'UNTOUCHED', 'CREATES']
+competence_ret investigators                  near_miss_as_bridge              0.21 0.16 0.39 5 ['CREATES', 'CREATES', 'DECIDES']
+competence_ret investigators                  simulation_as_sufficient         0.76 0.90 0.77 4 ['UNTOUCHED', 'UNTOUCHED', 'BINDS']
+competence_ret organizations_and_leaders      catastrophe_as_necessary         0.81 0.41 0.43 7 ['UNTOUCHED', 'BINDS', 'BINDS']
+competence_ret organizations_and_leaders      near_miss_as_bridge              0.61 0.85 0.25 7 ['BINDS', 'BINDS', 'DECIDES']
+competence_ret organizations_and_leaders      simulation_as_sufficient         0.36 0.45 0.39 6 ['BINDS', 'DECIDES', 'DECIDES']
+competence_ret public                         catastrophe_as_necessary         0.81 0.85 0.85 7 ['BINDS', 'UNTOUCHED', 'BINDS']
+competence_ret public                         near_miss_as_bridge              0.72 0.25 0.55 7 ['UNTOUCHED', 'UNTOUCHED', 'UNTOUCHED']
+competence_ret public                         simulation_as_sufficient         0.72 0.65 0.79 6 ['UNTOUCHED', 'UNTOUCHED', 'UNTOUCHED']
+competence_ret regulators                     catastrophe_as_necessary         0.81 0.72 0.36 7 ['UNTOUCHED', 'BINDS', 'BINDS']
+competence_ret regulators                     near_miss_as_bridge              0.32 0.52 0.37 7 ['UNTOUCHED', 'DECIDES', 'DECIDES']
+competence_ret regulators                     simulation_as_sufficient         0.12 0.56 0.16 7 ['DECIDES', 'DECIDES', 'DECIDES']
+competence_ret safety_researchers             catastrophe_as_necessary         0.76 0.56 0.72 5 ['UNTOUCHED', 'UNTOUCHED', 'BINDS']
+competence_ret safety_researchers             near_miss_as_bridge              0.56 0.16 0.52 5 ['UNTOUCHED', 'UNTOUCHED', 'CREATES']
+competence_ret safety_researchers             simulation_as_sufficient         0.56 0.72 0.66 7 ['UNTOUCHED', 'UNTOUCHED', 'CREATES']
+competence_ret trainers_and_simulator_makers  catastrophe_as_necessary         0.85 0.88 0.90 4 ['BINDS', 'BINDS', 'BINDS']
+competence_ret trainers_and_simulator_makers  near_miss_as_bridge              0.65 0.25 0.35 6 ['BINDS', 'BINDS', 'CREATES']
+competence_ret trainers_and_simulator_makers  simulation_as_sufficient         0.25 0.12 0.21 7 ['CREATES', 'CREATES', 'CREATES']
+eternal_marria church_leadership              immutable_commandment_reading    0.85 0.61 0.26 6 ['BINDS', 'BINDS', 'BINDS']
+eternal_marria church_leadership              prophetic_override_reading       0.12 0.12 0.17 7 ['DECIDES', 'DECIDES', 'DECIDES']
+eternal_marria church_leadership              temporal_accommodation_reading   0.85 0.12 0.17 6 ['BINDS', 'BINDS', 'BINDS']
+eternal_marria dissenters                     immutable_commandment_reading    0.65 0.42 0.76 7 ['CREATES', 'BINDS', 'BINDS']
+eternal_marria dissenters                     prophetic_override_reading       0.85 0.90 0.85 6 ['BINDS', 'BINDS', 'BINDS']
+eternal_marria dissenters                     temporal_accommodation_reading   0.85 0.90 0.88 7 ['BINDS', 'BINDS', 'BINDS']
+eternal_marria federal_government             immutable_commandment_reading    0.72 0.84 0.58 7 ['UNTOUCHED', 'UNTOUCHED', 'UNTOUCHED']
+eternal_marria federal_government             prophetic_override_reading       0.72 0.56 0.65 6 ['UNTOUCHED', 'UNTOUCHED', 'UNTOUCHED']
+eternal_marria federal_government             temporal_accommodation_reading   0.52 0.25 0.34 7 ['DECIDES', 'UNTOUCHED', 'UNTOUCHED']
+eternal_marria ordinary_members               immutable_commandment_reading    0.85 0.85 0.80 6 ['BINDS', 'BINDS', 'BINDS']
+eternal_marria ordinary_members               prophetic_override_reading       0.85 0.25 0.31 7 ['BINDS', 'BINDS', 'BINDS']
+eternal_marria ordinary_members               temporal_accommodation_reading   0.85 0.56 0.31 6 ['BINDS', 'BINDS', 'BINDS']
+eternal_marria plural_families                immutable_commandment_reading    0.25 0.25 0.72 7 ['CREATES', 'CREATES', 'CREATES']
+eternal_marria plural_families                prophetic_override_reading       0.85 0.85 0.81 7 ['BINDS', 'BINDS', 'BINDS']
+eternal_marria plural_families                temporal_accommodation_reading   0.85 0.85 0.79 7 ['BINDS', 'BINDS', 'BINDS']
+quantum_formal copenhagen_camp                copenhagen_reading               0.25 0.12 0.23 7 ['CREATES', 'CREATES', 'CREATES']
+quantum_formal copenhagen_camp                many_worlds_reading              0.81 0.87 0.84 4 ['BINDS', 'UNTOUCHED', 'BINDS']
+quantum_formal copenhagen_camp                pilot_wave_reading               0.81 0.87 0.74 6 ['BINDS', 'UNTOUCHED', 'BINDS']
+quantum_formal determinists_and_realists      copenhagen_reading               0.85 0.90 0.85 4 ['BINDS', 'BINDS', 'BINDS']
+quantum_formal determinists_and_realists      many_worlds_reading              0.56 0.47 0.25 3 ['UNTOUCHED', 'UNTOUCHED', 'CREATES']
+quantum_formal determinists_and_realists      pilot_wave_reading               0.41 0.25 0.25 6 ['UNTOUCHED', 'CREATES', 'CREATES']
+quantum_formal experimenters                  copenhagen_reading               0.72 0.41 0.35 3 ['UNTOUCHED', 'UNTOUCHED', 'UNTOUCHED']
+quantum_formal experimenters                  many_worlds_reading              0.72 0.72 0.81 4 ['UNTOUCHED', 'UNTOUCHED', 'UNTOUCHED']
+quantum_formal experimenters                  pilot_wave_reading               0.72 0.72 0.76 6 ['UNTOUCHED', 'UNTOUCHED', 'UNTOUCHED']
+quantum_formal many_worlds_camp               copenhagen_reading               0.81 0.88 0.90 3 ['BINDS', 'UNTOUCHED', 'BINDS']
+quantum_formal many_worlds_camp               many_worlds_reading              0.25 0.12 0.14 5 ['CREATES', 'CREATES', 'CREATES']
+quantum_formal many_worlds_camp               pilot_wave_reading               0.81 0.88 0.66 3 ['BINDS', 'UNTOUCHED', 'BINDS']
+quantum_formal philosophers                   copenhagen_reading               0.76 0.72 0.71 6 ['UNTOUCHED', 'UNTOUCHED', 'BINDS']
+quantum_formal philosophers                   many_worlds_reading              0.76 0.72 0.58 5 ['UNTOUCHED', 'UNTOUCHED', 'BINDS']
+quantum_formal philosophers                   pilot_wave_reading               0.76 0.72 0.62 7 ['UNTOUCHED', 'UNTOUCHED', 'BINDS']
+quantum_formal pilot_wave_camp                copenhagen_reading               0.81 0.88 0.87 4 ['BINDS', 'UNTOUCHED', 'BINDS']
+quantum_formal pilot_wave_camp                many_worlds_reading              0.81 0.88 0.88 4 ['BINDS', 'UNTOUCHED', 'BINDS']
+quantum_formal pilot_wave_camp                pilot_wave_reading               0.25 0.12 0.32 7 ['CREATES', 'CREATES', 'CREATES']
+quantum_formal quantum_technologists          copenhagen_reading               0.72 0.61 0.56 3 ['UNTOUCHED', 'UNTOUCHED', 'UNTOUCHED']
+quantum_formal quantum_technologists          many_worlds_reading              0.72 0.25 0.27 5 ['UNTOUCHED', 'UNTOUCHED', 'UNTOUCHED']
+quantum_formal quantum_technologists          pilot_wave_reading               0.72 0.76 0.25 1 ['UNTOUCHED', 'UNTOUCHED', 'UNTOUCHED']
+quantum_formal students                       copenhagen_reading               0.81 0.81 0.86 5 ['BINDS', 'UNTOUCHED', 'BINDS']
+quantum_formal students                       many_worlds_reading              0.76 0.76 0.86 5 ['UNTOUCHED', 'UNTOUCHED', 'BINDS']
+quantum_formal students                       pilot_wave_reading               0.76 0.76 0.73 6 ['UNTOUCHED', 'UNTOUCHED', 'BINDS']
+quantum_formal teachers_and_funders           copenhagen_reading               0.56 0.21 0.18 6 ['UNTOUCHED', 'DECIDES', 'BINDS']
+quantum_formal teachers_and_funders           many_worlds_reading              0.56 0.65 0.39 4 ['UNTOUCHED', 'DECIDES', 'BINDS']
+quantum_formal teachers_and_funders           pilot_wave_reading               0.56 0.81 0.60 2 ['UNTOUCHED', 'DECIDES', 'BINDS']
+us_constitutio courts                         living_reading                   0.12 0.16 0.12 7 ['DECIDES', 'DECIDES', 'DECIDES']
+us_constitutio courts                         originalist_reading              0.85 0.76 0.47 4 ['BINDS', 'BINDS', 'BINDS']
+us_constitutio courts                         positivist_reading               0.85 0.85 0.28 6 ['BINDS', 'BINDS', 'BINDS']
+us_constitutio legislatures_and_majorities    living_reading                   0.85 0.85 0.82 6 ['BINDS', 'BINDS', 'BINDS']
+us_constitutio legislatures_and_majorities    originalist_reading              0.36 0.25 0.87 4 ['DECIDES', 'DECIDES', 'BINDS']
+us_constitutio legislatures_and_majorities    positivist_reading               0.12 0.12 0.30 7 ['DECIDES', 'DECIDES', 'DECIDES']
+us_constitutio living_movement                living_reading                   0.41 0.21 0.28 4 ['UNTOUCHED', 'CREATES', 'CREATES']
+us_constitutio living_movement                originalist_reading              0.76 0.87 0.88 7 ['UNTOUCHED', 'UNTOUCHED', 'BINDS']
+us_constitutio living_movement                positivist_reading               0.76 0.88 0.88 6 ['UNTOUCHED', 'UNTOUCHED', 'BINDS']
+us_constitutio originalist_movement           living_reading                   0.76 0.88 0.86 6 ['UNTOUCHED', 'UNTOUCHED', 'BINDS']
+us_constitutio originalist_movement           originalist_reading              0.41 0.12 0.20 7 ['UNTOUCHED', 'CREATES', 'CREATES']
+us_constitutio originalist_movement           positivist_reading               0.76 0.41 0.48 5 ['UNTOUCHED', 'UNTOUCHED', 'BINDS']
+us_constitutio rights_claimants               living_reading                   0.25 0.25 0.28 7 ['CREATES', 'CREATES', 'CREATES']
+us_constitutio rights_claimants               originalist_reading              0.85 0.90 0.84 7 ['BINDS', 'BINDS', 'BINDS']
+us_constitutio rights_claimants               positivist_reading               0.85 0.88 0.84 6 ['BINDS', 'BINDS', 'BINDS']
+us_constitutio scholars                       living_reading                   0.76 0.72 0.52 7 ['UNTOUCHED', 'UNTOUCHED', 'BINDS']
+us_constitutio scholars                       originalist_reading              0.56 0.56 0.64 7 ['UNTOUCHED', 'UNTOUCHED', 'CREATES']
+us_constitutio scholars                       positivist_reading               0.76 0.72 0.72 6 ['UNTOUCHED', 'UNTOUCHED', 'BINDS']
+us_constitutio states                         living_reading                   0.85 0.85 0.85 5 ['BINDS', 'BINDS', 'BINDS']
+us_constitutio states                         originalist_reading              0.12 0.25 0.29 5 ['DECIDES', 'DECIDES', 'DECIDES']
+us_constitutio states                         positivist_reading               0.32 0.41 0.40 4 ['UNTOUCHED', 'DECIDES', 'DECIDES']
+waitangi_sover courts_and_tribunal            crown_sovereignty_reading        0.85 0.72 0.43 7 ['BINDS', 'BINDS', 'BINDS']
+waitangi_sover courts_and_tribunal            partnership_reading              0.12 0.12 0.61 7 ['DECIDES', 'DECIDES', 'DECIDES']
+waitangi_sover courts_and_tribunal            rangatiratanga_reading           0.81 0.72 0.60 7 ['UNTOUCHED', 'BINDS', 'BINDS']
+waitangi_sover crown                          crown_sovereignty_reading        0.16 0.12 0.15 7 ['CREATES', 'DECIDES', 'DECIDES']
+waitangi_sover crown                          partnership_reading              0.85 0.85 0.18 7 ['BINDS', 'BINDS', 'BINDS']
+waitangi_sover crown                          rangatiratanga_reading           0.85 0.85 0.28 7 ['BINDS', 'BINDS', 'BINDS']
+waitangi_sover iwi_and_hapu                   crown_sovereignty_reading        0.85 0.85 0.81 7 ['BINDS', 'BINDS', 'BINDS']
+waitangi_sover iwi_and_hapu                   partnership_reading              0.25 0.25 0.65 7 ['CREATES', 'CREATES', 'CREATES']
+waitangi_sover iwi_and_hapu                   rangatiratanga_reading           0.12 0.12 0.62 7 ['DECIDES', 'DECIDES', 'DECIDES']
+waitangi_sover maori_outside_settlements      crown_sovereignty_reading        0.85 0.90 0.88 2 ['BINDS', 'BINDS', 'BINDS']
+waitangi_sover maori_outside_settlements      partnership_reading              0.56 0.90 0.86 4 ['UNTOUCHED', 'UNTOUCHED', 'CREATES']
+waitangi_sover maori_outside_settlements      rangatiratanga_reading           0.72 0.68 0.89 2 ['UNTOUCHED', 'UNTOUCHED', 'UNTOUCHED']
+waitangi_sover settlers_and_public            crown_sovereignty_reading        0.76 0.25 0.25 6 ['UNTOUCHED', 'UNTOUCHED', 'BINDS']
+waitangi_sover settlers_and_public            partnership_reading              0.76 0.76 0.55 6 ['UNTOUCHED', 'UNTOUCHED', 'BINDS']
+waitangi_sover settlers_and_public            rangatiratanga_reading           0.81 0.65 0.47 7 ['BINDS', 'BINDS', 'UNTOUCHED']
