@@ -19653,7 +19653,8 @@ fixed 2026-12-15 with the operator's approval (remove the people who keep it goi
 Document only: the schema's `disappearance_verdict` still asks the OLD question, so its values cannot be read as answers to the new one; changing it changes what authors write and needs its own ruling.
 Operator position, same day: the invariant and our knowledge of it are different things, so Q5 now has a third answer (something holds, we don't know what yet). Against standpoint
 theory, no position is privileged: every one has limits, a view of everything loses the local, local views need not glue into a global one, and every value judgment carries a commitment others may not share. 
-Tested whether six questions are enough (`SIX_QUESTIONS_GAPS.md`, same dir): yes, with four additions drafted there and awaiting the operator's approval.
+Tested whether six questions are enough (`SIX_QUESTIONS_GAPS.md`, same dir): yes, with additions, applied the same day along with a "before you start" step, a list of blind spots and the theory in seven lines. The old Q5 still stands in `docs/seat-theorem-v1.md` section 6.2,
+`docs/the-few-seats-worth-choosing-v2.md`, the schema and the prompts; whether to change any of them is the operator's ruling.
 Few Mountains in the matched legs is a property of seeds about social questions (operator), not a result:
 in archived `original_v6`, authors call settled maths and physics a Mountain from every viewpoint in 61 of 64 stories, while the engine returns mountain, rope, rope, mountain for all 61.
 

@@ -917,6 +917,12 @@ susceptible to capture, repeatedly chosen." (The engine kinships are visible in 
 itself: Q3's coordination-to-transfer ratio is the rope/snare/tangled_rope axis in essay form;
 Q5's rearrangement test is mountain-versus-arrangement.)
 
+*Note, 2026-12-15. The battery above is quoted as `the-few-seats-worth-choosing-v2.md` states it. The
+plain-language version, `docs/six_questions.md`, has since reworded Q5 to "if everyone who keeps this
+going stopped tomorrow, would it still hold?", because removing gravity rearranges everything and the
+older wording therefore counted it as contingent. It keeps the rearrangement test only for what it does
+measure, how much now depends on the arrangement, and it lists the battery's known blind spots.*
+
 ### 6.4 The framework's own primitive, seated
 
 Seat theory closes the loop on the framework itself, and this is v8's standing obligation

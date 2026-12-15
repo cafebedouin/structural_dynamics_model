@@ -1,12 +1,18 @@
 # Six Questions for Looking at Things Twice
 
-Some things look one way until you look at them from a different angle, and then they look completely different. Learning to do this on purpose — to switch positions before you decide what something is — turns out to be one of the most useful intellectual moves you can make. It's also one of the easier ones to teach, because it's mostly a matter of asking yourself six questions, in order, and then one more thing before you stop.
+Some things look one way until you look at them from a different angle, and then they look completely different. Learning to do this on purpose — to switch positions before you decide what something is — turns out to be one of the most useful intellectual moves you can make. It's also one of the easier ones to teach, because it's mostly a matter of asking yourself six questions, in order, with one thing to settle before you start and one before you stop.
 
 This isn't a trick or a debate technique. It's a discipline. The discipline is: don't trust your first reading of any situation that involves people, rules, or institutions. Your first reading came from one position — your position — and the way the situation looks from there is real, but it's not the only real way it looks. Other positions see different things, and some of those things matter for what you should do.
 
 The six questions below are how you check.
 
 ---
+
+## Before you start: what are you measuring against?
+
+Any judgment worth arguing about is made against something: a standard, a purpose, a picture of how things ought to go. Say what yours is. If you're about to call a rule unfair, unfair compared to what?
+
+Then check that the person you disagree with means the same thing by the word. Two people can both say "fair" or "safe" or "works," and each be right by their own measure, and no amount of evidence for one will move the other. A lot of long arguments are like this. Neither person is wrong about the facts. They just never noticed they were answering different questions.
 
 ## Question 1: Who benefits, and who pays?
 
@@ -24,6 +30,8 @@ This is harder than it sounds. Your brain will resist. The position you'd least 
 
 If a rule looks good to you and you can't construct a coherent objection from the worst-positioned person's view, that probably means you haven't tried hard enough. Try harder. Their objection isn't always right. But it's almost always real, and it almost always reveals something you didn't see from where you were standing.
 
+Then go stand in the best position, the one the arrangement treats most kindly, and look again. The cost is usually hardest to see from there, and the person standing there is usually sincere. Now put the two views side by side. What do they agree on? Where exactly do they split? That spot will tell you more than either view does alone.
+
 ## Question 3: Is this doing coordination *and* transfer?
 
 Most arrangements that last for any length of time are doing two jobs at once. They're solving a real coordination problem — getting people to do things at the same time, in the same way, for some shared purpose — *and* they're moving something (money, work, attention, status) from one group to another. Both at once.
@@ -33,6 +41,8 @@ This is the question that catches the largest number of mistakes. People tend to
 A traffic light is mostly coordination, with very little transfer. A toll road is coordination plus transfer in roughly equal measure. A predatory loan is mostly transfer with a thin coordination story painted over it. Most institutions sit somewhere in the middle.
 
 If you can't see the coordination function, you'll dismiss things that are actually serving a purpose. If you can't see the transfer function, you'll endorse things that are bleeding people you don't see. The point is to see both at once.
+
+Not everything that flows one way is a transfer, though. A parent up at three in the morning isn't paying for something; the giving is part of what makes the bond. If the people inside would say that counting misses the point, take that seriously. Then check who's saying it, because "it's a labor of love" is also what people hear right before they don't get paid.
 
 ## Question 4: If everyone agrees this is fine, who's not in the conversation?
 
@@ -58,6 +68,8 @@ Then look for the join. Most arrangements worth arguing about have something bui
 
 This isn't about identifying culprits. The people who keep an arrangement going aren't necessarily villains, and noticing them doesn't mean the arrangement is wrong. It tells you the arrangement is contingent — which means it's the kind of thing that can be argued about, organized around, and potentially changed.
 
+Potentially, not easily. Other things get built on top of built things, sometimes by accident, and some things people make, like a promise or a shared history, can't be unmade. So ask what would have to move if this did.
+
 But notice what Question 5 does *not* tell you. It sorts natural from contingent — it does not sort a contingent arrangement that bleeds people from a contingent arrangement that's earning its keep. Inheritance, a property regime, a shared language would all go if everyone stopped keeping them up; so would a racket. Needing people to hold it up makes a thing contingent, not extractive. That second sort is the sixth question's job.
 
 ## Question 6: Why was this built, and is the reason still live?
@@ -74,13 +86,17 @@ So before you read an arrangement as extraction, say what problem it was built t
 
 That last distinction is also a *cost-of-fixing* test. When the reason is dead, fixing is cheap — you're just reorganizing around an absence. When the reason is live, fixing is dear — you have to build something better that meets how circumstances have changed. An arrangement that persists despite a cheap fix is telling you something different from one that persists because the fix is genuinely hard.
 
+There's one more thing to ask about drift: when this changed, did anybody say so? A program that admits it isn't doing its old job can be argued with, fixed, or closed. One that insists nothing has changed can't be, because officially there's nothing to discuss. So ask who could admit it, and what they'd lose if they did.
+
 This isn't a thumb on the scale for the fence. Extractive arrangements usually *can't* tell an origin story that survives daylight — because the origin was the extraction. The question just demands that the arrangement account for itself: genuine goods pass, transfers usually fail. And it's the one question in the set that can return a verdict *against* the others' suspicion — which is exactly why it belongs there. Five cost-finding questions encode a bet about where the costs are; the sixth is the one that can prove the bet wrong on a given case. Asking it is cheap. Having skipped it is expensive: it's how you mistake a still-needed good for a racket, and a racket that's merely old for a tradition.
 
 ## Before you stop: what is the smallest fact that would settle it, and who could produce it?
 
-By now you probably have two or three readings that each hold together. More thinking won't choose between them. A fact might. So finish by asking what the smallest fact is that would separate them, and who could produce it: a number, a record, a date, a person you could ask.
+By now you probably have two or three readings that each hold together. More thinking won't choose between them. A fact might. So finish by asking what the smallest fact is that would separate them, and who could produce it: a number, a record, a date, a person you could ask. Look for one that would count for everybody in the argument, not just for you. And say what you expect it to show before you look, so that you can turn out to be wrong.
 
 Sometimes you can get it in an afternoon. Sometimes someone has it and hasn't said so, and that's worth knowing too. And sometimes no fact would settle it, because the disagreement is about what people owe each other. Then you've learned that you're looking at a choice, and you can stop arguing about it as if it were a measurement.
+
+And now and then, getting the fact breaks the thing. In the old story, Orpheus could find out whether Eurydice was behind him just by looking, and looking is how he lost her. Some trust is like that. Then the question isn't what would settle it, but whether you can go on without settling it, and who pays if you're wrong.
 
 ---
 
@@ -134,7 +150,7 @@ Tipping is presented as a way to reward good service. That's the cover story. He
 
 Question 1: Who benefits? Restaurant owners (lower posted prices, lower stated wages, the wage cost shifted to customers). Top-tier servers in expensive restaurants (high earnings). Customers who like the flexibility. Who pays? Lower-tier servers (unpredictable income; in many states the wage floor for tipped workers is far below the regular minimum because tips are assumed to fill the gap). Customers (paying a price that doesn't appear on the menu). Servers in categories that get tipped less for reasons that have nothing to do with their service quality.
 
-Question 2: From the position of a server who gets tipped poorly — by gender, by appearance, by section assignment, by the prejudices of the customers who happen to walk in — tipping looks less like reward for service and more like a system that exposes you to those prejudices, with no employer protection against the variance.
+Question 2: From the position of a server who gets tipped poorly — by gender, by appearance, by section assignment, by the prejudices of the customers who happen to walk in — tipping looks less like reward for service and more like a system that exposes you to those prejudices, with no employer protection against the variance. From the owner's position, it looks like a system where good service gets rewarded and prices stay low. Both see the same tips. They split on who carries the risk of a bad night.
 
 Question 3: Coordination (matches customer experience to server compensation) *and* transfer (shifts wage cost from employer to customer, suppresses posted wages, externalizes wage variance to workers).
 
@@ -154,7 +170,7 @@ This one is harder because the framing is so deeply embedded that it doesn't fee
 
 Question 1: Who benefits when "everyone needs college" is treated as obvious? Colleges and universities (enrollment, tuition revenue). Lenders (loan volume). Employers using the degree as a cheap filter (cost of filtering transferred to applicants, who pay for college). Who pays? Students who take on debt for degrees that don't pay back. Students who'd be better off in skilled trades but took the prestige path. Workers in trades that suffer from underfilling because the talent went to college.
 
-Question 2: From the position of a student four years out, with debt, with a degree that didn't open the doors that were promised, the "everyone needs college" framing looks less like advice and more like a system that needed students to fill it.
+Question 2: From the position of a student four years out, with debt, with a degree that didn't open the doors that were promised, the "everyone needs college" framing looks less like advice and more like a system that needed students to fill it. From the position of someone whose degree did open the doors, it looks like plain good advice, and they'll pass it on in good faith. They split on what happens to the people it didn't work for, whom the second person may never have met.
 
 Question 3: Coordination (signals to employers that you can complete a multi-year structured task) *and* transfer (moves significant resources from students to institutions, with the cost falling hardest on students whose families can least afford it).
 
@@ -170,11 +186,29 @@ The reading isn't "don't go to college." For many people college is the right mo
 
 ---
 
+## Why this works
+
+The questions are a method. Here's the idea underneath them.
+
+1. Some things hold no matter who's looking. Others hold because people keep them going.
+2. When the facts don't settle a question, any answer to it is given from somewhere.
+3. So nobody is neutral. The mistake isn't having a standpoint. It's hiding it, above all by passing off a choice as a fact of nature.
+4. Every position shows some things and hides others. What an arrangement costs is usually hardest to see from where it pays.
+5. So move, and compare. What holds up from very different positions may be real. Where the views split is something you've found out, not a mistake to smooth over.
+6. People and institutions drift, so ask again later.
+7. Then say where you stand, and stake something the world could prove wrong.
+
+In one line: every answer that matters is given from somewhere, so move, compare, say where you stand, and let the world check.
+
+That's a standpoint too. The fourth point in particular is a bet, and you're free to run the questions and find that it loses.
+
 ## What this is and isn't
 
 These six questions don't give you answers. They give you a way to see what's actually being decided. The answer to "should I do X" still depends on your values, your situation, and what you can afford. What the questions do is make sure you're answering the right question — not the one the situation has been packaged to look like.
 
 The questions also don't always change your mind. Sometimes you ask them and conclude the surface story is roughly right. That's a real outcome, and it's worth more than not having asked. The sixth question is the one most likely to deliver that outcome honestly: it's the question that can tell you a cost you've been eyeing is the price of something you'd want to keep.
+
+The questions have blind spots, and it's only fair to list the ones that have turned up so far. They go looking for costs, so they can find a ledger where nobody was keeping one. They look for who's missing from the room, so they can walk right past someone who's in it, and content, because they've forgotten what they gave up. They ask about the present and the past, and hardly at all about what an arrangement is doing to somebody's future. If you run all six and something that matters still hasn't come up, trust that, and say what it is.
 
 This discipline is for situations that warrant the effort. Consequential decisions, structural arrangements you're being asked to accept as natural, claims that something is just how things work. It's overkill for choosing a sandwich. Running it on every micro-interaction would be exhausting and would dull the move's edge for the cases that matter. The skill is partly knowing when to deploy it.
 
@@ -184,4 +218,4 @@ One thing helps with this, which is time, and it's the sixth question doing the 
 
 You don't have to be combative about any of this. The point isn't to dismantle every institution you encounter. It's to see clearly enough that, when you decide how to engage with one, you're making the decision based on what's actually there rather than on what you've been told is there.
 
-Six questions, and then the fact that would settle it. Memorize them. Run them on the consequential things. Run them especially on the arrangements you benefit from. Run them again later. The point isn't to reach a verdict; it's to make sure that when you do reach one, it's yours.
+Six questions, with one thing to settle before and one after. Memorize them. Run them on the consequential things. Run them especially on the arrangements you benefit from. Run them again later. The point isn't to reach a verdict; it's to make sure that when you do reach one, it's yours.

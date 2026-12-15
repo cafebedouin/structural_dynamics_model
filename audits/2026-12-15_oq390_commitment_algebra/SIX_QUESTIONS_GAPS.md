@@ -38,10 +38,22 @@ Evidence is thin: its trial table shows one use with the outcome pending. Its ot
 
 **Loss from today's Q5 rewrite.** Removing the people finds what is built, but the old wording also asked what now depends on it. Something nobody designed can become a rule because others rely on it. G2 belongs to the same point: built does not mean easily undone.
 
-## 5. Proposed sentences, NOT applied
+## 5. Proposed sentences (APPLIED 2026-12-15, operator: "do the revisions that seem right"; see section 6 for changes)
 - **Q3, at the end:** "Not everything that flows one way is a transfer, though. A parent up at three in the morning isn't paying for something; the giving is part of what makes the bond. If the people inside would say that counting misses the point, take that seriously. Then check who's saying it, because "it's a labor of love" is also what people hear right before they don't get paid."
 - **Q5, after "potentially changed":** "Potentially, not easily. Other things get built on top of built things, sometimes by accident, and some things people make, like a promise or a shared history, can't be unmade. So ask what would have to move if this did."
 - **Closing step, after its first paragraph:** "First check that you're arguing about the same thing. Two people can use one word, like "fair" or "safe" or "works," and each be right by their own measure, and no amount of evidence for one will move the other. Look for a fact that would count for both of them."
 - **Closing step, at the end:** "And now and then, getting the fact breaks the thing. Orpheus could find out whether Eurydice was behind him just by looking. Some trust is like that. Then the question isn't what would settle it, but whether you can go on without settling it, and who pays if you're wrong."
 
 Limits: six texts, two readers, both models; no sentence here has been tested in writing.
+
+## 6. What was applied, and why it differs from section 5
+- **One word, two meanings** moved from the closing step to a new "Before you start". The theory's central claim is that a contentful verdict answers to some reference (seat theorem; v8 section 5.1), and the six questions never asked for it. `../ergo_logic` also puts it first.
+- **Q2** now visits the best position too and asks where the views split. Comparing positions is the engine's main work and the questions sent the reader to only one.
+- **Q6** asks whether anyone admitted the change and what admitting it would cost (v6 sketch: admitted against denied drift). Most of the commitment side is still not covered.
+- **Blind spots listed** (G1, G3, the forward look). Seat theorem section 6.2 says a battery owes disclosure of what it cannot return; the document had none.
+- **Closing step:** a fact that counts for everyone, and an expectation stated before looking (seat theorem Corollary 3, staking).
+- **"Why this works"**, the theory in seven lines, with its fourth line marked as a bet.
+
+**Engine against method.** Q1 feeds the engine's main input and Q2 is one of its four positions. Q3 and Q4 prose is kept only as comments (`python/generate_constraint_pl.py`, stakeholder layer); the engine infers Q3 from listed beneficiaries and victims and Q4 from listed excluded seats. Q5 and Q6 verdicts annotate and never set a type (`prolog/stakeholder_seats.pl` header).
+
+**Left alone, needs a ruling.** The old Q5 and the same contradiction remain in `docs/seat-theorem-v1.md` section 6.2 item 5 (which calls it "the human form of the σ/seat distinction"), `docs/the-few-seats-worth-choosing-v2.md`, the schema and the generation prompts. Note that the engine pairs "founding problem dead" with `world_rearranges` (`has_mandatrophy_declaration/1`), a use the old question suits, so replacing it there would lose something.
