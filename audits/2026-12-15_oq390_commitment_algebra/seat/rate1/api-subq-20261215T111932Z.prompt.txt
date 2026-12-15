@@ -1,0 +1,359 @@
+Text-coding task. rows.tsv has: row <TAB> topic <TAB> position_name <TAB> one-line claim. Each claim is one position people take on a contested topic.
+Each claim is one position people take on a contested topic. Code what the CLAIM ITSELF asserts, not whether you agree,
+not what its consequences might be. Read every claim and judge it yourself: no scripts, keyword rules or regexes to
+assign codes. Use 0 whenever the claim does not speak to an axis; 0 is common and correct.
+
+Columns to output, tab-separated, one line per row, no header:
+1 row number (copied)
+2 fixity: 1 = authority or meaning is settled by an origin, text, rule, tradition or nature; -1 = it evolves, is constructed, or is revisable; else 0
+3 locus: 1 = priority to a collective, state or institution; -1 = priority to the individual or a particular group against it; else 0
+4 categorical: 1 = absolute, no exceptions; -1 = balanced, conditional, graduated or case by case; else 0
+5 continuity: 1 = the thing persists, still works or is alive; -1 = it has broken, decayed, lapsed or been superseded; else 0
+6 suspicion: 1 = says the arrangement serves hidden, captured or self-interested ends; -1 = takes it at its stated purpose; else 0
+7 hybrid: 1 = explicitly combines, mediates or conditions between rival positions; else 0
+8 domain, exactly one of: law, politics, religion, science_tech, economy, history_culture, health_ethics
+Use plain ASCII `-1`, `0`, `1`.
+
+Answer with the tab-separated lines ONLY: exactly one line per row of rows.tsv, 8 columns, no header, no commentary, no code fence. Use the row number in the file's own first column, not the line number shown in the margin.
+
+You have no file or shell tools. Every file named above is included below in full, each between
+BEGIN FILE / END FILE markers, with a line number before each line (`  12| text`). Cite file and
+line from these numbers. A path in the instructions refers to the file of the same name below.
+
+----- BEGIN FILE: rows.tsv (335 lines) -----
+    1| 335	unconditional_income_support	universality_paradox_reading	Unconditional income support as politically ambiguous Trojan horse—cross-ideological appeal masks incompatible implementation paths that converge on similar fiscal outcomes
+    2| 336	woman_female_category	hybrid_contextual_reading	Category membership varies by context: biological sex for medical/sports/safety contexts, gender identity for social/legal recognition contexts
+    3| 337	magna_carta_constraint_authority	parliamentary_sovereignty_reading	Magna Carta's restraints survive only as absorbed into parliamentary statute law; Parliament inherits constraint authority but can revise or repeal any charter provision
+    4| 338	humane_treatment_standard	proportionality_balancing	Common Article 3 requires proportional balancing between detainee dignity and security needs; neither absolute prohibition nor unlimited discretion
+    5| 339	speech_harm_boundary	dignity_reading	Speech protection subordinate to human dignity; personhood-denying speech categorically unprotected
+    6| 340	preparedness_transmission	hybrid_reading	Preparedness transmission is stratified — physical infrastructure competence remains high (engineering), but civilian coordination knowledge has decayed
+    7| 341	correct_latin	continuity_reading	Correct Latin is the form transmitted through continuous living practice; medieval Latin is legitimate evolved Classical Latin
+    8| 342	eu_council_unanimity	sovereignty_guarantor_reading	Unanimity as foundational protection against majoritarian coercion - each state must consent to collective action that implicates sovereignty
+    9| 343	constitutional_text_authority	positivist_reading	Constitutional validity derives from formal enactment procedures and institutional sources, not moral content; law/morality distinction maintained
+   10| 344	public_health_mandate_authority	proportionality_reading	Mandate legitimacy depends on sliding scale: severity of threat, availability of alternatives, magnitude of coercion, and duration of imposition.
+   11| 345	nafta_jurisdictional_boundary	sovereignty_primacy_reading	Trade agreement text as coordination mechanism subordinate to sovereign domestic law; states retain full regulatory authority over labor/environmental/health standards within their territory
+   12| 346	article17_erasure_right	competitive_moat_reading	Article 17 functions as incumbent protection via compliance cost asymmetry and technical infrastructure requirements
+   13| 347	fifth_republic_constitution	hyper_presidential_reading	President as direct sovereign embodying national will, minimally constrained by legislature
+   14| 348	war_powers_allocation	congressional_primacy_reading	Military force beyond immediate defense requires explicit congressional authorization as constitutional necessity
+   15| 349	vatican_ii_magisterial_authority	rupture_reading	Vatican II represents fundamental break with pre-conciliar Church; texts encode new ecclesiology incompatible with prior teaching
+   16| 350	family_law_authority	muslim_shariat_reading	Marriage as civil contract (nikah) governed by Quranic injunctions and hadith
+   17| 351	feud_obligation_kernel	christianized_pacification_reading	Blood-feud obligations violate divine law prohibiting vengeance; legitimate violence authority resides with God and delegated ecclesiastical/royal institutions
+   18| 352	article_17_complementarity	international_oversight_reading	Complementarity as accountability-trigger mechanism; ICC as guardian against impunity when states fail; 'unwilling or unable' interpreted broadly to capture victor's justice and elite immunity
+   19| 353	tenure_contract	demographic_reproduction_reading	Tenure peer review operates as demographic gatekeeping, reproducing dominant group composition through 'fit' and 'collegiality' criteria unmoored from research productivity.
+   20| 354	july_charter_sovereign_legitimacy	guided_nationalism_reading	Charter establishes Islamic-nationalist framework with religious identity as sovereign legitimacy ground
+   21| 355	ost_article_ii_non_appropriation	international_regime	Article II defers appropriation question to future international regime (Article XI analogue); neither extraction-permissive nor conservation reading is authoritative absent multilateral framework
+   22| 356	ost_article_ii_non_appropriation	commons_conservation	Article II's 'use or occupation' language prohibits de facto appropriation via resource extraction; non-appropriation principle covers both states and private actors
+   23| 357	honor_satisfaction_substrate	cultural_contraction_reading	Honor code itself underwent foundational transformation; dueling became unthinkable as 'cultures of honor' gave way to 'cultures of dignity'
+   24| 358	divine_legitimacy_substrate	amun_polytheistic_reading	Divine legitimacy flows through established priestly interpretation of multi-deity cosmology with Amun-Ra as chief patron
+   25| 359	transition_causality	hybrid_trigger_reading	Structural contradictions accumulated but required contingent trigger events to actualize collapse
+   26| 360	bitcoin_whitepaper_purpose	nakamoto_oracle_opacity	Satoshi Nakamoto's 2011 disappearance eliminated authoritative interpretation, leaving the kernel text as contested substrate
+   27| 361	constitutional_authority_boundary	judicial_supremacy_reading	The constitutional text establishes courts as final, unchallengeable arbiters of all constitutional questions, with authority to invalidate legislative and executive acts without remedy
+   28| 362	jewish_territorial_claim	labor_zionism_reading	Jewish national regeneration through socialist transformation and 'conquest of labor', building facts on ground through settlement
+   29| 363	climate_mitigation_legitimacy	degrowth_sufficiency_reading	Decarbonization requires demand reduction making large-scale generation expansion unnecessary
+   30| 364	preparedness_transmission	competence_reading	Drills and inspections as live exercised knowledge — each generation re-validates capability through practice
+   31| 365	climate_mitigation_legitimacy	baseload_necessity_reading	Reliable decarbonization requires dispatchable baseload power that renewables cannot provide at scale
+   32| 366	climate_harm_prevention	adaptation_priority	Legitimate climate response prioritizes near-term resilience building as mitigation politically/economically infeasible; accepts higher warming trajectory
+   33| 367	kodashim_commandment_status	messianic_deferral	Commandment is temporally suspended but not obsolete; study maintains readiness for future restoration
+   34| 368	derivative_work_statutory_boundary	coordination_reading	Only fixed recastings substantially incorporating original expression are derivative works; transformative and intermediate uses non-infringing
+   35| 369	us_constitution_text	originalist_reading	Constitutional meaning fixed at ratification; interpretation must recover original public understanding
+   36| 370	hoa_covenant_scope	coordination_reading	Covenant exists to coordinate shared infrastructure maintenance and resolve genuine externalities
+   37| 371	rbio_practice_norm_complex	sovereignty_maximalist_reading	State sovereignty is absolute; RBIO norms legitimate only when they protect sovereignty against external interference; humanitarian exceptions are pretexts for regime change
+   38| 372	literacy_acquisition_kernel	phonics_reading	Reading acquisition requires explicit, systematic instruction in phoneme-grapheme correspondence before connected text exposure; decoding precedes and enables comprehension
+   39| 373	vatican_ii_doctrinal_authority	rupture_traditionalist_reading	Vatican II represents rupture with tradition; documents contain ambiguities and errors enabling heterodox implementation
+   40| 374	statutory_debt_ceiling	constitutional_nullity_reading	Debt ceiling as constitutionally void constraint superseded by 14th Amendment Section 4
+   41| 375	remonstrance_authority	crown_reading	Remonstrance right as illegitimate minoritarian veto protecting particularist privileges
+   42| 376	second_amendment_text	individual_right_reading	Operative clause guarantees individual right independent of militia service; personal self-defense is core protected activity
+   43| 377	jewish_territorial_claim	political_zionism_reading	Jewish statehood as solution to antisemitism and Jewish Question, requiring territorial sovereignty with Jewish majority
+   44| 378	nicene_christological_kernel	homoiousios_reading	Christ is homoiousios (of similar substance) with the Father; ontological distinction preserved to maintain monotheistic clarity
+   45| 379	dueling_disappearance_mechanism	institutional_displacement_reading	Dueling fell to fringe through institutional substitution (courts, banking, libel law) outcompeting it as dispute-resolution mechanism
+   46| 380	ihl_distinction_proportionality	human_agency_reading	IHL's distinction and proportionality obligations require irreducible human moral judgment at the moment of lethal force application. Martens Clause principles of humanity prohibit delegating life/death decisions to machines.
+   47| 381	bretton_woods_treaty_substrate	sovereignty_defense	Bretton Woods creates constraints on external monetary discipline to preserve national monetary sovereignty
+   48| 382	homoousios_christology	arian_reading	Christ is created and subordinate - not of identical substance with the Father
+   49| 383	copyright_constitutional_mandate	public_scaffold_reading	Copyright exists to enrich the public domain; monopoly is temporary means to public-good end
+   50| 384	quran_hadith_substrate	state_hybrid	State selectively adopts classical rulings in family law and criminal codes while applying reformist or secular frameworks in commercial, administrative law; legitimacy grounded in political sovereignty rather than pure doctrinal fidelity
+   51| 385	territorial_sovereignty_legitimacy	covenant_continuity_reading	Sovereignty legitimacy derives from ancient covenant (divine promise) combined with continuous Jewish presence and modern international recognition (Balfour Declaration, UN Partition Plan, 1948 establishment)
+   52| 386	constitutional_interpretive_authority	parliamentary_supremacy_reading	Elected legislature possesses final interpretive authority; no judicial authority to void parliamentary acts
+   53| 387	eu_council_unanimity	diplomatic_capital_reading	Unanimity as consensus-building requirement that forces iterative negotiation and strengthens policy legitimacy
+   54| 388	westphalian_sovereignty	graduated_sovereignty	Sovereignty exists on spectrum determined by state capacity and governance legitimacy
+   55| 389	irc_469_material_participation_kernel	strict_gatekeeper_reading	Material participation requires verifiable, substantial personal labor with high documentation bar
+   56| 390	climate_harm_prevention	mitigation_priority	Legitimate climate response prioritizes emissions reduction to prevent future harm via technological transition within growth framework
+   57| 391	usul_al_fiqh_method	maliki_reading	Medinan practice ('amal ahl al-Madina) carries independent evidentiary weight alongside hadith; maslaha mursala (public interest unrestricted by text) is valid source; 'urf (custom) integrated where not contradicting text
+   58| 392	dignity_kernel	posthumanist_reading	The human is not a fixed limit; cognitive/biological enhancement and superintelligence are continuous with flourishing
+   59| 393	preparedness_transmission	husk_reading	Continued performance of drills and inspections as memorial ritual — organizational memory persists but operational knowledge has hollowed out
+   60| 394	tenure_contract	academic_freedom_reading	Tenure stabilizes truth-seeking by decoupling researcher survival from institutional displeasure or political backlash, enabling high-risk inquiry.
+   61| 395	woman_category	intersex_accommodation_reading	Category membership acknowledges biological sex as non-binary spectrum; 'woman' includes typical female biology plus intersex variations that do not fit male category
+   62| 396	flexible_employment_legitimacy	precarity_extraction_reading	Flexible employment is structural precarity enabling platform extraction of surplus value
+   63| 397	temple_sacrifice_obligation	study_as_archiving	Study preserves knowledge for future restoration but does not fulfill the obligation
+   64| 398	legal_personhood_boundary	developmental_potentiality_reading	Personhood begins at conception; any human life trajectory holder is a rights-bearer
+   65| 399	competence_exercise_validity	real_catastrophe_only	Only real catastrophe truly exercises competence; simulation is insufficient substitute
+   66| 400	gendered_category_membership	social_role_reading	Category membership grounded in sustained social performance and recognition by others
+   67| 401	competence_exercise_validity	continuous_refresh_hybrid	Simulation is necessary but not sufficient; competence retention requires continuous drill cycles, not one-time validation
+   68| 402	hebrew_vitality	native_daily_reading	Only native generation constitutes vitality; ritual recitation is preservation, not life
+   69| 403	naskh_principle	progressive_restriction	Quranic revelation progressively restricted permissions rather than abrogating earlier rulings; movement from permissive to restrictive represents divine pedagogy not textual invalidation
+   70| 404	equality_clause_scope	expansive_universalist	Equality is self-evident universal truth applying to all humans regardless of historical exclusions
+   71| 405	cultural_property_legal_corpus	indigenous_stewardship_reading	Cultural artifacts are sacred or communal property of indigenous communities; legitimate authority rests with communities maintaining cultural continuity, not colonial successor states or museums
+   72| 406	manifesto_revolutionary_method	democratic_gradualism_reading	Socialism achievable through democratic electoral majority and gradual institutional reform; working-class power exercised through existing democratic structures
+   73| 407	balfour_mandate_instruments	dual_obligation_indigenous_rights	Mandate instruments impose equal or superior obligation to protect existing Arab civil/political rights and land tenure; 'national home' subordinated to self-determination norms and minority-protection principles
+   74| 408	july_charter_sovereign_legitimacy	military_custodian_reading	Charter ratifies military as permanent institutional guardian ensuring stability
+   75| 409	salic_prohibition	cognatic_reversion_reading	Salic Law as Frankish anachronism never properly binding on non-Frankish territories
+   76| 410	tcp_ip_interpretation	neutrality_reading	TCP/IP embodies end-to-end principle requiring non-discrimination
+   77| 411	manifesto_revolutionary_method	vanguard_rupture_reading	Revolutionary transformation requires organized party seizure of state power; dictatorship of proletariat as transitional state form under party guidance
+   78| 412	marriage_commitment_reversal	practice_doctrine_gap	Structural ambiguity where marriage-commitment principle (Section 132) preserved in doctrine while practice suspended in public compliance
+   79| 413	provincial_sovereignty_boundary	resource_sovereignty_primacy	Provincial ownership of natural resources (s.92A Constitution Act 1982) grounds absolute sovereignty; resource control = territorial sovereignty
+   80| 414	ai_dignity_safeguarding	autonomy_rights_reading	Dignity is grounded in human autonomy, rationality, and rights; safeguarding requires democratic regulation, transparency, labor and privacy protection, and algorithmic accountability; cautious openness to enhancement within rights limits
+   81| 415	qwerty_persistence_inevitability	path_dependency_reading	QWERTY persistence is accident-driven path dependency without strategic beneficiaries
+   82| 416	qualified_immunity_doctrine	protective_scaffold_reading	Immunity as necessary protection enabling vigorous law enforcement without fear of bad-faith litigation
+   83| 417	combatant_status_definition	functional_protection_reading	All detained persons receive Common Article 3 minimum protections regardless of combatant status; humane treatment and fair trial rights are status-independent
+   84| 418	rome_statute_jurisdiction	universalist_reading	Rome Statute establishes universal mandate for international criminal justice transcending consent
+   85| 419	lausanne_minority_protections	expansive_reading	Lausanne protections guarantee functional continuity of pre-1923 religious governance including institutional self-administration, property rights, and clergy formation via theological schools
+   86| 420	wto_dsb_authority	binding_referee_reading	DSB panels issue binding rulings with compliance obligations grounded in treaty law; member states surrendered policy discretion within WTO-covered domains
+   87| 421	latin_correctness	hybrid_reading	Classical norms apply to literary/rhetorical domains; medieval forms remain legitimate for technical/practical domains
+   88| 422	state_killing_legitimacy	deterrence_reading	Execution justified as rational signal preventing future murders
+   89| 423	all_men_created_equal	textualist_paradox_reading	Universal language irreconcilable with restricted application reveals performative contradiction
+   90| 424	tcp_ip_interpretation	prioritization_reading	TCP/IP permits differentiated service quality as network management
+   91| 425	federation_membership_obligations	integration_primary	Free movement is constitutive of EU citizenship and single market functioning; member state welfare boundaries must yield to mobility rights
+   92| 426	july_charter_sovereign_legitimacy	secular_democratic_reading	Charter mandates secular democratic institutions with military subordination to civilian authority
+   93| 427	hebrew_linguistic_life	marketplace_pidgin_reading	A language is alive when it functions as inter-communal medium for practical coordination regardless of native speaker status or sacred function
+   94| 428	human_dignity_ai_safeguarding	posthumanist_reading	The human is not a fixed limit; dignity attaches to persons however constituted, including enhanced or synthetic
+   95| 429	substance_control_legitimacy	legalization_reading	Competent adults have autonomy over substance use; state authority limited to preventing third-party harm
+   96| 430	tsunami_stone_commitment	catastrophe_validation_axis	2011 tsunami as decisive empirical test providing binary validation evidence
+   97| 431	fair_use_statutory_exception	narrow_defense_reading	Copyright is property; fair use is affirmative defense narrowly construed to preserve market value
+   98| 432	lausanne_minority_protections	guarantor_reading	Lausanne minority protections are internationally supervised obligations enforceable through guarantor state diplomacy and European human rights mechanisms, not solely domestic interpretation
+   99| 433	dharmasastra_corpus	reformist_contextual	Dharmasastra reflects historical social conditions; ethical core (dharma as righteous conduct) separable from time-bound caste prescriptions
+  100| 434	ecb_mandate_article_127	climate_incorporation	Mandate requires climate risk integration into asset purchases and collateral frameworks; treaty obligation to support EU climate policy under Article 11 TFEU environmental integration clause
+  101| 435	vedic_corpus_social_prescription	orthodox_varna_reading	Vedic texts literally prescribe Varna hierarchy as divinely mandated cosmic order
+  102| 436	kjv_text_1611	functional_equivalence_reading	Multiple translations serve complementary purposes; KJV valuable for literary/historical reasons, modern versions for clarity
+  103| 437	biblical_divine_nature	trinitarian_reading	Three hypostases (persons) share one ousia (essence); monotheism preserved through essence-unity
+  104| 438	speech_protection_boundary	balancing_reading	Speech protection determined case-by-case through weighing First Amendment interests against other constitutional values and demonstrated harms
+  105| 439	rogers_commission_findings	management_compliance_narrative	Rogers findings establish a compliance process: demonstrate documented risk awareness and mitigation efforts sufficient to proceed
+  106| 440	ai_governance_legitimacy	magisterial_subsidiarity_reading	AI governance legitimacy derives from conformity to Catholic Social Doctrine principles (common good, subsidiarity, solidarity, universal destination of goods) as authoritatively interpreted by the Magisterium. Technology must be subordinated to these principles through transparent accountability, participatory governance, and protection of the vulnerable.
+  107| 441	creed_381_pneumatology	monoprocession_reading	The Spirit proceeds from Father alone; 381 creed inviolable without ecumenical consent; unilateral amendment constitutes breach
+  108| 442	nicene_creed_authority	symbolic_confessional_reading	The creed is historically contingent witness; authority derives from community discernment and personal faith
+  109| 443	quran_hadith_substrate	reformist_ijtihad	Contextual ijtihad mandated when classical rulings conflict with contemporary ethics, human rights norms, or maslaha (public interest); Quran's ethical trajectory prioritized over literalist hadith application
+  110| 444	geneva_conventions_protective_scope	universal_rights_reading	Geneva protections extend to all persons affected by armed conflict regardless of combatant status; Common Article 3 plus human rights law create universal floor
+  111| 445	qwerty_persistence_inevitability	strategic_lock_in_reading	QWERTY persistence is manufacturer-engineered lock-in via training partnerships and cartel standardization
+  112| 446	first_amendment_speech_protection	categorical_balancing_reading	First Amendment creates protected/unprotected categories via case-by-case balancing of speech value against harm
+  113| 447	us_constitution_1787	positivist_reading	Constitutional meaning is what the text says plus democratic amendments; judicial interpretation constrained to text
+  114| 448	fisa_702_statutory_text	foreign_target_strict_reading	Statutory 'foreign target' language constrains collection to communications where both sender and primary investigative interest are non-U.S. persons abroad; incidental U.S. person data must be minimized and inaccessible for domestic purposes
+  115| 449	second_amendment_arms_right	individual_right_reading	The right to keep and bear arms is an individual liberty pre-existing government, protected against federal infringement
+  116| 450	sacrifice_obligation_kernel	symbolic_archive_reading	Sacrifice law is a cultural-historical archive; study preserves identity and continuity but makes no halakhic claim
+  117| 451	deferential_realism_ontology	hybrid_pragmatic_reading	The constraint typology has a fixed core (mountains, ropes) grounded in physical and coordination constraints, but contested periphery (tangled_ropes, snares) where classification depends on normative judgments about legitimate beneficiaries
+  118| 452	jewish_self_determination	diasporist_reading	Jewish collective survival and flourishing are best secured through diaspora pluralism and minority rights, not territorial sovereignty; Zionism is a dangerous deviation that ties Jewish fate to a militarized state
+  119| 453	latin_correctness	continuity_reading	Medieval Latin is the legitimate continuation of classical Latin through organic linguistic change
+  120| 454	kami_buddha_ontology	domain_partition	Kami and buddhas are ontologically distinct entities governing separate functional domains - Shinto for life/purity/living, Buddhism for death/impurity/deceased
+  121| 455	secession_legitimacy_boundary	treaty_primacy_reading	Indigenous treaty rights predate and supersede both federal and provincial authority; no secession legitimate without treaty holder consent
+  122| 456	preparedness_retention	husk_reading	Preparedness is memorial performance—drills and inspections are rituals that feel like retention but lack live competence
+  123| 457	human_dignity_ai_safeguarding	imago_dei_reading	Dignity is the inviolable image of the Triune God, equal in all persons prior to any capability
+  124| 458	catastrophe_avoidance_retention	hybrid_near_miss_learning	Neither simulation alone nor catastrophe alone sufficient; competence maintained via distributed learning from near-misses, foreign incidents, and high-realism drills
+  125| 459	jewish_sovereignty_palestine	religious_zionist_reading	Divine promise of Eretz Yisrael to Jewish people grounds inalienable territorial claim; statehood is theological fulfillment
+  126| 460	temple_sacrifice_obligation	study_as_occupation	Study of sacrifice law constitutes legitimate occupation of the obligation in Temple's absence
+  127| 461	bitcoin_whitepaper_purpose	electronic_cash_reading	The whitepaper title's 'cash' telos is binding; system must support everyday transactional use with low fees
+  128| 462	script_as_identity	phonetic_instrumentalism_reading	Script is neutral technology; Latin provides superior phonetic transparency for Turkish vowel harmony
+  129| 463	substance_control_kernel	harm_reduction_reading	Substance use is health condition requiring pragmatic intervention to reduce harm, independent of use cessation
+  130| 464	valuation_legitimacy	dcf_fundamentalist	Valuation legitimacy derives from discounting proven cash flows; unproven technologies are options, not assets
+  131| 465	kodashim_corpus	substitution_archive	Prayer and Torah study replaced sacrifice; Kodashim is memorial archive documenting what was superseded, not occupied kernel
+  132| 466	permissive_license_text	corporate_moat_reading	Copyright relaxation enables uncompensated extraction for proprietary derivative products
+  133| 467	state_killing_legitimacy	retributive_reading	Murderer forfeits life-right through proportional desert (lex talionis)
+  134| 468	fair_use_four_factor_test	creator_centric_reading	Fair use is narrow exception to property right; four factors weighed to preserve creator incentives
+  135| 469	magna_carta_1215	baronial_privilege_reading	Magna Carta as feudal contract; 'free men' equals landowning barons; protection set limited to contracting parties
+  136| 470	price_formation_kernel	institutional_reading	Price formation is constructed by zoning, lending standards, tax treatment, and intermediary platforms
+  137| 471	dsm_taxonomy_kernel	critical_psychiatry_reading	DSM categories are reverse-engineered from available pharmaceutical treatments to construct markets for psychotropic drugs
+  138| 472	ip_category_emergence	thinkability_reading	IP marks category emergence; ownable expression became legally coherent in 1710
+  139| 473	marriage_authority_kernel	secular_civil_reading	Marriage/family law authority derives from secular civil code (Special Marriage Act 1954) grounded in constitutional individual rights
+  140| 474	provincial_sovereignty_boundary	constitutional_subordination	Provinces are creatures of federal constitution; no inherent sovereignty; exit requires federal consent
+  141| 475	catastrophe_memory_transmission	hybrid_embedded_reading	Survival competence is encoded within symbolic form; the two are inseparable. Ritual fidelity transmits operational capacity through non-propositional knowledge embedded in practice.
+  142| 476	substance_control_kernel	prohibition_reading	Substance use is moral transgression requiring state punishment to protect social order
+  143| 477	catastrophe_memory_function	survival_competence_reading	Ritual preserves survival-competence (D5) — commemorative reading transmits adaptive capacity for institutional transformation and decentralized continuity
+  144| 478	marriage_commitment_reversal	exogenous_override_reading	Practice reversed by external coercion (federal threat) without internal doctrinal revision; Section 132 preserved as principle
+  145| 479	acceptable_risk_energy	option_value_preserving	Acceptable risk maintains multiple energy pathways to preserve decision flexibility under deep uncertainty
+  146| 480	climate_mitigation_imperative	opportunity_cost_reading	Mitigation requires fastest deployment per dollar; nuclear's capital intensity and timeline make it net-harmful
+  147| 481	secession_legitimacy_boundary	popular_sovereignty_reading	Democratic majority within provincial boundaries holds ultimate sovereignty; referendum result is self-legitimating
+  148| 482	npt_treaty_1970	reciprocal_disarmament_reading	Article VI as binding legal obligation with temporal urgency; horizontal and vertical nonproliferation as reciprocal bargain
+  149| 483	homoousios_nicene	honorific_similarity_reading	Homoousios signifies similarity or likeness (homoiousios blur), not strict metaphysical identity—honorific unity without ontological reduction
+  150| 484	reading_acquisition_legitimacy	balanced_literacy_integration	Reading requires both decoding and meaning-making; legitimate instruction balances explicit phonics with authentic literature exposure
+  151| 485	gelassenheit_separation	consequence_reading	Separation means preserving community practices; technology evaluated by its effect on visiting, mutual aid, geographic rootedness
+  152| 486	public_health_mandate_authority	bodily_autonomy_primary	Public health mandate is a categorical violation of bodily sovereignty; no collective benefit can justify non-consensual medical intervention.
+  153| 487	gdpr_article_3_scope	market_access_reading	GDPR as conditional market access requirement; extraterritoriality is Brussels Effect standard-setting not jurisdictional assertion
+  154| 488	ai_risk_prioritization	existential_risk_reading	AI risk is primarily existential—misaligned AGI poses extinction-level threat; alignment research is paramount
+  155| 489	marriage_authority_kernel	parsi_communal_reading	Marriage/family law authority derives from Parsi community custom as codified in Parsi Marriage and Divorce Act 1936
+  156| 490	abrahamic_covenant	land_promise_constraint	Genesis covenant includes territorial grant (Land of Canaan); readings disagree on whether promise is conditional, fulfilled, or ongoing; maps onto modern Israeli-Palestinian conflict
+  157| 491	qwerty_persistence	lapsed_alternatives_reading	Standards persist via coordination value; alternatives lapse when adoption fails to reach critical mass
+  158| 492	wto_treaty_framework	market_access_reading	Trade liberalization as symmetric universal obligation; non-discrimination and market access as primary treaty purpose; S&D provisions as temporary transitional exceptions
+  159| 493	jewish_self_determination	religious_covenant_reading	Jewish claim to the land derives from divine covenant, making territorial sovereignty a religious obligation independent of secular political frameworks
+  160| 494	honor_settlement_legitimacy	contraction_reading	Dueling became cognitively unthinkable through cultural framework transformation
+  161| 495	ip_category_emergence	first_holding_reading	IP marks occupancy change; author-as-rights-holder entered legitimate claimant set in 1710
+  162| 496	second_amendment_boundary	individual_right_reading	The operative clause establishes a pre-existing individual right; the prefatory militia clause states a purpose but does not limit the right's scope
+  163| 497	substance_control_kernel	legalization_reading	Substance use is individual liberty issue; state intervenes only to prevent third-party harm and capture externality costs
+  164| 498	kami_buddha_ontology	honji_suijaku_monism	Kami and buddhas are ontologically identical - kami are phenomenal traces (suijaku) of the original ground (honji) of buddhas/bodhisattvas
+  165| 499	structural_adjustment_conditionalities	hybrid_selectivity_reading	Conditionalities as selectively applied discipline — enforced harshly on weak states, waived for geopolitically strategic debtors
+  166| 500	article_27_veto_power	sovereignty_reading	P5 veto as instantiation of Westphalian sovereignty principle—no state can be bound by international law without consent—applied to great powers with global-reach enforcement capacity
+  167| 501	commerce_clause_text	expansive_federal_reading	Interstate commerce encompasses all economic activity with substantial aggregate effects on national markets
+  168| 502	climate_response_obligation	degrowth_reading	Reduce material throughput to stay within planetary boundaries; sufficiency over efficiency
+  169| 503	coercion_legitimacy_boundary	public_health_primary	State may compel medical intervention when collective harm-prevention outweighs individual autonomy
+  170| 504	technology_legitimacy_kernel	precautionary_reading	A technology is legitimate for climate mitigation if and only if its worst-case failure modes and legacy costs are bounded and reversible within a generation
+  171| 505	vatican_ii_doctrinal_authority	composite_overdetermination_reading	Vatican II is not one shift but convergence of multiple distinct structural changes (liturgical, ecumenical, ecclesiological, political) packaged as unified reform
+  172| 506	npt_treaty_text	withdrawal_threshold_reading	Article X withdrawal requires high threshold (regime stability priority) vs low threshold (sovereignty preservation priority)
+  173| 507	jurisprudential_method_kernel	hanbali_reading	Law derives from literal text of Qur'an/Hadith and Companion opinions; analogical reasoning and juristic preference are bid'ah (innovation) that corrupt the kernel; only unanimous consensus is valid
+  174| 508	catastrophe_proxy_sufficiency	hybrid_degradation_reading	Simulation maintains procedural competence but tacit knowledge and stress-response capacity degrade over generational timescales without real catastrophes
+  175| 509	genesis_creation_cosmology	literary_framework	Genesis 1-2 employs Ancient Near Eastern cosmological schema as literary framework without cosmological claims
+  176| 510	tsunami_stone_commitment	behavioral_competence_reading	Stone inscription retained live behavioral force; active norm enforcement through intergenerational transmission
+  177| 511	kodashim_commandment_status	performance_only	Sacrifice laws are contingent on Temple existence; without altar, the commandment is suspended (husk)
+  178| 512	bretton_woods_treaty_substrate	keynesian_embedded_liberalism	Bretton Woods creates constraints on international capital to protect domestic policy space
+  179| 513	software_source_status	freedom_imperative_reading	Software freedom is a fundamental ethical requirement; proprietary software is an injustice
+  180| 514	catastrophe_memory_survival	competence_transmission_reading	Ritual encodes and transmits practical survival knowledge (timing, resource management, family protocols, adaptation strategies)
+  181| 515	combatant_status_definition	state_centric_reading	Combatant status requires formal state military organization meeting Article 4 criteria; non-state actors categorically excluded from POW protections
+  182| 516	second_amendment_scope	collective_right_reading	Second Amendment protects state authority to maintain militias, not individual ownership rights
+  183| 517	imperial_mandate	bakufu_delegation_reading	Divine mandate operates through institutional delegation; emperor's legitimacy-granting function separable from governing function
+  184| 518	qualified_immunity_doctrine	constitutional_fidelity_reading	Immunity as judicially fabricated doctrine lacking constitutional or statutory authorization, illegitimate regardless of policy outcomes
+  185| 519	state_commitment_installation_mechanism	hybrid_cascade_reading	New commitments installed at apex cascade downward but require fringe validation to stabilize
+  186| 520	gpl_derivative_work_trigger	narrow_linking_permissive_reading	Linking is aggregation not derivation; only modifications to GPL code trigger obligations
+  187| 521	feud_obligation_kernel	stateless_coordination_reading	Blood-feud obligations constitute a self-enforcing coordination mechanism providing justice and deterrence in the absence of centralized enforcement capacity
+  188| 522	notability_guidelines	deletionist_reading	WP:N as necessary epistemic quality filter preventing commons degradation
+  189| 523	hebrew_living_language	native_generation_reading	Hebrew becomes living only when native speakers produce daily speech generatively, not via memorized recitation
+  190| 524	equality_clause_scope	restrictive_originalist	Equality applies to propertied white males as political actors within 18th-century social contract framework
+  191| 525	software_source_status	property_rights_reading	Software is intellectual property; creators have legitimate right to restrict access and modification
+  192| 526	legitimacy_of_practice_standardization	endogenous_displacement_reading	Practice change is legitimate when it emerges from voluntary adoption driven by perceived utility or cultural evolution
+  193| 527	article_51_self_defense	unable_unwilling_doctrine_reading	Self-defense is triggered when a non-state actor attack originates from a host state that is unwilling or unable to suppress the threat, creating a hybrid constraint
+  194| 528	npt_treaty_text	nnws_reading	Disarmament as binding obligation under Article VI; non-proliferation as conditional restraint purchasing NWS compliance
+  195| 529	vedic_dharmic_corpus	hereditary_monopoly_reading	Ritual and interpretive authority derive from birth into Brahmin lineage; varna hierarchy is divinely ordained and textually prescribed
+  196| 530	state_execution_authority	retributive_reading	Execution restores moral balance by imposing proportionate punishment for heinous crimes
+  197| 531	combatant_status_definition	national_liberation_reading	Combatant status extends to non-state armed groups fighting colonial/occupation/racist regimes under AP I Article 1(4) if organized and command-controlled
+  198| 532	structural_adjustment_conditionalities	debtor_extraction_reading	Conditionalities as extractive neo-colonial instruments violently dismantling social contracts for creditor profit
+  199| 533	historical_treaty_substrate	nation_to_nation_reading	Treaties as international agreements between sovereign equals—requiring ongoing consent and subject to modern treaty law principles
+  200| 534	constitutional_text_authority	living_constitutionalist_reading	Constitutional meaning evolves with social attitudes and values; authority derives from contemporary moral principles and ancient values applied to changing circumstances
+  201| 535	shinbutsu_ontological_substrate	incoherent_bundle_reading	No coherent kernel exists; syncretism is accumulated institutional drift under state enforcement, not a unified commitment
+  202| 536	montevideo_statehood_criteria	declaratory_reading	Meeting the four objective criteria establishes statehood as a legal fact
+  203| 537	total_war_winnability_post1945	normative_reading_drop	Total war remains physically possible but became normatively illegitimate through Article 2(4) and humanitarian law development
+  204| 538	gpl_derivative_work_trigger	broad_copyleft_reading	Linking (even dynamic) creates a derivative work under GPL, triggering source disclosure obligation
+  205| 539	electronic_money_emergence	became_thinkable_reading	Digital money emerged when the conceptual possibility became technically and socially thinkable, prior to institutional measurement
+  206| 540	human_dignity_ai_governance	techno_optimist_reading	Human dignity is enhanced through technological augmentation. AI is a tool for transcending biological limits, increasing capabilities, and solving existential problems. Governance should minimize restrictions to enable innovation and individual choice.
+  207| 541	gold_fiat_transition_mechanism	automatic_constraint_reading	The transition eliminated an automatic physical constraint (gold reserves limit money creation), replacing it with discretionary central bank authority. Constraint type changed from material to institutional.
+  208| 542	udhr_authority	aspirational_sovereignty_reading	UDHR provides moral guidance requiring state consent for binding obligation
+  209| 543	church_turing_thesis	mathematical_definition_reading	The thesis is a mathematical definition stipulating what we mean by 'effective computability' — true by convention, not empirically testable
+  210| 544	dharmasastra_corpus	abolitionist_rejection	Dharmasastra is fundamentally oppressive; no legitimate authority remains; caste system and textual framework must be wholly abandoned
+  211| 545	shinbutsu_ontological_substrate	syncretic_fusion_reading	Kami and buddhas are ontologically unified; honji suijaku describes metaphysical truth, not institutional arrangement
+  212| 546	honor_violence_legitimacy	drop_reading	Dueling remained structurally legitimate but became practically rare due to external costs
+  213| 547	border_control_legitimacy	jurisdictional_sovereignty	Sovereignty is jurisdictional authority (power to regulate rights and obligations within territory) but does not necessarily include border closure authority; legitimacy requires balancing protection obligations with labor needs and public consent
+  214| 548	vaccine_mandate_legitimacy	public_health_primacy_reading	State duty to prevent collective harm justifies mandate authority; unvaccinated status = externality
+  215| 549	marriage_commitment_legitimacy	exogenous_override_reading	The Manifesto represents federal coercion forcing institutional capitulation; theological doctrine unchanged, only practice suspended under duress
+  216| 550	catastrophe_memory_function	hybrid_transformation_reading	Ritual encodes both mourning-practice AND survival-competence (D1/D4 + D5) — commemorative reading preserves loss-memory while transmitting adaptive mechanisms
+  217| 551	catastrophe_proxy_sufficiency	simulation_as_proxy_catastrophe_reading	Simulation exercises constitute catastrophe-equivalent practice sufficient to maintain operational competence indefinitely
+  218| 552	kjv_text_1611	revisable_translation_reading	The KJV is a historically important but improvable translation; better manuscripts and linguistic knowledge justify revision
+  219| 553	zionist_legitimacy_basis	national_liberation_reading	Zionism as national liberation movement for persecuted indigenous people returning to ancestral homeland
+  220| 554	family_law_authority	parsi_zoroastrian_reading	Marriage as community-preserving institution governed by Zoroastrian religious law
+  221| 555	historical_treaty_substrate	extinguishment_reading	Treaties as completed property transactions—Indigenous parties ceded territorial sovereignty in exchange for defined reserves and payments
+  222| 556	caa_section_111d_delegation	systemic_transformation_reading	Section 111(d) 'best system' authorizes grid-wide, generation-shifting strategies including renewable substitution and early coal retirement
+  223| 557	wto_dsb_authority	judicial_activism_reading	DSB panels exceed treaty mandate by creating new obligations through interpretive drift; illegitimate judicial legislation
+  224| 558	nicene_creed_authority	strict_orthodox_reading	The creed binds all believers to one metaphysical ontology; deviation is heresy warranting sanction
+  225| 559	mandate_legitimacy_scope	proportionality_reading	Mandate legitimacy depends on disease severity, vaccine safety/efficacy, and availability of less restrictive alternatives
+  226| 560	climate_response_legitimacy	degrowth_transformation	Legitimate climate response requires dismantling growth imperative in wealthy nations through structural economic transformation (universal basic services, working time reduction, democratic firm ownership)
+  227| 561	border_control_legitimacy	freedom_of_movement_primary	Freedom of movement is a fundamental human right; territorial sovereignty does not entail border closure authority
+  228| 562	ai_safety_commitment	dual_priority_reading	AI safety requires addressing both existential risk and near-term harms as non-competing priorities
+  229| 563	shinbutsu_ontological_commitment	partition_reading	Shinto and Buddhism occupy separate domains (life-cycle vs afterlife) without ontological integration
+  230| 564	climate_response_action	adaptation_priority	Climate response requires immediate investment in resilience infrastructure and adaptive capacity, accepting temperature rise as inevitable and prioritizing protection of vulnerable populations
+  231| 565	human_dignity_ai_governance	magisterial_integralist_reading	Human dignity is an ontological gift from God (imago Dei), infinite and inalienable, knowable through faith and reason. AI governance must conform to Catholic Social Doctrine principles as interpreted by the Magisterium. The Church has unique authority to guide technological development toward the common good.
+  232| 566	territorial_legitimacy	indigenous_continuity_reading	Legitimacy via continuous indigenous habitation and anti-colonial self-determination (1948 as Nakba, not partition)
+  233| 567	us_constitution_text	positivist_reading	Constitutional validity derives from formal enactment procedures, not moral content or historical meaning
+  234| 568	personhood_boundary	fitness_contingent_reading	Personhood contingent on demonstrated fitness; pre-fitness entities lack moral standing
+  235| 569	territorial_legitimacy	security_necessity_reading	Legitimacy via security necessity and defensive territorial control (1967 borders plus strategic depth)
+  236| 570	dollar_gold_convertibility	triffin_structural_reading	Convertibility as inherently unsustainable design flaw requiring systemic revision
+  237| 571	software_control_legitimacy	freedom_imperative_reading	Software control is a matter of fundamental user freedom; proprietary software is ethically illegitimate because it denies users control over their computing
+  238| 572	qwerty_persistence_mechanism	beneficiary_extraction_reading	QWERTY persists because manufacturers/incumbents actively maintained it to protect training investments and market position
+  239| 573	udhr_article_3	procedural_hybrid_reading	Article 3 guarantees due process protections (habeas corpus, torture prohibition) without resolving substantive liberty/welfare contest
+  240| 574	nicene_christological_kernel	homoousios_reading	Christ is homoousios (of the same substance) with the Father; full equality of divine essence
+  241| 575	us_constitution_text	living_constitutionalist_reading	Constitutional meaning evolves with society; interpretation must adapt principles to contemporary circumstances
+  242| 576	climate_response_legitimacy	mitigation_priority	Legitimate climate response prioritizes emissions reduction through technological innovation and carbon pricing, preserving economic growth while decoupling it from emissions
+  243| 577	federation_membership_treaty	sovereignty_primary	Free movement is conditional on member state consent; states retain authority to protect national labor markets and welfare systems
+  244| 578	homoousios_nicene	metaphysical_equality_reading	Homoousios secures full ontological equality of Father and Son—same divine essence, co-eternal, no subordination in being
+  245| 579	marriage_authority	federalist_millet_reading	Marriage authority deliberately fragmented to prevent majoritarian domination; legal pluralism as consociational anti-tyranny mechanism
+  246| 580	shinbutsu_ontological_commitment	incoherence_reading	No stable ontological commitment existed; shinbutsu-shugo was institutionally tolerated incoherence
+  247| 581	second_amendment_text	collective_security_reading	Militia clause conditions the right on organized civic defense; state may regulate arms to serve collective security
+  248| 582	permissive_license_text	commons_coordination_reading	Copyright relaxation maximizes universal implementation freedom by minimizing legal friction
+  249| 583	genesis_creation_narrative	theistic_evolutionary	Genesis 1-2 as theological framework compatible with scientific cosmology; days as epochs or literary device
+  250| 584	catastrophe_memory_kernel	boundary_maintenance_reading	Ritual enforces group boundaries through shared mourning-practice
+  251| 585	imposition_mechanism_kernel	hybrid_legitimation_reading	New norms achieved legitimacy through symbolic authority transfer (emperor's example) combined with institutional incentives; neither pure climb nor pure override
+  252| 586	statutory_debt_ceiling	coordination_scaffold_reading	Debt ceiling as procedural coordination mechanism facilitating Treasury operations without repeated congressional micromanagement
+  253| 587	state_commitment_installation_mechanism	endogenous_climb_reading	New commitments gain legitimacy by climbing from institutional fringes through demonstrated superiority
+  254| 588	substance_control_legitimacy	harm_reduction_reading	Substance use is a public health issue; state authority derives from duty to minimize harm without criminalization
+  255| 589	basic_law_interpretive_authority	popular_constitutionalism_reading	Constitutional meaning emerges from ongoing democratic contestation rather than terminal institutional adjudication
+  256| 590	kami_buddha_ontology	incoherent_bundle	Shinbutsu-shugo is not a coherent kernel but an institutionally sustained bundle of contradictory commitments - simultaneous fusion and separation, hierarchical and reciprocal, systematized and unsystematized
+  257| 591	equality_clause_scope	progressive_textualist	Text contains equality principle but application scope expands through democratic amendment process not judicial reinterpretation
+  258| 592	animal_status_kernel	abolitionist_reading	Animals are moral persons with the basic right not to be property; property status itself is the injustice; all use categorically impermissible regardless of welfare conditions
+  259| 593	orthographic_kernel	modernization_reading	Latin script enables technological/scientific modernization while preserving Turkish linguistic identity
+  260| 594	press_reformation_causality	technological_determinism	The printing press as autonomous enabling technology made vernacular scripture spread and Reformation success inevitable
+  261| 595	dollar_gold_convertibility	strict_convertibility_reading	Article IV convertibility as binding legal obligation constraining U.S. monetary policy
+  262| 596	feudal_oath_reciprocity	ecclesiastical_mediation_reading	Feudal oath bound by Christian charity and sacramental oath obligations, limiting secular extraction
+  263| 597	state_execution_authority	deterrence_reading	Execution prevents future murders by raising the cost of capital crimes
+  264| 598	westphalia_sovereignty	graded_sovereignty	Sovereignty as scalar capacity—territorial authority exists on spectrum from full (Western democracies) to nominal (failed states), with intervention legitimacy calibrated to capacity deficits
+  265| 599	doomsday_clock_metric	hybrid_legitimacy_reading	Clock setting embodies irreducible entanglement of scientific judgment and normative stakes in existential risk domain
+  266| 600	second_amendment_boundary	militia_conditioned_reading	The prefatory clause defines the right's scope; 'well regulated Militia' bounds 'keep and bear Arms' to collective defense context, permitting comprehensive regulation
+  267| 601	fair_use_four_factor_test	transformative_use_reading	Transformativeness dominates four-factor balancing; market harm subordinated when use adds new meaning
+  268| 602	dueling_disappearance_mechanism	overdetermined_composite_reading	Dueling's decline was causally overdetermined by multiple independent sufficient conditions (legal prohibition, institutional modernization, cultural shift, Civil War trauma) acting simultaneously
+  269| 603	us_constitution_interpretive	popular_constitutionalism_reading	Constitutional meaning shaped by popular political movements and democratic contestation, not solely judicial interpretation
+  270| 604	border_legitimacy	humanitarian_obligation_reading	States have obligation to admit those fleeing persecution/disaster but not general economic migrants
+  271| 605	sacrifice_obligation_kernel	performance_only_reading	Sacrifice obligation requires physical performance; study is preparatory but does not fulfill the mitzvah
+  272| 606	honor_satisfaction_mechanism	contraction_reading	Dueling became cognitively unthinkable, a category-level impossibility
+  273| 607	statutory_debt_ceiling	extraction_snare_reading	Debt ceiling as weaponized boundary enabling legislative minority extraction under default threat
+  274| 608	fair_use_statutory_exception	transformative_right_reading	Fair use exists to enable transformative reuse and cultural production; courts must facilitate innovation
+  275| 609	classical_latin_standard	hybrid_reading	Correct Latin requires both textual fidelity to Classical norms AND recognition of legitimate post-Classical developments in technical/ecclesiastical domains
+  276| 610	nuclear_impossibility_kernel	rational_dropout_reading	Nuclear weapons created a rational-choice constraint: victory remains structurally possible but costs exceed any conceivable benefit
+  277| 611	liability_attribution	developer_liability	Developers bear primary liability as creators of the underlying capability
+  278| 612	federation_membership	integration_reading	Federation-membership as irreversible integration; supranational authority legitimate; free movement as constitutional right
+  279| 613	legal_personhood_boundary	restrictive_anthropocentric_reading	Personhood limited to born humans with cognitive capacity
+  280| 614	supermajority_threshold	adaptive_gradient_reading	Supermajority threshold's legitimacy depends on calibration to actual social consensus formation rates and reversibility costs; threshold is functional tool requiring evidence-based tuning
+  281| 615	quran_9_5_scope	contextual_defensive	Verse 9:5 addresses specific 7th-century Medinan context (treaty-breaking polytheist tribes), does not abrogate peaceful verses, prioritizes treaty obligations and defensive warfare only
+  282| 616	one_country_two_systems_framework	sovereignty_primacy_reading	One Country, Two Systems means Hong Kong autonomy is delegated by and revocable through PRC sovereign authority; national security and territorial integrity override local autonomy when they conflict
+  283| 617	market_as_natural_default	lapsed_alternative_reading	Market dominance results from historical forgetting of alternatives, not active closure
+  284| 618	divine_marriage_command	coercion_visibility_reading	Manifesto is acknowledged response to federal coercion; theological legitimacy derives from institutional survival necessity
+  285| 619	temple_sacrifice_commitment	performance_only	Sacrifice law requires material instantiation; study without performance is archival preservation of a defunct practice, not occupation of the commitment
+  286| 620	coercion_legitimacy_boundary	proportionality_reading	Coercion legitimacy scales with disease severity and transmission dynamics; measles justifies mandates, flu does not
+  287| 621	commerce_clause_scope	intermediate_channels	Federal power extends to (1) channels of interstate commerce, (2) instrumentalities and persons/things in interstate commerce, (3) activities substantially affecting interstate commerce, but subject to limiting principles: non-economic activity requires jurisdictional element, aggregation applies only to economic activity, cannot regulate via attenuated causal chains
+  288| 622	dignified_death	relational_autonomy	Dignity emerges from relational context; decision authority distributed across patient-family-clinician triad with procedural safeguards
+  289| 623	constitutional_interpretive_authority	coordinate_construction_reading	No single branch possesses final interpretive authority; constitution constructed through inter-branch dialogue and political contestation
+  290| 624	paris_article_4_ndc	sovereigntist_reading	NDCs are voluntary self-determined pledges preserving national energy sovereignty
+  291| 625	quran_hadith_substrate	traditionalist_taqlid	Classical fiqh schools represent authoritative consensus (ijma); contemporary Muslims obligated to follow established madhhab rulings via taqlid
+  292| 626	vaccine_mandate_balance	bodily_autonomy_primary	Individual consent is inviolable; state cannot compel medical intervention regardless of collective benefit.
+  293| 627	lycurgan_laws	sacral_fidelity_reading	Lycurgan laws as sacred, unchangeable divine ordinance requiring absolute adherence
+  294| 628	bitcoin_consensus_kernel	pragmatic_synthesis	Base layer monetary rules are immutable; upper layers permit innovation without kernel violation
+  295| 629	reformation_composite	political_realignment_reading	The Reformation is fundamentally a political event: emerging nation-states use religious differentiation to assert sovereignty against imperial/papal authority
+  296| 630	jati_practice_norm	orthodox_textual_reading	Jati boundaries derive from fixed scriptural varna framework; deviation is ritual pollution
+  297| 631	statute_of_anne_ip_foundation	conceptual_emergence_reading	The statute created a new conceptual space—copyright as a limited regulatory tool for learning, not perpetual property
+  298| 632	kodashim_obligation	study_as_preparation	Sacrificial law remains binding but unperformable; study preserves technical knowledge for messianic restoration when performance resumes
+  299| 633	simultaneous_veneration	domain_partition_reading	Kami and buddhas are functionally distinct entities governing separate domains (this-worldly prosperity vs afterlife salvation); simultaneous veneration is domain-appropriate specialization
+  300| 634	doomsday_clock_metric	objective_index_reading	Clock setting tracks measurable existential risk levels through expert synthesis of empirical indicators
+  301| 635	reformation_event_boundary	theological_climb_reading	The Reformation was primarily a theological innovation event: Luther's rediscovery of justification by faith alone constituted a genuine doctrinal breakthrough that required institutional separation
+  302| 636	cbdr_principle	historical_responsibility_reading	CBDR requires binding emissions reductions from developed nations proportional to cumulative historical emissions plus loss/damage financing
+  303| 637	dignity_kernel	imago_dei_reading	Dignity is the inviolable image of the Triune God, equal in all persons prior to any capability
+  304| 638	vatican_ii_authority	rupture_reading	Vatican II represents substantive break with tradition; documents contain doctrinal errors or irreconcilable contradictions with prior teaching
+  305| 639	hoa_covenant_scope	behavioral_control_reading	Covenant exists to enforce aesthetic uniformity and behavioral conformity as property value maximization strategy
+  306| 640	secession_legitimacy_boundary	grievance_threshold_reading	Secession becomes legitimate when federal actions cross a threshold of structural injustice, regardless of constitutional text
+  307| 641	quran_ontological_status	state_enforced_creation_reading	Qur'an is created (as Mu'tazilite doctrine) AND state enforces this via inquisition (mihna)
+  308| 642	territorial_sovereignty_legitimacy	self_determination_reading	Sovereignty legitimacy derives from modern principle of self-determination applied to the Arab population with demographic majority and continuous residence in the territory during the modern period (19th-20th centuries)
+  309| 643	kodashim_obligation	study_as_archive	Kodashim documents a defunct system; study is historical preservation and identity-maintenance, not legal obligation or cosmic function
+  310| 644	speech_protection_boundary	harm_limited_reading	Speech protection conditional on absence of significant harm to dignity, equality, and freedom from harassment
+  311| 645	legitimacy_of_imposed_practice	exogenous_override_reading	State decree authority is sufficient to displace prior practice; compliance follows from legal mandate regardless of internalization
+  312| 646	climate_mitigation_legitimacy	portfolio_pragmatism_reading	Optimal decarbonization requires technology-neutral portfolio including both nuclear and renewables
+  313| 647	vatican_ii_authority	continuity_reading	Vatican II represents organic doctrinal development in continuity with tradition; reforms are legitimate expressions of unchanging deposit of faith
+  314| 648	climate_mitigation_imperative	portfolio_optimization_reading	Mitigation requires maximizing all low-carbon sources; nuclear is necessary for reliable baseload
+  315| 649	trips_agreement_interpretive_kernel	strong_exclusivity_reading	TRIPS text mandates high uniform patent protections with narrow flexibilities to incentivize pharmaceutical innovation
+  316| 650	speech_protection_kernel	absolutist_reading	Speech protection operates near-categorically; listener harm is not grounds for restriction
+  317| 651	gold_fiat_transition_mechanism	creditor_discipline_reading	The transition eliminated creditor veto power (gold redemption threat as balance-of-payments discipline), enabling debtor-nation fiscal flexibility. Geopolitical power shift from creditor to reserve-currency issuer.
+  318| 652	ai_safety_commitment	near_term_harms_reading	AI safety means preventing documented present-day harms from deployed systems (bias, discrimination, labor exploitation, misinformation)
+  319| 653	stone_land_use_rule	commemorative_husk	Stone as memorial artifact; warning decayed to symbolic gesture without behavioral force
+  320| 654	hebrew_vitality	liturgical_reading	Ritual preservation constitutes vitality; unbroken liturgical use occupies the kernel
+  321| 655	technology_reformation_causality	co_constitution_reading	Technology and social actors co-evolved; press enabled but did not determine; reformers shaped what press produced
+  322| 656	zero_as_number_entry	universal_discovery_reading	Zero-as-number was always mathematically available (logical consequence of positional notation + arithmetic operations); Indian mathematicians discovered/formalized it first, Europeans discovered it later via independent or transmitted path—priority of holder does not affect ontological status
+  323| 657	all_men_created_equal	universalist_reading	Equality as universal principle requiring iterative expansion regardless of founder intent
+  324| 658	one_country_two_systems_framework	autonomy_primacy_reading	One Country, Two Systems means Hong Kong retains substantive autonomy with meaningful checks on mainland interference; civil liberties and judicial independence are treaty-guaranteed and internationally enforceable
+  325| 659	competence_retention_exercise	simulation_as_sufficient	High-fidelity simulation constitutes genuine exercise of catastrophe-avoidance competence; the cognitive and procedural demands are structurally equivalent to real events
+  326| 660	constitutional_secularism	strict_neutrality_reading	State maintains equal distance from all religions; no preferential treatment or interference
+  327| 661	software_control_legitimacy	pragmatic_openness_reading	Software control is a development methodology choice; open source produces better software through peer review and collaboration, but proprietary models are legitimate alternatives
+  328| 662	federation_membership_obligations	member_sovereignty_primary	National welfare states retain closure authority; free movement is conditional on labor market protection and welfare system sustainability
+  329| 663	border_legitimacy	sovereignty_reading	Border authority derives from territorial sovereignty; state has legitimate right to exclude
+  330| 664	dharmasastra_corpus	orthodox_literalist	Dharmasastra prescriptions (especially varna/jati hierarchy) are eternal, revealed truth requiring literal observance
+  331| 665	decalogue_image_prohibition	iconoclast_reading	The prohibition covers all religious imagery; any material representation used in worship violates the commandment and constitutes idolatry
+  332| 666	transition_causality	overdetermined_collapse_reading	The transition was structurally inevitable due to multiple reinforcing contradictions
+  333| 667	jurisprudential_method_kernel	maliki_reading	Law derives from Qur'an/Hadith as practiced in the Medinan community; the living tradition ('amal ahl al-Madina) is a valid source because Medina preserved the Prophet's practice most faithfully
+  334| 668	zero_mathematical_status	number_reading	Zero is a number with defined arithmetic operations (Brahmagupta's rules: a+0=a, a×0=0, etc.)
+  335| 669	software_source_status	pragmatic_development_reading	Open source is a superior development methodology; freedom is instrumental to quality
+----- END FILE: rows.tsv -----

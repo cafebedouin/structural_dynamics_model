@@ -1,0 +1,29 @@
+
+=== all: triples 3964 kernels 311
+P1 payer<->beneficiary flip: commitment swap 0.214  redraw floor 0.015  excess +0.198 CI [0.163, 0.235] per model {'flash': 0.215, 'haiku': 0.22, 'sonnet': 0.183, 'stealth': 0.16}
+P2 parties trade places: swap 0.218 redraw 0.004 n pairs 563 excess +0.215 CI [0.053, 0.091] per model {'flash': 0.262, 'haiku': 0.182, 'sonnet': 0.079, 'stealth': 0.177}
+P4 flip excess by the party's power in reading 1
+   institutional  n  1674 swap 0.063 redraw 0.006 excess +0.057 CI [0.035, 0.083]
+   powerful       n   147 swap 0.299 redraw 0.020 excess +0.279 CI [0.18, 0.388]
+   organized      n   661 swap 0.281 redraw 0.026 excess +0.256 CI [0.197, 0.318]
+   moderate       n   484 swap 0.440 redraw 0.029 excess +0.411 CI [0.335, 0.487]
+   powerless      n   726 swap 0.405 redraw 0.023 excess +0.382 CI [0.284, 0.469]
+   analytical     n   272 swap 0.015 redraw 0.000 excess +0.015 CI [0.0, 0.037]
+   institutional minus powerless -0.324 [-0.41, -0.229]
+P3 four models: cross-model pairs 1117 r +0.820 | both moved 425, same direction 0.958 (chance .5), kernels 148
+P3 SubQ (held-out author) vs the four: cross-model pairs 413 r +0.649 | both moved 88, same direction 0.955 (chance .5), kernels 87
+most repeated flips [(('income_support_conditionality', 'freedom_floor_reading', 'wage_subsidy_reading', 'low_wage_workers', 'beneficiary', 'payer'), 8), (('income_support_conditionality', 'wage_subsidy_reading', 'freedom_floor_reading', 'low_wage_workers', 'payer', 'beneficiary'), 8), (('climate_response_obligation', 'adaptation_priority', 'mitigation_priority', 'future_generations', 'payer', 'beneficiary'), 8), (('climate_response_obligation', 'mitigation_priority', 'adaptation_priority', 'future_generations', 'beneficiary', 'payer'), 8), (('climate_harm_prevention', 'adaptation_priority', 'mitigation_priority', 'future_generations', 'payer', 'beneficiary'), 8), (('climate_harm_prevention', 'mitigation_priority', 'adaptation_priority', 'future_generations', 'beneficiary', 'payer'), 8)]
+
+=== clean: triples 760 kernels 67
+P1 payer<->beneficiary flip: commitment swap 0.196  redraw floor 0.024  excess +0.172 CI [0.121, 0.23] per model {'flash': 0.223, 'haiku': 0.133, 'sonnet': 0.16, 'stealth': 0.032}
+P2 parties trade places: swap 0.331 redraw 0.008 n pairs 118 excess +0.322 CI [0.054, 0.174] per model {'flash': 0.407, 'haiku': 0.5, 'sonnet': 0.0, 'stealth': 0.0}
+P4 flip excess by the party's power in reading 1
+   institutional  n   357 swap 0.045 redraw 0.000 excess +0.045 CI [0.011, 0.095]
+   organized      n   140 swap 0.393 redraw 0.071 excess +0.321 CI [0.208, 0.462]
+   moderate       n   105 swap 0.533 redraw 0.076 excess +0.457 CI [0.284, 0.603]
+   powerless      n    91 swap 0.209 redraw 0.000 excess +0.209 CI [0.082, 0.45]
+   analytical     n    46 swap 0.022 redraw 0.000 excess +0.022 CI [0.0, 0.068]
+   institutional minus powerless -0.164 [-0.399, -0.03]
+P3 four models: cross-model pairs 127 r +0.763 | both moved 45, same direction 0.978 (chance .5), kernels 26
+P3 SubQ (held-out author) vs the four: cross-model pairs 59 r +0.148 | both moved 6, same direction 0.500 (chance .5), kernels 19
+most repeated flips [(('competence_exercise_validity', 'continuous_refresh_hybrid', 'simulation_as_proxy', 'frontline_operators', 'beneficiary', 'payer'), 4), (('competence_exercise_validity', 'simulation_as_proxy', 'continuous_refresh_hybrid', 'frontline_operators', 'payer', 'beneficiary'), 4), (('preparedness_commitment', 'competence_reading', 'husk_reading', 'frontline_responders', 'beneficiary', 'payer'), 3), (('correct_latin', 'continuity_reading', 'discontinuity_reading', 'medieval_latin_scholars', 'beneficiary', 'payer'), 2), (('correct_latin', 'discontinuity_reading', 'continuity_reading', 'medieval_latin_scholars', 'payer', 'beneficiary'), 2), (('preparedness_commitment', 'husk_reading', 'competence_reading', 'frontline_responders', 'payer', 'beneficiary'), 2)]

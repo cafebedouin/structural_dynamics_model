@@ -1,0 +1,113 @@
+Read BRIEF.md and case.md in the slice at (the slice; its files are included below). You are being asked for approaches, not for a review or for agreement.
+
+1. Say in two or three sentences what mathematical object you think is in front of us, and which established object it most resembles. If the resemblance is only verbal, say so.
+2. Propose the ONE analysis you would run first on data of this kind. State exactly what is computed, what result would show you are wrong, and which ordinary artefact could fake a positive.
+3. Name one thing the brief's own framing hides or assumes.
+4. Work your idea by hand on case.md and report what it shows, including if it shows nothing.
+
+Be concrete and brief: under 700 words. Do not give scores or probabilities.
+
+You have no file or shell tools. Every file named above is included below in full, each between
+BEGIN FILE / END FILE markers, with a line number before each line (`  12| text`). Cite file and
+line from these numbers. A path in the instructions refers to the file of the same name below.
+
+----- BEGIN FILE: BRIEF.md (23 lines) -----
+    1| # The problem
+    2| We hold a corpus of contested social arrangements. Each contest (a "kernel": a covenant, a constitution, a drug law) has
+    3| two to five rival READINGS. A reading is a commitment: it fixes what the arrangement is and where its authority comes from.
+    4| Language models wrote every reading up as a structured record, several times over: 5 models, mostly 2 draws each.
+    5| 
+    6| A record holds: extraction (0-1), suppression (0-1), both also as short time series; and a list of named STAKEHOLDERS,
+    7| each with a role (beneficiary, payer, agenda_setter, excluded, observer), a power level (powerless, moderate, organized,
+    8| powerful, institutional, analytical), a time horizon, exit options, and a scope.
+    9| 
+   10| Two axes are deliberately kept apart in the engine:
+   11| - observer: the same arrangement looks different from different positions;
+   12| - committer: different readings of one kernel are different commitments, not different views of one thing.
+   13| A pope, a priest and a parishioner may each stand differently to each commitment. Folding the two axes into one score is
+   14| forbidden by design. Comparing them without folding is allowed.
+   15| 
+   16| The wish: early mathematics got far by finding what stays fixed when something else is changed, and by swapping one
+   17| assumption (the parallel postulate) and keeping the rest. Can something similar be found here about commitments,
+   18| the people who stand in different relations to them, and how both move over time?
+   19| 
+   20| # Known limits
+   21| - Names recur across sibling readings but no record asserts that they are the same party.
+   22| - The texts given to the authoring models often stated who wins and who pays. That can fake any regularity.
+   23| - All authors are language models. Findings are first of all about how they write about social relations.
+----- END FILE: BRIEF.md -----
+
+----- BEGIN FILE: case.md (72 lines) -----
+    1| # One contest, all readings, two models (one draw each)
+    2| 
+    3| ## Reading: bodily_autonomy_primary 
+    4| Claim: Individual consent is inviolable; state cannot compel medical intervention regardless of collective benefit.
+    5| 
+    6| Model 1: extraction 0.78, suppression 0.82
+    7| | party | role | power | horizon | exit | scope |
+    8| |---|---|---|---|---|---|
+    9| | public_health_agencies | agenda_setter | institutional | generational | analytical | national |
+   10| | unvaccinated_coerced_individuals | payer | powerless | biographical | trapped | national |
+   11| | religious_and_philosophical_objectors | payer | powerless | biographical | constrained | national |
+   12| | workers_facing_termination_for_noncompliance | payer | powerless | biographical | trapped | national |
+   13| | vaccinated_majority_population | beneficiary | organized | biographical | mobile | national |
+   14| | employers_offloading_liability | beneficiary | organized | biographical | mobile | national |
+   15| | immunocompromised_and_medically_vulnerable | excluded | powerless | biographical | constrained | national |
+   16| | courts_and_constitutional_adjudicators | observer | institutional | generational | analytical | national |
+   17| 
+   18| Model 2: extraction 0.85, suppression 0.9
+   19| | party | role | power | horizon | exit | scope |
+   20| |---|---|---|---|---|---|
+   21| | individuals_asserting_autonomy | beneficiary | moderate | biographical | identity_locked | national |
+   22| | unvaccinated_coerced_individuals | payer | powerless | immediate | trapped | local |
+   23| | the_state | agenda_setter | institutional | generational | constrained | national |
+   24| | public_health_authorities | excluded | organized | biographical | constrained | national |
+   25| | immunocompromised_exposed_individuals | observer | powerless | immediate | trapped | local |
+   26| 
+   27| ## Reading: proportionality_reading 
+   28| Claim: Mandates permissible only when disease severity, transmission risk, and vaccine safety meet strict proportionality thresholds; exemptions must be robust.
+   29| 
+   30| Model 1: extraction 0.42, suppression 0.48
+   31| | party | role | power | horizon | exit | scope |
+   32| |---|---|---|---|---|---|
+   33| | public_health_agencies | agenda_setter | institutional | generational | analytical | national |
+   34| | immunocompromised_populations | beneficiary | powerless | immediate | trapped | local |
+   35| | general_population_below_herd_threshold | beneficiary | moderate | biographical | constrained | national |
+   36| | vaccine_hesitant_workers | payer | moderate | biographical | constrained | national |
+   37| | borderline_exemption_claimants | payer | powerless | immediate | trapped | local |
+   38| | low_severity_pathogen_mandate_targets | payer | powerless | immediate | trapped | regional |
+   39| | constitutional_courts | observer | institutional | generational | analytical | national |
+   40| 
+   41| Model 2: extraction 0.4, suppression 0.3
+   42| | party | role | power | horizon | exit | scope |
+   43| |---|---|---|---|---|---|
+   44| | public_health_authorities | agenda_setter | institutional | generational | constrained | national |
+   45| | vulnerable_populations | beneficiary | powerless | biographical | trapped | local |
+   46| | individuals_with_exemptions | payer | moderate | immediate | constrained | local |
+   47| | individuals_with_low_risk_tolerance | payer | moderate | biographical | constrained | local |
+   48| | constitutional_courts | observer | institutional | generational | analytical | national |
+   49| 
+   50| ## Reading: public_health_primary 
+   51| Claim: Collective protection supersedes individual consent when voluntary compliance fails to achieve herd immunity and vulnerable populations face lethal exposure risk.
+   52| 
+   53| Model 1: extraction 0.68, suppression 0.72
+   54| | party | role | power | horizon | exit | scope |
+   55| |---|---|---|---|---|---|
+   56| | immunocompromised_and_medically_vulnerable_populations | beneficiary | powerless | immediate | trapped | national |
+   57| | public_health_authorities | agenda_setter | institutional | generational | analytical | national |
+   58| | healthcare_system_capacity | beneficiary | institutional | generational | analytical | national |
+   59| | vaccine_hesitant_workers | payer | powerless | biographical | constrained | national |
+   60| | religious_and_philosophical_objectors | payer | powerless | biographical | trapped | national |
+   61| | bodily_autonomy_advocates | excluded | organized | biographical | constrained | national |
+   62| | courts_and_reviewing_bodies | observer | institutional | generational | analytical | national |
+   63| 
+   64| Model 2: extraction 0.7, suppression 0.8
+   65| | party | role | power | horizon | exit | scope |
+   66| |---|---|---|---|---|---|
+   67| | public_health_authorities | agenda_setter | institutional | generational | constrained | national |
+   68| | immunocompromised_vulnerable | beneficiary | powerless | immediate | trapped | local |
+   69| | general_public | beneficiary | organized | biographical | mobile | national |
+   70| | unvaccinated_individuals_subject_to_mandate | payer | moderate | immediate | constrained | local |
+   71| | civil_liberties_advocates | observer | organized | generational | analytical | national |
+   72| 
+----- END FILE: case.md -----

@@ -27,3 +27,5 @@ b6fd49d35ed5c2ae2aaffd7a885dd125  audits/2026-12-15_oq390_commitment_algebra/sea
 dd3ea16b390c6d63502b6925ef933a81  /tmp/claude-1000/s/973771623783/scratchpad/seat/brief.txt
 958f4b2ef0f8a5c90ae47349f5a1071d  /tmp/claude-1000/s/973771623783/scratchpad/seat/brief/BRIEF.md
 36e0410f9585d8d4f44c11c006632e2e  /tmp/claude-1000/s/973771623783/scratchpad/seat/brief/case.md
+commutation run 2026-12-15T11:23:04Z
+BUG (found on reading output): P2's bootstrap merged duplicated contests, so one party drawn twice counted as two parties that never trade. P2 interval in run_commutation.txt is INVALID; P1 and P4 do not use that path. Repair + post-hoc checks: run_commutation_followup.txt
