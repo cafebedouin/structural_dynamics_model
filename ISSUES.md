@@ -19635,7 +19635,8 @@ each way, so followed-against-departed is UNANSWERABLE from this corpus and a ch
 "What you get or pay" predicts role movement; "what it does to you" adds nothing to it. Strong parties coded as bound are still
 filed as running the arrangement; no field can say that whoever runs it is also bound by it.
 
-**Next, in order.** (1) Author the world on purpose: the same readings written once as followed and once as not followed, with who runs it,
+**Next, in order.** (0) Before any spend, test the acknowledgment swap on existing stories: same contest, reading and gap size, drift
+admitted against denied (v6 sections 2.2 and 6.4; the WRITEUP says why this bit and not the reading). (1) Author the world on purpose: the same readings written once as followed and once as not followed, with who runs it,
 who is bound and who gains or pays asked separately. A small generation spend that needs the operator's go; bears on OQ-263.
 (2) Another vendor codes the same frozen `seat_axes.json`. (3) Extend the shared-ground lists (G1-G3 accepted 2026-12-15, per-contest
 items open) only if (1) shows the swap can be isolated. Regenerating seeds without `expected_structural_delta` waits on (2) and is a

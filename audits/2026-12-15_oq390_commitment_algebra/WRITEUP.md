@@ -20,6 +20,7 @@ withdrew the "institutions are harder to flip" reading.
 - `seat/`: prompts, slices, raw answers and metadata; `seat/INSIDE_SEATS.md` is the session's condensation, not verbatim.
 - `ADDENDUM_incidence.md`, `incidence/` (prompts, answers, shared ground, `SOURCES.md`), `run_incidence.txt`, `run_incidence_followup.txt` (post hoc): the second pass.
 - `ADDENDUM_world.md`, `world/` (sheets, labels, answers), `run_world_coverage.txt`, `run_world.txt`, `run_world_followup.txt` (post hoc): the third pass.
+- `run_cs_fields.txt`: authored commitment fields against the world labels (post hoc, descriptive).
 - `SHARED_GROUND_DRAFT.md`: ten contests, drafted from claims only.
 - Instruments: `python/audits/oq390_*.py`.
 
@@ -96,6 +97,15 @@ from paying? 283 stories labelled by three coders from summaries with role and c
 - About half the stories (143 of 283) only state the reading and describe no arrangement; 61 of 73 flash-family ones do.
 - Negative, post hoc: predicting the two departed readings from the not-followed answers did not help overall (r 0.57 against 0.65).
 
+## Against the commitment-systems theory (`commitment_systems_sketch_v6.md`, read after the three passes; `run_cs_fields.txt`, descriptive)
+- The world label largely re-derived an authored field. 281 of 283 stories already carry a drift gap. DEPARTED stories are `severe` in 13 of 17,
+  FOLLOWED ones in 7 of 113; DEPARTED drift is unacknowledged in 15 of 17. These passes never read that field.
+- v6 defines a commitment system as kernel, authority structure and drift. The passes varied the reading and left the other two uncontrolled.
+- `authority_grounding` says what KIND of authority, not WHOSE: the three Waitangi readings are all mostly `lineage` (14, 12, 14 stories).
+- Acknowledgment varies WITHIN a reading (prophetic override 10 to 9, originalist 9 to 10), unlike the world described. It is the candidate for a
+  one-variable swap on existing stories. It is authored by the same model that authors the roles, so a pass would not show direction.
+- First-pass commitment axes placed commitments in a space; v6 section 10 already records a null for that broader programme. Not cited at design time.
+
 ## Limits
 - Raters and authors are all language models. A and B agree with each other (kappa 0.69-0.82) far more than with C (0.20-0.65).
 - O3 rests on one proposing call and one coding pass. Discovery claims could contain giveaway words; the test readings could not.
@@ -106,6 +116,7 @@ from paying? 283 stories labelled by three coders from summaries with role and c
 - P2's first interval was wrong: resampling merged duplicated contests, so one party drawn twice counted as two.
 
 ## Next
+0. **Before any spend:** test the acknowledgment swap on existing stories (same contest, reading and gap size; drift admitted against denied).
 1. **Author the world on purpose.** The corpus cannot separate reading from world, because authors choose the world their reading has had.
    Small matched set: the same readings, each written once as followed and once as not followed, with three separate answers per party
    (who runs it, who is bound by it, who gains or pays). A generation spend: needs the operator's go. Bears directly on OQ-263.
