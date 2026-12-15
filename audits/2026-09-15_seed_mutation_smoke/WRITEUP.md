@@ -1,6 +1,6 @@
 # Seed-mutation smoke test — WRITEUP
 
-Pre-registration `PREREGISTRATION.md`, frozen at commit `a1246d0c3` before the first capture.
+Pre-registration `PREREGISTRATION.md`, frozen at commit `e0d70f191` before the first capture.
 Model `nvidia/nemotron-3-super-120b-a12b:free` via OpenRouter, `reasoning.enabled=false`,
 temperature model-default, `max_tokens=65536`. 10 seeds (`draw10.json`, RNG 20260915) × 4
 conditions × 3 draws = 120 gen-seeds (`mutation_seeds.json`). Scored by `harness/analyze.py`

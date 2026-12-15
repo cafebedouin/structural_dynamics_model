@@ -1,7 +1,7 @@
 # Victim-gate census over the 18 same-seed legs — WRITEUP
 
-Pre-registration `PREREGISTRATION.md` frozen at `599b04d80`; amendment A1 (engine-side substrate)
-at `5b0db3d31`, appended after the field-level run and before the fact-level run. Zero spend.
+Pre-registration `PREREGISTRATION.md` frozen at `65e4b5454`; amendment A1 (engine-side substrate)
+at `f18ab96b8`, appended after the field-level run and before the fact-level run. Zero spend.
 Harness `harness/census.py`. Three outputs kept, in order:
 `census_output_v1_absence_dropped.txt` (wrong, see §0), `census_output_v2.txt` (field level,
 absences counted), `census_output_v3_pl_substrate.txt` (engine level). Data `results.json`

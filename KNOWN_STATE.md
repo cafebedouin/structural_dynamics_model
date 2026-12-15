@@ -45,6 +45,17 @@ End-of-Session Documentation Review), not in CLAUDE.md.
 
 ---
 
+## 2026-12-15 — [tripwire] 62 unpushed commits were rewritten before the push; `engine-definitions-2026-09-15` still sits on the old ones
+**Files:** KNOWN_STATE.md
+**Tier:** tripwire
+
+Two September commit messages carried session links. The 62 unpushed commits (2026-09-13 to 2026-12-15) were rewritten to remove them:
+messages and parent IDs only, every commit's files, author and dates unchanged. IDs cited in the notes were updated to match.
+
+**Do not merge `engine-definitions-2026-09-15` as it stands:** it is based on the old `78afcfd99`, so a merge brings the old commits and
+the links back. Move it first: `git rebase --onto 241bf0fb4 78afcfd99 engine-definitions-2026-09-15`. The old history is kept locally at
+`refs/backup/main-before-link-strip-20261215`; do not push that ref.
+
 ## 2026-12-15 — [tripwire] The 1005-seed pool's text states roles and metrics: any cross-model agreement on it owes a clean-stratum read (OQ-390)
 **Files:** prolog/kernels/rebuild_2026-06-13/never_generated_seeds.json, python/audits/oq390_swap_algebra.py, python/audits/oq390_commutation.py
 **Tier:** tripwire
@@ -68,7 +79,7 @@ no arrangement (OQ-263 evidence). Do not read such a contrast as one commitment 
 (Subquadratic; NOT on OpenRouter), prompt `e03e2210e` (same as the August redraw legs), into
 `prolog/testsets_subq/` + `json_subq/` + `prolog/beta_processed_subq.txt`, raw bodies under
 `outputs/no_scope_runs_subq/responses/`, log `outputs/no_scope_runs_subq/full_run_2026-12-07.log`.
-Driver change: commit `c637d7889` (`--provider subq`: `api.subq.ai/v1`, `SUBQ_API_KEY`,
+Driver change: commit `44d3dba19` (`--provider subq`: `api.subq.ai/v1`, `SUBQ_API_KEY`,
 `store: false`, no OpenRouter attribution headers).
 
 **Witnessed 2026-12-07.** (1) A NON-streaming Savant request never returns: the first pilot sat
@@ -76,7 +87,7 @@ through two 1200 s read timeouts with nothing persisted — SubQ requests theref
 are reassembled into the non-streaming shape; do not turn that off. (2) Streaming pilot 1/1 OK in
 279 s, `finish_reason` stop, input 30,873 (30,848 cached) / output 16,618 tok of which 12,295
 reasoning, cap 65,536. (3) `classify_corpus('testsets_subq', 'pipeline_output.subq.json',
-'subq-savant-1.4')` GREEN at n_stories 1 (`b0a1219`, dirty). The pilot story (the one request
+'subq-savant-1.4')` GREEN at n_stories 1 (`3e5f9a0`, dirty). The pilot story (the one request
 sent before `store: false` was added) is `constitutional_text_authority__living_constitutionalist_reading`.
 
 **Regime.** Thinking-ON leg at the model default (docs say `high`, cannot be disabled, temperature
@@ -98,17 +109,17 @@ ladder; register in `module_boundary_check.CORPUS_DIRS` → `corpus_legs.LIVE_LE
 **Files:** KNOWN_STATE.md, ISSUES.md, CLAUDE.md, AGENTS.md, issues/INDEX.md, python/pattern_citation_check.py, .claude/agents/repo-blind-reviewer.md, .claude/skills/plan-review/SKILL.md
 **Tier:** landed
 
-**Preceded by a prompt audit of the session config** (`be51aa362`): stale facts and
+**Preceded by a prompt audit of the session config** (`a588f9952`): stale facts and
 self-contradictions fixed in CLAUDE.md/AGENTS.md/plan-review/repo-blind-reviewer (venv rule now binds
 the file's own `python3` commands — `python3 -m agent.generate_json_haiku` failed under system python;
 reviewer default `opus` → `sonnet` so the different-model rule holds for Opus sessions; post-ruling
 incidence literals removed).
 
-**Roll-off (`202a4f165`):** 223 entries over 10 lines reviewed; 100 compressed (verdict + pointers +
+**Roll-off (`553f7b807`):** 223 entries over 10 lines reviewed; 100 compressed (verdict + pointers +
 marker), 42 tripwires kept because their warning is not in CLAUDE.md, 79 already compact, 2 kept for
 unpromoted standing rules. Witness: `known_state_status --check` 351/0 before and after. The compression
-removed 3 `bound-probe` cites, so `pattern_citation_check` KNOWN_STATE count 7 → 4 (`b2b736070`).
-**Compress-on-close (`b2b736070`):** 161 closed entries over target; 68 compressed, 52 kept because the
+removed 3 `bound-probe` cites, so `pattern_citation_check` KNOWN_STATE count 7 → 4 (`0a4683473`).
+**Compress-on-close (`0a4683473`):** 161 closed entries over target; 68 compressed, 52 kept because the
 operative ruling IS the body, 30 already short, 11 almost all multi-line Status. Witness: parsed field
 lines identical as a set; issues_status 389/0; omega check 0; menu header identical; index fresh.
 Method: parallel drafting agents wrote replacement blocks to scratch, one deterministic splice applied

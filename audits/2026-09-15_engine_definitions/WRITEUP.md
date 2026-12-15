@@ -1,6 +1,6 @@
 # Engine definitions — tests, then four flagged changes — WRITEUP
 
-Pre-registration `PREREGISTRATION.md` frozen at `78afcfd99` before any test and before any edit.
+Pre-registration `PREREGISTRATION.md` frozen at `241bf0fb4` before any test and before any edit.
 Branch `engine-definitions-2026-09-15`, **not merged** (see §5: the pre-registered merge bar was
 K1 = 0 and the result is K1 = 3 live / 2 sonnet, with the residual located and explained).
 Harness: `harness/testb2.pl` (Test B with corpus + config overrides), `harness/census.pl`,

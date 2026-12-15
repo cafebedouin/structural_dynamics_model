@@ -1,5 +1,5 @@
 # audit_log OQ-390
-OPEN HEAD f196f6704bbec009bd9bf568686b8e9f1ca488ec 2026-12-15T11:02:00Z
+OPEN HEAD 3d7000b778d4b9d182f316887fffd0808d222db4 2026-12-15T11:02:00Z
 2eeb94e651724bfb0aee4df6bb77c5d2  audits/2026-12-15_oq390_commitment_algebra/PREREGISTRATION.md
 300635a5b3b742709a4fb996f621e6e5  python/audits/oq390_swap_algebra.py
 3b85df826a5ccd34cb9e307a52701a1c  audits/2026-12-15_oq390_commitment_algebra/label_sheet.tsv
@@ -14,14 +14,14 @@ c2c9f84d99d89bef0777273134a50679  audits/2026-12-15_oq390_commitment_algebra/lab
 run A exit 0 2026-12-15T11:12:53Z
 run B exit 0 2026-12-15T11:15:21Z
 
-## Outside seat frozen 2026-12-15T11:19:24Z, HEAD bfa0bcc07, no SubQ call made yet
+## Outside seat frozen 2026-12-15T11:19:24Z, HEAD 71ded3e23, no SubQ call made yet
 4e592146c9b913ba8530d93989643285  audits/2026-12-15_oq390_commitment_algebra/ADDENDUM_outside_seat.md
 f11faa6c59914da61d63d68931fe057a  python/audits/oq390_outside_seat.py
 a4c67da42dd056a155b9b0b08289b1c3  audits/2026-12-15_oq390_commitment_algebra/seat/code.txt
 b6fd49d35ed5c2ae2aaffd7a885dd125  audits/2026-12-15_oq390_commitment_algebra/seat/discover.txt
 0821f6602de4120cb3bc7e5ea869f90d  audits/2026-12-15_oq390_commitment_algebra/seat/rate.txt
 
-## Commutation arm frozen 2026-12-15T11:22:04Z HEAD b7113bb56; only name counts computed so far
+## Commutation arm frozen 2026-12-15T11:22:04Z HEAD fa55fdd86; only name counts computed so far
 59e045e134cf968122a25b327e247a67  audits/2026-12-15_oq390_commitment_algebra/ADDENDUM_commutation.md
 03ce3b2db95be0b137d4c6849f356738  python/audits/oq390_commutation.py
 dd3ea16b390c6d63502b6925ef933a81  /tmp/claude-1000/s/973771623783/scratchpad/seat/brief.txt
@@ -35,21 +35,21 @@ BUG (found on reading output): P2's bootstrap merged duplicated contests, so one
 67612b301149dd4e942923d2e94dc74c  audits/2026-12-15_oq390_commitment_algebra/seat_axes.json
 f11faa6c59914da61d63d68931fe057a  python/audits/oq390_outside_seat.py
 prior-art grep (seed text | prompt leak | lexical | shared vocabulary) in build_discipline.md: 0 lines
-run seat analysis done; CLOSE HEAD 12d2da230e5a9544ce1ba68a5203e5c408f98708 2026-12-15T11:55:10Z
+run seat analysis done; CLOSE HEAD c9c56023a3fe2bb110cdca0e0fcbb8748251aa86 2026-12-15T11:55:10Z
 commits between open and close:
-12d2da230 cafebedouin OQ-390: SubQ ratings and its four proposed axes frozen before held-out coding
-d74ea3587 cafebedouin OQ-390: Grok seat's approach and its replicated-support test
-9b0fd7371 cafebedouin OQ-390: reading-vs-model test proposed by the Gemini and SubQ seats
-f4619c7fd cafebedouin OQ-390: commutation run, P2 interval repair, inside seats and SubQ approach
-e98b7ecf5 cafebedouin OQ-390: observer x commitment commutation arm frozen before any role comparison; neutral brief for the seats
-b7113bb56 cafebedouin OQ-390: outside-seat addendum, prompts and analysis frozen before any SubQ call
-bfa0bcc07 cafebedouin OQ-390: frozen analysis run on raters A and B (raw output)
-7d0bb5ec9 cafebedouin OQ-390: rater A labels frozen, analysis not yet run
-27f736667 cafebedouin OQ-390: rater B labels frozen, analysis not yet run
-4d0a560f7 cafebedouin OQ-390 minted; commitment-algebra prereg, instrument and label sheet frozen before any label exists
+c9c56023a cafebedouin OQ-390: SubQ ratings and its four proposed axes frozen before held-out coding
+7a5a9fda5 cafebedouin OQ-390: Grok seat's approach and its replicated-support test
+60501bb13 cafebedouin OQ-390: reading-vs-model test proposed by the Gemini and SubQ seats
+d89d512db cafebedouin OQ-390: commutation run, P2 interval repair, inside seats and SubQ approach
+29826cafa cafebedouin OQ-390: observer x commitment commutation arm frozen before any role comparison; neutral brief for the seats
+fa55fdd86 cafebedouin OQ-390: outside-seat addendum, prompts and analysis frozen before any SubQ call
+71ded3e23 cafebedouin OQ-390: frozen analysis run on raters A and B (raw output)
+93f57c98b cafebedouin OQ-390: rater A labels frozen, analysis not yet run
+9a7cb7735 cafebedouin OQ-390: rater B labels frozen, analysis not yet run
+d57bac4ac cafebedouin OQ-390 minted; commitment-algebra prereg, instrument and label sheet frozen before any label exists
 SHARED_GROUND_DRAFT.md drafted 2026-12-15T12:06:24Z from claims only; observer predictions precede any look at these ten contests' stakeholder tables
 
-## Incidence pilot frozen 2026-12-15T15:02:12Z HEAD d1b87b4f8; names and coverage only, no role read
+## Incidence pilot frozen 2026-12-15T15:02:12Z HEAD 75c9a3e90; names and coverage only, no role read
 09da1cb25846a4b2778291266ff8e5ef  audits/2026-12-15_oq390_commitment_algebra/ADDENDUM_incidence.md
 2c27ecb51a4061f52561d10813acc629  audits/2026-12-15_oq390_commitment_algebra/incidence/SOURCES.md
 56fd5fd5e90924289170d1365514ceb9  audits/2026-12-15_oq390_commitment_algebra/incidence/prompt_gut.txt
@@ -67,7 +67,7 @@ a545322599c25368953090883d09c6b4  audits/2026-12-15_oq390_commitment_algebra/inc
 40de9babbbe7986c8a6cf9298cad8626  python/audits/oq390_incidence_pilot.py
 incidence run done, post-hoc followup run after reading it; CLOSE 2026-12-15T15:15:30Z
 
-## World-label arm frozen 2026-12-15T15:35:28Z HEAD 9c10aa1db; no label or new coder answer exists
+## World-label arm frozen 2026-12-15T15:35:28Z HEAD d6490db30; no label or new coder answer exists
 05b92ffd73d4d5864adc7da6a34c12ee  audits/2026-12-15_oq390_commitment_algebra/ADDENDUM_world.md
 eb9c79c7076ac2a68ce842e2c70138e8  audits/2026-12-15_oq390_commitment_algebra/world/prompt_gets.txt
 71540fc7b1cf351775af97a667f1c2a2  audits/2026-12-15_oq390_commitment_algebra/world/prompt_label.txt

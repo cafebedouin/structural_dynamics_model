@@ -1,4 +1,4 @@
-# The draft tool against the system's own stories (2026-12-15; expectations frozen in `TEXTS_BLIND.md`, ff68080b1)
+# The draft tool against the system's own stories (2026-12-15; expectations frozen in `TEXTS_BLIND.md`, c5741ba18)
 
 Read: `json/` stories and `outputs/pipeline_output.json` types for the H-2A contests (2 kernels, 6 readings, 2 flat controls, 2 flat stories),
 algorithmic attribution (4 readings, 1 flat control), and the three stories of the Orpheus run. One reader, no statistics.

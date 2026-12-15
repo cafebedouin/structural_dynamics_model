@@ -1,7 +1,7 @@
 # Test B on the engine — WRITEUP: the computed type follows the claim for 30 of 263 constraints
 
-Pre-registration `PREREGISTRATION.md` frozen at `1e9e5a69a`; mechanics amendment A1 at
-`8ebcd8415` (both before the full capture). Probe `harness/testb.pl` (SWI-Prolog 10.0.2,
+Pre-registration `PREREGISTRATION.md` frozen at `dceec221e`; mechanics amendment A1 at
+`99ee2fd4b` (both before the full capture). Probe `harness/testb.pl` (SWI-Prolog 10.0.2,
 `probe_harness:with_overlay/3`), corpus `prolog/testsets/` at the working tree of 2026-09-15
 (291 files, 263 claim-bearing stories). Raw `results.jsonl` (2,104 lines: 263 baseline + 1,578
 overlay/self-diff + 263 post); pilot `results_pilot.jsonl`; scoring `harness/analyze.py` →
