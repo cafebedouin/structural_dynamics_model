@@ -85,3 +85,9 @@ fa18c0483732a225b606b1544221a1a6  python/audits/oq390_world_label.py
 ecef733f832d3be127433c9f91ab3d08  audits/2026-12-15_oq390_commitment_algebra/world/label_subq.tsv
 fa18c0483732a225b606b1544221a1a6  python/audits/oq390_world_label.py
 world-label run and post-hoc followup done; CLOSE 2026-12-15T15:51:34Z
+
+## Mountain reading test frozen 2026-12-15T17:41:18Z
+86c4295e68be585dae73e963533b35a5  audits/2026-12-15_oq390_commitment_algebra/ADDENDUM_mountain.md
+c35810e5af3bcb895b15af6b55aa8669  audits/2026-12-15_oq390_commitment_algebra/mountain/make_sheet.py
+d42f8f86de83310bed9816386b226470  audits/2026-12-15_oq390_commitment_algebra/mountain/prompt.txt
+18a1fbe41d4f6fa971b7be6b2006bfb9  audits/2026-12-15_oq390_commitment_algebra/mountain/strata.json
