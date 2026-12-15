@@ -1,0 +1,26 @@
+seat:            api-subq (tools/api-seat)
+provider:        subq
+endpoint:        https://api.subq.ai/v1/chat/completions
+model-requested: subq-savant-1.4
+utc:             20261215T111932Z
+slice:           /tmp/claude-1000/s/973771623783/scratchpad/seat/discover
+slice-git:       not a git checkout
+slice-files:     1 files, 92020 chars: contests.tsv
+prompt-sha256:   1da7b21d26b3bdf1a8e128eac2dbd8e33ec123ec433ce4dd51cdaea5e27d604c
+message-sha256:  1ae84c25235882d597aaf69082c64395cc67d317fc3926b54264ad77ddb35eaa
+message-chars:   96863 (~32287 tokens at 3 chars/token)
+web:             none (plain chat completion; no tools offered)
+timeout-s:       1800
+data-policy-sent: {"store": false}
+stream:          yes (SSE)
+model-tried:     subq-savant-1.4: HTTP 200
+model-sent:      subq-savant-1.4
+http-status:     200
+elapsed-s:       1106.9
+response-headers: {"Connection": "close", "Content-Type": "text/event-stream", "Date": "Tue, 15 Dec 2026 11:19:34 GMT", "Transfer-Encoding": "chunked", "access-control-allow-origin": "*", "access-control-expose-headers": "x-request-id, retry-after", "cache-control": "no-cache", "content-security-policy": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests", "cross-origin-opener-policy": "same-origin", "cross-origin-resource-policy": "same-origin", "origin-agent-cluster": "?1", "referrer-policy": "no-referrer", "server": "subq", "strict-transport-security": "max-age=31536000; includeSubDomains", "via": "2.0 Envoy", "x-accel-buffering": "no", "x-amzn-trace-id": "Root=1-6b212244-7f4d979d7263c1f15bb4d7fe", "x-content-type-options": "nosniff", "x-dns-prefetch-control": "off", "x-download-options": "noopen", "x-envoy-attempt-count": "1", "x-frame-options": "SAMEORIGIN", "x-permitted-cross-domain-policies": "none", "x-request-id": "req_proxy_mxom048f_oyai9i", "x-subq-relay-availability-zone": "us-east-1-chi-2a", "x-subq-relay-region": "us-east-1", "x-subq-relay-revision": "7", "x-subq-relay-task-id": "6981dc6ca713446a82ca9927933dd1ed", "x-subq-relay-upstream-time-ms": "2260", "x-xss-protection": "0"}
+model-reported:  subq-savant-1.4
+finish-reason:   stop
+usage:           {"completion_tokens": 66584, "completion_tokens_details": {"reasoning_tokens": 65576}, "prompt_tokens": 26716, "prompt_tokens_details": {"cached_tokens": 0}, "total_tokens": 93300}
+reasoning-chars: 294298
+retention:       store=false sent; response carries no store field
+exit:            0

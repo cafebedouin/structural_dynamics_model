@@ -29,3 +29,8 @@ dd3ea16b390c6d63502b6925ef933a81  /tmp/claude-1000/s/973771623783/scratchpad/sea
 36e0410f9585d8d4f44c11c006632e2e  /tmp/claude-1000/s/973771623783/scratchpad/seat/brief/case.md
 commutation run 2026-12-15T11:23:04Z
 BUG (found on reading output): P2's bootstrap merged duplicated contests, so one party drawn twice counted as two parties that never trade. P2 interval in run_commutation.txt is INVALID; P1 and P4 do not use that path. Repair + post-hoc checks: run_commutation_followup.txt
+
+## SubQ ratings and proposed axes landed 2026-12-15T11:38:23Z; held-out coding NOT yet requested
+1c604f9302ff7d133c7e88154301a617  audits/2026-12-15_oq390_commitment_algebra/labels_C.tsv
+67612b301149dd4e942923d2e94dc74c  audits/2026-12-15_oq390_commitment_algebra/seat_axes.json
+f11faa6c59914da61d63d68931fe057a  python/audits/oq390_outside_seat.py
