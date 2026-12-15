@@ -19644,6 +19644,10 @@ evaluate a problem; the writing is what tests them against reality (`agent/analy
 tool by whether a question survives into writing and names what would settle it, not by how well it predicts stories that models authored. Worked case:
 `ESSAY_COMPARED.md`. The statistical steps below are lower priority than that.
 
+**Mountain framing (2026-12-15, `MOUNTAINS.md` in the audit dir).** The engine cannot return a Mountain from all four seats by construction, so its Mountain
+(cannot be moved from here) is not the operator's (same from everywhere, and holds with nobody keeping it up). `docs/six_questions.md` Question 5 contradicts itself;
+replacement wording is drafted there and awaits the operator's approval.
+
 **Next, in order.** (0) Before any spend, test the acknowledgment swap on existing stories: same contest, reading and gap size, drift
 admitted against denied (v6 sections 2.2 and 6.4; the WRITEUP says why this bit and not the reading). (1) Author the world on purpose: the same readings written once as followed and once as not followed, with who runs it,
 who is bound and who gains or pays asked separately. A small generation spend that needs the operator's go; bears on OQ-263.

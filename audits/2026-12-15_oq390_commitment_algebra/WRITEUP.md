@@ -20,6 +20,8 @@ withdrew the "institutions are harder to flip" reading.
 - `seat/`: prompts, slices, raw answers and metadata; `seat/INSIDE_SEATS.md` is the session's condensation, not verbatim.
 - `ADDENDUM_incidence.md`, `incidence/` (prompts, answers, shared ground, `SOURCES.md`), `run_incidence.txt`, `run_incidence_followup.txt` (post hoc): the second pass.
 - `ADDENDUM_world.md`, `world/` (sheets, labels, answers), `run_world_coverage.txt`, `run_world.txt`, `run_world_followup.txt` (post hoc): the third pass.
+- Later hand work: `SEED_PATTERNS.md`, `TEXTS_BLIND.md`, `TEXTS_COMPARED.md`, `ESSAY_COMPARED.md`, `MOUNTAINS.md` (with `ADDENDUM_mountain.md`, `mountain/`,
+  `run_mountain_swaps.txt`, `run_q5_check.txt`).
 - `run_cs_fields.txt`: authored commitment fields against the world labels (post hoc, descriptive).
 - `SHARED_GROUND_DRAFT.md`: ten contests, drafted from claims only.
 - Instruments: `python/audits/oq390_*.py`.
