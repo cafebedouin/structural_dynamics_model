@@ -19635,6 +19635,10 @@ each way, so followed-against-departed is UNANSWERABLE from this corpus and a ch
 "What you get or pay" predicts role movement; "what it does to you" adds nothing to it. Strong parties coded as bound are still
 filed as running the arrangement; no field can say that whoever runs it is also bound by it.
 
+**A draft question tool (2026-12-15).** Reading all 331 seed contests suggested a commitment has parts (ground, aim, coverage, deed, judge, force,
+time), each putting a question to a party; three source texts added two more, check and choice. Hand work by one reader: `SEED_PATTERNS.md`,
+`TEXTS_BLIND.md`, `TEXTS_COMPARED.md` in the audit dir. Next for it: the operator corrects it on texts they know; no field or schema change before that.
+
 **Next, in order.** (0) Before any spend, test the acknowledgment swap on existing stories: same contest, reading and gap size, drift
 admitted against denied (v6 sections 2.2 and 6.4; the WRITEUP says why this bit and not the reading). (1) Author the world on purpose: the same readings written once as followed and once as not followed, with who runs it,
 who is bound and who gains or pays asked separately. A small generation spend that needs the operator's go; bears on OQ-263.
