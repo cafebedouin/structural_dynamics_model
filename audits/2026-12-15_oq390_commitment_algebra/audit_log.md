@@ -56,3 +56,12 @@ SHARED_GROUND_DRAFT.md drafted 2026-12-15T12:06:24Z from claims only; observer p
 e340dacce418bc571963d3e5ed7b147e  audits/2026-12-15_oq390_commitment_algebra/incidence/prompt_table.txt
 610ee67ff93d5ca3e0a1eb8292b39189  audits/2026-12-15_oq390_commitment_algebra/incidence/shared_ground.json
 40de9babbbe7986c8a6cf9298cad8626  python/audits/oq390_incidence_pilot.py
+
+## Incidence coder answers landed 2026-12-15T15:13:07Z, analysis NOT run
+a702d2d416fca9696768c4019750219c  audits/2026-12-15_oq390_commitment_algebra/incidence/gut_opus.tsv
+a545322599c25368953090883d09c6b4  audits/2026-12-15_oq390_commitment_algebra/incidence/gut_sonnet.tsv
+0e2a9b3c1562d20f1ac5d809627ab06e  audits/2026-12-15_oq390_commitment_algebra/incidence/gut_subq.tsv
+706020caef96f892f97f43ee4ddf5f10  audits/2026-12-15_oq390_commitment_algebra/incidence/table_opus.tsv
+61855f84a68da9b7f41423966c51516c  audits/2026-12-15_oq390_commitment_algebra/incidence/table_sonnet.tsv
+1797ebaa7fa3346fbb6bffa070a1fddf  audits/2026-12-15_oq390_commitment_algebra/incidence/table_subq.tsv
+40de9babbbe7986c8a6cf9298cad8626  python/audits/oq390_incidence_pilot.py
