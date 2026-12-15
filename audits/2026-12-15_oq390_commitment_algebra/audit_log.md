@@ -13,3 +13,10 @@ Rater's own caveat: less deliberation per row in later part01/part02 rows; near-
 c2c9f84d99d89bef0777273134a50679  audits/2026-12-15_oq390_commitment_algebra/labels_A.tsv
 run A exit 0 2026-12-15T11:12:53Z
 run B exit 0 2026-12-15T11:15:21Z
+
+## Outside seat frozen 2026-12-15T11:19:24Z, HEAD bfa0bcc07, no SubQ call made yet
+4e592146c9b913ba8530d93989643285  audits/2026-12-15_oq390_commitment_algebra/ADDENDUM_outside_seat.md
+f11faa6c59914da61d63d68931fe057a  python/audits/oq390_outside_seat.py
+a4c67da42dd056a155b9b0b08289b1c3  audits/2026-12-15_oq390_commitment_algebra/seat/code.txt
+b6fd49d35ed5c2ae2aaffd7a885dd125  audits/2026-12-15_oq390_commitment_algebra/seat/discover.txt
+0821f6602de4120cb3bc7e5ea869f90d  audits/2026-12-15_oq390_commitment_algebra/seat/rate.txt

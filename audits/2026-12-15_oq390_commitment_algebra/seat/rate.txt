@@ -1,0 +1,17 @@
+Text-coding task. rows.tsv has: row <TAB> topic <TAB> position_name <TAB> one-line claim. Each claim is one position people take on a contested topic.
+Each claim is one position people take on a contested topic. Code what the CLAIM ITSELF asserts, not whether you agree,
+not what its consequences might be. Read every claim and judge it yourself: no scripts, keyword rules or regexes to
+assign codes. Use 0 whenever the claim does not speak to an axis; 0 is common and correct.
+
+Columns to output, tab-separated, one line per row, no header:
+1 row number (copied)
+2 fixity: 1 = authority or meaning is settled by an origin, text, rule, tradition or nature; -1 = it evolves, is constructed, or is revisable; else 0
+3 locus: 1 = priority to a collective, state or institution; -1 = priority to the individual or a particular group against it; else 0
+4 categorical: 1 = absolute, no exceptions; -1 = balanced, conditional, graduated or case by case; else 0
+5 continuity: 1 = the thing persists, still works or is alive; -1 = it has broken, decayed, lapsed or been superseded; else 0
+6 suspicion: 1 = says the arrangement serves hidden, captured or self-interested ends; -1 = takes it at its stated purpose; else 0
+7 hybrid: 1 = explicitly combines, mediates or conditions between rival positions; else 0
+8 domain, exactly one of: law, politics, religion, science_tech, economy, history_culture, health_ethics
+Use plain ASCII `-1`, `0`, `1`.
+
+Answer with the tab-separated lines ONLY: exactly one line per row of rows.tsv, 8 columns, no header, no commentary, no code fence. Use the row number in the file's own first column, not the line number shown in the margin.

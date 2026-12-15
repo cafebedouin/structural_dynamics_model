@@ -1,0 +1,11 @@
+contests.tsv lists contested topics. Each contest has two or more rival positions, each with a one-line claim. M1 to M4 are four measurements of each position, given as the difference from that contest's own average. What they measure is deliberately withheld; do not guess or name it.
+
+Read all of it. You are looking for an algebra: kinds of commitment such that swapping one for its opposite, whatever the topic, moves the measurements the same way. Look for what holds across unrelated contests, not for themes or topics.
+
+Propose exactly four axes. Each must be codable as +1, 0 or -1 by someone who sees only a claim, with no numbers. They should be as independent of each other as you can make them, apply to many contests, and not depend on the topic. They will be tested, with the signs you commit to here, on contests you have not seen.
+
+Answer with one JSON object and nothing else:
+{"axes":[{"name":"...","plus":"what a +1 claim asserts","minus":"what a -1 claim asserts","predicts":[s1,s2,s3,s4],"why":"two sentences","counterexample":"a contest in the file where this axis fails"}],
+ "what_resists":"what in this file does not reduce to axes like these, with two or three named contests",
+ "what_i_would_ask":"the one question you would put to these data next"}
+Each s is 1, -1 or 0: the direction a +1 claim moves M1, M2, M3, M4 relative to a -1 claim.
