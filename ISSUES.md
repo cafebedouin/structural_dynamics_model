@@ -19622,7 +19622,7 @@ the clean stratum. Four axes proposed by the SubQ seat from anonymous numbers pa
 Swapping the reading flips a same-named party between payer and beneficiary well above the redraw floor.
 
 **Next, in order.** (1) For a few dozen contests, write down what EVERY reading accepts: without it "swap one commitment, hold
-the rest" is undefined. What counts as shared is a seat's judgement, so the operator rules on a sample first. (2) Another vendor
+the rest" is undefined. What counts as shared is a seat's judgement, so the operator rules on a sample first (ten drafted 2026-12-15: `SHARED_GROUND_DRAFT.md` in the audit dir, rulings G1-G3 plus one per contest pending). (2) Another vendor
 codes the same frozen `seat_axes.json`. (3) Label each record as describing the arrangement its reading wants or condemns, with
 the stakeholder table hidden, and rerun the flip test. Regenerating seeds without `expected_structural_delta` waits on (2) and is
 a spend that needs the operator's go.

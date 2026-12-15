@@ -47,3 +47,4 @@ bfa0bcc07 cafebedouin OQ-390: frozen analysis run on raters A and B (raw output)
 7d0bb5ec9 cafebedouin OQ-390: rater A labels frozen, analysis not yet run
 27f736667 cafebedouin OQ-390: rater B labels frozen, analysis not yet run
 4d0a560f7 cafebedouin OQ-390 minted; commitment-algebra prereg, instrument and label sheet frozen before any label exists
+SHARED_GROUND_DRAFT.md drafted 2026-12-15T12:06:24Z from claims only; observer predictions precede any look at these ten contests' stakeholder tables
