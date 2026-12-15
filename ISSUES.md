@@ -19646,7 +19646,8 @@ tool by whether a question survives into writing and names what would settle it,
 
 **Mountain framing (2026-12-15, `MOUNTAINS.md` in the audit dir).** The engine cannot return a Mountain from all four seats by construction, so its Mountain
 (cannot be moved from here) is not the operator's (same from everywhere, and holds with nobody keeping it up). `docs/six_questions.md` Question 5 contradicts itself;
-replacement wording is drafted there and awaits the operator's approval.
+replacement wording is drafted there and awaits the operator's approval. Few Mountains in the matched legs is a property of seeds about social questions (operator), not a result:
+in archived `original_v6`, authors call settled maths and physics a Mountain from every viewpoint in 61 of 64 stories, while the engine returns mountain, rope, rope, mountain for all 61.
 
 **Next, in order.** (0) Before any spend, test the acknowledgment swap on existing stories: same contest, reading and gap size, drift
 admitted against denied (v6 sections 2.2 and 6.4; the WRITEUP says why this bit and not the reading). (1) Author the world on purpose: the same readings written once as followed and once as not followed, with who runs it,

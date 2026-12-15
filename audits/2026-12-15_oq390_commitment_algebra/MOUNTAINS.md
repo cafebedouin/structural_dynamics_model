@@ -2,6 +2,15 @@
 
 Frame (operator): what survives every swap is the invariant, a Mountain. Three swaps: the reading, the observer, and the people holding it up.
 
+## Read this first: few Mountains is a property of the seeds (operator correction, same day)
+The seeds were chosen for contested social questions, so few Mountains is what they should yield. It is not a finding about the method or the world, and Parts 1 and 2
+had no known Mountain to test against. Control, run after the correction (`run_mountain_control.txt`, `mountain/control_rows.tsv`; archived `original_v6`, 3,380 stories, current engine code;
+filename rule fixed before the run, one file already seen):
+- Settled maths and physics: authors call it a Mountain from **every** viewpoint in 61 of 64 stories, and none of the 61 names a beneficiary. The 3 others (Arrow, Bayes, ergodic theorems) assign nearly every type in turn and name one.
+- Everything else: 350 of 3,316, and a random 40 of those are largely more maths and science the filename rule missed. So 350 is not a false-positive count.
+- Engine at its four standard seats: the 61 all read mountain, rope, rope, mountain. Godel's theorem is a "rope" to a mobile seat. So the engine limit in Part 1 is real and does not depend on the seeds.
+- Limit: the authors are models who know the convention that a Mountain looks the same from everywhere. This shows the notion is applied consistently, not that it detects Mountains independently.
+
 ## Part 1, Python (`run_mountain_swaps.txt`; 17,828 stories, 18 legs, 6 author families; locates things to read, not evidence about the world)
 - **No story is a Mountain from all four seats, and none can be.** `effective_immutability` lets the moderate seat (mobile) and the institutional seat (arbitrage)
   change anything, so only the powerless and analytical seats return `mountain` (306 stories each). The engine's Mountain means "cannot be moved from here",
@@ -13,7 +22,7 @@ Frame (operator): what survives every swap is the invariant, a Mountain. Three s
 
 ## Part 2, reading (`ADDENDUM_mountain.md` frozen first; `mountain/opus.md`, `mountain/subq.md`; 25 contests)
 - The prompt can decline: both readers said NONE on all 3 pure conventions.
-- Mountains are rare: Opus 5, SubQ 4. Both named one in 3 contests; same fact in 2 (drugs cause dependence and can kill; variable renewables fluctuate), different in 1
+- Few Mountains, as expected from these seeds: Opus 5, SubQ 4. Both named one in 3 contests; same fact in 2 (drugs cause dependence and can kill; variable renewables fluctuate), different in 1
   (Hagia Sophia: its history, or just the building). Three is too few to call the Mountain step reliable.
 - **"Which reading passes something built off as a Mountain?"** Same reading named in 17 of 25; about 8 expected by chance. Two vendors, so not one model's habit, but shared habits remain possible.
 - Both found NONE in the farm wage contest. The Mountain proposed in conversation (crops are picked where they grow) came from the essay, not from the readings.
