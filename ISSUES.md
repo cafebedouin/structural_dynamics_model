@@ -19650,7 +19650,9 @@ tool by whether a question survives into writing and names what would settle it,
 **Mountain framing (2026-12-15, `MOUNTAINS.md` in the audit dir).** The engine cannot return a Mountain from all four seats by construction, so its Mountain
 (cannot be moved from here) is not the operator's (same from everywhere, and holds with nobody keeping it up). `docs/six_questions.md` Question 5 contradicts itself;
 fixed 2026-12-15 with the operator's approval (remove the people who keep it going, not the thing), plus a closing step (the smallest fact that would settle it, and who could produce it).
-Document only: the schema's `disappearance_verdict` still asks the OLD question, so its values cannot be read as answers to the new one; changing it changes what authors write and needs its own ruling. Few Mountains in the matched legs is a property of seeds about social questions (operator), not a result:
+Document only: the schema's `disappearance_verdict` still asks the OLD question, so its values cannot be read as answers to the new one; changing it changes what authors write and needs its own ruling.
+Operator position, same day: the invariant and our knowledge of it are different things, so Q5 now has a third answer (something holds, we don't know what yet). Against standpoint
+theory, no position is privileged: every one has limits, a view of everything loses the local, local views need not glue into a global one, and every value judgment carries a commitment others may not share. Few Mountains in the matched legs is a property of seeds about social questions (operator), not a result:
 in archived `original_v6`, authors call settled maths and physics a Mountain from every viewpoint in 61 of 64 stories, while the engine returns mountain, rope, rope, mountain for all 61.
 
 **Next, in order.** (0) Before any spend, test the acknowledgment swap on existing stories: same contest, reading and gap size, drift

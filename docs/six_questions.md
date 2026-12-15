@@ -50,6 +50,10 @@ Gravity doesn't notice. Nobody was holding it up. Tipping is gone by the weekend
 
 What still holds is a mountain, and you route around it. Everything else was built, however old it is and however natural it feels.
 
+Be careful, though: the mountain and the map are different things. If every physicist quit tomorrow, black holes wouldn't notice, but our account of them would stop where it is, unfinished and wrong in places we can't see yet. So there's a third answer besides "mountain" and "built": something holds here, and we don't know what it is yet. When someone tells you a thing is settled, or that it's still wide open, ask who got to look, and who gains from your believing it.
+
+Don't go hunting for the spot where you could see all of it, either. There isn't one. Every position shows you some things and hides others, including the worst-placed one, and including yours. Climb high enough to take in everything and you lose what it's like on the ground, and the views from the ground don't always fit together into one picture. When people who share little else keep running into the same thing, that's your best evidence of a mountain. When their views won't fit, don't average them; look at the place where they come apart. And once you say which part matters most, you've made a commitment that someone standing elsewhere may not share. Say that it's yours.
+
 Then look for the join. Most arrangements worth arguing about have something built sitting on top of something that isn't. People really do get old and need looking after; that holds whether or not anyone believes it. Who does the looking after, and whether they're paid, was built. So ask two things: what has been built on the mountain, and who is telling you the two can't be separated?
 
 This isn't about identifying culprits. The people who keep an arrangement going aren't necessarily villains, and noticing them doesn't mean the arrangement is wrong. It tells you the arrangement is contingent — which means it's the kind of thing that can be argued about, organized around, and potentially changed.
