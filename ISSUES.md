@@ -19594,6 +19594,35 @@ it should be bought now.
 
 ---
 
+## OQ-390 — The algebra of commitments: does swapping one commitment move different kernels the same way, and does a hybrid reading average its poles?
+
+**Ω-type:** Ω_E (pre-registered measurement on data already on disk), with an Ω_C rider on what a displacement is a displacement OF.
+
+**Status:** investigating — minted 2026-12-15 from an operator conversation reading the repo through Tao's *Six Math Essentials*.
+**Priority:** 2
+**Deps:** splits_from OQ-380
+**Files:** `python/audits/oq390_swap_algebra.py`, `python/audits/oq390_recon_partition.py`, `audits/2026-12-15_oq390_commitment_algebra/`
+
+**The frame (operator).** Much of mathematics is finding a framing in which an abstraction tells you something about what
+you do not yet know, rather than solving for an answer. The parallel-postulate move, hold everything and swap one
+commitment, is what a kernel with rival readings already is. So the object is the DISPLACEMENT between sibling
+readings, not the story.
+
+**Recon (exploratory; `recon_partition.txt`).** Across 917 shared seeds × 4 models × 2 draws, ε varies mostly by seed, and
+within-kernel reading contrasts replicate across models far above a permutation null. Two bounds: most seed texts carry
+type or extraction vocabulary, so every claim owes a clean-stratum reading, and the canonical story × position χ matrix is
+nearly rank 1, so it holds little observer information beyond ε.
+
+**Questions.** (T1) Do commitment labels assigned blind predict displacement on held-out kernels? (T2) Is each swap's
+effect the same sign across domains (an operator) or does it flip (seat-dependent)? (T3) Does a hybrid reading land
+between its poles, or pay a toll? Outcomes are fixed in `PREREGISTRATION.md`.
+
+**What it changes.** A pass licenses treating commitments as operators and asking whether they compose, reverse and
+commute; a fail says each contest has local geometry. **Next, only on a pass:** regenerate a small seed set with
+`expected_structural_delta` removed. That is a generation spend and needs the operator's go.
+
+---
+
 
 
 *Compress-on-close (added 2026-06-04): when an entry's status transitions to

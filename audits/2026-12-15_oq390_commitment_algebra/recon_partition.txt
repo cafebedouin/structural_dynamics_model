@@ -1,0 +1,75 @@
+common seeds 917 {'flash2': 944, 'flash3': 958, 'haiku2': 996, 'haiku3': 993, 'sonnet2': 1003, 'sonnet3': 1003, 'stealth2': 1005, 'stealth3': 1005}
+kernels w/ >=2 common readings 322 of 331
+obs                        n | seed model sxm draw | KERNEL-part / READING-contrast cross-model r (null95) within-model r
+eps                      917 | 0.78 0.02 0.14 0.06 | kern 0.80  read 0.87 (0.04)  within 0.93
+supp                     917 | 0.68 0.01 0.21 0.10 | kern 0.72  read 0.79 (0.04)  within 0.88
+theater                  917 | 0.44 0.25 0.19 0.12 | kern 0.60  read 0.67 (0.05)  within 0.82
+eps_change_over_time     907 | 0.44 0.06 0.18 0.32 | kern 0.52  read 0.60 (0.04)  within 0.64
+purity                   631 | 0.48 0.04 0.27 0.21 | kern 0.55  read 0.59 (0.06)  within 0.74
+h1                       611 | 0.54 0.01 0.21 0.24 | kern 0.57  read 0.65 (0.05)  within 0.75
+n_victims                917 | 0.42 0.15 0.14 0.29 | kern 0.65  read 0.55 (0.03)  within 0.63
+n_benef                  917 | 0.25 0.24 0.12 0.38 | kern 0.50  read 0.42 (0.03)  within 0.49
+d_powerless              917 | 0.31 0.03 0.21 0.45 | kern 0.37  read 0.45 (0.03)  within 0.55
+chi_powerless            917 | 0.40 0.01 0.26 0.33 | kern 0.45  read 0.53 (0.04)  within 0.65
+d_moderate               917 | 0.06 0.02 0.10 0.82 | kern 0.23  read 0.20 (0.04)  within 0.35
+chi_moderate             917 | 0.75 0.02 0.14 0.09 | kern 0.78  read 0.85 (0.04)  within 0.90
+d_institutional          917 | 0.01 0.07 0.11 0.80 | kern 0.05  read 0.04 (0.03)  within 0.24
+chi_institutional        917 | 0.01 0.06 0.12 0.81 | kern 0.02  read 0.07 (0.04)  within 0.32
+d_analytical             917 | 0.00 0.01 0.02 0.96 | kern 0.12  read 0.13 (0.07)  within 0.33
+chi_analytical           917 | 0.77 0.02 0.14 0.07 | kern 0.80  read 0.86 (0.04)  within 0.92
+--categorical: raw agree / kappa, within-model vs cross-model
+claimed              within 0.91 k=0.82 | cross 0.74 k=0.56
+sig                  within 0.90 k=0.79 | cross 0.73 k=0.49
+cs_pattern           within 0.69 k=0.54 | cross 0.49 k=0.28
+drift_terminal       within 0.56 k=0.38 | cross 0.34 k=0.16
+verdict              within 0.76 k=0.47 | cross 0.64 k=0.20
+type_powerless       within 0.65 k=0.51 | cross 0.38 k=0.19
+type_moderate        within 0.73 k=0.63 | cross 0.49 k=0.32
+type_institutional   within 0.83 k=0.43 | cross 0.73 k=0.14
+type_analytical      within 0.72 k=0.61 | cross 0.50 k=0.32
+gapdir               within 0.57 k=0.39 | cross 0.35 k=0.14
+feature sd by model {'eps': [0.264, 0.2, 0.193, 0.186], 'supp': [0.282, 0.226, 0.194, 0.181], 'theater': [0.162, 0.151, 0.135, 0.123], 'eps_change_over_time': [0.114, 0.121, 0.12, 0.135], 'd_powerless': [0.152, 0.178, 0.176, 0.162], 'd_moderate': [0.014, 0.035, 0.013, 0.047], 'd_institutional': [0.008, 0.123, 0.038, 0.048], 'd_analytical': [0.0, 0.027, 0.002, 0.0]}
+profile tensor (907, 4, 8) ['eps', 'supp', 'theater', 'eps_change_over_time', 'd_powerless', 'd_moderate', 'd_institutional', 'd_analytical']
+flash variance per axis [0.4  0.21 0.11 0.09 0.08 0.06 0.03 0.02]
+haiku variance per axis [0.4  0.13 0.12 0.11 0.09 0.08 0.04 0.01]
+sonnet variance per axis [0.42 0.13 0.13 0.11 0.1  0.07 0.03 0.01]
+stealth variance per axis [0.37 0.14 0.12 0.1  0.1  0.09 0.05 0.02]
+seed-mean [0.57 0.12 0.08 0.08 0.06 0.04 0.03 0.02]
+loadings [[-0.55 -0.51 -0.34 -0.36  0.36 -0.23 -0.03  0.07]
+ [-0.1  -0.33  0.73  0.29  0.43  0.01  0.17 -0.22]
+ [ 0.01 -0.01 -0.45  0.19  0.09  0.23  0.54 -0.64]]
+(0, 1) (2, 3) axis scores r, held-out models [np.float64(0.87), np.float64(0.3), np.float64(0.66), np.float64(0.58), np.float64(0.27), np.float64(0.12), np.float64(0.22), np.float64(0.54)]
+(0, 2) (1, 3) axis scores r, held-out models [np.float64(0.89), np.float64(0.62), np.float64(0.39), np.float64(0.13), np.float64(0.56), np.float64(0.08), np.float64(0.29), np.float64(0.53)]
+(0, 3) (1, 2) axis scores r, held-out models [np.float64(0.89), np.float64(0.07), np.float64(0.7), np.float64(0.58), np.float64(0.33), np.float64(0.3), np.float64(0.01), np.float64(0.51)]
+chi story x position: SVD energy (uncentred), share of rank 1..4
+flash2 [0.9857 0.0143 0.     0.    ]
+flash3 [0.9855 0.0145 0.     0.    ]
+haiku2 [0.9503 0.026  0.0213 0.0024]
+haiku3 [0.9541 0.0245 0.0192 0.0022]
+sonnet2 [9.769e-01 1.740e-02 5.600e-03 1.000e-04]
+sonnet3 [9.81e-01 1.80e-02 9.00e-04 1.00e-04]
+stealth2 [0.9765 0.0188 0.0028 0.0019]
+stealth3 [0.9756 0.0186 0.0031 0.0027]
+unanimous claimed_type 0.48
+tangled_rope 599 eps mean 0.60 cross-model r within type 0.63 unanimous only n=322 r=0.63
+rope 155 eps mean 0.28 cross-model r within type 0.75 unanimous only n=57 r=0.80
+snare 84 eps mean 0.80 cross-model r within type 0.65 unanimous only n=31 r=0.80
+mountain 43 eps mean 0.23 cross-model r within type 0.77 unanimous only n=15 r=nan
+eps hist (array([ 28,  35,  71,  70, 139, 162, 210, 139,  54,   9]), array([0. , 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1. ]))
+seeds found 917
+type words present in 128 | eps cross-model r with 0.91 without 0.82
+metric words present in 523 | eps cross-model r with 0.92 without 0.70
+digits .dd present in 41 | eps cross-model r with 0.99 without 0.84
+clean of all: n 360 r 0.66 sibling contrast n,r (330, np.float64(0.6474956926891028))
+word-only prediction of consensus eps, held-out kernels r=0.71
+cross-model r of eps after removing word-only prediction 0.72
+zero-stakeholder stories per leg {'flash2': 1, 'flash3': 2, 'haiku2': 3, 'haiku3': 3, 'sonnet2': 1, 'sonnet3': 1, 'stealth2': 1, 'stealth3': 3}
+field vocab [[('payer', 16264), ('beneficiary', 14869), ('agenda_setter', 8297), ('observer', 6356), ('excluded', 6247)], [('institutional', 15674), ('organized', 10277), ('powerless', 9420), ('moderate', 9004), ('powerful', 3883), ('analytical', 3775)], [('generational', 24044), ('biographical', 19007), ('civilizational', 5671), ('immediate', 3311)], [('constrained', 17016), ('trapped', 9255), ('analytical', 8905), ('mobile', 6731), ('arbitrage', 5366), ('identity_locked', 4760)], [('national', 19466), ('global', 18427), ('regional', 5532), ('local', 4323), ('continental', 2909), ('universal', 1376)]]
+n_seats                  n=908 seed/model/sxm/draw [0.25 0.44 0.09 0.22] sibling-contrast r 0.33 corr w/ eps 0.42
+share payer              n=908 seed/model/sxm/draw [0.5  0.03 0.17 0.3 ] sibling-contrast r 0.64 corr w/ eps 0.73
+share benef              n=908 seed/model/sxm/draw [0.39 0.02 0.18 0.42] sibling-contrast r 0.54 corr w/ eps -0.57
+share powerless          n=908 seed/model/sxm/draw [0.33 0.1  0.18 0.38] sibling-contrast r 0.29 corr w/ eps 0.35
+share institutional      n=908 seed/model/sxm/draw [0.29 0.04 0.21 0.46] sibling-contrast r 0.17 corr w/ eps 0.15
+share trapped            n=908 seed/model/sxm/draw [0.26 0.13 0.18 0.43] sibling-contrast r 0.21 corr w/ eps 0.44
+payers powerless         n=908 seed/model/sxm/draw [0.44 0.1  0.19 0.28] sibling-contrast r 0.54 corr w/ eps 0.51
+share arbitrage/mobile   n=908 seed/model/sxm/draw [0.28 0.05 0.21 0.46] sibling-contrast r 0.29 corr w/ eps -0.06
