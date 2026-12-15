@@ -66,3 +66,12 @@ a545322599c25368953090883d09c6b4  audits/2026-12-15_oq390_commitment_algebra/inc
 1797ebaa7fa3346fbb6bffa070a1fddf  audits/2026-12-15_oq390_commitment_algebra/incidence/table_subq.tsv
 40de9babbbe7986c8a6cf9298cad8626  python/audits/oq390_incidence_pilot.py
 incidence run done, post-hoc followup run after reading it; CLOSE 2026-12-15T15:15:30Z
+
+## World-label arm frozen 2026-12-15T15:35:28Z HEAD 9c10aa1db; no label or new coder answer exists
+05b92ffd73d4d5864adc7da6a34c12ee  audits/2026-12-15_oq390_commitment_algebra/ADDENDUM_world.md
+eb9c79c7076ac2a68ce842e2c70138e8  audits/2026-12-15_oq390_commitment_algebra/world/prompt_gets.txt
+71540fc7b1cf351775af97a667f1c2a2  audits/2026-12-15_oq390_commitment_algebra/world/prompt_label.txt
+dc58cfe91b04c7a9417386c674f235c8  audits/2026-12-15_oq390_commitment_algebra/world/records_0.txt
+b5c0b410a8b1209263b3583f888acf90  audits/2026-12-15_oq390_commitment_algebra/world/records_1.txt
+2d757e3e7f118121e2650a4bbd0b0f5f  audits/2026-12-15_oq390_commitment_algebra/world/records_2.txt
+fa18c0483732a225b606b1544221a1a6  python/audits/oq390_world_label.py

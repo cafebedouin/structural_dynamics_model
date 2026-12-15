@@ -31,6 +31,7 @@ and pressure to close lines is pressure to write whatever bit clears them fastes
 
 ---
 
+- [ ] 2026-12-15 — OQ-390 world-label arm: do stories in the five one-swap contests describe their reading followed or departed from, does that move the roles, and is being bound separate from paying
 - [x] 2026-12-15 — OQ-390 incidence pilot: does a table of what each commitment does to each party (binds / lets decide / creates / untouched), filled in from claims alone, predict which parties change role across readings in the five one-swap contests → Fired: live — above chance but below both the power baseline and a blind direct guess, so the frozen verdict is FAIL; sourcing the shared ground also overturned a drafted claim (quantum predictions are not identical in principle) (closed 2026-12-15)
 - [x] 2026-12-15 — OQ-390: do blind commitment labels predict within-kernel ε displacement on held-out kernels, with the same sign across domains, and does a hybrid reading average its poles? (`audits/2026-12-15_oq390_commitment_algebra/PREREGISTRATION.md`) → Fired: live — on clean seeds two of three raters' axes fail to transfer and the hybrid law is undetermined; an outside seat's own axes pass narrowly; swapping the reading flips same-named parties well above the redraw floor; audit dir `audits/2026-12-15_oq390_commitment_algebra/` (closed 2026-12-15)
 
