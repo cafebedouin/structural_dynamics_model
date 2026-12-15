@@ -48,3 +48,11 @@ bfa0bcc07 cafebedouin OQ-390: frozen analysis run on raters A and B (raw output)
 27f736667 cafebedouin OQ-390: rater B labels frozen, analysis not yet run
 4d0a560f7 cafebedouin OQ-390 minted; commitment-algebra prereg, instrument and label sheet frozen before any label exists
 SHARED_GROUND_DRAFT.md drafted 2026-12-15T12:06:24Z from claims only; observer predictions precede any look at these ten contests' stakeholder tables
+
+## Incidence pilot frozen 2026-12-15T15:02:12Z HEAD d1b87b4f8; names and coverage only, no role read
+09da1cb25846a4b2778291266ff8e5ef  audits/2026-12-15_oq390_commitment_algebra/ADDENDUM_incidence.md
+2c27ecb51a4061f52561d10813acc629  audits/2026-12-15_oq390_commitment_algebra/incidence/SOURCES.md
+56fd5fd5e90924289170d1365514ceb9  audits/2026-12-15_oq390_commitment_algebra/incidence/prompt_gut.txt
+e340dacce418bc571963d3e5ed7b147e  audits/2026-12-15_oq390_commitment_algebra/incidence/prompt_table.txt
+610ee67ff93d5ca3e0a1eb8292b39189  audits/2026-12-15_oq390_commitment_algebra/incidence/shared_ground.json
+40de9babbbe7986c8a6cf9298cad8626  python/audits/oq390_incidence_pilot.py
