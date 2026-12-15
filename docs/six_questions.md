@@ -1,6 +1,6 @@
 # Six Questions for Looking at Things Twice
 
-Some things look one way until you look at them from a different angle, and then they look completely different. Learning to do this on purpose — to switch positions before you decide what something is — turns out to be one of the most useful intellectual moves you can make. It's also one of the easier ones to teach, because it's mostly a matter of asking yourself six questions, in order, before you commit to a reading.
+Some things look one way until you look at them from a different angle, and then they look completely different. Learning to do this on purpose — to switch positions before you decide what something is — turns out to be one of the most useful intellectual moves you can make. It's also one of the easier ones to teach, because it's mostly a matter of asking yourself six questions, in order, and then one more thing before you stop.
 
 This isn't a trick or a debate technique. It's a discipline. The discipline is: don't trust your first reading of any situation that involves people, rules, or institutions. Your first reading came from one position — your position — and the way the situation looks from there is real, but it's not the only real way it looks. Other positions see different things, and some of those things matter for what you should do.
 
@@ -40,19 +40,21 @@ When a group reports that everyone is happy with how things work, there are two 
 
 So when you encounter a unanimous chorus, ask: who would object, if they were here? And then: where are they? The answer is sometimes "nowhere — this really is fine." But often it's something like: in the hallway, in the other department, in the previous generation, in the population this institution doesn't serve.
 
-## Question 5: If this rule disappeared tomorrow, would the world rearrange itself or stay roughly the same?
+## Question 5: If everyone who keeps this going stopped tomorrow, would it still hold?
 
 Some constraints are real in the sense that you can't change them by deciding to: gravity, the speed of light, the fact that you can't be in two places at once. Other constraints are real in the sense that they exist, but contingent in the sense that they could be different. Confusing the two is one of the most consequential mistakes you can make.
 
-Here's the diagnostic. Imagine the rule disappearing overnight. Does the world rearrange itself, or does it stay roughly the same?
+Here's the diagnostic. Don't remove the thing. Remove the people: whoever enforces it, believes in it, pays for it, or profits from it. Everyone who keeps it going stops overnight. Does it still hold?
 
-Gravity disappearing rearranges everything — physics, biology, architecture, your morning coffee. No human had a stake in gravity working the way it does; nothing was *organized around* the rule being one way rather than another. Now do the same exercise with tipping. Tipping disappearing rearranges a labor market: restaurants would have to set wages, menu prices would change, customers would pay differently, owners would absorb costs they currently externalize. A whole set of arrangements depends on tipping being there.
+Gravity doesn't notice. Nobody was holding it up. Tipping is gone by the weekend, because tipping was only ever people doing it and expecting it of each other. Give the test some time to run, too. A wall stands for years after the last mason goes home, but it's coming down.
 
-The things that would rearrange something if they disappeared are the things that have stakeholders — entities whose arrangements depend on the rule being one way. The things that would stay the same are closer to natural facts.
+What still holds is a mountain, and you route around it. Everything else was built, however old it is and however natural it feels.
 
-This isn't about identifying culprits. The stakeholders aren't necessarily villains, and noticing them doesn't mean the rule is wrong. It tells you the rule is contingent — which means it's the kind of thing that can be argued about, organized around, and potentially changed.
+Then look for the join. Most arrangements worth arguing about have something built sitting on top of something that isn't. People really do get old and need looking after; that holds whether or not anyone believes it. Who does the looking after, and whether they're paid, was built. So ask two things: what has been built on the mountain, and who is telling you the two can't be separated?
 
-But notice what Question 5 does *not* tell you. It sorts natural from contingent — it does not sort a contingent arrangement that bleeds people from a contingent arrangement that's earning its keep. Inheritance, a property regime, a shared language all rearrange the world enormously on removal; so does a racket. Size measures contingency, not extraction. That second sort is the sixth question's job.
+This isn't about identifying culprits. The people who keep an arrangement going aren't necessarily villains, and noticing them doesn't mean the arrangement is wrong. It tells you the arrangement is contingent — which means it's the kind of thing that can be argued about, organized around, and potentially changed.
+
+But notice what Question 5 does *not* tell you. It sorts natural from contingent — it does not sort a contingent arrangement that bleeds people from a contingent arrangement that's earning its keep. Inheritance, a property regime, a shared language would all go if everyone stopped keeping them up; so would a racket. Needing people to hold it up makes a thing contingent, not extractive. That second sort is the sixth question's job.
 
 ## Question 6: Why was this built, and is the reason still live?
 
@@ -69,6 +71,12 @@ So before you read an arrangement as extraction, say what problem it was built t
 That last distinction is also a *cost-of-fixing* test. When the reason is dead, fixing is cheap — you're just reorganizing around an absence. When the reason is live, fixing is dear — you have to build something better that meets how circumstances have changed. An arrangement that persists despite a cheap fix is telling you something different from one that persists because the fix is genuinely hard.
 
 This isn't a thumb on the scale for the fence. Extractive arrangements usually *can't* tell an origin story that survives daylight — because the origin was the extraction. The question just demands that the arrangement account for itself: genuine goods pass, transfers usually fail. And it's the one question in the set that can return a verdict *against* the others' suspicion — which is exactly why it belongs there. Five cost-finding questions encode a bet about where the costs are; the sixth is the one that can prove the bet wrong on a given case. Asking it is cheap. Having skipped it is expensive: it's how you mistake a still-needed good for a racket, and a racket that's merely old for a tradition.
+
+## Before you stop: what is the smallest fact that would settle it, and who could produce it?
+
+By now you probably have two or three readings that each hold together. More thinking won't choose between them. A fact might. So finish by asking what the smallest fact is that would separate them, and who could produce it: a number, a record, a date, a person you could ask.
+
+Sometimes you can get it in an afternoon. Sometimes someone has it and hasn't said so, and that's worth knowing too. And sometimes no fact would settle it, because the disagreement is about what people owe each other. Then you've learned that you're looking at a choice, and you can stop arguing about it as if it were a measurement.
 
 ---
 
@@ -88,9 +96,11 @@ Question 3: Coordination *and* transfer. The coordination story is real — stud
 
 Question 4: When teachers report that group projects work well, who's typically not in the conversation? The students who carried the project. They tend not to complain because the alternative — having their grade reflect only their own work — would require them to bring the situation to the teacher's attention, which they correctly perceive as a path to social difficulty.
 
-Question 5: Suppose group projects disappeared from school tomorrow. Would the world rearrange itself? Yes — teachers would need different grading workflows, the learning content would have to be restructured, the adults who treat "group projects build collaboration skills" as obvious would have to argue for the claim instead of asserting it. The rearrangement is the giveaway: a real set of arrangements depends on the practice. It's contingent, not natural.
+Question 5: Suppose every teacher stopped assigning group projects tomorrow. Would they hold? No — they exist because teachers assign them. What would still hold is underneath: one teacher has only so many hours to grade, and some work is too big for one person. The join is the shared grade. Neither of those facts requires it, and the people who say "that's just how group work is" are treating the two as one thing.
 
 Question 6: Why were they built? To teach collaboration, and to cut the teacher's grading load. Is the reason still live? The grading-load benefit is real and ongoing — but it accrues to the teacher, not to the student who carries the work. The "teaches collaboration" rationale is asserted far more often than it's checked; where it's never tested, it's a fence whose stated reason has quietly stopped doing the work it names. Mostly drift, with a thin live core — which is why the honest fix isn't "abolish group work" but "make the grade reflect contribution," a cheap reorganization nobody's bothered to do.
+
+The smallest fact: who did what. Each member could tell the teacher privately, or the group could keep a simple log. The teacher could have the answer by the end of one project, which makes it worth asking why it's so rarely collected.
 
 The reading isn't "group projects are bad." It's: they have a coordination function and a transfer function, the cost falls on a specific group, that group has been routed out of the conversation about whether the system is working, and the "they teach collaboration" framing makes the arrangement harder to question. Useful for deciding how to navigate them, when to speak up, and how to think about them as a system.
 
@@ -106,9 +116,11 @@ Question 3: Coordination *and* transfer. Coordination: colleges need some way to
 
 Question 4: Everyone seems to agree this is how college admissions works. Who's not in the conversation? Students who didn't apply because they didn't think they could — who took themselves out of the system before the system had to take them out.
 
-Question 5: Suppose standardized testing disappeared from college admissions tomorrow. Test-optional admissions experiments at hundreds of selective schools demonstrate that the world rearranges rather than collapses — colleges develop other signals, applications shift in composition, the prep industry contracts. The "we need standardized tests for fair comparison" framing turns out to be contingent on a particular admissions architecture, not a necessary feature of selecting students.
+Question 5: Suppose everyone who writes, requires, and prepares students for the tests stopped tomorrow. The tests would be gone. What would still hold is that a college with more applicants than places, reading files from thousands of different schools, has to compare people it doesn't know. That's the mountain, or close to it. The test is built on top, and the test-optional experiments at hundreds of selective schools show that the two come apart: colleges still choose a class. "We need standardized tests for fair comparison" joins them back together, so notice who says it.
 
 Question 6: Why was it built? To compare students across schools at scale — a real problem, and still live. But a live problem justifies *some* comparison signal, not specifically this one: the test-optional results are the tell that the need survives the tool's removal. The reason is live; the current form has accreted an industry the reason doesn't require. So this is the load-bearing-good case partly captured — the fence's original job still exists, but much of what's been built on the fence isn't doing that job, and separating the two is the whole question.
+
+The smallest fact: at one college that went test-optional, did the students admitted without scores do as well as the ones admitted with them? The college can produce that from its own records.
 
 This doesn't tell you what to do about your own testing. It tells you what the system is doing — which makes it easier to think about your situation strategically rather than morally.
 
@@ -124,9 +136,11 @@ Question 3: Coordination (matches customer experience to server compensation) *a
 
 Question 4: Customers and owners generally agree the system works. Workers' opinions are more split than the consensus suggests. Workers who'd prefer a flat wage tend to be in lower-tipping categories — the ones whose voices weight least in the conversation about whether the system is fine.
 
-Question 5: Suppose tipping disappeared from American restaurants tomorrow. Would the world rearrange itself? Yes — owners would set wages, menu prices would adjust upward, the tipped-minimum-wage exemption would lose its function, customers would pay differently. Other countries have restaurants without tipping; the practice is contingent on the U.S. labor market structure that makes it advantageous for owners.
+Question 5: Suppose diners stopped tipping tomorrow, and owners and servers stopped expecting it. Nothing would hold it in place. What would still hold is that serving a meal takes someone's time, and people who give their time need to live on something. Tipping is one way to cover that, built on top of it. Other countries have restaurants without tipping, so the two do come apart. When you hear that restaurants couldn't survive without it, look at who's speaking and whose wage bill it keeps low.
 
 Question 6: Why was it built? Not, historically, to reward service — that's the present-tense gloss, not the origin. Its spread in the U.S. let employers avoid paying certain workers a wage at all. The origin story doesn't survive daylight: the problem it actually solved was, for owners, getting wage cost off the books — and that problem is still live, *for them*. This is the extraction answer. The reason is still operative, but it's the hidden payer's reason, not the diner's; the "reward good service" account is the cover the arrangement wears so the real reason isn't asked about.
+
+The smallest fact: what servers took home per hour, across all the sections and shifts, before and after one restaurant dropped tipping. The owner's payroll has it, and the servers can check it.
 
 What the analysis tells you isn't "don't tip." Within the system, tipping well is the right move; the system has externalized the wage to you, and the server doesn't get to opt out. It tells you what the system is, which lets you see future legislative debates about it more clearly.
 
@@ -142,9 +156,11 @@ Question 3: Coordination (signals to employers that you can complete a multi-yea
 
 Question 4: When adults agree college is necessary, who's missing from the conversation? Students who started college and didn't finish — typically more than a third of any starting cohort, often with debt and no degree. Graduates working in fields that didn't require the degree. Skilled trade workers who'd have been steered into something else if they'd grown up under "everyone needs college."
 
-Question 5: Suppose the assumption "you need a college degree" disappeared from American culture tomorrow. The rearrangement would be enormous: universities would shrink, lenders would lose a market, employers would have to develop their own filtering systems, high schools would measure their success differently. The size of the rearrangement is the diagnostic. Something this many entities are organized around isn't a natural fact; it's a contingent arrangement, which means it can be reasoned about as a choice.
+Question 5: Suppose everyone stopped believing it tomorrow: parents, counselors, employers, lenders. "Everyone needs college" wouldn't last, because belief is what it's made of. What would still hold is that some work takes years to learn, and you don't want a surgeon who skipped them. That's the mountain. What's been built on it is the claim that a four-year degree is how everybody, for nearly everything, has to do that learning. The two get sold as one, often by the people who enroll you, lend to you, or use the degree to sort you.
 
 Question 6: Why was it built? A degree was a genuine signal of a specific, fairly narrow capability — and at that original size, for that use, the reason is still live. The drift is in the universalization: "everyone needs college" took a reason that held for some and stretched it over everyone, where it now serves enrollment and loan volume more than the student. The fence had a real reason at its original scale; the reason didn't grow when the fence did. So part of the arrangement is a load-bearing good and part is drift — and the "obviously, universally necessary" framing is precisely what stops you from telling which part is which for your own case.
+
+The smallest fact, for your own case: of the people who started the particular program you're looking at, how many finished, what did they owe, and what were they earning a few years later? Ask the college. If it can't or won't say, that's information too.
 
 The reading isn't "don't go to college." For many people college is the right move. It's that the framing as obviously, universally necessary is doing work — work that benefits some entities more than others — and recognizing that lets you make a college decision based on what's good for you rather than what's good for the system.
 
@@ -164,4 +180,4 @@ One thing helps with this, which is time, and it's the sixth question doing the 
 
 You don't have to be combative about any of this. The point isn't to dismantle every institution you encounter. It's to see clearly enough that, when you decide how to engage with one, you're making the decision based on what's actually there rather than on what you've been told is there.
 
-Six questions. Memorize them. Run them on the consequential things. Run them especially on the arrangements you benefit from. Run them again later. The point isn't to reach a verdict; it's to make sure that when you do reach one, it's yours.
+Six questions, and then the fact that would settle it. Memorize them. Run them on the consequential things. Run them especially on the arrangements you benefit from. Run them again later. The point isn't to reach a verdict; it's to make sure that when you do reach one, it's yours.

@@ -200,4 +200,4 @@ value is NOT rebuild-deferred.
 - ~~Decide whether **maintain / splice / replace** warrant explicit named operations~~ — done
   2026-06-26: named (§8-3); `scaffold_struck` is the distinct construction-metaphor op.
 - ~~Whether to retire `five_questions.md`~~ — done 2026-06-10: retired to a redirect tombstone;
-  Q1–5 preserved verbatim in `six_questions.md`.
+  Q1–5 preserved verbatim in `six_questions.md` at that date (Q5 rewritten there 2026-12-15).

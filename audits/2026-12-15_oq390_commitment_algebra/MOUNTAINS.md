@@ -33,7 +33,7 @@ filename rule fixed before the run, one file already seen):
 closer to natural facts. By that rule gravity is contingent. Authors' answers do not separate the types either: `world_rearranges` is given for 73% of claimed Mountains and 85 to 98% of ropes,
 tangled ropes, snares and scaffolds. (Many claimed Mountains may be false ones, for which that answer is right, so this is support, not proof.)
 
-**Proposed wording, NOT applied; needs the operator's approval**
+**Wording proposed here; APPROVED and applied to `docs/six_questions.md` 2026-12-15** (with the closing step and the four examples)
 > **Question 5: If everyone who keeps this going stopped tomorrow, would it still hold?**
 > Don't remove the thing. Remove the people: whoever enforces it, believes in it, pays for it or profits from it. Gravity doesn't notice. Tipping is gone by the weekend.
 > What still holds is a Mountain, and you route around it. Everything else was built, however old it is. Then look for the join: what has been built on the Mountain,
@@ -41,4 +41,4 @@ tangled ropes, snares and scaffolds. (Many claimed Mountains may be false ones, 
 
 **Closing step, proposed:** *What is the smallest fact that would settle it, and who could produce it?*
 **Held back:** "Can the person relying on it check it, or leave?" Three texts suggest it, the cared-for child strains it, and no writing has tested it.
-**Scope if approved:** the document only. The schema field `disappearance_verdict` quotes the old wording; changing that changes what authors write and is a separate decision.
+**Scope:** the document only. The schema field `disappearance_verdict` quotes the old wording; changing that changes what authors write and is a separate decision.
