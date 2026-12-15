@@ -1,0 +1,23 @@
+(1) six strong parties where coders said BINDS. primary role {'agenda_setter': 120, 'beneficiary': 20, 'excluded': 5, 'payer': 22, 'observer': 34} 
+    secondary role of those recorded as agenda_setter {'none': 77, 'beneficiary': 36, 'observer': 2, 'payer': 5}
+      church_leadership {'agenda_setter+none': 21, 'agenda_setter+beneficiary': 10, 'beneficiary+none': 4, 'excluded+none': 2, 'payer+none': 1}
+      courts_and_tribunal {'observer+none': 22, 'agenda_setter+none': 10, 'observer+agenda_setter': 3, 'agenda_setter+observer': 1, 'agenda_setter+beneficiary': 1, 'observer+excluded': 1}
+      crown {'agenda_setter+none': 18, 'agenda_setter+beneficiary': 17, 'payer+none': 4, 'excluded+none': 2, 'beneficiary+none': 2, 'agenda_setter+payer': 2, 'payer+agenda_setter': 2, 'agenda_setter+observer': 1, 'payer+beneficiary': 1, 'observer+none': 1}
+      courts {'agenda_setter+none': 9, 'agenda_setter+payer': 3, 'excluded+none': 1, 'observer+none': 1, 'payer+agenda_setter': 1, 'agenda_setter+beneficiary': 1, 'beneficiary+none': 1, 'payer+none': 1}
+      organizations_and_leaders {'agenda_setter+none': 13, 'payer+none': 10, 'beneficiary+none': 8, 'agenda_setter+beneficiary': 7, 'beneficiary+payer': 2, 'payer+beneficiary': 2, 'observer+none': 1}
+      regulators {'agenda_setter+none': 6, 'observer+none': 4, 'beneficiary+agenda_setter': 2, 'observer+agenda_setter': 1, 'beneficiary+none': 1}
+(2) gets/pays r on neutral parties, all records
+    as if every reading were followed                              r +0.648 cells 77
+    matched: the two departed readings use the not-followed answer r +0.566 cells 77
+    departed readings dropped                                      r +0.638 cells 68
+    the departed cells: party reading | followed, not-followed prediction | observed
+      church_leadership           immutable_commandment_reading    0.85 0.25 | 0.26  closer to not followed
+      dissenters                  immutable_commandment_reading    0.45 0.65 | 0.76  closer to not followed
+      federal_government          immutable_commandment_reading    0.85 0.25 | 0.58  closer to followed
+      ordinary_members            immutable_commandment_reading    0.85 0.25 | 0.80  closer to followed
+      plural_families             immutable_commandment_reading    0.25 0.85 | 0.72  closer to not followed
+      courts_and_tribunal         rangatiratanga_reading           0.85 0.56 | 0.60  closer to not followed
+      crown                       rangatiratanga_reading           0.85 0.25 | 0.28  closer to not followed
+      iwi_and_hapu                rangatiratanga_reading           0.25 0.85 | 0.62  closer to not followed
+      maori_outside_settlements   rangatiratanga_reading           0.76 0.61 | 0.89  closer to followed
+      settlers_and_public         rangatiratanga_reading           0.85 0.25 | 0.47  closer to not followed

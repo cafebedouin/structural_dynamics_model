@@ -84,3 +84,4 @@ fa18c0483732a225b606b1544221a1a6  python/audits/oq390_world_label.py
 7ed118fb07afb78c6862e24173b2307c  audits/2026-12-15_oq390_commitment_algebra/world/label_sonnet.tsv
 ecef733f832d3be127433c9f91ab3d08  audits/2026-12-15_oq390_commitment_algebra/world/label_subq.tsv
 fa18c0483732a225b606b1544221a1a6  python/audits/oq390_world_label.py
+world-label run and post-hoc followup done; CLOSE 2026-12-15T15:51:34Z

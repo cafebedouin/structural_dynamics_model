@@ -52,7 +52,11 @@ End-of-Session Documentation Review), not in CLAUDE.md.
 Many seeds' `summary` / `expected_structural_delta` name types, extraction or suppression, literal ε ranges, and who "enters the
 victim set". Every model leg was authored from that text, so agreement between legs can be passthrough. In OQ-390 commitment axes
 predicted held-out contests for all three raters on all seeds and for one of three on clean seeds. Use `oq390_swap_algebra.LEAK` for
-metric claims and `oq390_commutation.ROLE` for role claims, and report both strata. Evidence:
+metric claims and `oq390_commutation.ROLE` for role claims, and report both strata.
+
+**Second trap, sibling readings:** a contrast between two readings of one kernel can also change the WORLD described. In five contests,
+stories of a reading history did not honour describe it being breached, its siblings describe theirs in force, and about half describe
+no arrangement (OQ-263 evidence). Do not read such a contrast as one commitment swapped with the rest held. Evidence:
 `audits/2026-12-15_oq390_commitment_algebra/WRITEUP.md`.
 
 ## 2026-12-07 — [landed] HANDOFF: SubQ Savant 1.4 leg (`testsets_subq/`) IN FLIGHT — direct API, streaming; free window ends 2026-12-13

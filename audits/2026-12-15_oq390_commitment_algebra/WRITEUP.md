@@ -19,6 +19,7 @@ withdrew the "institutions are harder to flip" reading.
 - `run_reading_vs_model.txt`, `run_fixed_cells.txt`: tests the outside seats proposed, post hoc.
 - `seat/`: prompts, slices, raw answers and metadata; `seat/INSIDE_SEATS.md` is the session's condensation, not verbatim.
 - `ADDENDUM_incidence.md`, `incidence/` (prompts, answers, shared ground, `SOURCES.md`), `run_incidence.txt`, `run_incidence_followup.txt` (post hoc): the second pass.
+- `ADDENDUM_world.md`, `world/` (sheets, labels, answers), `run_world_coverage.txt`, `run_world.txt`, `run_world_followup.txt` (post hoc): the third pass.
 - `SHARED_GROUND_DRAFT.md`: ten contests, drafted from claims only.
 - Instruments: `python/audits/oq390_*.py`.
 
@@ -72,17 +73,41 @@ parties, 77 scored cells, 7 model families. Raw: `run_incidence.txt`.
 - Evidence for next step 3: under the rangatiratanga reading all coders say iwi DECIDE; authors still have them mostly paying (0.62). Coders were
   told to judge the reading as in force; authors may have described the world in which it is not honoured.
 
+## World labels (third pass, 2026-12-15; `ADDENDUM_world.md` frozen before any label or role split)
+Two questions left by the incidence pilot: does a story describe its reading FOLLOWED or DEPARTED from, and is being bound a different thing
+from paying? 283 stories labelled by three coders from summaries with role and cost sentences removed. Labels usable: median kappa 0.65, gate 0.40;
+618 of 621 quotes found in their excerpt. Raw: `run_world_coverage.txt`, `run_world.txt`; post hoc `run_world_followup.txt`.
+
+| Test | Result | Frozen outcome |
+|---|---|---|
+| A. six strong parties coded BOUND, FOLLOWED stories | mean role number 0.29 (65 party-records, 6 parties); other bound parties 0.74 | gap stays; not a labelling problem |
+| B. FOLLOWED against DEPARTED within one contest, reading and party | 3 cells, floor 4 | UNANSWERABLE |
+| C. "what you get or pay" with "what it does to you" partialled out, FOLLOWED | +0.383 (null95 0.297) | exceeds |
+| C. "what it does to you" with "what you get or pay" partialled out, FOLLOWED | +0.104 (null95 0.314) | does not |
+
+- **C: not two coordinates.** Gets/pays carries the prediction; the does-to-you question adds nothing to it. The two correlate at 0.80. This
+  retires the post-hoc idea of the second pass that they are separate coordinates of role change.
+- **A holds, but not for the reason proposed.** Blind coders mostly expected bound parties to pay (31 of 40 cells). Authors file strong parties as running the
+  arrangement instead: 120 of 201 such records are `agenda_setter`, and only 5 of those 120 carry `payer` as the optional secondary role
+  (post hoc). The role slot records who is in charge first. No field says that whoever runs an arrangement is also bound by it.
+- **World travels with reading.** No reading had 3 or more stories each way. Rangatiratanga is DEPARTED 10, FOLLOWED 0; the immutable
+  commandment 5 against 2; the other readings are FOLLOWED wherever a world is described, except pilot wave (2 DEPARTED, 1 FOLLOWED). So
+  in those contests a change of reading also changes the world described, and "swap one commitment, hold the rest" is not what the corpus contains.
+- About half the stories (143 of 283) only state the reading and describe no arrangement; 61 of 73 flash-family ones do.
+- Negative, post hoc: predicting the two departed readings from the not-followed answers did not help overall (r 0.57 against 0.65).
+
 ## Limits
 - Raters and authors are all language models. A and B agree with each other (kappa 0.69-0.82) far more than with C (0.20-0.65).
 - O3 rests on one proposing call and one coding pass. Discovery claims could contain giveaway words; the test readings could not.
 - A shared name is not a shared identity (GAP-31), and a record may describe the arrangement its reading wants OR condemns,
-  so some P1 flips may be a change of subject. No record states this.
+  so some P1 flips may be a change of subject. (Corrected: this line first said no record states which. Some do, and the generation
+  contract has fixed the referent since 685ed7cf; see OQ-258, OQ-263 and the world-label section.)
 - T2 printed only `all` in the frozen script although the prereg put claims on clean. O4 repairs that after the fact.
 - P2's first interval was wrong: resampling merged duplicated contests, so one party drawn twice counted as two.
 
 ## Next
-1. **Say which world the record describes** (item 3 below, now first): the incidence pilot's clearest misses are where it matters.
-   Then ask two separate questions of each party, what the commitment does to it and what it gets or pays, instead of one mapped onto the other.
-   Shared-ground lists: G1-G3 accepted 2026-12-15; extend past ten only after that.
+1. **Author the world on purpose.** The corpus cannot separate reading from world, because authors choose the world their reading has had.
+   Small matched set: the same readings, each written once as followed and once as not followed, with three separate answers per party
+   (who runs it, who is bound by it, who gains or pays). A generation spend: needs the operator's go. Bears directly on OQ-263.
 2. **Replicate O3** with another vendor coding the same frozen `seat_axes.json`. No new axes.
-3. Label each record "as in force" or "as condemned" from its prose with the stakeholder table hidden, then rerun P1.
+3. Extend the shared-ground lists past ten (G1-G3 accepted 2026-12-15) only if (1) shows the swap can be isolated.

@@ -10984,6 +10984,11 @@ cross-author ε reliability gets a conditioning variable; the channel-conditiona
 reliability caveat (KNOWN_STATE 2026-07-27, hardened 2026-08-04) gains its candidate repair
 path.
 
+**Evidence added 2026-12-15 (OQ-390 world labels, `audits/2026-12-15_oq390_commitment_algebra/WRITEUP.md`).** Labelled after the fact on 283 stories of
+five contests, the referent is readable by three coders (median kappa 0.65) but nearly constant within a reading, and about half the
+stories describe no arrangement at all. So a declared field would let comparisons condition on it, but could not by itself separate
+reading from referent: that needs both versions authored.
+
 ## OQ-264 — Single-draw per-reading findings carry an unquantified error bar: decompose churn floor constrains audit design program-wide (k-redraw variance standard needed)
 
 **Ω-type:** Ω_E (the k-redraw variance of pooled decompose observables is measurable by
@@ -19625,12 +19630,16 @@ Swapping the reading flips a same-named party between payer and beneficiary well
 this commitment do to you?" predicted role movement above chance but below the power baseline and below a blind direct guess, so the
 frozen verdict is FAIL. How parties move is well shared across model families, which stereotype explains as well as structure does.
 
-**Next, in order.** (1) Label each record as describing its reading in force, or the world where it is not honoured, with the
-stakeholder table hidden, and rerun the flip test: the pilot's clearest misses sit there. (2) Ask two separate questions per party,
-what the commitment does to it and what it gets or pays; do not map one onto the other (being bound did not look like paying for strong parties, post hoc).
-(3) Another vendor codes the same frozen `seat_axes.json`. (4) Extend the ten shared-ground lists (`SHARED_GROUND_DRAFT.md`;
-rulings G1-G3 accepted 2026-12-15, per-contest "rule on" items still open). Regenerating seeds without `expected_structural_delta` waits on (3) and is
-a spend that needs the operator's go.
+**World labels (same day; WRITEUP, third pass).** Labels were usable, but the world travels with the reading: no reading has three or more stories
+each way, so followed-against-departed is UNANSWERABLE from this corpus and a change of reading can also change the world described.
+"What you get or pay" predicts role movement; "what it does to you" adds nothing to it. Strong parties coded as bound are still
+filed as running the arrangement; no field can say that whoever runs it is also bound by it.
+
+**Next, in order.** (1) Author the world on purpose: the same readings written once as followed and once as not followed, with who runs it,
+who is bound and who gains or pays asked separately. A small generation spend that needs the operator's go; bears on OQ-263.
+(2) Another vendor codes the same frozen `seat_axes.json`. (3) Extend the shared-ground lists (G1-G3 accepted 2026-12-15, per-contest
+items open) only if (1) shows the swap can be isolated. Regenerating seeds without `expected_structural_delta` waits on (2) and is a
+spend that needs the operator's go.
 
 ---
 
