@@ -13,3 +13,35 @@ Text: `agent/analysis/originals/orpheus.md`; questions: `docs/six_questions.md` 
 
 **Test, fixed now.** A gap earns a change if it finds something central in at least two of the five other texts (`the-empty-pan`, `the_velveteen_rabbit`, `0303_on_reciprocity`, `accordion`, `china_blue_collar`) that the six do not reach, and has nothing to say in at least one. A fresh reader is asked what the six miss without seeing this list. I am both author and judge of G1 to G4, so agreement from that reader counts for more than my own reading.
 A gap that an existing question can hold with a sentence becomes a rewording, not a seventh question.
+
+## 2. Second reader (Opus, fresh, seven files only, not shown section 1)
+Verdict: six is enough; every miss fits as a sentence or two. Found G1, G2 and G4 unprompted; did not find G3; added a forward look (what the arrangement does to people's futures). It also reports that questions mislead: Q1 and Q3 read gifts as ledgers (Reciprocity), Q1 to Q4 hunt for a payer who isn't there (Accordion), and the closing step is the very thing that ruins Orpheus.
+
+## 3. `../ergo_logic` (read after sections 1 and the reader were set going; that repo is private, so only the method is described here)
+Its review role built on these questions (`docs/method/standpoint-seat.md`, on trial since 2026-11-29) keeps Q1, 2, 4, 5, 6, folds Q3 into Q1, and adds two:
+- **First: what is each party measuring against, and is this a factual dispute or one word used two ways?** Not in the six questions.
+- **Last: one test whose result means the same thing to every party;** if there is none, whose decision it is. Stricter than our closing step, which never says the fact must count for both sides.
+It also asks who pays *under each option*, accepts "none found" as an answer, and keeps the older Q5 ("what rearranges if it changes?").
+Evidence is thin: its trial table shows one use with the outcome pending. Its other "six questions" (a checklist before posting a comment) are unrelated; only the name is shared.
+
+## 4. Result against the test fixed in section 1
+| Gap | Other texts where it is central | Silent in | Outcome |
+|---|---|---|---|
+| G1 the cost is part of the good | Velveteen, Reciprocity | Empty Pan, Accordion, China | passes: sentences in Q3 |
+| G2 can't be taken back | Velveteen | the other four | fails the count; see the note on Q5 |
+| G3 content because they've forgotten | none | all five | fails: Orpheus only |
+| G4 checking breaks it | Empty Pan, Reciprocity | Velveteen, Accordion, China | passes: sentences in the closing step |
+| Forward look (reader) | China; Accordion weakly | the rest | falls short; `ergo_logic`'s "under each option" points the same way. Held |
+| One word, two meanings (`ergo_logic`) | Reciprocity ("a confusion lodged in the word itself"), Velveteen ("Real to the Boy" / "to every one"), Empty Pan ("true") | Accordion (and Orpheus) | passes, but added late and judged only by me: sentences in the closing step |
+
+**No seventh question**, by the rule fixed beforehand: each gap that passes fits in an existing place. Closest to needing its own: G1 (the reader's view) and one word, two meanings (mine).
+
+**Loss from today's Q5 rewrite.** Removing the people finds what is built, but the old wording also asked what now depends on it. Something nobody designed can become a rule because others rely on it. G2 belongs to the same point: built does not mean easily undone.
+
+## 5. Proposed sentences, NOT applied
+- **Q3, at the end:** "Not everything that flows one way is a transfer, though. A parent up at three in the morning isn't paying for something; the giving is part of what makes the bond. If the people inside would say that counting misses the point, take that seriously. Then check who's saying it, because "it's a labor of love" is also what people hear right before they don't get paid."
+- **Q5, after "potentially changed":** "Potentially, not easily. Other things get built on top of built things, sometimes by accident, and some things people make, like a promise or a shared history, can't be unmade. So ask what would have to move if this did."
+- **Closing step, after its first paragraph:** "First check that you're arguing about the same thing. Two people can use one word, like "fair" or "safe" or "works," and each be right by their own measure, and no amount of evidence for one will move the other. Look for a fact that would count for both of them."
+- **Closing step, at the end:** "And now and then, getting the fact breaks the thing. Orpheus could find out whether Eurydice was behind him just by looking. Some trust is like that. Then the question isn't what would settle it, but whether you can go on without settling it, and who pays if you're wrong."
+
+Limits: six texts, two readers, both models; no sentence here has been tested in writing.
