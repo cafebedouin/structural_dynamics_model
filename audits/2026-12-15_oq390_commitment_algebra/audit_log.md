@@ -8,3 +8,6 @@ labels do not exist yet at this point
 ## Rater B (sonnet) labels landed 2026-12-15T11:06:04Z, analysis NOT run
 99071ffe32bcb1e7f35e0da4fc4df393  audits/2026-12-15_oq390_commitment_algebra/labels_B.tsv
 Rater's own caveat: less deliberation per row in later part01/part02 rows; near-duplicates coded quickly; continuity, locus and suspicion hardest.
+
+## Rater A (opus) labels landed 2026-12-15T11:08:58Z, analysis NOT run
+c2c9f84d99d89bef0777273134a50679  audits/2026-12-15_oq390_commitment_algebra/labels_A.tsv
