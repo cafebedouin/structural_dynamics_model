@@ -20,3 +20,10 @@ f11faa6c59914da61d63d68931fe057a  python/audits/oq390_outside_seat.py
 a4c67da42dd056a155b9b0b08289b1c3  audits/2026-12-15_oq390_commitment_algebra/seat/code.txt
 b6fd49d35ed5c2ae2aaffd7a885dd125  audits/2026-12-15_oq390_commitment_algebra/seat/discover.txt
 0821f6602de4120cb3bc7e5ea869f90d  audits/2026-12-15_oq390_commitment_algebra/seat/rate.txt
+
+## Commutation arm frozen 2026-12-15T11:22:04Z HEAD b7113bb56; only name counts computed so far
+59e045e134cf968122a25b327e247a67  audits/2026-12-15_oq390_commitment_algebra/ADDENDUM_commutation.md
+03ce3b2db95be0b137d4c6849f356738  python/audits/oq390_commutation.py
+dd3ea16b390c6d63502b6925ef933a81  /tmp/claude-1000/s/973771623783/scratchpad/seat/brief.txt
+958f4b2ef0f8a5c90ae47349f5a1071d  /tmp/claude-1000/s/973771623783/scratchpad/seat/brief/BRIEF.md
+36e0410f9585d8d4f44c11c006632e2e  /tmp/claude-1000/s/973771623783/scratchpad/seat/brief/case.md
