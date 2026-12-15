@@ -75,3 +75,12 @@ dc58cfe91b04c7a9417386c674f235c8  audits/2026-12-15_oq390_commitment_algebra/wor
 b5c0b410a8b1209263b3583f888acf90  audits/2026-12-15_oq390_commitment_algebra/world/records_1.txt
 2d757e3e7f118121e2650a4bbd0b0f5f  audits/2026-12-15_oq390_commitment_algebra/world/records_2.txt
 fa18c0483732a225b606b1544221a1a6  python/audits/oq390_world_label.py
+
+## World labels and gets/pays answers landed 2026-12-15T15:49:38Z, no role split run
+41294c84ebdbefe6e5ed13e10aeac205  audits/2026-12-15_oq390_commitment_algebra/world/gets_opus.tsv
+4614debfda5673b02a797eb2355d137e  audits/2026-12-15_oq390_commitment_algebra/world/gets_sonnet.tsv
+65a2bcddb3e7eb5373260d52eabbdf80  audits/2026-12-15_oq390_commitment_algebra/world/gets_subq.tsv
+7246da502eab9959dab983d73d1564c9  audits/2026-12-15_oq390_commitment_algebra/world/label_opus.tsv
+7ed118fb07afb78c6862e24173b2307c  audits/2026-12-15_oq390_commitment_algebra/world/label_sonnet.tsv
+ecef733f832d3be127433c9f91ab3d08  audits/2026-12-15_oq390_commitment_algebra/world/label_subq.tsv
+fa18c0483732a225b606b1544221a1a6  python/audits/oq390_world_label.py
