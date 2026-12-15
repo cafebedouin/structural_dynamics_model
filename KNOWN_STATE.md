@@ -45,6 +45,16 @@ End-of-Session Documentation Review), not in CLAUDE.md.
 
 ---
 
+## 2026-12-15 — [tripwire] The 1005-seed pool's text states roles and metrics: any cross-model agreement on it owes a clean-stratum read (OQ-390)
+**Files:** prolog/kernels/rebuild_2026-06-13/never_generated_seeds.json, python/audits/oq390_swap_algebra.py, python/audits/oq390_commutation.py
+**Tier:** tripwire
+
+Many seeds' `summary` / `expected_structural_delta` name types, extraction or suppression, literal ε ranges, and who "enters the
+victim set". Every model leg was authored from that text, so agreement between legs can be passthrough. In OQ-390 commitment axes
+predicted held-out contests for all three raters on all seeds and for one of three on clean seeds. Use `oq390_swap_algebra.LEAK` for
+metric claims and `oq390_commutation.ROLE` for role claims, and report both strata. Evidence:
+`audits/2026-12-15_oq390_commitment_algebra/WRITEUP.md`.
+
 ## 2026-12-07 — [landed] HANDOFF: SubQ Savant 1.4 leg (`testsets_subq/`) IN FLIGHT — direct API, streaming; free window ends 2026-12-13
 **Files:** agent/run_no_scope_stealth.py, docs/technical/bulk_corpus_generation.md, python/shared/corpus_legs.py, python/module_boundary_check.py, python/corpus_census_check.py
 **Tier:** landed

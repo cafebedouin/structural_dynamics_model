@@ -19598,7 +19598,7 @@ it should be bought now.
 
 **Ω-type:** Ω_E (pre-registered measurement on data already on disk), with an Ω_C rider on what a displacement is a displacement OF.
 
-**Status:** investigating — minted 2026-12-15 from an operator conversation reading the repo through Tao's *Six Math Essentials*.
+**Status:** partial — first pass executed 2026-12-15 (`audits/2026-12-15_oq390_commitment_algebra/WRITEUP.md`); minted the same day from an operator conversation reading the repo through Tao's *Six Math Essentials*.
 **Priority:** 2
 **Deps:** splits_from OQ-380
 **Files:** `python/audits/oq390_swap_algebra.py`, `python/audits/oq390_recon_partition.py`, `audits/2026-12-15_oq390_commitment_algebra/`
@@ -19617,9 +19617,15 @@ nearly rank 1, so it holds little observer information beyond ε.
 effect the same sign across domains (an operator) or does it flip (seat-dependent)? (T3) Does a hybrid reading land
 between its poles, or pay a toll? Outcomes are fixed in `PREREGISTRATION.md`.
 
-**What it changes.** A pass licenses treating commitments as operators and asking whether they compose, reverse and
-commute; a fail says each contest has local geometry. **Next, only on a pass:** regenerate a small seed set with
-`expected_structural_delta` removed. That is a generation spend and needs the operator's go.
+**Result.** T1 is RATER-DEPENDENT (two of three raters fail on clean seeds) and T3 is UNDETERMINED; no axis is an operator on
+the clean stratum. Four axes proposed by the SubQ seat from anonymous numbers pass on held-out contests, narrowly on ε.
+Swapping the reading flips a same-named party between payer and beneficiary well above the redraw floor.
+
+**Next, in order.** (1) For a few dozen contests, write down what EVERY reading accepts: without it "swap one commitment, hold
+the rest" is undefined. What counts as shared is a seat's judgement, so the operator rules on a sample first. (2) Another vendor
+codes the same frozen `seat_axes.json`. (3) Label each record as describing the arrangement its reading wants or condemns, with
+the stakeholder table hidden, and rerun the flip test. Regenerating seeds without `expected_structural_delta` waits on (2) and is
+a spend that needs the operator's go.
 
 ---
 

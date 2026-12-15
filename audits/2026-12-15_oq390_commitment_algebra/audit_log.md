@@ -34,3 +34,16 @@ BUG (found on reading output): P2's bootstrap merged duplicated contests, so one
 1c604f9302ff7d133c7e88154301a617  audits/2026-12-15_oq390_commitment_algebra/labels_C.tsv
 67612b301149dd4e942923d2e94dc74c  audits/2026-12-15_oq390_commitment_algebra/seat_axes.json
 f11faa6c59914da61d63d68931fe057a  python/audits/oq390_outside_seat.py
+prior-art grep (seed text | prompt leak | lexical | shared vocabulary) in build_discipline.md: 0 lines
+run seat analysis done; CLOSE HEAD 12d2da230e5a9544ce1ba68a5203e5c408f98708 2026-12-15T11:55:10Z
+commits between open and close:
+12d2da230 cafebedouin OQ-390: SubQ ratings and its four proposed axes frozen before held-out coding
+d74ea3587 cafebedouin OQ-390: Grok seat's approach and its replicated-support test
+9b0fd7371 cafebedouin OQ-390: reading-vs-model test proposed by the Gemini and SubQ seats
+f4619c7fd cafebedouin OQ-390: commutation run, P2 interval repair, inside seats and SubQ approach
+e98b7ecf5 cafebedouin OQ-390: observer x commitment commutation arm frozen before any role comparison; neutral brief for the seats
+b7113bb56 cafebedouin OQ-390: outside-seat addendum, prompts and analysis frozen before any SubQ call
+bfa0bcc07 cafebedouin OQ-390: frozen analysis run on raters A and B (raw output)
+7d0bb5ec9 cafebedouin OQ-390: rater A labels frozen, analysis not yet run
+27f736667 cafebedouin OQ-390: rater B labels frozen, analysis not yet run
+4d0a560f7 cafebedouin OQ-390 minted; commitment-algebra prereg, instrument and label sheet frozen before any label exists
