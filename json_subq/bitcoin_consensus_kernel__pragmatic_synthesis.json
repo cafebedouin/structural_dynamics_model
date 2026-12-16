@@ -1,0 +1,367 @@
+{
+  "header": {
+    "constraint_id": "bitcoin_consensus_kernel__pragmatic_synthesis",
+    "version": "1.0",
+    "generated_date": "2026-08-05",
+    "status": "ACTIVE",
+    "story_uid": "07b5f2ec-5367-41d6-9e0b-81019e856084"
+  },
+  "base_properties": {
+    "extractiveness": 0.35,
+    "suppression": 0.45,
+    "theater_ratio": 0.4,
+    "accessibility_collapse": 0.65,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Layered Ossification: Base-Layer Monetary Immutability with Upper-Layer Innovation",
+    "topic_domain": "cryptoeconomics/monetary systems/distributed consensus",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "long_term_holders",
+      "layer_service_operators",
+      "custodial_platforms"
+    ],
+    "victims": [
+      "self_custody_users",
+      "hard_money_maximalists",
+      "base_layer_scaling_advocates"
+    ],
+    "vindicated_propositions": [
+      "credible_monetary_policy",
+      "layered_scalability_thesis"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "base_layer_maintainers",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Review and merge changes to the reference implementation, run the proposal process, and repeatedly answer the boundary question: is this a kernel violation? They administer the norm without owning the coins; their authority is reputation plus the standing threat that node operators will refuse to run what they merge. Leaving the project is possible, but the norm they administer constrains them as much as anyone."
+    },
+    {
+      "name": "full_node_operators",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Run validating nodes that reject any block violating the consensus rules. They are the actual enforcement machinery of base-layer immutability and can refuse an upgrade that maintainers and miners both want, as the block-size conflict demonstrated. Their exit is mobile: they can stop validating, but the cost is losing their own verification. They carry bandwidth, storage, and attention costs."
+    },
+    {
+      "name": "mining_pools",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Order transactions, signal readiness for upgrades, and collect issuance and fees. They administer part of the arrangement and collect from it, but the segregation pushes fee revenue toward layers they do not operate, and their leverage over the base layer has repeatedly proven weaker than they believed. Exiting means pointing hashpower elsewhere, which has been costly and unsuccessful as a governance strategy."
+    },
+    {
+      "name": "long_term_holders",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Hold bitcoin as a monetary claim and collect the credible-scarcity premium the immutability half produces. They do not run the arrangement and mostly do not validate it, but they are its principal financial beneficiary. They are mobile, since selling is easy, which is precisely why the arrangement must keep convincing them."
+    },
+    {
+      "name": "layer_service_operators",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Build and run Lightning service providers, sidechain federations, wallet backends, and other upper-layer infrastructure. The norm authorizes them to innovate without winning a monetary argument, and they collect fees and float from the activity that base-layer settlement rationing pushes upward. Their exit is mobile: they could build elsewhere, but only this chain carries the monetary premium they are serving."
+    },
+    {
+      "name": "custodial_platforms",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Exchanges, fund custodians, and wrapped-asset issuers hold coins for users who find self-custody on layers difficult. They collect float and custody fees from exactly the users the arrangement pushes upward, and they sit inside national regulation, which makes their exit constrained rather than mobile. They benefit from the norm while remaining structurally dependent on staying politically acceptable."
+    },
+    {
+      "name": "self_custody_users",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Hold their own keys and therefore must deal with the base layer or with trust-minimized layers directly: paying on-chain fees, opening and rebalancing channels, managing liquidity, or running sidechain nodes. They bear the settlement rationing and the operational burden the segregation produces. Going back to custody is always available and always a downgrade, which is what makes the exit constrained rather than open."
+    },
+    {
+      "name": "hard_money_maximalists",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Hold bitcoin and read the founding document as a covenant. They pay in the currency the arrangement actually charges them: the base layer changed anyway (segwit, taproot, inscriptions) while they were told it could not, and layers they regard as not-bitcoin are legitimized as the site of innovation. They can fork, sell, or stay and keep policing the boundary; the forks lost."
+    },
+    {
+      "name": "base_layer_scaling_advocates",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Want the base layer itself to scale and improve through larger blocks, covenants, or better scripting, and find the program structurally foreclosed by the claim that innovation belongs upstairs. They pay in foreclosed engineering effort and in dependence on layers they consider less secure. They can leave, work on layers they did not want, or keep proposing changes the norm routes to rejection."
+    },
+    {
+      "name": "non_validating_users",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Use bitcoin through wallets, exchanges, and layer apps without running a node or taking part in the social consensus that decides what a kernel violation is. They would have a great deal to say about custody risk, fees, and what the base layer is for, but the conversation is conducted by validating nodes, maintainers, and miners. Leaving means leaving the money; staying means accepting rules they had no part in setting."
+    },
+    {
+      "name": "protocol_economists",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Study the arrangement from outside, on monetary credibility, layer economics, and governance dynamics, and can name the extraction pattern without bearing it or collecting it. They are not inside the constraint's causal loop: their time horizon is generational and their exit is analytical."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Gives a monetary network one rule for where change is legitimate: upgrade the software above the money, never the money itself. It solves the collective-action problem of a protocol that must be both maintainable and credibly fixed.",
+    "transfer_function": "Moves activity, risk, and rent upward: on-chain settlement is rationed, so fees, liquidity burden, custody risk, and layer service charges flow from ordinary holders to miners, layer operators, and custodial platforms, while the monetary premium flows to holders. The base layer transfers nothing new, which is the point.",
+    "absent_voices": "Users who never run a node, and holders who only ever touch bitcoin through a custodial wrapper, have no seat in the social consensus that decides what counts as a kernel violation, though they bear the consequences. Hard-money maximalists and base-layer scaling advocates are present but structurally outvoted.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Without the norm, every cycle would reopen issuance and the supply cap, chain splits would be routine rather than exceptional, and the layer ecosystem would lose its legitimacy anchor, since layers are justified precisely by not touching the base. The seats that collect from the arrangement (holders, layer operators, custodians) would have to renegotiate their positions. The minority forks of the block-size conflict are a small-scale preview.",
+    "founding_problem": "A monetary network has to change its software, for bugs, cryptography, and capacity, while its unit of account must not change. Early Bitcoin had no rule distinguishing the two, so every upgrade proposal was also a potential monetary crisis.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Base-layer maintainers attest the problem is live, and there is corroboration from outside the benefiting set: the 2015-2017 block-size conflict ended with the attempted base-layer change losing to node and user consensus, and the chains that did change the base (BCH, BSV) lost monetary premium to the unchanged one. Maximalists and utility advocates both attest the problem is live while disputing whether this arrangement solves it: maximalists say the base changed anyway, utility advocates say the money is protected at the cost of the network."
+  },
+  "interval": {
+    "start": 0,
+    "end": 20
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.12
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 4,
+      "value": 0.18
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 8,
+      "value": 0.22
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.27
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 16,
+      "value": 0.32
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.35
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.1
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 4,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 8,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.33
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 16,
+      "value": 0.37
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.25
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 4,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 8,
+      "value": 0.62
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 16,
+      "value": 0.46
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.45
+    }
+  ],
+  "commentary": {
+    "narrative_context": "A reading of the bitcoin consensus kernel in which the immutable kernel is the monetary invariant set (issuance schedule, supply cap, difficulty adjustment), while everything above it, including non-monetary base-layer consensus changes and the whole layer ecosystem, is a legitimate site of innovation. The coordination function is real: a monetary network must change its software and must not change its money, and the norm gives developers and holders a shared answer to which is which. The extraction is real too: segregating immutability from flexibility displaces activity, risk, and rent upward into layers that are often custodial, while leaving the ideological claims of both poles unsatisfiable. On the expected structural delta: the manifest predicted a low-extractiveness scaffold. I find no sunset clause and no transitional justification, since the reading presents the arrangement as a permanent steady state, so scaffold is not structurally supported here; the authored claim is tangled_rope with low-to-moderate extraction.",
+    "key_agents": [
+      "base_layer_maintainers: administer the boundary question (organized/constrained)",
+      "full_node_operators: enforce base-layer immutability (organized/mobile)",
+      "mining_pools: signal upgrades and collect issuance (organized/constrained)",
+      "long_term_holders: collect the scarcity premium (powerful/mobile)",
+      "layer_service_operators: authorized to innovate above the base (organized/mobile)",
+      "custodial_platforms: hold coins for users pushed upward (institutional/constrained)",
+      "self_custody_users: bear settlement rationing and liquidity burden (moderate/constrained)",
+      "hard_money_maximalists: pay in unfulfilled covenant claims (moderate/constrained)",
+      "base_layer_scaling_advocates: pay in foreclosed engineering programs (moderate/constrained)",
+      "non_validating_users: excluded from the consensus conversation (powerless/trapped)",
+      "protocol_economists: analytical observer (analytical/analytical)"
+    ],
+    "logic_rationale": "Extractiveness is authored low-to-moderate (0.35 at interval end) because the base-layer monetary rules really have held for more than a decade while the layer space absorbed change, so the coordination half is genuine and cheap. It is not near zero because the segregation shifts real costs: settlement capacity is rationed, layer liquidity and custody become the default for ordinary users, and the seats that operate layers collect fees on activity they did not have to win a monetary argument to serve. Suppression is 0.45 and the suppression_requirement series is deliberately cyclical rather than monotone: it peaks at the block-size conflict, when the norm was being decided and both camps applied maximum pressure, then declines as the norm settled into precedent. Theater is 0.40 and rising: 'the base layer cannot change' is asserted while soft forks do change consensus rules, and the boundary between 'monetary' and 'not monetary' is drawn by the maintainers who also review the proposals. Accessibility collapse is 0.65, since a fork is legal but the network effect is devastating, as the minority forks showed. Resistance is 0.55: maximalists resist layer legitimacy, utility advocates resist ossification, and both are structurally outvoted. The three series share one time grid so every metric is authored at every examined point.",
+    "perspectival_gap": "From the maintainer and node-operator seats this is a working constitutional settlement: a rule set that survived a civil war plus an ecosystem that keeps shipping. From the layer-operator and custodial seats it is an authorization to build where the base layer cannot say no. From the self-custody user seat it is a rationing mechanism: every layer either takes custody risk or demands liquidity management. From the maximalist and base-layer-scaling seats it is a loss on both axes at once, since the base changed anyway and the money stayed fixed. The engine computes these divergences from the structural data; the authored claim does not adjudicate between them.",
+    "directionality_logic": "Long-term holders, layer service operators, and custodial platforms collect: scarcity credibility, layer fee revenue, and float respectively, so they sit toward the beneficiary end. Self-custody users, hard-money maximalists, and base-layer scaling advocates pay in fees, custody risk, and foreclosed programs, so they sit toward the target end. Non-validating users are excluded rather than coordinated: they use the system without a seat in the conversation that defines the kernel. 'Ideological coherence' appears in the expected structural delta as the victim, but a proposition cannot hold a directionality value; the cost lands on the two ideological payer seats, and I have represented it that way rather than listing a non-agent as a victim.",
+    "mandatrophy_analysis": "The founding problem, how to change a monetary network without changing its money, is live, and the constraint's mandate has not outlived it, so mandatrophy_resolved is not declared. The piton risk is real but not realized: theater_ratio rises to 0.40 because the immutability claim is partly performative (base-layer consensus rules do change) and the layer-innovation claim is partly performative (a large share of layer activity is custodial). The classification that prevents mislabeling: pure rope would erase the asymmetric displacement of risk to users and rent to layer operators; pure snare would erase that the monetary base has in fact held and that participation is not coerced. Tangled rope is the honest hybrid, and if the custodial share of layer activity keeps growing the theater ratio will carry it toward piton on its own.",
+    "kernel_context": "Kernel: bitcoin_consensus_kernel. This story is the pragmatic_synthesis reading: the kernel is the monetary invariant set, and legitimacy for change is decided by whether a proposal touches it. The maximalist_reading locates the kernel in the founding text's covenant and treats any base-layer change as a founding violation; the utility_reading locates it in the minimum viable consensus mechanism and treats iterative improvement, including at the base, as the point. The disagreement is located on the boundary question of which base-layer parameters are kernel, and each reading moves a different set of agents into the victim position: maximalists make layer operators beneficiaries of heresy, utility advocates make base-layer developers the suppressed party, and this reading splits the difference and satisfies neither."
+  },
+  "omegas": [
+    {
+      "id": "kernel_boundary_location",
+      "question": "Where does the kernel boundary sit: the founding text as covenant, the monetary invariant set, or the minimum viable consensus mechanism?",
+      "resolution_mechanism": "Cross-reading comparison: classify the same historical events (segwit, taproot, inscriptions, covenant proposals, the block-size attempt) under each reading and test which reading stays internally consistent; check which changes actually produced consensus splits.",
+      "impact": "This story is one reading (pragmatic_synthesis) of the bitcoin_consensus_kernel. Under the maximalist_reading the base layer changed and this constraint's immutability claim understates extractiveness; under the utility_reading the base is over-ossified and the cost falls on all users, not only the ideological payers. The classification of the same events differs by reading, not by evidence.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer-axis disagreement about where the bitcoin consensus kernel boundary sits."
+    },
+    {
+      "id": "layer_trust_minimization",
+      "question": "Do the upper layers that absorb innovation actually preserve the base layer's guarantees, or do they reintroduce the trusted third parties the base was built to remove?",
+      "resolution_mechanism": "Measure the share of layer activity that is trust-minimized (self-custodial channels, sidechains with verifiable exits) versus custodial (exchange balances, fund shares, wrapped assets).",
+      "impact": "If most layer activity is custodial, the 'innovation without kernel violation' claim is empirically false: kernel guarantees leak at the boundary and the authored extractiveness is understated.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether layer innovation preserves or smuggles around base-layer guarantees."
+    },
+    {
+      "id": "immutability_as_social_fact",
+      "question": "Is base-layer monetary immutability a natural limit that no one can change, or a maintained social norm enforced by node operators, miners, and holders who could in principle coordinate a change?",
+      "resolution_mechanism": "Counterfactual: test whether a sufficiently coordinated coalition of hashpower plus major exchanges could change issuance. The block-size conflict is the closest historical probe, since coordinated hashpower majority failed against node and user consensus.",
+      "impact": "If it is a maintained norm rather than a natural limit, the constraint requires active enforcement and its extractiveness includes enforcement costs borne by users; if it is a natural limit, the extraction is near zero and the claim approaches mountain.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Natural limit versus socially maintained immutability at the base layer."
+    },
+    {
+      "id": "ideological_coherence_cost",
+      "question": "Who actually bears the cost of the synthesis: is 'ideological coherence' a real cost to identifiable agents, or a rhetorical casualty with no seat?",
+      "resolution_mechanism": "Track exit behavior: do maximalists and base-layer scaling advocates leave (sell, fork, disengage) or stay and pay? Fork exits (BCH, BSV) are observable measures.",
+      "impact": "If they exit rather than pay, the victim set is smaller than authored and extractiveness drops; if they stay and pay, the cost is real and the measured suppression is lower than the effective suppression they experience.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether ideological coherence is a borne cost with identifiable seats."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "bitcoin_consensus_kernel__maximalist_reading",
+      "bitcoin_consensus_kernel__utility_reading"
+    ],
+    "dual_formulation_note": "Constraint family decomposition of the bitcoin_consensus_kernel: maximalist_reading, pragmatic_synthesis (this story), and utility_reading locate the kernel in the founding covenant, the monetary invariant set, and the minimum viable consensus mechanism respectively. Same referent, different epsilon: each reading counts a different set of costs as attributable to the arrangement, so they are separate constraints rather than one constraint with a measurement parameter."
+  },
+  "gain_flow": "layer_service_operators",
+  "fixing_cost": "prohibitive",
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "maximalist_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "utility_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "monetary_invariants_are_the_kernel_boundary",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      },
+      {
+        "atom": "layer_innovation_preserves_kernel_guarantees",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "base_layer_nonmonetary_change_is_not_kernel_violation",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      }
+    ],
+    "reference_frame": "base_ossified_layered_innovation_framework",
+    "drift_state": {
+      "moment": "post_inscription_custodial_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

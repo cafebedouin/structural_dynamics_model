@@ -1,0 +1,343 @@
+{
+  "header": {
+    "constraint_id": "dsm_taxonomy_kernel__biomedical_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-04",
+    "status": "ACTIVE",
+    "measurement_id_prefix": "dsm_taxonomy_biomedical",
+    "story_uid": "3f86d138-072d-4eb2-a423-936b6bd6c18d"
+  },
+  "base_properties": {
+    "extractiveness": 0.62,
+    "suppression": 0.7,
+    "theater_ratio": 0.38,
+    "accessibility_collapse": 0.6,
+    "resistance": 0.58,
+    "claimed_type": "tangled_rope",
+    "human_readable": "DSM Diagnostic Taxonomy as Neurobiological Disease Classification",
+    "topic_domain": "medical/psychiatric/epistemic",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "psychiatric_profession",
+      "pharmaceutical_industry",
+      "third_party_payers",
+      "behavioral_conformity_institutions"
+    ],
+    "victims": [
+      "diagnosed_patients",
+      "civilly_committed_patients"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "psychiatric_profession",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Owns and revises the DSM through appointed task forces and work groups, certifies training, and holds the clinical authority that courts and insurers defer to. Every code supports reimbursement, hospital privileges, expert testimony, and research funding. Individual clinicians mostly want to help patients; the profession as a seat collects the jurisdiction and cannot exit the classification it administers."
+    },
+    {
+      "name": "pharmaceutical_industry",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Each approved indication tied to a category opens a market, and each broadened threshold expands it. Manufacturers fund trials, professional education, and patient advocacy, and can shift investment across indications and jurisdictions. They do not own the text, but they are the seat that converts its categories into revenue."
+    },
+    {
+      "name": "third_party_payers",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Use the codes to decide what is medically necessary, what is covered, and what is paid. The classification gives them administrative legibility and a cost-control vocabulary; it also obligates coverage and forces payment for treatments the categories authorize. They cannot leave the vocabulary without a replacement."
+    },
+    {
+      "name": "behavioral_conformity_institutions",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Courts, schools, employers, and prisons use diagnosis to sort, excuse, punish, accommodate, or manage people: competence assessments, accommodation requests, discipline decisions, custody classification. They gain legibility and a way to route responsibility to the treatment system, and they bear little cost when a category is wrong."
+    },
+    {
+      "name": "diagnosed_patients",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Anyone meeting threshold criteria. The diagnosis can unlock treatment, insurance, accommodation, identity, and community, and it also enters a durable record that follows them into custody decisions, child welfare, employment, and insurance. They rarely choose the category they receive and cannot usually remove it; refusal of treatment can itself be recorded as evidence of illness."
+    },
+    {
+      "name": "civilly_committed_patients",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Held under civil commitment statutes on the basis of a diagnosis plus a dangerousness or capacity finding, decided in a hearing where the treating experts are usually the petitioners. They bear detention, involuntary medication, and the presumption that contesting the diagnosis is a symptom. Exit depends on convincing the same institution that holds them."
+    },
+    {
+      "name": "neurobiology_research_community",
+      "role": "observer",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Tests whether the categories have neural, genetic, or physiological referents. Funding, publication, and careers are organized around the categories even when findings cut across them. The community can analyze the structure without owning it and without bearing the clinical consequences of its errors."
+    },
+    {
+      "name": "survivor_and_disability_advocacy",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "People who have been diagnosed, detained, or medicated, and their organizations. They contest the disease framing, the coercion, and the thresholds, and they hold seats only in invited public-comment roles with no vote over the text. Their objections are recorded and then adjudicated by the profession that owns the categories."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Provides one shared vocabulary across clinicians, researchers, courts, and payers: a symptom presentation can be communicated, matched to a treatment or trial, billed, and studied in aggregate. Without some common classification, clinical communication and treatment comparison do not compose across sites.",
+    "transfer_function": "Moves authority over the definition of mental disorder to the professional association that owns the text; moves money from patients and payers to clinicians and manufacturers through the treatments each category authorizes; moves liberty from people meeting criteria to custodial and treatment institutions under civil commitment.",
+    "absent_voices": "People who meet criteria but have no vote on the text: civilly committed patients, people harmed by medication or by a wrong diagnosis, and disability or survivor advocates. Task forces are dominated by academic psychiatry, and a large share of members have disclosed industry ties; the objecting seats are heard in public comment and then overruled by the owners of the document.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the DSM vanished overnight, billing, clinical trials, commitment hearings, disability determinations, and licensing exams would lose their operative vocabulary. The disease-identification function would re-form around the ICD or a successor within months; the coercive and commercial functions would re-attach to whatever codes replaced it rather than disappear. What would rearrange is the distribution of authority and revenue, not the underlying need for classification.",
+    "founding_problem": "Early twentieth-century psychiatry had no agreed vocabulary: 'insanity' served legal administration, outcome comparisons were impossible across hospitals, and treatment was matched to institutional habit rather than to illness. An operational, communicable classification was built to make diagnosis reliable, research comparable, and treatment mappable to illness.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "The origin is attested by independent historians and sociologists of medicine, not by the owning profession. The reliability half is corroborated by methodologists who replicated the field-trial kappa results. The status of the validity half is corroborated outside the commercial beneficiaries by the National Institute of Mental Health's 2013 statement that DSM categories lack validity as disease entities and its launch of RDoC, and by cross-disorder findings from non-industry-funded genomics consortia; survivor testimony corroborates the harm half. No independent source attests that the categories are validated neurobiological disease entities."
+  },
+  "gain_flow": "psychiatric_profession",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 1980,
+    "end": 2024
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1980,
+      "value": 0.46
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1987,
+      "value": 0.49
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1994,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2000,
+      "value": 0.56
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2013,
+      "value": 0.59
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2019,
+      "value": 0.61
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2024,
+      "value": 0.62
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1980,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1987,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1994,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2000,
+      "value": 0.32
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2013,
+      "value": 0.36
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2019,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2024,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1980,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1987,
+      "value": 0.57
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1994,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2000,
+      "value": 0.61
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2013,
+      "value": 0.66
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2019,
+      "value": 0.68
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2024,
+      "value": 0.7
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The DSM is the operative classification of mental disorder in US clinical practice, research, billing, civil commitment, and disability determination. This story is the biomedical reading of that arrangement: the categories are taken to name objective neurobiological disease entities that empirical research can discover, so the classification is a genuine coordination device whose defects are measurement errors to be corrected by better science. Read by its own lights, the arrangement still shows an asymmetric structure that the reading does not dissolve: a professional association owns the text and the authority to revise it, manufacturers get an indication market for every category and threshold, payers get an administrative vocabulary, and courts, schools, and employers get a sorting device. People who meet criteria carry the other side: stigma, medication exposure, a durable record, and, under civil commitment, loss of liberty. The authored metrics describe that operation; they are not tuned to the reading's hope for it.",
+    "key_agents": [
+      "psychiatric_profession: agenda setter (institutional/constrained) â owns and revises the text, collects jurisdiction and reimbursement",
+      "pharmaceutical_industry: beneficiary (powerful/mobile) â converts categories and thresholds into indication markets",
+      "third_party_payers: beneficiary (institutional/constrained) â gains billing and medical-necessity legibility",
+      "behavioral_conformity_institutions: beneficiary (institutional/mobile) â gains sorting and management legibility",
+      "diagnosed_patients: primary target (moderate/constrained) â bears stigma, medication, and the record",
+      "civilly_committed_patients: primary target (powerless/trapped) â bears the coercive core",
+      "neurobiology_research_community: analytical participant (organized/analytical) â tests whether the categories refer",
+      "survivor_and_disability_advocacy: excluded (organized/constrained) â objects without authority over the text"
+    ],
+    "logic_rationale": "The claimed type is tangled_rope: the same text that lets a clinician match a presentation to an effective treatment also authorizes a hold, and one structure carries both. Extractiveness is 0.62 at the end of the interval: substantial, because the categories create transfers the patient does not consent to (medication, detention, capacity loss) and rents (indications, billing), but not total, because much clinical work is genuinely wanted and some treatments work. Suppression is 0.70 and is a raw structural property: civil commitment, involuntary medication, guardianship, and the administrative consequences of a record are coercive whoever administers them. Theater is 0.38: the revision process does real empirical work, but a substantial and growing share of its activity is consensus management, conflict-of-interest administration, and maintenance of categories whose validity is unresolved. Accessibility collapse is 0.60: alternatives exist (ICD, dimensional and research-domain matrices, phenomenological diagnosis), but none is usable where the DSM is load-bearing. Resistance is 0.58: survivors, critical clinicians, and some researchers contest it, and the reading treats much of that resistance as a demand for validity rather than a rejection of classification. Measurements run on one shared grid from the 1980 operational turn to 2024; suppression_requirement is tracked because enforcement capacity genuinely changed across the interval (outpatient commitment statutes, mental health courts, crisis teams, school threat assessment), not merely because extraction did.",
+    "perspectival_gap": "From the profession's seat the classification is a hard-won scientific instrument and an ethical necessity; from the committed patient's seat the same text is the warrant for detention and forced medication; from the manufacturer's seat it is a pipeline; from the payer's seat a cost-control vocabulary; from the court's seat a way to route responsibility into the treatment system. The reading's claim that the categories refer to disease entities does not by itself change what any of those seats experiences, which is why seat divergence has to be computed from the structure rather than settled by the claim.",
+    "directionality_logic": "Beneficiaries sit toward the subsidized end: the profession (authority, reimbursement), manufacturers (indication markets), payers (legibility), and conformity institutions (sorting) all collect from the arrangement without bearing its costs. The diagnosed and the committed sit toward the target end: they pay, and the committed seat sits nearest full target because exit is closed and the time horizon is a life. The research community is close to symmetric: it gains a fundable structure and bears the burden of unvalidated categories. Advocacy organizations are excluded rather than targeted: their objection is recorded, but they have no standing over the text.",
+    "mandatrophy_analysis": "Mandatrophy here would be certifying the arrangement as either pure rope (real coordination, extraction incidental) or pure snare (coordination story as cover). The tangled_rope claim keeps both because the evidence keeps both: treatment response and heritability are hard to explain if the categories are pure artifacts, and coercion, rent flow, and unresolved validity are hard to explain if they are pure coordination. The R5 genealogy is the guard: the founding problem had a reliability half, largely solved, and a validity half, not solved; if the founding problem were declared dead while the arrangement kept rearranging billing, liberty, and research, that mismatch would flag capture. It is declared live, and the corroboration is external to the commercial beneficiaries, so the declaration is not self-serving.",
+    "kernel_context": "This constraint is one reading of the kernel dsm_taxonomy_kernel: the biomedical_reading. The kernel is the DSM's authority to define mental disorder; this reading locates the kernel's meaning in the referential claim that the categories name neurobiological disease entities discoverable by research. Sibling readings are dsm_taxonomy_kernel__critical_psychiatry_reading and dsm_taxonomy_kernel__neurodiversity_reading. The disagreement is located at the referent of 'category' and at the victim set, not at the existence or the machinery of the apparatus."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where is the disagreement among the readings of the dsm_taxonomy_kernel located structurally, and does the location change the victim set?",
+      "resolution_mechanism": "Hold the apparatus fixed and vary only the referent of 'category' across the readings; compare the resulting beneficiary and victim sets and the epsilon each reading assigns to the same standing arrangement.",
+      "impact": "If the disagreement is only about the referent, the readings are measurement variants over one constraint and the family decomposition plus per-reading epsilon comparison is the correct representation. If the victim sets differ structurally (all who meet criteria versus those harmed by the drug market versus those whose variation is pathologized), the readings are distinct constraints and must not be averaged.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Locates this reading's disagreement with sibling readings at the category referent and the victim set."
+    },
+    {
+      "id": "biomarker_referential_validity",
+      "question": "Do any DSM categories have established neurobiological referents that survive out-of-sample testing?",
+      "resolution_mechanism": "Systematic review of biomarker, neuroimaging, genetic, and treatment-response findings per category with preregistered replication; the RDoC and HiTOP matrices supply the comparison structure.",
+      "impact": "Established referents would support the reading's premise and make the measured extraction transitional; repeated failure would leave the categories as administrative conveniences and move the patient seats toward the extraction-dominated end.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether DSM categories refer to discoverable neurobiological entities."
+    },
+    {
+      "id": "coercion_justification",
+      "question": "Is the coercive component (civil commitment, involuntary medication, guardianship) justified by capacity impairment and net benefit, or does it primarily serve institutional convenience?",
+      "resolution_mechanism": "Randomized or quasi-experimental comparison of involuntary treatment with supported decision-making alternatives, measured on patient outcomes and on liberty.",
+      "impact": "If justified, the suppression is a defensible harm-reduction component of a coordination constraint; if not, the powerless seat's classification is governed by extraction rather than coordination.",
+      "confidence": "low",
+      "type_class": "preference",
+      "description": "Whether the coercion is a justified protection or an extraction."
+    },
+    {
+      "id": "category_expansion_driver",
+      "question": "What drives the expansion of categories and thresholds over the interval: discovery, reimbursement, or market incentives?",
+      "resolution_mechanism": "Audit each new or broadened category's evidentiary basis against its financial beneficiaries, together with disclosure of task-force members' industry ties.",
+      "impact": "If expansion tracks market and reimbursement incentives more than discovery, the classification's beneficiaries are capturing the text and the reading's coordination account is undermined.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether category expansion tracks discovery or market incentives."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "information_standard"
+  },
+  "network": {
+    "affects_constraints": [
+      "dsm_taxonomy_kernel__critical_psychiatry_reading",
+      "dsm_taxonomy_kernel__neurodiversity_reading"
+    ],
+    "dual_formulation_note": "Family member of dsm_taxonomy_kernel; the reading decomposition is recorded in commentary.kernel_context and in the kernel_reading_location omega."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "expertise",
+    "interpretation_layer_present": true,
+    "reference_frame": "empirical_disease_entity_framework",
+    "drift_state": {
+      "moment": "post_rdoc_era",
+      "direction": "axiom_overriding",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "critical_psychiatry_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "neurodiversity_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "dsm_categories_refer_to_neurobiological_natural_kinds",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "symptom_based_operational_criteria_suffice_for_disease_classification",
+        "role": "secondary",
+        "status": "overridden",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

@@ -1,0 +1,394 @@
+{
+  "header": {
+    "constraint_id": "substance_control_kernel__legalization_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "story_uid": "55b9d6b5-cd1a-48ae-aa7a-43622245593a"
+  },
+  "base_properties": {
+    "extractiveness": 0.55,
+    "suppression": 0.45,
+    "theater_ratio": 0.4,
+    "accessibility_collapse": 0.4,
+    "resistance": 0.5,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Legalized, Taxed, and Licensed Substance Market with Externality-Based State Intervention",
+    "topic_domain": "public_health/criminal_justice/political_economy",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "state_tax_and_regulatory_authority",
+      "licensed_substance_industry",
+      "adult_consumers",
+      "treatment_and_recovery_providers"
+    ],
+    "victims": [
+      "dependent_heavy_users",
+      "third_parties_exposed",
+      "illicit_market_participants"
+    ],
+    "vindicated_propositions": [
+      "harm_principle",
+      "externality_pricing_model"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "state_tax_and_regulatory_authority",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Sets excise and sales tax rates, license caps and fees, age limits, potency rules, where consumption is permitted, and the impairment thresholds that trigger driving penalties; directs enforcement against unlicensed sale and funds treatment out of the receipts. Its stated reason for the charge is that it prices the costs users impose on others, and it also depends on the receipts: the tax base grows with the market and budget commitments to treatment and administration are built on it. It can restructure the regime when revenue or industry stability is at stake."
+    },
+    {
+      "name": "licensed_substance_industry",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Holds production, distribution, and retail licenses. Gets courts, banking access, marketing channels, and protection from untaxed competitors, and pays license fees and excise that it passes through into prices. Its position rests on continued licensing: a license is a scarce asset whose value depends on the regime's limits on entry. It lobbies against tax increases, potency caps, and new licenses because each reduces its margin."
+    },
+    {
+      "name": "adult_consumers",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Buys labeled, tested product without arrest risk for possession or use, and can choose products, brands, and jurisdictions. Pays excise-inclusive prices and follows age, place, and impairment rules; the same purchase is lawful at home and penalized behind the wheel or in a park. Can stop, substitute, or travel, which makes its position the most reversible in the story."
+    },
+    {
+      "name": "dependent_heavy_users",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Consumes most of the taxed volume, pays the charge on every purchase, and cannot easily cut consumption when the price rises. Is still subject to impaired-driving, public-consumption, and child-welfare enforcement, and often waits for treatment slots even where receipts fund them. Prior convictions, housing rules, and health costs cluster here more than in any other consumer group."
+    },
+    {
+      "name": "third_parties_exposed",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Shares roads, households, and workplaces with users. Bears impaired-driving risk, secondhand smoke, and the household costs of someone else's dependence, while also receiving the protection the regime funds: patrols, age checks, treatment referrals. Has no seat where rates and licenses are set, and speaks mostly through advocacy, clinicians, and local ordinances."
+    },
+    {
+      "name": "illicit_market_participants",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Sells untaxed product, usually below licensed prices, and bears the enforcement the regime directs at them; a prior conviction often disqualifies them from the licenses that would let them join the legal market. Their share persists where taxes are high, licenses scarce, and enforcement uneven, so they compete with the same industry whose customers they share."
+    },
+    {
+      "name": "justice_involved_excluded",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Has a record from the era the regime now calls unjust, and is barred from licenses, industry jobs, and sometimes housing, while others buy legally. Would argue for expungement, record sealing, and equity licenses in the room where rates and caps are set, and is rarely in that room; the equity programs that exist are small and slow."
+    },
+    {
+      "name": "treatment_and_recovery_providers",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Delivers treatment and recovery services under contracts funded by the receipts. Its budget expands with the tax base and with enforcement referrals, which ties it to the regime's fiscal health even where it opposes the industry's growth. Competes for grants with other providers and answers to the same agencies it would criticize."
+    },
+    {
+      "name": "public_health_and_addiction_researchers",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Measures consumption, dependence, youth initiation, and external costs, and tests whether the charge tracks them; testifies in legislatures and publishes. Part of its funding comes through the receipts it evaluates, which shapes which questions get studied and which do not."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Maintains a legal, tested, age-controlled supply chain for psychoactive substances, with courts and contracts replacing private violence in the trade, standard potency and labeling, and a fiscal charge on consumption that funds treatment and enforcement. The state's claimed function is to price the externalities users impose on third parties and to protect non-users from impaired driving, secondhand exposure, and household harm.",
+    "transfer_function": "Moves money from consumers (concentrated on heavy users) to the treasury as excise and sales tax and to licensed firms as price and license-protected margin; moves enforcement risk onto unlicensed sellers; moves part of the revenue back out as treatment funding and administrative salaries.",
+    "absent_voices": "People with prior drug convictions are largely absent from the licensing and rate-setting conversation and are often barred from the legal industry; unlicensed sellers cannot speak without self-incrimination; minors exposed to adult use in households have no formal seat; heavy dependent users are spoken for by industry, public health, and the state but seldom present themselves. Their absence is why the regime's apparent unanimity about its public-health framing should be read with care.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the taxed, licensed regime vanished overnight, the legal supply chain and its testing would disappear, the illicit market would absorb demand within weeks, excise revenue and the treatment funding it supports would vanish, licensed firms would collapse, and enforcement would revert to criminalization of users. Third-party protection such as impairment enforcement and age limits would have to be rebuilt under a different arrangement.",
+    "founding_problem": "Twentieth-century prohibition-and-drug-war enforcement criminalized users without suppressing supply: it produced unregulated potency, violence around illicit markets, mass incarceration, and no measurable reduction in use, while claiming to protect the public from substance harm.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Criminological and public-health research outside the benefiting industry attests the criminalization harms (incarceration rates, market violence data, potency variability in illicit supply), and treasury and industry data attest that the fiscal function has become central. Prohibitionists and some clinicians attest that the original problem was substance harm itself and is unsolved, citing dependence, youth initiation, and impaired-driving data. Legalization's own proponents concede illicit-market and equity failures, which weakens any claim that the founding problem is fully dead."
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.3,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 5,
+      "value": 0.36,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.42,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.47,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.5,
+      "basis": "projected"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 25,
+      "value": 0.53,
+      "basis": "projected"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.55,
+      "basis": "projected"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.2,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 5,
+      "value": 0.24,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.28,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.32,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.35,
+      "basis": "projected"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 25,
+      "value": 0.38,
+      "basis": "projected"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.4,
+      "basis": "projected"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.6,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 5,
+      "value": 0.57,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.54,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 15,
+      "value": 0.51,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.49,
+      "basis": "projected"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 25,
+      "value": 0.47,
+      "basis": "projected"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.45,
+      "basis": "projected"
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This story models the legalization reading of the substance-control kernel: the position that substance use is an individual liberty interest, that the state may intervene only to prevent third-party harm, and that taxation is the appropriate instrument for capturing externality costs. The constraint it instantiates is the legalized, taxed, and licensed market regime, not the prohibitionist arrangement the reading opposes: this reading constitutes the regime as a coordination device (tested supply, courts instead of market violence, age control) with a fiscal apparatus attached. The expected structural delta relative to the sibling readings holds: users leave the victim set, third parties enter it via externalities, the legal industry becomes a beneficiary, the state becomes a revenue collector, and the illicit market persists in gray areas rather than collapsing. Claim and metrics are authored independently: the story claims tangled_rope (a genuine coordination function and asymmetric extraction in the same structure) while the metrics describe moderate extraction and moderate suppression rather than a pure snare, and the reading's own self-account would claim plain rope.",
+    "key_agents": [
+      "state_tax_and_regulatory_authority: agenda setter and revenue collector (institutional/arbitrage) â sets rates and licenses, receives excise",
+      "licensed_substance_industry: primary beneficiary (organized/constrained) â license-protected margins",
+      "adult_consumers: beneficiary and payer (moderate/mobile) â legal access at taxed prices",
+      "dependent_heavy_users: primary payer (powerless/trapped) â regressive charge, residual enforcement",
+      "third_parties_exposed: payer (powerless/constrained) â residual externalities",
+      "illicit_market_participants: payer (powerless/constrained) â enforcement target",
+      "justice_involved_excluded: excluded seat (powerless/trapped) â barred by prior convictions",
+      "treatment_and_recovery_providers: beneficiary (organized/constrained) â receipt-funded services",
+      "public_health_and_addiction_researchers: analytical observer (analytical/analytical)"
+    ],
+    "logic_rationale": "Metrics are judgments about the legalized-taxed regime, not about prohibition. Extractiveness 0.55: the tax wedge, license-protected margins, and enforcement burden are substantial, but the consumer still receives a real service (tested supply, courts, no arrest). Suppression 0.45: the coercive apparatus is smaller than prohibition's but still includes imprisonment for unlicensed sale, driving penalties, and child-welfare intervention. Theater 0.40: the public-health rationale is genuine but increasingly serves revenue and industry stability, with small equity programs standing in for redistribution. Accessibility collapse 0.40: home cultivation, gray markets, other jurisdictions, and other substances remain available. Resistance 0.50: the illicit market, industry lobbyists, tax opponents, and local-option bans all push back. The measurement series share one grid (0,5,10,15,20,25,30) so every metric is authored at every point: extractiveness rises as taxes and license values accumulate, theater rises as the fiscal rationale displaces the harm rationale, and suppression declines as enforcement shifts from users to sellers and normalizes. Each series' final value equals its base property. Receipt surface: the treasury is named as gain_flow because the excise is demonstrably captured there (the industry captures license rents separately), and fixing_cost is prohibitive because whoever could remove the regime would lose revenue and supply coordination at once, while the payers cannot remove it at all.",
+    "perspectival_gap": "From the agenda-setter and industry seats the regime is working coordination: safe supply, tax revenue, fewer arrests. From the dependent-user and illicit-seller seats the same structure is a price and a police apparatus. From the third-party seat it is partial protection with residual harm, and from the excluded seat it is a benefit distributed to everyone but the people criminalized to build it. The engine computes these divergences from the structural data; the authored claim does not decide them.",
+    "directionality_logic": "Beneficiaries (industry, treasury, adult consumers, treatment providers) sit toward the beneficiary end, d low; victims (dependent heavy users, third parties, illicit sellers) sit toward the target end, d high, amplified by trapped or constrained exit. Adult consumers are declared beneficiaries but pay the charge, so their seat should land near symmetric. No explicit directionality overrides are declared: the beneficiary/victim declarations plus exit options already distinguish the seats, and an override would only restate them.",
+    "mandatrophy_analysis": "The reading's founding problem (criminalization without supply suppression) is contested rather than dead: arrests for use have fallen, but the illicit market persists and prior convictions keep excluding the people most harmed. The classification does not collapse the regime into a snare, because the legal supply chain performs a real coordination function that would have to be replaced if it disappeared; nor into a rope, because the treasury and the licensed industry collect from the structure while dependent users and third parties pay. Whether the harm-principle mandate has been outlived by the revenue mandate is exactly the contested question, so no mandatrophy resolution is asserted: the (founding_problem_status=contested, disappearance_verdict=world_rearranges) pair is authored deliberately so the mismatch consumer does not fire a capture flag on a contested case.",
+    "kernel_context": "Kernel: substance_control_kernel. This story is the legalization_reading: use is a liberty interest, state intervention is limited to third-party harm and priced externalities. Siblings: prohibition_reading (use as moral transgression requiring punishment) and harm_reduction_reading (use as a health condition requiring pragmatic intervention). The disagreement is located in the victim set and the authority grounding: users vs. third parties vs. the user's health; moral order vs. liberty vs. clinical expertise. The three readings are separate constraints with separate epsilon values, linked through the network family edges, not one constraint with three perspectives."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_committer_structure",
+      "question": "This story instantiates one reading (legalization_reading) of the substance_control_kernel; what would the sibling readings (prohibition_reading, harm_reduction_reading) change structurally if substituted?",
+      "resolution_mechanism": "Compare the three readings' constraint stories side by side: they differ in who occupies the victim set (users vs. third parties vs. the user's health condition), in the beneficiary set (legal industry and treasury vs. enforcement apparatus vs. clinical system), and in authority grounding (liberty vs. moral order vs. clinical expertise).",
+      "impact": "Substituting the prohibition reading would move users from beneficiary to victim seats and make the enforcement apparatus the beneficiary; substituting harm reduction would move the primary seat from the fiscal regulator to the clinical system.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Committer structure: this is the legalization reading of the substance control kernel."
+    },
+    {
+      "id": "dependent_user_victim_status",
+      "question": "Is a heavy dependent user a voluntary consumer paying an externality price, or a victim of the fiscal regime that taxes their dependence?",
+      "resolution_mechanism": "Incidence analysis of excise by consumption level combined with treatment-access data: if dependent users pay a disproportionate share while treatment remains scarce, the payer framing dominates; if receipts fund accessible treatment, the consumer framing holds better.",
+      "impact": "If victim, the reading's claim that users exit the victim set holds only for non-dependent users, and the powerless seats move further toward the target end.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether dependent users are consumers or victims under the legalization reading."
+    },
+    {
+      "id": "externality_pricing_completeness",
+      "question": "Do excise rates actually track external costs (impaired driving, secondhand exposure, household harm, healthcare), or does revenue drive the rate?",
+      "resolution_mechanism": "Compare cost-of-illness and externality estimates to effective tax rates across jurisdictions, and examine whether rates rise when revenue is needed or when external-cost estimates change.",
+      "impact": "If rates decouple from external cost, the harm-principle justification is a cover for revenue collection and the extraction component grows; if they track, the coordination half dominates.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether taxation prices externalities or maximizes revenue."
+    },
+    {
+      "id": "illicit_market_persistence",
+      "question": "Does legal supply displace the illicit market, or does the untaxed market persist and expand with each tax increase?",
+      "resolution_mechanism": "Track the illicit share of consumption across jurisdictions as a function of tax rate, license density, and enforcement intensity.",
+      "impact": "Persistent illicit supply means the regime's suppression continues to fall on unlicensed sellers (a powerless payer seat) and that the promised coordination is partial.",
+      "confidence": "high",
+      "type_class": "empirical",
+      "description": "Whether legalization actually displaces the black market."
+    },
+    {
+      "id": "authority_grounding_underdetermination",
+      "question": "Is the regime's authority grounded in administrative practice, or in the fiscal collection that practice sustains?",
+      "resolution_mechanism": "Examine whether regulatory decisions track external-cost evidence or revenue and industry stability when the two conflict.",
+      "impact": "If collection dominates, cs_structure.authority_grounding should be 'extraction' and the reading's harm-principle self-account is partly ideological; if practice dominates, the administrative interpretation layer is the operative authority.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Framing under-determination between practice and extraction as the authority grounding."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "substance_control_kernel__prohibition_reading",
+      "substance_control_kernel__harm_reduction_reading"
+    ],
+    "dual_formulation_note": "This constraint is one member of the substance_control_kernel family. The prohibition and harm-reduction readings instantiate structurally different constraints from the same kernel; they are linked here rather than merged because their epsilon values, victim sets, and beneficiary sets differ by construction (epsilon-invariance)."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "liberty_bounded_by_third_party_harm",
+    "drift_state": {
+      "moment": "contemporary_taxed_market_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "prohibition_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "harm_reduction_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "substance_use_is_a_liberty_interest_not_a_crime",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "state_intervention_limited_to_priced_third_party_harm",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      },
+      {
+        "atom": "legal_supply_automatically_displaces_illicit_supply",
+        "role": "secondary",
+        "status": "overridden",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "gain_flow": "state_tax_and_regulatory_authority",
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

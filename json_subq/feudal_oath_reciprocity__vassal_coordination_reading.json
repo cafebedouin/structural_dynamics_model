@@ -1,0 +1,293 @@
+{
+  "header": {
+    "constraint_id": "feudal_oath_reciprocity__vassal_coordination_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "0ae11106-baab-4a56-9d6c-25c9d51e13b3"
+  },
+  "base_properties": {
+    "extractiveness": 0.32,
+    "suppression": 0.38,
+    "theater_ratio": 0.38,
+    "accessibility_collapse": 0.35,
+    "resistance": 0.38,
+    "claimed_type": "rope",
+    "human_readable": "Chartered Reciprocal Obligation of the Feudal Oath (Vassal Coordination Reading)",
+    "topic_domain": "medieval political economy / legal history / institutional analysis",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "crown_lordship",
+      "knightly_vassals",
+      "great_barons",
+      "ecclesiastical_houses"
+    ],
+    "vindicated_propositions": [
+      "reciprocal_oath_enforceability"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "crown_lordship",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Holds the paramount lordship: sets the terms of enfeoffment, receives homage, military service, aids and the incidents of relief, wardship, marriage and escheat, and owes protection and justice in return. It administers the charter but is also bound by it: its capacity to demand beyond the fixed terms depends on the same court machinery and the same tenants whose service funds its wars, so it cannot simply walk away from the network it heads."
+    },
+    {
+      "name": "great_barons",
+      "role": "beneficiary",
+      "secondary_role": "agenda_setter",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Hold large fiefs from the crown and enfeoff knights in turn. They are both claimants of the charter's protections (fixed relief, limits on wardship, consent to extraordinary aids) and lords administering the same oath over their own tenants, collecting the same incidents. Their leverage came from being the seat on which the crown's military capacity depended, which is why the written bounds were extracted from them in a way the peasantry never could."
+    },
+    {
+      "name": "knightly_vassals",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Owe the military service, aids, relief and wardship incidents attached to their fiefs, and receive in exchange heritable tenure, the lord's protection, and standing to plead in the lord's court or the king's. Exit means surrendering the fief by escheat or taking the church's path; litigation is real but runs through courts staffed by the very lords they are suing, so the remedy is available without being cheap."
+    },
+    {
+      "name": "ecclesiastical_houses",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Hold lands by frankalmoign and by lay fee, owe limited or commuted service, and collect the charter's liberties. Their alternative forum is canon law and appeal to the papacy, giving them more maneuver than a lay knight of equivalent holding, though their temporal estates remain exposed to royal wardship, taxation and the demands of lay patrons."
+    },
+    {
+      "name": "royal_justices_courts",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Administer the charter: hear possessory assizes and pleas that vassals bring against their lords, fix relief and wardship limits, and turn the written text into justiciable standards. Their jurisdiction grows precisely as the reciprocity is taken seriously, and they are appointed and paid by the crown whose incidents they adjudicate."
+    },
+    {
+      "name": "unfree_peasantry",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Works the land that funds the fief and the service attached to it. They are not parties to the oath: their labor dues are set by manorial custom and the lord's will rather than by a reciprocal charter, and they have no standing to plead reciprocity in the court that enforces it. What the oath bounds for the free tenant is not bounded for them."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Converts a relationship of raw military power into a justiciable, inheritable bargain: it secures land tenure together with the military and administrative service attached to it, and gives each party a claim on the other that a court can enforce, in a world with no standing army, no salaried bureaucracy, and no state monopoly on force.",
+    "transfer_function": "Moves military service, counsel, extraordinary aids, relief, wardship, marriage rights and escheat from the vassal up to the lordship; moves protection, justice, heritable tenure and the charter's limits back down from the lordship to the tenant. The manorial surplus that funds the whole arrangement moves up from unfree tenants who are outside the oath.",
+    "absent_voices": "The unfree peasantry, who fund the fief and cannot plead the charter; heirs and heiresses whose wardship and marriage are sold; and women of the tenant class, who hold interests in fiefs but are not parties to the homages that define them. They would press the reciprocity claim past the free male tenant class, and the same courts that enforce the oath would have to hear them.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Tenure, military recruitment, court jurisdiction and aristocratic inheritance all run through the oath-charter structure in this period. If it vanished overnight, landholding would revert to possession backed by force, the royal courts would lose their principal business, and the manors that fund the system would reorganize around direct domination.",
+    "founding_problem": "How to secure military and administrative service and stable, heritable landholding when central government has neither a standing army nor a salaried administration, and how to restrain a lord's arbitrary dispossession of his tenants.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The crown attests the service problem is still live, citing scutage demands and wardship revenues; the barons attest the restraint-of-arbitrary-power problem is live, citing the 1215 charter's clauses on relief, wardship and amercements; the peasantry is never asked. External corroboration comes from the plea rolls and from Glanvill and Bracton, whose treatises describe the customary bounds as operative law rather than aspiration."
+  },
+  "gain_flow": "crown_lordship",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 120
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.24
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.26
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.28
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 60,
+      "value": 0.29
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 80,
+      "value": 0.3
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 100,
+      "value": 0.31
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 120,
+      "value": 0.32
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.25
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 60,
+      "value": 0.31
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 80,
+      "value": 0.34
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 100,
+      "value": 0.36
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 120,
+      "value": 0.38
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The feudal oath of homage and fealty pairs a grant of land with a promise of service, and the charter text fixes what each party owes the other. This story takes the oath's operative content to be bounded reciprocity: the vassal owes defined service and defined incidents, the lord owes protection and justice, and either party can be held to the text in court. So read, the arrangement is a coordination mechanism rather than a pure extraction device: it makes landholding heritable and justiciable in a world without standing armies or salaried administration, and it converts a relationship of raw force into a bargain with a written floor. The metrics are authored independently of that claim: extractiveness sits well above the coordination floor because the incidents were real and the terms favored the lordship, while theater is moderate because the ritual of homage did legal work even as the courts did more of the binding over time.",
+    "key_agents": [
+      "crown_lordship: paramount lord and agenda setter (institutional/constrained) - receives service and incidents, owes protection and justice",
+      "great_barons: powerful tenants-in-chief and lords in their own right (powerful/constrained) - charter claimants and incident collectors at once",
+      "knightly_vassals: principal counterparties of the oath (moderate/constrained) - owe service and incidents, hold heritable tenure",
+      "ecclesiastical_houses: corporate tenants with a canon-law forum (institutional/constrained) - charter beneficiaries and temporal lords",
+      "royal_justices_courts: adjudicating seat (institutional/constrained) - turns charter text into justiciable standards",
+      "unfree_peasantry: outside the oath (powerless/trapped) - fund the fief, cannot plead reciprocity"
+    ],
+    "logic_rationale": "Extractiveness 0.32: real service and incidents, but bounded by the text and offset by protection and heritable tenure - above the enforcement-mechanism coordination floor, below the range where the arrangement would be primarily extractive. Suppression 0.38: distraint and forfeiture are real, but exits exist (escheat, the church, royal justice), so coercion is moderate. Theater 0.38: homage is ritual and ritual does legal work, but by the end of the interval the court does most of the binding. Accessibility collapse 0.35: alternatives persisted (allodial tenure, church tenure, burgage tenure in towns). Resistance 0.38: vassals litigated, demanded charters and rebelled. The measurement series share one time grid (seven points on 0-120): extractiveness rises gently as incidents monetize and fiscal demands grow, and theater rises as the ritual outlives its constitutive function relative to the courts.",
+    "perspectival_gap": "From the lordship seat the oath is a service-and-tenure bargain it administers at cost; from the knightly seat the same charter is the only thing standing between a family and arbitrary dispossession; from the baronial seat it is protection against the crown and a tool over inferiors at the same time; from the peasantry's position it is an arrangement among others that fixes nothing for them. The engine computes these divergences from power and exit options, not from the authored claim.",
+    "directionality_logic": "Declared beneficiaries are the four free seats: crown, barons, knights, church. Under this reading each is a net beneficiary of the coordination - service for the lordship, protection and heritable tenure for the tenants - so derived directionality for all four sits near the beneficiary end and effective extraction is damped. No victim class is declared: the manorial laborers who fund the fief are not parties to the oath and are listed as excluded rather than as victims, so they do not enter the beneficiary/victim derivation. No overrides are authored, because the derivation from the declarations matches the reading's structure. If the incidents are later shown to be rents rather than prices (see the incident_receipts_vs_reciprocal_outlay omega), the vassal seat moves toward the target end and the story trends toward tangled rope.",
+    "mandatrophy_analysis": "The reading separates the coordination component from the extraction component by asking what the charter actually enforced, not what the oath's ideology claims. If the reciprocal bounds were enforced only on parchment, the constraint degrades into the extraction pattern; if the oath's force were purely sacramental, it would be a different constraint entirely. Measuring extractiveness above the coordination floor while keeping suppression and theater moderate keeps both possibilities visible instead of resolving them by fiat. The charter form has outlived the tenure order, but its mandate - bounded, justiciable obligation between ruler and subject - has been generalized rather than exhausted, so this story does not declare mandatrophy resolved.",
+    "kernel_context": "Kernel feudal_oath_reciprocity; this constraint is the vassal_coordination_reading, which reads the oath as fixed, bounded, court-enforced reciprocity between lord and vassal. The sibling readings are the lord_extraction_reading (the oath as authorization for capacity-bounded extraction) and the ecclesiastical_mediation_reading (the oath as sacramental bond limiting secular claims). This reading's reference frame is chartered reciprocal tenure; at the contemporary moment the practice has drifted severely (feudal tenures abolished in 1660) while the charter-enforceability principle was generalized into constitutional due process, a drift the tradition itself formally acknowledges."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where does the disagreement among readings of the feudal oath kernel actually sit: in the oath's normative content, in its enforcement power, or in its sacramental grounding?",
+      "resolution_mechanism": "Compare court records of vassal-versus-lord litigation against the incidents actually collected, and compare secular plea rolls against ecclesiastical court records for the same classes of dispute.",
+      "impact": "If charter enforcement rarely ran against lords, this coordination reading describes the oath's aspiration while the extraction reading describes its operation, and epsilon should be reassessed upward.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "This story instantiates one reading of the kernel; sibling readings relocate the same text's function to extraction or to sacramental mediation."
+    },
+    {
+      "id": "reciprocity_enforceability_asymmetry",
+      "question": "Was the charter's reciprocity actually enforceable against the lord, or did enforcement run only from vassal to lord?",
+      "resolution_mechanism": "Plea-roll analysis of vassal claims against lords: how often were lords actually amerced, distrained, or ordered to render account in their own or the king's courts?",
+      "impact": "If enforcement was asymmetric, the effective directionality of the vassal seat moves toward full target and the constraint trends toward tangled rope.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the reciprocal bounds were justiciable in practice or only on parchment."
+    },
+    {
+      "id": "referent_boundary_manorial_labor",
+      "question": "Does this constraint's referent include the manorial labor order that funds the fief, or only the free-tenure oath among lords and vassals?",
+      "resolution_mechanism": "Explicit referent declaration: model the manorial labor regime as a separate constraint and test whether peasant obligations move with the oath's charter bounds or independently of them.",
+      "impact": "If the manorial order is inside the referent, the constraint carries a structural victim class and the low-epsilon rope characterization applies only to the free tenant tier.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "The boundary of what the oath constraint governs: free tenure alone, or the whole surplus-extraction order it rests on."
+    },
+    {
+      "id": "incident_receipts_vs_reciprocal_outlay",
+      "question": "Do the incidents of relief, wardship, marriage and escheat represent rents captured by the lordship, or the price of the protection and justice it is obligated to provide?",
+      "resolution_mechanism": "Account-level comparison of incident revenue against the lordship's actual expenditure on protection, court administration and military obligation.",
+      "impact": "If incident revenue substantially exceeds reciprocal outlay, the receipt surface concentrates at the lordship and the constraint's extraction component should be reweighted upward.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the receipt of the oath's extraction is matched by the lord's reciprocal obligations."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "feudal_oath_reciprocity__lord_extraction_reading",
+      "feudal_oath_reciprocity__ecclesiastical_mediation_reading"
+    ],
+    "dual_formulation_note": "One kernel, three readings of the same oath-charter text. This story measures the standing arrangement as a bounded reciprocal obligation; the sibling readings assess the same text's incidents (extraction) or its sacramental sanction (ecclesiastical mediation). Epsilon differs across readings because each reading's referent emphasizes a different structural element of the same arrangement, not because the arrangement differs."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "chartered_reciprocal_tenure",
+    "drift_state": {
+      "moment": "contemporary_constitutional_era",
+      "direction": "practice_drift",
+      "magnitude": "severe",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "lord_extraction_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "ecclesiastical_mediation_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "mutual_oath_binds_lord_and_vassal",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "charter_text_makes_bounds_justiciable",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "lords_court_is_final_forum",
+        "role": "secondary",
+        "status": "overridden",
+        "grounding_type": "conventional"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

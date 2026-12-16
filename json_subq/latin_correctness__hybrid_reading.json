@@ -1,0 +1,334 @@
+{
+  "header": {
+    "constraint_id": "latin_correctness__hybrid_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-12",
+    "status": "ACTIVE",
+    "story_uid": "585a27d4-a56d-4beb-95b5-753b09688d22"
+  },
+  "base_properties": {
+    "extractiveness": 0.44,
+    "suppression": 0.5,
+    "theater_ratio": 0.4,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.5,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Humanist Latin Correctness Settlement (classical for literary, medieval for technical registers)",
+    "topic_domain": "historical linguistics/intellectual history/philology",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "humanist_grammarians",
+      "ciceronian_literary_elite",
+      "classical_press_publishers"
+    ],
+    "victims": [
+      "scholastic_theologians",
+      "university_medical_and_legal_faculty",
+      "grammar_school_students"
+    ],
+    "vindicated_propositions": [
+      "technical_register_autonomy"
+    ]
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_bifurcation_status",
+      "question": "Is the classical/medieval bifurcation a functional division of labor or a status hierarchy that uses function as its justification?",
+      "resolution_mechanism": "Compare domains where the inherited register was retained because it was technically superior (logic, medicine, canon law) against domains where classical norms were enforced with no functional gain (oratory, historiography, diplomacy). If the classical demand tracks functional need, the bifurcation is coordination; if it tracks prestige, it is a status order wearing coordination's clothes.",
+      "impact": "If hierarchy, extractiveness rises and this reading's structure moves toward the rupture reading's; if function, extractiveness falls and the reading is closer to a plain coordination standard.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether the domain split is functional or status-driven â the point where this reading differs from its siblings."
+    },
+    {
+      "id": "medieval_latin_systematicity",
+      "question": "Is medieval technical Latin a coherent variety with its own grammar, or a degenerate accumulation of errors?",
+      "resolution_mechanism": "Descriptive grammar of scholastic and professional Latin from the medieval corpus, compared against humanist polemic; the test is whether the technical register is internally consistent and learnable without classical models.",
+      "impact": "If coherent, the humanist verdict is a status judgment rather than a linguistic finding and the extractiveness attributed to the settlement rises; if degenerate, the classical standard solved a real problem and extractiveness falls.",
+      "confidence": "high",
+      "type_class": "empirical",
+      "description": "The linguistic status of the register the settlement demotes."
+    },
+    {
+      "id": "technical_writer_experience",
+      "question": "Did technical writers experience the classical demand as coercion or as indifference?",
+      "resolution_mechanism": "Prefaces, correspondence, university statutes, and the survival of scholastic forms in printed technical works; the measure is whether technical authors invested in classical polish only when seeking patronage or across their ordinary writing.",
+      "impact": "If generally coerced, the victim set is large and the technical faculties sit nearer the full-target end; if only the ambitious were pressed, the victim set is partial and the extraction concentrates on the mobile and the young.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "How the classical demand was actually borne by technical writers."
+    }
+  ],
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.15
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 100,
+      "value": 0.3
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 200,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 300,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 400,
+      "value": 0.33
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 500,
+      "value": 0.43
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 600,
+      "value": 0.44
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.1
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 100,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 200,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 300,
+      "value": 0.42
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 400,
+      "value": 0.36
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 500,
+      "value": 0.44
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 600,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.2
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 100,
+      "value": 0.35
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 200,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 300,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 400,
+      "value": 0.36
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 500,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 600,
+      "value": 0.5
+    }
+  ],
+  "interval": {
+    "start": 0,
+    "end": 600
+  },
+  "commentary": {
+    "narrative_context": "The Renaissance settlement over Latin correctness is usually told either as a victory of humanist purity over scholastic barbarism or as the interruption of an organic development. The hybrid reading describes what actually consolidated: a domain-differentiated regime in which classical imitation governs the literary and rhetorical registers (oratory, history, poetry, diplomacy, high chancery style) while the inherited medieval idiom remains the working language of theology, law, medicine, and the faculties. The arrangement coordinates a genuinely shared learned language across Europe while installing a status order in which literary accomplishment outranks technical competence. Technical writers keep their terminology but lose the prestige that would otherwise attach to it, and the ambitious among them must acquire classical polish to be promoted. This story is one reading of the latin_correctness kernel; the continuity and rupture readings are separate constraints, linked here through the network section and recorded in the omegas, not folded into this constraint's epsilon.",
+    "key_agents": [
+      "humanist_grammarians: agenda setters (organized/mobile) â define the classical norm, teach it, and correct texts",
+      "ciceronian_literary_elite: primary beneficiaries (powerful/mobile) â convert the classical register into offices and benefices",
+      "classical_press_publishers: beneficiaries (organized/arbitrage) â profit from the classical curriculum and from technical books alike",
+      "papal_curia: agenda setters (institutional/arbitrage) â patronize both registers and adjudicate doctrine",
+      "scholastic_theologians: payers (organized/constrained) â their Latin is functional but publicly stigmatized",
+      "university_medical_and_legal_faculty: payers (moderate/constrained) â protected in practice, ranked below the literary faculties",
+      "grammar_school_students: payers (powerless/trapped) â bear the labor and the rod of classical imitation",
+      "vernacular_authors: excluded (moderate/mobile) â outside the Latin settlement, would contest its premises"
+    ],
+    "logic_rationale": "Extractiveness is moderate (0.44): the settlement performs real coordination (a shared learned language, stable technical terminology) while transferring status and labor from the technical to the literary register, so the extraction is neither negligible nor total. Suppression is 0.50: the technical domain is a legitimate valve that keeps coercion moderate inside the disciplines, but the schoolroom is frankly coercive and print correction polices texts. Theater is 0.40: humanist rhetoric about purity is heavily performative, while the recovery and collation of texts is real work, so a substantial share of what the settlement displays maps onto function but by no means all of it. Accessibility collapse is 0.45 because vernaculars and the medieval register remained available alternatives; resistance is 0.50 because the scholastics, the moderni, and the vernacular programs pushed back continuously. The measurement series runs on one shared century grid from t=0 (c. 1350) to t=600 (c. 1950), so every tracked metric is authored at every observed point; the values trace the humanist rise, the early-modern entrenchment, the loss of technical functions to vernaculars, and the re-embedding of the norm in classical education and professional philology.",
+    "perspectival_gap": "From the humanist seat the settlement is a rescue of learning: it recovers texts, supplies a common model, and disciplines slovenly prose. From the scholastic seat the same structure is a status coup dressed as philology: the vocabulary that carries the disputation is mocked while the elegant period wins the benefice. From the student's seat it is simply the rod and the exercise book. The engine computes these per-seat verdicts from the structural data; the authored claim is the middle of that spread, not one of its ends.",
+    "directionality_logic": "The humanist grammarians, the Ciceronian elite, and the classical press are beneficiaries of the settlement: its norm is their credential and its market is their income, so they sit near the beneficiary end. The scholastic theologians, the professional faculties, and the schoolboys bear its costs: their competence is discounted, their promotion depends on a register they were not trained in, and their labor fills the curriculum, so they sit toward the target end. The papal curia sits near the middle, administering the norm while using either register as convenience dictates. Vernacular authors stand outside the relationship and are declared excluded rather than targeted.",
+    "mandatrophy_analysis": "The founding problem (opacity across registers plus textual corruption) was substantially solved on the philological side by collation, printing, and lexicography, and it was overstated on the linguistic side, since the technical registers were mutually intelligible within their fields. The arrangement nevertheless persists after the technical need was met elsewhere, because vernaculars took over medicine, law, and natural philosophy while the settlement continued to distribute credentials rather than communication. The hybrid reading keeps this visible: calling it plain coordination would credit the coordination story and hide the status transfer; calling it pure extraction would deny the real coordination a shared learned language performed. The per-seat verdicts are where that resolution shows up.",
+    "kernel_context": "Kernel latin_correctness, reading hybrid_reading. The kernel is one persisting commitment (Latin has a correct form) read differently: the continuity reading treats medieval Latin as the legitimate continuation through organic change; the rupture reading treats classical Latin as a fixed textual standard and medieval usage as corruption; this reading splits legitimacy by domain, classical for literary/rhetorical and medieval for technical/practical. The disagreement is located at the justification of that split: function, as this reading claims, or status, as its siblings suspect. Both of this reading's axioms are declared holdable, since neither premise has been formally superseded within its own tradition."
+  },
+  "boltzmann": {
+    "coordination_type": "information_standard"
+  },
+  "network": {
+    "affects_constraints": [
+      "latin_correctness__continuity_reading",
+      "latin_correctness__rupture_reading"
+    ],
+    "dual_formulation_note": "The latin_correctness kernel is decomposed into three readings sharing one referent (the standing arrangement of Latin correctness) but authoring different epsilons. This is the hybrid reading: legitimacy is domain-relative. The continuity reading assigns legitimacy to organic development; the rupture reading assigns it only to reconstructed classical usage. The hybrid reading sits between them, granting the medieval register legitimacy in technical domains while keeping the classical norm for the prestige register, and its victim set is correspondingly bifurcated rather than total."
+  },
+  "stakeholders": [
+    {
+      "name": "humanist_grammarians",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "continental",
+      "situation": "Recover, collate, and emend ancient texts; write grammars and lexica; teach in schools and academies; and serve as correctors in print shops. They set what counts as good Latin for the prestige registers and administer it through the curriculum and the press. They move between courts, universities, and the papal curia, and their authority is cultural rather than coercive, though it is backed by princes and bishops who want the prestige of good Latin."
+    },
+    {
+      "name": "ciceronian_literary_elite",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "continental",
+      "situation": "Cultivate a style modeled narrowly on Cicero, display it in orations, letters, and dialogues, and convert it into offices, benefices, and academy memberships. The classical register is their credential, and the medieval register is what the credential defines itself against. Their standing rises as the school system produces more of them."
+    },
+    {
+      "name": "classical_press_publishers",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "continental",
+      "situation": "Print classical editions, grammars, and commentaries, and hire humanists as correctors. Their market expands with the humanist curriculum, and they also print the legal and medical books whose Latin they affect to despise. They can shift between registers as demand requires, and they carry the capital risk of the whole enterprise."
+    },
+    {
+      "name": "papal_curia",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "continental",
+      "situation": "Employs humanist secretaries and scholastic theologians in the same administration. Its chancery style becomes classical while its doctrinal tribunals keep the inherited idiom. It grants and withholds patronage to both camps, and it has no interest in letting either dominate completely, since it needs both elegance and technical competence."
+    },
+    {
+      "name": "scholastic_theologians",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Teach and write in the universities and religious orders using a technical Latin inherited from the medieval schools: distinctions, disputed questions, and a fixed Aristotelian vocabulary. Their competence is real, but their style is the object of public ridicule, and preaching, correspondence, and promotion increasingly reward classical polish. They cannot leave Latin, since the vernacular is not a vehicle for theology, and their institutional posts protect them in the short run while the prestige economy turns against them."
+    },
+    {
+      "name": "university_medical_and_legal_faculty",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Lecture on Galen, Avicenna, Justinian, and the canonists in a professional Latin full of Arabic and medieval coinages. They need stable terminology more than elegance. Their register is legitimate in practice and ranked below the literary faculties in status, so ambitious physicians and jurists invest in classical style to reach patronage, while plainer practitioners keep the inherited terms."
+    },
+    {
+      "name": "grammar_school_students",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "regional",
+      "situation": "Boys, mostly, drilled for years in imitation of Cicero and Terence, corrected for barbarisms, and examined on their ability to write a classical period. They bear the labor of the settlement, and most of them will never need the literary register, yet those headed for medicine, law, or the church must still pass through the classical gate. Attendance is decided by family and institution, not by them."
+    },
+    {
+      "name": "vernacular_authors",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "regional",
+      "situation": "Write in Italian, French, or English and stand outside the Latin settlement. They would contest the premise that letters should be conducted in a learned language at all, and some of them, from Dante onward, argue exactly that. They are not barred by law but are absent from the conversation that sets the standard, and their success in the vernacular is what the settlement does not count."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Maintains a single learned language across Europe's universities, courts, church, and professions, letting the prestige registers share a classical model while each discipline keeps a precise and continuous technical vocabulary.",
+    "transfer_function": "Moves prestige, patronage, teaching posts, and printing revenue toward the humanist literary specialists, and moves students' years of labor into imitation drills. The technical disciplines keep their terminology but lose the status that would otherwise attach to it.",
+    "absent_voices": "Vernacular authors, women excluded from the schools, the non-Latinate majority, and the medieval authors themselves, who cannot answer the humanist verdict on their language. Students leave exercise books rather than testimony. The excluded seats would object to the premise of a learned-language monopoly more than to the classical/medieval split itself.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the settlement vanished overnight, the universities would lose their common language across regions, the church its administrative idiom, and the professions their inherited terminology; the humanist curriculum, the print market in classics, and the prestige ladder built on literary Latin would all have to be rebuilt around vernacular or technical alternatives. That vernaculars eventually displaced Latin from most of these functions shows the rearrangement is possible, not that the arrangement was idle.",
+    "founding_problem": "By the fourteenth century the learned Latin of the schools had diverged so far across law, medicine, theology, and chancery that a text written in one register was hard for readers trained in another, while the ancient literary texts had accumulated scribal corruption. Humanists sought a standard that would restore intelligibility and recover the ancient corpus.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Humanists attest the corruption and the opacity, and their emendations and editions are the evidence. Medievalists and historians of science outside the humanist tradition attest that technical Latin was systematic and intelligible within its fields, so the opacity was partly a diagnosis of convenience. No one outside the humanist camp attests that the classical standard was needed for technical communication; the faculties maintained their continuity without it."
+  },
+  "gain_flow": "humanist_grammarians",
+  "fixing_cost": "prohibitive",
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "distributed",
+    "reference_frame": "domain_differentiated_legitimacy",
+    "drift_state": {
+      "moment": "contemporary_philology",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "continuity_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "rupture_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "domain_relative_latin_standard",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      },
+      {
+        "atom": "technical_register_functional_legitimacy",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

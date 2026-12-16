@@ -1,0 +1,266 @@
+{
+  "header": {
+    "constraint_id": "software_control_legitimacy__pragmatic_openness_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "cda362f3-d23e-4ba4-bf8f-c8a3c4528059"
+  },
+  "base_properties": {
+    "extractiveness": 0.2,
+    "suppression": 0.18,
+    "theater_ratio": 0.22,
+    "accessibility_collapse": 0.28,
+    "resistance": 0.35,
+    "claimed_type": "rope",
+    "human_readable": "Software Control as Methodology Choice (Pragmatic Openness Reading)",
+    "topic_domain": "software_engineering/political_economy_of_technology/intellectual_property",
+    "beneficiaries": [
+      "software_developers",
+      "software_users"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "software_developers",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Write and maintain code, usually as employees or contractors, and draw on libraries, documentation, and review from projects they did not build. They can choose among employers and among licenses for their own work, but the code they depend on binds them: a dependency's license decides what they may ship, and an employer's assignment terms decide what they may publish. Under either model they get paid work and reusable building blocks."
+    },
+    {
+      "name": "software_users",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Use software as individuals and as organizations that adopt it at scale. They get working tools, competition between vendors and projects, and in the open case the option to inspect the code or hire someone to modify it. Leaving a product means migrating data, retraining people, and accepting incompatibility, so their choice is real but costly."
+    },
+    {
+      "name": "proprietary_vendors",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Write license terms, decide what to publish and what to keep closed, and fund development from the revenue those terms protect. They can relicense their own code, open components, or move to subscription and hosted models, so they have more room to maneuver than any other seat. They answer to customers and to courts when terms are judged unfair or anticompetitive."
+    },
+    {
+      "name": "open_source_maintainers",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Decide contribution rules and the license a project carries, review patches, and answer users. They gain reusable code, reputation, and sometimes employment from their projects, and they carry review, release, and support work that is often unpaid. Relicensing is hard for them: contributor rights and downstream expectations limit what they can change unilaterally."
+    },
+    {
+      "name": "license_steward_organizations",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Define and certify what counts as open source, publish standard license texts, and maintain the vocabulary that projects and courts rely on. They set norms without enforcing them directly: a project that ignores their definitions can still distribute source code, so they argue publicly about definitions rather than simply ruling."
+    },
+    {
+      "name": "locked_device_owners",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Own phones, appliances, and computers whose boot loaders or application channels are locked by the manufacturer. Even where the software is open, they cannot install a modified version, so the license debate does not reach them. They would argue that control is decided at the device rather than at the license, but they are not part of the conversation."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Software licensing settles, once per project rather than once per pair of parties, who may use, modify, and redistribute a codebase and under what obligations. It lets thousands of unrelated developers and firms build on the same code without bilateral negotiation, and it gives commercial developers a mechanism to recover the cost of writing code through exclusive rights.",
+    "transfer_function": "Moves the value of software labor. License fees and subscriptions flow from users and adopters to the parties holding exclusive rights; code, fixes, and review flow from contributors into projects under open terms; employment and reputation flow back to maintainers who release openly. Under this reading these are trades rather than exactions, because each party can decline and use an alternative model.",
+    "absent_voices": "Owners of locked devices, users of abandoned proprietary products, and contributors without legal resources to contest a license change would have things to say but are not in the methodology conversation. They appear only as edge cases in license terms or as a footnote in foundation policy debates.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Without enforceable control norms, the funding models that pay for proprietary development and the contribution norms that sustain open projects would not survive unchanged: firms could not exclude free riders, projects could not enforce attribution or copyleft, and adopters would face uncertain provenance for the code they ship. Software would still be written, but the division of labor between open and proprietary development, and the commercial sustainability of both, would reorganize.",
+    "founding_problem": "Software is expensive to write and cheap to copy. Some mechanism had to let developers recover the cost of writing it, and some mechanism had to let many parties share and improve a common codebase without losing track of authorship and obligations.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Attested from outside the benefiting parties by historians of computing (the shift from public-domain code sharing to proprietary licensing in the 1970s and 1980s and the free-software reaction that followed), empirical software-engineering research on open participation and defect discovery, legal scholarship on license enforcement, and the observable behavior of adopters who audit licenses before shipping. The record is distributed across courts, researchers, and project archives rather than asserted by any single party."
+  },
+  "gain_flow": "diffuse",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.1
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.12
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.14
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.16
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.18
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.1
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.13
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.15
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.22
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This constraint is one reading of the software_control_legitimacy kernel. The pragmatic openness reading holds that control over software is a development-methodology choice: open development is preferred where peer review, reuse, and transparent defect finding produce better software, while proprietary development is a legitimate alternative where exclusive rights sustain investment, support, and product integration. On this reading the licensing regime is a coordination framework that settles, once per project, who may use, modify, and redistribute code and under what obligations, so that strangers can build on the same codebase and firms can charge for what they build. The reading accepts coexistence of the models, which is why it declares no victim class and estimates low extraction. Sibling readings of the same kernel (freedom imperative, property rights, commons) are separate constraints with their own extraction estimates and beneficiary/victim structures; this story is authored as a clean single reading and does not average across them.",
+    "key_agents": [
+      "software_developers: beneficiaries (moderate/constrained) - gain reusable code, review, and paid work, but are bound by dependency licenses and employer assignment terms",
+      "software_users: beneficiaries (organized/constrained) - get working software and competition between models, but bear migration and switching costs",
+      "proprietary_vendors: agenda setters and beneficiaries (institutional/mobile) - set license terms and fund development from the revenue those terms protect, with wide freedom to change strategy",
+      "open_source_maintainers: agenda setters and beneficiaries (moderate/constrained) - set contribution and license rules, gain reuse and reputation, carry unpaid maintenance",
+      "license_steward_organizations: agenda setters (organized/constrained) - define what counts as open source and hold the vocabulary courts and projects use",
+      "locked_device_owners: excluded (powerless/constrained) - cannot exercise control over software on their devices regardless of the license"
+    ],
+    "logic_rationale": "The claim and the metrics are authored independently. The claimed type is rope because the arrangement's persistence is explained by mutual benefit and by the absence of a coerced class: every seat that bears cost can choose another model, even when that choice is expensive. The metrics describe residual friction rather than frictionless coordination. Extractiveness is low but not zero (0.20 at the end of the interval, rising from 0.10): lock-in, license fees decoupled from marginal cost, and the difficulty of reimplementation keep some rent inside the arrangement. Suppression is low (0.18): license terms are contractual, alternatives are legally available, and courts enforce terms rather than compel use; the exception is device-level locking, which is recorded in the excluded seat rather than as suppression because the licensing regime does not administer it. Accessibility collapse is low (0.28) because forks, permissive alternatives, dual licensing, and clean-room reimplementation remain available. Resistance is moderate (0.35): relicensing disputes, license proliferation, and copyleft-versus-permissive conflict are real and recurring. Theater is moderate (0.22) and rising: open-washing, compliance rituals, and quality claims that outrun the evidence. The measurement series runs on one shared time grid, so both tracked metrics are authored at every examined point.",
+    "perspectival_gap": "The seats should not compute the same way. A vendor experiences the regime as a market with enforceable returns and considerable freedom to change terms. A maintainer experiences it as a gift economy where contribution rules bind and review work is often unpaid. A user experiences it as a choice among products with real switching costs. A developer experiences it as a set of dependency constraints that decide what can be shipped. The locked-device owner experiences none of it, because the license is not the operative control on their hardware. The pragmatic reading can hold all of these at once, which is what a low-extraction coordination story looks like when seats differ in power but not in fundamental interest.",
+    "directionality_logic": "Beneficiaries are software developers and software users: developers get reusable code, review, and paid work under either model; users get working software, competition between models, and, where code is open, the option to inspect it or pay someone to modify it. No victims are declared, because the reading treats both models as legitimate and holds that every seat bearing cost has an exit, though a costly one. Proprietary vendors and open-source maintainers are agenda setters: each sets terms for the code it controls. License steward organizations set the vocabulary projects and courts use. Locked-device owners are excluded rather than paying, since the licensing regime does not reach them. Costs that are real but not victimhood (maintainer burden, user switching costs) are recorded in the situation text and in omegas, not in the victim set.",
+    "mandatrophy_analysis": "The classification question for this arrangement is whether it still solves the problem it was built for. The founding problem has two halves: recovering the cost of writing software, and sharing a codebase among many parties without losing authorship or obligations. Both halves recur in every generation of software, so the founding problem is marked live rather than dead and the arrangement is not treated as an outlived mandate. The quality-evidence omega is where the reading could be falsified: if open development carried no general quality advantage, the reading would collapse into mere coexistence of models; and if unpaid maintenance were shown to transfer value systematically from maintainers to commercial adopters, the no-victim declaration would be wrong and the arrangement would need a payer seat moved into the victim set.",
+    "kernel_context": "Kernel: software_control_legitimacy. This story instantiates the pragmatic_openness_reading: control is a methodology choice judged by the software it produces, and both open and proprietary models are legitimate. Siblings: freedom_imperative_reading (proprietary control is ethically illegitimate because it denies users control of their computing), property_rights_reading (control is a creator's legitimate authority over use, modification, and distribution), commons_reading (control is neither absolute freedom nor absolute property but negotiated collective management of shared digital infrastructure). The readings share the licensing machinery and disagree about the normative ground that justifies it; this story locates the disagreement in the justifying premise rather than in the structure of the regime. The freedom reading is closest to contradiction with this one, but it is not logically eliminated: a person can hold free software as the ethical ideal while accepting proprietary software as a legitimate accommodation, so the relation is authored as influences rather than forecloses."
+  },
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "software_control_legitimacy__freedom_imperative_reading",
+      "software_control_legitimacy__property_rights_reading",
+      "software_control_legitimacy__commons_reading"
+    ],
+    "dual_formulation_note": "The software_control_legitimacy kernel decomposes into four readings that share the licensing machinery but differ in the normative ground of control: quality outcomes (this reading), user freedom, creator property, and collective commons governance. Each reading carries its own extraction estimate and beneficiary/victim structure; this one has the lowest extraction estimate because it accepts both development models as legitimate."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where is the disagreement between this reading and its siblings located - in the structure of the licensing regime, or only in the normative premise used to justify it?",
+      "resolution_mechanism": "Compare the justifying premise each reading uses for the same licensing machinery: quality outcomes (this reading), user freedom, creator property, collective governance. Check whether any sibling denies the machinery itself rather than its justification.",
+      "impact": "If all readings endorse the same machinery and differ only in justification, the kernel is a legitimacy dispute about grounds and the readings coexist as live positions. If a sibling denies the machinery, that pair forecloses rather than coexists.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "One reading of the software_control_legitimacy kernel; where the readings differ."
+    },
+    {
+      "id": "quality_evidence_underdetermination",
+      "question": "Does open development actually produce better software than proprietary development, or is the quality advantage context-dependent?",
+      "resolution_mechanism": "Matched comparisons of defect density, security-response time, and maintainability across projects of both models; study of projects that switched models through relicensing events.",
+      "impact": "If the quality advantage is not general, the reading's central justification weakens and the arrangement reduces to mere coexistence of models. If it is general, this reading converges with the openness-preferring siblings on outcomes while keeping its own justification.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the peer-review quality claim holds generally."
+    },
+    {
+      "id": "maintainer_burden_without_victim_status",
+      "question": "Is uncompensated maintenance labor in open projects a cost absorbed by willing participants, or a transfer that the no-victim framing hides?",
+      "resolution_mechanism": "Measure time and income of maintainers of critical projects against the value their code delivers to commercial adopters; follow post-exit trajectories of maintainers who stop.",
+      "impact": "If maintainers systematically bear costs that commercial adopters capture, the arrangement is a hybrid of coordination and extraction rather than pure coordination, and the maintainer seat belongs in the victim set rather than only in the situation text.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether unpaid maintenance is a hidden payer class."
+    }
+  ],
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "quality_arbitrated_methodology_pluralism",
+    "drift_state": {
+      "moment": "post_cloud_consolidation",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "freedom_imperative_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "property_rights_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "commons_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "control_legitimacy_tracks_quality_outcomes",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      },
+      {
+        "atom": "proprietary_and_open_models_are_both_permissible",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

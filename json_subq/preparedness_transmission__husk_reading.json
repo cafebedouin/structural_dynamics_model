@@ -1,0 +1,325 @@
+{
+  "header": {
+    "constraint_id": "preparedness_transmission__husk_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-12",
+    "status": "ACTIVE",
+    "story_uid": "da3ed8ee-afd2-4b4f-8c02-eef0da350644"
+  },
+  "base_properties": {
+    "extractiveness": 0.52,
+    "suppression": 0.44,
+    "theater_ratio": 0.72,
+    "accessibility_collapse": 0.62,
+    "resistance": 0.28,
+    "claimed_type": "piton",
+    "human_readable": "Memorial Drill-and-Inspection Cycle in Civil Defense Preparedness",
+    "topic_domain": "institutional/civil_defense/disaster_risk_management",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "civil_defense_agency"
+    ],
+    "victims": [
+      "flood_exposed_residents",
+      "frontline_responders",
+      "local_emergency_managers"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "civil_defense_agency",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Writes the drill and inspection standards, funds the cycle, and reports compliance upward as evidence of readiness. Its statutory mandate and budget line rest on the cycle continuing. It has the formal authority to rewrite the standards, but rewriting them would first require conceding that the current ones certify paperwork rather than capability, which is a cost it does not bear while the cycle runs."
+    },
+    {
+      "name": "local_emergency_managers",
+      "role": "payer",
+      "secondary_role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Run the drills at county and municipal level, complete the inspection forms, and carry the legal liability when a flood goes badly. They often know which parts of the protocol are dead letters, but saying so in a form that survives an audit is not available to them; their career depends on a clean compliance record."
+    },
+    {
+      "name": "frontline_responders",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Perform the tabletop exercises and evacuation drills, frequently repeating scripts they can predict line by line. Their tacit knowledge of local terrain and population is real but is not what the exercise scores; what is scored is timeliness, documentation, and adherence to the pre-set sequence."
+    },
+    {
+      "name": "flood_exposed_residents",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Live in the floodplain and depend on the evacuation plan the drills rehearse. They see the exercise calendar and the inspection certificates and reasonably take them as evidence that someone knows what to do; they bear the consequences if that inference is wrong. Relocating is largely not available to them."
+    },
+    {
+      "name": "protocol_inspectors",
+      "role": "agenda_setter",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "regional",
+      "situation": "Check jurisdictions against a written checklist: drill timeliness, attendance records, documented corrective actions. Their findings can only cite failure modes the checklist already names, so an unrecognized vulnerability is recorded as no deficiency found. They are evaluated on inspection throughput, and raising a concern outside the taxonomy carries little institutional reward and some risk."
+    },
+    {
+      "name": "disaster_risk_researchers",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Study after-action reports and compare exercise design against the failure modes that actually dominate flood losses. They can demonstrate the gap, but they hold no authority over the standards, and their findings re-enter the agency only as literature review."
+    },
+    {
+      "name": "community_mutual_aid_networks",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Neighborhood groups who do the first-hour work in a flood: check on elders, move vehicles, open informal shelters. They hold practical knowledge the exercises do not encode, but they are not seated in exercise design or inspection, and their activity never appears on a compliance record. They would argue that the plan rehearses the wrong thing."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Affords a common language, shared records, and a legally recognized baseline for response: standardized terminology, known equipment locations, named points of contact, and a funding channel through which preparedness money reaches municipalities at all.",
+    "transfer_function": "Moves public preparedness funding, staff time, and institutional legitimacy from taxpayers and exposed communities into the civil-defense apparatus and its inspection machinery; what returns to communities is a certification of readiness rather than demonstrated adaptive capability.",
+    "absent_voices": "Flood-exposed residents and community mutual aid networks, who carry the residual risk and much of the first-hour knowledge, are absent from exercise design, scenario choice, and inspection. Their objection would be that the rehearsed failure modes are not the ones that kill people, and there is no seat in which that objection can be recorded.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Funding streams, statutory mandates, liability allocation, inspection contracts, and staffing would all reorganize immediately if the cycle vanished, because real institutional arrangements hang from it. Operational adaptive capacity in a novel flood would move comparatively little, since this reading holds that the transmitted content is already thin; the rearrangement would be administrative and legal rather than operational.",
+    "founding_problem": "Response knowledge in the industrial-era civil-defense system lived with a small number of experts and could not be reproduced at scale across thousands of municipalities; a standardized cycle of drills and inspections was built to encode it into routine, checkable practice, so a new staff member could be made useful without knowing what the last one knew.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "The founding problem is attested from outside the benefiting parties by disaster-risk researchers and by after-action reviews of actual flood events, which document recurring coordination failures that the cycle was meant to prevent. What is not corroborated from outside the agency is that the cycle still solves it: local responders and independent analysts attest the opposite, while the agency's attestation of continued readiness is produced by the same apparatus it evaluates."
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.45
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.52
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.42
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.5
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.58
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.64
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.68
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.72
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.33
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.36
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.39
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.44
+    }
+  ],
+  "commentary": {
+    "narrative_context": "Civil-defense preparedness is transmitted through a cycle of drills, exercises, and inspections built to reproduce response knowledge across generations of staff. This story instantiates the husk reading: the cycle continues with high fidelity to its forms, and the organizational memory of how to run it is fully intact, while the operational knowledge it was meant to transmit has drained out. Compliance is high, adaptive capacity under novel flood scenarios is low, and inspections reliably detect only the failure modes their checklists already name. Over the thirty-year interval, the compliance burden, the theatrical share of activity, and the extraction all rise together, while the enforcement capacity that keeps dissent quiet hardens rather than relaxes.",
+    "key_agents": [
+      "civil_defense_agency: agenda setter and thin beneficiary (institutional/constrained) - administers the cycle, could change it, bears little of its cost",
+      "local_emergency_managers: payers and local administrators (organized/constrained) - carry liability without a channel for dissent",
+      "frontline_responders: payers (organized/constrained) - perform the rehearsed scripts",
+      "flood_exposed_residents: payers (powerless/trapped) - rely on the certified plan",
+      "protocol_inspectors: enforcement agents (moderate/mobile) - see only the checklist's failure taxonomy",
+      "disaster_risk_researchers: analytical observers (analytical/analytical) - document the unexercised failure modes",
+      "community_mutual_aid_networks: excluded (powerless/trapped) - hold first-hour knowledge, unseated"
+    ],
+    "logic_rationale": "The claim and the metrics are authored independently. The claimed type is inertial because the coordinating content has atrophied while the forms are maintained. Extractiveness (0.52 at the end of the interval) is moderate: the cycle consumes preparedness budgets, staff time, and community attention and returns certification rather than capability, but no seat converts the flow into rents, which is why the arrangement is claimed as inertial rather than predatory. The theater ratio (0.72) is high: attendance sheets, exercise scripts, corrective-action paperwork, and inspection reports are the bulk of the output, and the operational content they document is thin. Suppression (0.44) is moderate and mostly structural: dissent from the protocol is audit-visible and career-limiting rather than punished outright. Accessibility collapse (0.62): alternatives such as community-based preparedness or scenario-blind exercises exist in principle but are hard to fund and hard to authorize. Resistance (0.28): academic critique and internal dissent exist but do not cohere into opposition. All temporal series run on one shared grid of six time points, so no metric is sampled at a time its neighbors were not.",
+    "perspectival_gap": "From the administering seat the cycle is coordination: standards, shared records, and a legal basis for funding. From the responder and local-manager seats it is a compliance ritual whose costs are immediate and whose benefits are documents. From the resident seat the certified plan is indistinguishable from actual protection until an event tests it, and from the excluded mutual-aid seat the whole exercise is aimed at the wrong failure modes. The engine computes these per-seat divergences from the declared power, exit, and role data; the authoring does not fix them.",
+    "directionality_logic": "The declared beneficiary is the administering agency, which collects budget continuity and legitimacy while bearing little of the cycle's cost; it sits near the beneficiary end. The declared victims are residents, responders, and local managers. Residents are powerless and trapped, so they sit nearest the full-target end. Responders and local managers are organized but constrained in exit, so they sit nearer the middle. Inspectors are declared as neither beneficiary nor victim: they administer the check without collecting from it or paying its main cost.",
+    "mandatrophy_analysis": "The mandate is live and the mechanism is dead, which is the shape this reading insists on: flood risk is rising, so nobody can claim the founding problem is gone, yet the cycle's operational content has atrophied. Classifying on compliance alone would mislabel the arrangement as coordination; classifying on cost alone would mislabel it as predation. The inertial reading keeps both facts visible: no seat profits enough to be able to defend the ritual's operational content, and no seat is hurt enough to bear the cost of rebuilding it. The receipt surface records gain_flow as diffuse because the absorbed resources are dissipated in maintaining the apparatus rather than captured as rents by any seat, and fixing_cost as prohibitive because rebuilding transmission capacity would require the agency to concede that its compliance record is not evidence of readiness.",
+    "kernel_context": "Kernel preparedness_transmission. This story is the husk reading: continued performance of drills and inspections as memorial ritual, with organizational memory intact but operational knowledge hollowed out. Sibling readings are competence_reading (drills as live exercised knowledge, each generation re-validating capability through practice) and hybrid_reading (stratified transmission: engineering competence high, civilian coordination decayed). The structural delta this reading predicts: high compliance with protocol form, low adaptive capacity under novel flood scenarios, and inspection routines that detect only pre-specified failure modes."
+  },
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "preparedness_transmission__competence_reading",
+      "preparedness_transmission__hybrid_reading"
+    ],
+    "dual_formulation_note": "Constraint family: the preparedness_transmission kernel is decomposed into three separately authored readings. This story authors the husk reading only; the edges are structural links (shared kernel, shared evidence base), not shared extractiveness. Each reading authors its own epsilon over the same referent."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where in the structure do the readings of the preparedness_transmission kernel actually disagree: the persistence of protocol form, the transmission of tacit judgment, or the distribution of competence across domains?",
+      "resolution_mechanism": "Compare the readings' structural deltas against a common evidence base: exercise-design audits, after-action reviews of novel floods, and post-event performance of protocol-compliant versus protocol-noncompliant jurisdictions.",
+      "impact": "If the disagreement is located at tacit-judgment transmission, this husk reading and the competence reading are direct rivals over the same evidence; if it is located at cross-domain distribution, the hybrid reading is the correct decomposition and this reading should be scoped to civilian coordination only.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Locates the kernel disagreement: this constraint is one reading (husk) of the preparedness_transmission kernel, with competence and hybrid as sibling readings."
+    },
+    {
+      "id": "tacit_transmission_mechanism",
+      "question": "Do repeated drills and inspections transmit the tacit judgment needed in a novel flood, or do they transmit only the scripted sequence they rehearse?",
+      "resolution_mechanism": "Score jurisdictions on unannounced exercises whose failure modes are generated after the drill script is fixed, and compare against performance in actual floods with unanticipated inundation patterns.",
+      "impact": "If tacit judgment transfers, this reading is refuted for that domain and the constraint is closer to a coordination mechanism with incidental extraction; if only scripts transfer, the extractiveness measure should be read as the cost of a ritual that produces certification rather than capability.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether drill repetition transmits adaptive judgment or only scripted sequence."
+    },
+    {
+      "id": "suppression_mechanism",
+      "question": "Is the pressure that keeps dissenting responders and managers inside the protocol structural (career, funding, liability) or internalized (professional identity fused with the ritual, a belief that the protocol is what competence looks like)?",
+      "resolution_mechanism": "Post-exit trajectory: track whether people who leave the system still defend the protocol's adequacy. If the pressure is internalized, it persists after the institutional mechanism is removed.",
+      "impact": "If internalized, the measured suppression understates the constraint's hold and reform would require identity-level change, not only mandate change; if structural, altering funding and liability conditions would release most of the pressure.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Structural vs internalized suppression of dissent inside the preparedness apparatus."
+    },
+    {
+      "id": "compliance_observable_ambiguity",
+      "question": "Does high protocol compliance measure capability, or does it measure the ritual's success at producing records?",
+      "resolution_mechanism": "An epsilon-invariance test on the observable: if compliance scores and independently assessed capability scores diverge systematically across the same jurisdictions, the two observables are measuring different constraints and must be decomposed into separate stories.",
+      "impact": "If they diverge, compliance-based certification should be modeled as its own constraint that affects, but is not identical to, preparedness transmission.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Whether compliance is a valid observable for preparedness transmission."
+    },
+    {
+      "id": "authority_grounding_framing",
+      "question": "Is the drill regime's authority grounded in practice (the doing is the standard) or in lineage (continuity with a founding civil-defense tradition)?",
+      "resolution_mechanism": "Check which ground the regime invokes when a standard is challenged: if it defends by pointing to what practitioners do, practice is the ground; if by continuity of mandate and heritage, lineage is.",
+      "impact": "The choice changes the commitment-system profile and the drift direction: a practice-grounded regime drifts by practice departing from its promise, a lineage-grounded one by authority eroding.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Under-determined commitment-system framing: practice vs lineage authority grounding."
+    }
+  ],
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "memorial_continuity_framework",
+    "drift_state": {
+      "moment": "contemporary_climate_stress",
+      "direction": "axiom_overriding",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "competence_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "hybrid_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "protocol_compliance_decoupled_from_capability",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "inspection_validates_known_failure_taxonomy_only",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "gain_flow": "diffuse",
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

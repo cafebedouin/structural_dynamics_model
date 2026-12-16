@@ -1,0 +1,295 @@
+{
+  "header": {
+    "constraint_id": "price_formation_kernel__georgist_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-12",
+    "status": "ACTIVE",
+    "story_uid": "547dbbd0-4c47-41d1-8552-27661cfd07bc"
+  },
+  "base_properties": {
+    "extractiveness": 0.62,
+    "suppression": 0.6,
+    "theater_ratio": 0.32,
+    "accessibility_collapse": 0.55,
+    "resistance": 0.4,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Land Rent / Improvement Value Separation in Price Formation (Georgist Reading)",
+    "topic_domain": "political_economy/housing_markets",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "landowners"
+    ],
+    "victims": [
+      "tenant_households",
+      "landless_workers",
+      "improvement_investors"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "landowners",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Hold legal title to locations whose value is made by surrounding growth, public infrastructure, and neighbors' improvements rather than by anything they do on the site. Collect ground rent as it is capitalized into sale prices and leases, and can hold land out of use, sell, or borrow against it. The return arrives whether or not they produce anything."
+    },
+    {
+      "name": "tenant_households",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Pay rent every month for shelter, a large share of which is a location premium rather than payment for the dwelling's upkeep. Cannot avoid the payment while needing to live near work and school; moving trades one location premium for another, and the landlord's title, not their occupancy, carries the claim on the location's value."
+    },
+    {
+      "name": "landless_workers",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Sell labor for a wage while the cost of access to land is bid up by rent. The location premium is taken before wages are set, so what labor keeps is what remains after the ground has been paid for. Moving to cheaper places means leaving the labor market that pays."
+    },
+    {
+      "name": "improvement_investors",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Build, renovate, or buy structures and equipment on land. Their value is what gets taxed, while the land under it is comparatively spared, so improving a site raises their liability and idling land does not. They produce the value that the fiscal system treats as its reliable base."
+    },
+    {
+      "name": "municipal_tax_authority",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Assesses property, sets the rate and the land/improvement ratio, and enforces collection. Depends on the values it administers and on the coalition that sets them. It could shift the rate onto land, but faces organized owner opposition and a tax-revolt electorate, and its revenue comes more reliably from improvements than from land it could tax."
+    },
+    {
+      "name": "land_value_appraisal_profession",
+      "role": "observer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Develops and applies the methods (sales comparison, allocation, residual, GIS mass appraisal) that separate land value from improvement value. Its standards are the technical authority for the distinction and its products feed assessors, lenders, and insurers. Individual appraisers can see the whole structure without bearing its costs."
+    },
+    {
+      "name": "unhoused_people",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Priced out of every location entirely: no title, no tenancy, no standing in the assessment or zoning process. Their exclusion is the limiting case of the same location premium they cannot pay."
+    }
+  ],
+  "gain_flow": "landowners",
+  "fixing_cost": "prohibitive",
+  "six_questions": {
+    "coordination_function": "Price formation rations scarce locations among competing uses, signals where improvements and infrastructure are needed, and lets producers recover the value of what they build. Separating land from improvement lets the same price system do both jobs without conflating them.",
+    "transfer_function": "Moves location rent, which is made by community growth, public investment, and neighbors' improvements, from occupiers, tenants, and wage earners to title holders, capitalized into sale prices and leases; and moves a share of improvement value from builders and owners to the tax authority through improvement-weighted property taxes.",
+    "absent_voices": "Unhoused people and landless laborers outside the formal market have the strongest objection and the least standing in assessment, zoning, or rate hearings; they appear in the story only as the limiting case of the rent they cannot pay.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Assessment, mortgage underwriting, insurance, depreciation, and tax administration all run on the land/improvement split. If it vanished overnight, tax rolls and property records would collapse into a single asset value, lenders would lose the distinction between collateral and structure, and rent would still be paid but without a name or a measure.",
+    "founding_problem": "Property taxation and price administration needed a defensible basis for assessing holdings that differ in kind: what the holder produced versus what the surrounding community produced. The land/improvement distinction was developed to answer that question and to separate the earned from the unearned component of property value.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Attested from outside the benefiting set by appraisal standards bodies and municipal assessment officers, who still administer the land/improvement split, and by academic land economists of several schools, who still dispute the size of the rent residual. Tenants' unions and housing advocates attest it from the losing side. The beneficiary class's own account, that the arrangement is a settled property right, is not independent corroboration."
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.44
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.59
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.62
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.16
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.25
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.29
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.32
+    }
+  ],
+  "omegas": [
+    {
+      "id": "reading_commitment_georgist",
+      "question": "This constraint is one reading of price_formation_kernel; what changes structurally if a sibling reading is the better account of price formation?",
+      "resolution_mechanism": "Compare the readings on a common observable: decompose sale prices into land and structure components across jurisdictions differing in tax treatment, zoning regime, and credit conditions (split-rate municipalities, rent-capture regimes, credit-boom episodes).",
+      "impact": "If institutional or financialization factors dominate the land component, the georgist unearned-rent claim weakens toward those readings; if the land residual is stable across institutional and credit variation, the georgist separation survives as the better account.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer-frame omega: the georgist reading against its sibling readings of the same kernel."
+    },
+    {
+      "id": "land_improvement_separability",
+      "question": "Can land value be separated from improvement value with enough accuracy for the rent-capture claim to be actionable?",
+      "resolution_mechanism": "Assessment-ratio studies comparing appraised land values with sales-decomposition estimates; cross-check with GIS mass appraisal and residual methods.",
+      "impact": "If separable, the rent-capture claim is administratively tractable and the extraction is measurable; if inseparable in practice, the normative claim survives but the remedy collapses into general property taxation.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Practical separability of land and improvement value."
+    },
+    {
+      "id": "rent_incidence",
+      "question": "Who ultimately bears the land rent: tenants through rent, buyers through capitalized price, or owners through lower returns?",
+      "resolution_mechanism": "Incidence studies across tenure types and tax regimes; comparison of land-value capitalization in rents versus sale prices.",
+      "impact": "If fully capitalized into asset prices, the current owner bears the cost and the victim set shifts to buyers and future owners; if shifted into rents, tenants and workers are the payers and the tenant seat moves further toward the target end.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Incidence of the land rent."
+    },
+    {
+      "id": "location_scarcity_vs_title_extraction",
+      "question": "Is the land component a natural scarcity of location or an enforced title arrangement?",
+      "resolution_mechanism": "Comparison with tenure regimes lacking exclusive alienable title (customary, leasehold, community land trusts) and with jurisdictions that capture a large share of rent publicly.",
+      "impact": "If rent persists at similar magnitude without exclusive title, the land component is closer to a natural limit; if rent capture collapses under different title regimes, the extraction is a property of the title arrangement and the constraint is snare-flavored.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether the land component is scarcity or title enforcement."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This constraint is the georgist reading of price formation: property prices resolve into ground rent, determined by location and community production, and improvement value, determined by labor and capital applied to the site. The reading holds that the first component is unearned and the second earned, and that the standing arrangement lets title holders appropriate the first while taxing the second. The story assesses the standing arrangement (private appropriation of rent, improvement-weighted taxation) by this reading's own lights; the reading's endorsed alternative, public capture of rent, is not the referent and would carry a much lower extractiveness. The land component has a fixed-scarcity face (location is irreproducible) while rent capture is enforced by title; the improvement component is genuinely coordinative.",
+    "key_agents": [
+      "landowners: beneficiary (powerful/arbitrage) -- hold title to location value they do not produce",
+      "tenant_households: payer (powerless/constrained) -- pay the location premium in rent",
+      "landless_workers: payer (moderate/constrained) -- wages set after the ground is paid for",
+      "improvement_investors: payer (moderate/constrained) -- taxed on what they build",
+      "municipal_tax_authority: agenda_setter (institutional/constrained) -- administers assessment and rates",
+      "land_value_appraisal_profession: observer (organized/analytical) -- supplies the technical separation",
+      "unhoused_people: excluded (powerless/trapped) -- priced out of every location"
+    ],
+    "logic_rationale": "The constraint is claimed as a tangled rope because price formation genuinely coordinates land use and production while the same structure moves location rent to title holders under active legal enforcement. Extractiveness is high (0.62) because the land share of property value is large and is collected without production; suppression exceeds theater (0.60 versus 0.32) because the arrangement rests on title, eviction, and the absence of unowned land rather than on participant consent. Theater is moderate: assessors do separate land from improvements, but the separation is administered in a way that favors improvements as the tax base. Measurements run on one shared time grid (0, 6, 12, 18, 24, 30) so every tracked metric has a value at every point; extractiveness rises with land values and theater rises with the technical sophistication of an apparatus that measures what it does not tax. Values are descriptive judgments, not targets: the claim and the metrics are authored independently.",
+    "perspectival_gap": "From the landowner's seat the arrangement is ordinary ownership and the property tax is a burden on a legitimate asset. From tenant and worker seats the same price is a transfer enforced by title. The assessor's seat sees a technical distinction without a distribution. The unhoused seat sees only exclusion. The engine computes these divergences from role, power, and exit; the claim does not adjudicate them.",
+    "directionality_logic": "Landowners are the beneficiaries: they collect the rent and their exit is arbitrage-grade (they can sell or borrow at will), so their directionality sits near the beneficiary end. Tenants, landless workers, and improvement investors are targets: they pay the rent or the improvement tax and their exit is constrained by work, school, and the absence of unowned land, so they sit near the target end. The municipal tax authority is neither clean beneficiary nor clean target; the structural derivation would treat it as a free-standing institution, but in this reading it is a partially captured administrator that collects a fraction of rent and is sustained by the coalition benefiting from the land/improvement asymmetry, so an override moves institutional directionality to 0.35.",
+    "mandatrophy_analysis": "No mandatrophy is claimed: the founding problem, distinguishing earned from unearned value, is live and the apparatus still functions effectively at protecting rent. The assessment layer can look ceremonial, since land is measured and then barely taxed, but that is capture rather than atrophy: the instrument works, for someone. If the land/improvement separation were genuinely unmeasurable, the story would shift toward a degraded, theatrical institution; the separability omega holds that question open.",
+    "kernel_context": "Kernel: price_formation_kernel. This constraint is the georgist reading: price formation separates unearned location rent from earned improvement value. Siblings: naturalist_reading (price as equilibrium of scarcity and preference), institutional_reading (price as constructed by zoning, lending standards, tax treatment, intermediaries), financialization_reading (price as credit-funded asset demand). The readings share an observable but not a constraint: they differ on what the price is made of and therefore on who may claim it."
+  },
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "price_formation_kernel__naturalist_reading",
+      "price_formation_kernel__institutional_reading",
+      "price_formation_kernel__financialization_reading"
+    ],
+    "dual_formulation_note": "The price_formation_kernel decomposes into four readings, each a separate constraint with its own extractiveness and beneficiary structure: naturalist (equilibrium scarcity), institutional (constructed by zoning, lending, tax, platforms), financialization (credit and asset demand), and georgist (rent/improvement separation). They share an observable, the market price, but not a constraint: the readings differ on what the price is made of and who may claim it. The georgist reading is linked to all three siblings; it supplies the rent-capture question that the institutional and financialization readings re-specify, and it shares the naturalist reading's acceptance of market pricing while rejecting its distributional neutrality."
+  },
+  "directionality_overrides": [
+    {
+      "power_atom": "institutional",
+      "d_value": 0.35
+    }
+  ],
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reference_frame": "land_rent_distinct_from_improvement_value",
+    "drift_state": {
+      "moment": "contemporary_asset_price_regime",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "naturalist_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "institutional_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "financialization_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "location_rent_is_community_created",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "improvement_value_vests_in_producer",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

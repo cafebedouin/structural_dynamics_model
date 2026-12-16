@@ -1,0 +1,299 @@
+{
+  "header": {
+    "constraint_id": "qualified_immunity_doctrine__protective_scaffold_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-12",
+    "status": "ACTIVE",
+    "story_uid": "cc3ce9fd-6b45-4912-a544-50d92026d385"
+  },
+  "base_properties": {
+    "extractiveness": 0.56,
+    "suppression": 0.5,
+    "theater_ratio": 0.3,
+    "accessibility_collapse": 0.55,
+    "resistance": 0.5,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Qualified Immunity as Protective Liability Buffer for Officer Discretion",
+    "topic_domain": "constitutional_law/civil_rights/law_enforcement",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "police_officers",
+      "municipal_governments"
+    ],
+    "victims": [
+      "constitutional_violation_survivors",
+      "civil_rights_litigators"
+    ],
+    "vindicated_propositions": [
+      "no_liability_absent_clearly_established_law",
+      "objective_reasonableness_notice_standard"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "police_officers",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Line officers making discretionary decisions under ambiguous circumstances. Qualified immunity shields them from personal damages liability, and their employers usually indemnify the judgments they do face, so the doctrine's protection is largely freedom from the litigation process itself rather than from financial loss. Changing departments does not change the doctrine; the protection follows the office, not the employer."
+    },
+    {
+      "name": "municipal_governments",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Cities and counties that employ officers and pay judgments and settlements, typically indemnifying individual defendants. Qualified immunity caps their exposure and shapes their risk pools, insurance premiums and settlement behavior. They are not formally protected by the doctrine under Monell, but they are its fiscal beneficiary and its most consistent institutional defender."
+    },
+    {
+      "name": "constitutional_violation_survivors",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "People whose constitutional rights were violated by police, who must find counsel, file under Â§1983, and survive an immunity motion. They often receive nothing because the right was violated but was not 'clearly established'. There is no alternative federal damages remedy: injunctive relief is usually moot or barred by standing, and state tort claims are limited by immunities and damages caps."
+    },
+    {
+      "name": "civil_rights_litigators",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Contingency-fee civil rights attorneys who screen claims, advance costs, and lose years of work when a case is dismissed on immunity. Their willingness to take cases determines whether survivors reach court at all. They can decline difficult cases, which is precisely the exit the doctrine leaves them, and that exit is what shrinks the pipeline."
+    },
+    {
+      "name": "federal_district_courts",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Apply the immunity analysis, often before discovery. Since Pearson v. Callahan they may dismiss on immunity without deciding whether a constitutional violation occurred, which keeps the constitutional question unanswered and the docket moving. They are bound by Supreme Court precedent and by prior determinations of what counts as clearly established."
+    },
+    {
+      "name": "congress",
+      "role": "excluded",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Could amend Â§1983 to abrogate the doctrine, has been asked to repeatedly, and has not done it. It sits outside the adjudication: the doctrine is judicially administered, and the legislative body most able to change it is not in the courtroom conversation, held back by police-aligned constituencies and fiscal exposure."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Adjudicating damages claims against officials for discretionary conduct under uncertainty requires a liability rule that gives fair notice of the line between lawful and unlawful action and that keeps courts from judging split-second decisions with hindsight. Qualified immunity supplies that rule: an objective 'clearly established' standard, applicable before discovery, that resolves a large class of Â§1983 claims without trial.",
+    "transfer_function": "Moves the cost of constitutional violations from officers and municipal employers to the individuals whose rights were violated; moves litigation risk from police budgets and discretionary decision-making to injured people and to the contingency-fee lawyers who represent them.",
+    "absent_voices": "Most survivors of constitutional violations never find a lawyer and never file; their absence is structural, not chosen, and the doctrine is formulated in cases where one plaintiff stands against one officer. Also absent from the conversation: the policed communities who bear the deterrent-erosion cost, and future victims of conduct the doctrine immunizes.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If qualified immunity vanished overnight, every Â§1983 defendant would face the constitutional question on the merits; municipal indemnification and risk pools would reprice, police practices and insurance would reorganize, and a large volume of claims would proceed to discovery. Whether the resulting world is better is contested, but it would certainly rearrange.",
+    "founding_problem": "Officers exercising discretionary authority under ambiguous law face personal liability judged in hindsight, which chills decisive enforcement, and courts face a flood of damages litigation against public officials. Pierson v. Ray (1967) and Harlow v. Fitzgerald (1982) were built to answer it, replacing subjective good faith with an objective standard.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The Supreme Court, police defense counsel, and municipal risk managers attest that the problem is live, citing chilling effects and litigation volume. Empirical scholars of indemnification and Â§1983 dockets, plaintiffs' counsel, and dissenting justices attest that the deterrence problem is largely absorbed elsewhere (municipal indemnification, Monell's limits, causation, and other Â§1983 doctrines), so the founding problem is substantially dead as to the doctrine's actual operation. State legislatures that abolished qualified immunity for state constitutional claims, Colorado in 2020 and New Mexico in 2021, attest from outside the beneficiary set that the problem does not require this remedy."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where is the disagreement between the protective_scaffold_reading and its sibling readings structurally located?",
+      "resolution_mechanism": "Compare the per-reading beneficiary and victim assignments, extractiveness values, and claimed types across the kernel's readings; the kernel decomposition records which structural element each reading changes.",
+      "impact": "If the disagreement is primarily empirical (whether immunity deters or merely shields), it is resolvable by evidence; if it is primarily about the normative weight of unremedied violations, it is a preference and no evidence resolves it.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "One reading of the qualified_immunity_doctrine kernel; sibling readings reassign the victim set and assess the same standing arrangement more harshly."
+    },
+    {
+      "id": "deterrence_vs_indemnification",
+      "question": "Does qualified immunity actually shape officer conduct, or does municipal indemnification absorb the liability risk so that the doctrine's protective function is mostly fiscal?",
+      "resolution_mechanism": "Natural experiments from jurisdictions that abolished the doctrine for state constitutional claims (Colorado 2020, New Mexico 2021), plus indemnification and payout data compared with the doctrine's dismissal rates.",
+      "impact": "If indemnification absorbs the risk and conduct is unaffected, the coordination function is largely cover and the constraint moves toward pure extraction; if conduct responds, the protective function is genuine and the hybrid structure is confirmed.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the protective rationale operates on officers or only on public budgets."
+    },
+    {
+      "id": "clearly_established_indeterminacy",
+      "question": "How much of the measured extraction is attributable to the doctrine itself rather than to judicial discretion in defining 'clearly established law'?",
+      "resolution_mechanism": "Coding of dismissed immunity cases: how many would have failed on other grounds (merits, causation, Monell), and how many dismissals rest on a factual-identity reading of 'clearly established' rather than fair notice.",
+      "impact": "If most dismissals rest on discretionary strictness rather than on the immunity, the remedy is statutory or doctrinal refinement rather than abolition; if the doctrine itself does the work, abolition is the relevant lever.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the extraction lives in the immunity or in the indeterminacy of its central term."
+    }
+  ],
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 8,
+      "value": 0.47
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 16,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 32,
+      "value": 0.56
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.56
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.15
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 8,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 16,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.25
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 32,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.36
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 8,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 16,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 32,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.5
+    }
+  ],
+  "commentary": {
+    "narrative_context": "Qualified immunity is the judge-made doctrine that shields state and local officials from damages liability under 42 U.S.C. Â§1983 unless the plaintiff shows the official violated clearly established federal law that a reasonable official would have known. This reading treats the doctrine as protective: a liability buffer that lets officers exercise split-second discretion without hindsight litigation, with the objective 'clearly established' standard preserving accountability where the law gives fair notice. The reading does not dissolve the cost side it acknowledges: where the law is not clearly established, survivors of constitutional violations receive no remedy, and the expense of litigating the question is carried by those survivors and by the contingency-fee lawyers who represent them, not by the officers or budgets the doctrine protects.",
+    "key_agents": [
+      "police_officers: Primary beneficiary (moderate/constrained) - shielded from personal liability, usually indemnified",
+      "municipal_governments: Fiscal beneficiary (organized/constrained) - pay judgments and shape risk pools",
+      "constitutional_violation_survivors: Primary target (powerless/trapped) - bear the violation and are denied remedy",
+      "civil_rights_litigators: Secondary target (moderate/constrained) - advance costs and lose cases on immunity",
+      "federal_district_courts: Agenda setter (institutional/constrained) - apply the doctrine, may skip the constitutional question",
+      "congress: Excluded (institutional/constrained) - could abrogate by statute and has not"
+    ],
+    "logic_rationale": "Extraction (0.56) is moderate: the immunity defeats a substantial share of Â§1983 damages claims, but it is an affirmative defense that plaintiffs overcome where precedent is clear, and many claims fail on other grounds. Suppression (0.50) reflects that the doctrine forecloses the main federal damages remedy rather than all remedies; injunctive relief, state tort claims, administrative review, and criminal prosecution of officers exist but are narrow. Theater (0.30) captures the gap between the deterrence rationale and the indemnification structure: officers rarely pay, so the 'fear of litigation' story is partly performed while municipalities carry the fiscal interest. Accessibility collapse (0.55) and resistance (0.50) describe a doctrine that is actively contested and structurally entrenched at the same time. The series runs on one shared grid: extraction and suppression rise as 'clearly established' tightens and the Court's discretionary sequence settles in, then plateau as per curiam reversals and state abolitions apply modest counter-pressure.",
+    "perspectival_gap": "From the officer's seat the doctrine is a shield against hindsight; from the survivor's seat, because Pearson allows a court to dismiss on immunity without deciding whether a violation occurred, it is the reason no court ever says what happened. Same structure, opposite experience: one seat is protected from process, the other receives process without a finding. Municipalities experience it as a budget line; litigators experience it as the reason their case inventory shrinks.",
+    "directionality_logic": "Officers and municipal employers are beneficiaries: the officer receives immunity from personal liability and is usually indemnified, and the municipality's exposure is capped. Survivors are targets: powerless, effectively trapped because no alternative federal remedy exists, bearing the cost of the violation without remedy. Civil rights litigators sit between: not the rights-holder, but bearing the doctrine's cost with the constrained option of declining difficult cases. Courts administer the doctrine and are bound by it; Congress is outside the adjudication with the formal power to change it.",
+    "mandatrophy_analysis": "The classification is a hybrid, not pure coordination and not pure extraction. Calling it pure coordination would ignore that the benefit is distributed to officers and municipalities while the cost lands on people whose rights were violated. Calling it pure extraction would ignore a genuine function: an objective notice standard resolves cases and protects reasonable mistakes. The 'clearly established' indeterminacy is where the mandate question lives: if the standard has become a factual-identity requirement, the protective function has atrophied and what remains is closer to pure extraction, which the omegas record rather than resolve.",
+    "kernel_context": "This story is one reading of the qualified_immunity_doctrine kernel: the protective_scaffold_reading, which holds that immunity is necessary protection enabling vigorous enforcement without fear of bad-faith litigation. Sibling readings are accountability_void_reading (immunity as systematic extraction guaranteeing impunity) and constitutional_fidelity_reading (immunity as unauthorized judicial fabrication, illegitimate regardless of outcomes). All three share the same referent, the standing Â§1983 immunity arrangement, and differ in beneficiary/victim assignment, in the empirical weight they give the deterrence function, and in extractiveness. This reading keeps officers in the beneficiary set and assigns the litigation cost to survivors and their counsel."
+  },
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "accountability_void_reading",
+      "constitutional_fidelity_reading"
+    ],
+    "dual_formulation_note": "The qualified_immunity_doctrine kernel decomposes into three readings of the same standing arrangement: protective_scaffold (this story), accountability_void, and constitutional_fidelity. Each reading authors its own extractiveness over the shared referent; the readings are linked as a constraint family rather than averaged into one story."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reference_frame": "objective_notice_standard_protecting_good_faith_discretion",
+    "drift_state": {
+      "moment": "contemporary_abolition_pressure",
+      "direction": "authority_erosion",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "accountability_void_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "constitutional_fidelity_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "protective_immunity_serves_vigorous_lawful_enforcement",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      },
+      {
+        "atom": "objective_standard_still_permits_accountability",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      }
+    ]
+  },
+  "gain_flow": "police_officers",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 40
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

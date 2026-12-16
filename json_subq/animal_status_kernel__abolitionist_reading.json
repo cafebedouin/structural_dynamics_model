@@ -1,0 +1,359 @@
+{
+  "header": {
+    "constraint_id": "animal_status_kernel__abolitionist_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-04",
+    "status": "ACTIVE",
+    "measurement_id_prefix": "animal_status_abolition",
+    "story_uid": "a60ee3ef-5acb-471f-8ae2-51cd12be58bd"
+  },
+  "base_properties": {
+    "extractiveness": 0.92,
+    "suppression": 0.88,
+    "theater_ratio": 0.55,
+    "accessibility_collapse": 0.72,
+    "resistance": 0.58,
+    "claimed_type": "snare",
+    "human_readable": "Animal Property Status Regime",
+    "topic_domain": "moral_philosophy/animal_ethics/legal_theory",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "animal_agriculture_industry",
+      "biomedical_research_institutions",
+      "food_consumers",
+      "pet_breeding_and_sales_industry"
+    ],
+    "victims": [
+      "farmed_animals",
+      "laboratory_animals",
+      "companion_animals",
+      "captive_wildlife_and_entertainment_animals"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "state_legal_order",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Legislatures, courts, and agencies define animals as property: they assign ownership, enforce title against third parties, decide which uses are lawful, and write the welfare statutes that set conditions on that ownership. From where they stand the property classification is a settled legal category that statute or constitutional decision could alter, and they face organized pressure both from the industries that use animals and from advocates seeking to change their status."
+    },
+    {
+      "name": "welfare_regulatory_apparatus",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Inspects farms, slaughterhouses, laboratories, and pet facilities against welfare standards, licenses operators, and certifies humane labels. Its authority and budget derive from the same statutes that make animals property, and its standards are written as conditions on permitted use rather than challenges to ownership. Its interpretive work absorbs demands for change into revised husbandry requirements."
+    },
+    {
+      "name": "animal_agriculture_industry",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Breeds, confines, feeds, transports, and slaughters animals at industrial scale while holding title to them throughout. Ownership gives it control over the animals' lives and secures its capital against third-party claims, and it receives the bodies and products. It lobbies against changes to property status and funds animal-science research that shapes welfare standards. Its assets and supply chains are bound to continuation of the regime, so exit would mean losing its business model."
+    },
+    {
+      "name": "biomedical_research_institutions",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Hold laboratory animals as property for research, teaching, and drug development. Ownership authorizes them to breed, confine, and kill animals under approved protocols, and their findings support claims about human health. Replacement technologies exist but are unevenly available, so their position depends partly on continued access to animals as owned instruments."
+    },
+    {
+      "name": "food_consumers",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Eat animal products whose availability and low price depend on the property regime and the industry built on it. Individually they have little say over how animals are treated; collectively their demand shapes markets. They can leave the arrangement by changing what they buy, though the surrounding food environment makes that easier or harder depending on where they live."
+    },
+    {
+      "name": "pet_breeding_and_sales_industry",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Breeds and sells companion animals whose status as property lets them be transferred, priced, and registered. The ownership framing supports the market in live animals as goods, and the industry can shift toward services or adoption models where regulation or demand changes."
+    },
+    {
+      "name": "farmed_animals",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Are bred into confinement, fed, transported, and killed while legally owned throughout their lives. They can resist individually but cannot leave, and their bodies and offspring pass as property from one holder to another. Their situation is the same whether the holder's practice is certified as humane or not, since certification changes conditions of use rather than ownership."
+    },
+    {
+      "name": "laboratory_animals",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Are confined and manipulated in laboratories under protocols approved by institutional committees. Ownership authorizes the procedures and the killing that ends them; the animals have no standing to contest a protocol, and the approval process weighs human benefit against animal suffering rather than against the animals' interest in their own lives."
+    },
+    {
+      "name": "companion_animals",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "identity_locked",
+      "spatial_scope": "local",
+      "situation": "Live in households that own them, often with affection and care, and are bred, purchased, transferred, or abandoned according to owners' choices. Their social world is the household holding title, and their identity is formed inside that relationship. Exit would mean abandonment, which the same ownership system permits, so the relationship is at once the source of their care and the structure of their dependence."
+    },
+    {
+      "name": "captive_wildlife_and_entertainment_animals",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Are held as property in zoos, aquaria, circuses, racing, and wildlife display, where ownership determines where they live, whether they are moved, and when they are killed. Custody often rests with states or private institutions, and the animals' needs are weighed as management considerations rather than as claims they hold."
+    },
+    {
+      "name": "abolitionist_advocates",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Argue that animals are moral persons with a right not to be property and that use is impermissible regardless of welfare. They hold organizations, journals, and legal strategies, including personhood litigation and habeas petitions. Their central claim is that the regulatory conversation is framed around conditions of use; they are heard but rarely seated where welfare standards and agricultural policy are drafted."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "The property regime supplies a legal grammar for human dealings with animals: it allocates ownership and custody, assigns liability when animals cause harm, governs transfer and inheritance, and coordinates the food, fiber, labor, and research systems that depend on animal bodies. It also coordinates what counts as responsible care, from farm husbandry standards to veterinary practice.",
+    "transfer_function": "Moves animals' bodies, milk, eggs, offspring, labor, and lives from the animals to human holders, and moves the value realized from those bodies from producers to processors, retailers, and consumers. In the other direction it moves the costs of confinement, injury, and killing onto the animals themselves, while moving care and protection to the animals humans keep as companions.",
+    "absent_voices": "The animals, who bear the arrangement and cannot speak, vote, hold standing, or consent; their interests are represented only through human proxies. Abolitionist advocates, who reject the legitimacy of the property relation itself, are heard but not seated where welfare standards and agricultural policy are formulated. Also absent from that conversation are smallholder farmers and communities whose livelihoods depend on livestock and who would be parties to any transition plan.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Ownership of animals underwrites the food, research, breeding, and entertainment systems named here: title, liability, transfer, and slaughter authority would all lose their legal basis. Farms, laboratories, breeders, and slaughterhouses would have to be redesigned or closed; humans would need new rules for custody, liability, and caregiving; and animals would hold standing in their own right. The property institution is not a natural fact, and the arrangements built on it would visibly reorganize.",
+    "founding_problem": "For most of human history, communities needed settled rules for who controlled animals, who answered for harms they caused, and how their products were shared, in conditions where animal labor and animal food were entangled with human survival.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Animal-use industries and their scientific bodies attest that the problem is still live, citing protein supply, research models, and rural livelihoods. Outside those benefiting parties, agricultural economists, nutrition researchers (major dietetic bodies have documented adequate plant-based diets across life stages), legal historians who trace the property form to customary livestock disputes rather than contemporary necessity, and abolitionist theorists attest that the survival problem is now separable from the property relation, so the arrangement persists for institutional and economic reasons rather than because the founding problem requires it."
+  },
+  "gain_flow": "animal_agriculture_industry",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 50
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.86
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.89
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.93
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.95
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.93
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 50,
+      "value": 0.92
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.34
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.44
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.51
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 50,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.7
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.76
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.82
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.86
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.87
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 50,
+      "value": 0.88
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This story is one reading of the animal status kernel, which decomposes into three linked constraints: the property reading (animals are property and moral considerability derives from ownership), the welfare reading (animals are sentient property whose use is acceptable if suffering is regulated), and this abolitionist reading (animals are moral persons with a basic right not to be property; property status is itself the injustice; all use is categorically impermissible regardless of welfare conditions). The kernel is a contested commitment about the moral and legal status of animals, and each reading instantiates a different constraint with its own epsilon. Per the epsilon-invariance principle this file generates only the abolitionist reading: it does not average over the siblings or describe the contest inside its metrics. The epsilon referent is the standing arrangement under contest, the property regime over animals, assessed by the abolitionist reading's own lights; that is why extractiveness is high, since the reading holds that any use violates rights and welfare conditions cannot cure it. It is not assessed against the rights-respecting arrangement the reading would put in place, which would make epsilon trivially near zero for every advocacy reading. The readings differ substantially in epsilon: the property reading treats the arrangement as beneficial order with negligible cost to owners, the welfare reading as moderate and remediable by regulation, the abolitionist reading as near-total extraction from animals.",
+    "key_agents": [
+      "farmed_animals: bears the arrangement (powerless/trapped)",
+      "laboratory_animals: bears the arrangement (powerless/trapped)",
+      "companion_animals: bears the arrangement inside a household (powerless/identity_locked)",
+      "captive_wildlife_and_entertainment_animals: bears the arrangement (powerless/trapped)",
+      "animal_agriculture_industry: collects bodies and products (institutional/constrained)",
+      "biomedical_research_institutions: collects research animals (institutional/constrained)",
+      "food_consumers: collects cheap products, dispersed (moderate/mobile)",
+      "pet_breeding_and_sales_industry: collects the companion-animal market (organized/mobile)",
+      "state_legal_order: administers title and statute (institutional/arbitrage)",
+      "welfare_regulatory_apparatus: administers conditions of use (institutional/constrained)",
+      "abolitionist_advocates: excluded from the regulatory frame (organized/constrained)"
+    ],
+    "logic_rationale": "Extractiveness is authored at 0.92 because the arrangement governs animals' whole lives: they are bred, confined, used, and killed under title. Suppression is 0.88 because persistence rests on physical and legal force over animals (fences, cages, slaughter authority, standing rules) and on channeling human alternatives into welfare reform rather than status change. Theater is 0.55: the welfare-compliance apparatus produces real changes in conditions while its certification activity increasingly substitutes for the protective purpose it announces. Accessibility collapse is 0.72: once the property relation is understood, the animals have no exit inside it, though human alternatives (plant-based food systems, non-animal research methods, guardianship models) are not fully collapsed. Resistance is 0.58: animals resist individually, advocates resist collectively, and industries resist change, while the regulatory apparatus absorbs the resistance it can. The measurement series share one grid (0, 10, 20, 30, 40, 50) so every metric is authored at every point: extractiveness rose with industrial confinement and has fallen only slightly as welfare standards shaved conditions without touching property; theater rises monotonically with the growth of the certification apparatus; suppression requirement rises with the enforcement and inspection capacity built to administer the regime. The claim (snare) and the metrics are authored independently: the claim is my structural judgment that the property form is not required by the human coordination problems it claims to solve, while the metrics describe the arrangement's operation.",
+    "perspectival_gap": "The agenda-setter seats see a settled legal category that is administered, inspected, and improved: from the state and the welfare apparatus the arrangement is a functioning system of custody, liability, and care. The beneficiary seats see food, research models, and companions at low cost. The payer seats experience the same structure as complete control over their lives, with no standing and no voice. The engine computes per-seat types from the structural data, and the divergence is expected: one arrangement is custody from one seat and captivity from another. Abolitionist advocates sit outside the regulatory frame with the claim that the whole frame is illegitimate.",
+    "directionality_logic": "Beneficiaries: animal agriculture, biomedical institutions, consumers, and the pet trade collect animals' bodies, products, and companions, so the derivation places them near the beneficiary end. Victims: farmed, laboratory, companion, and captive wildlife animals are declared in the victim set, and with trapped or identity-locked exits they sit near the full-target end. Companion animals are identity_locked because dependence is constituted inside the household relation, so exit is not a live option, and the same ownership system that cares for them permits abandonment. Consumers have mobile exit, which places them nearer the beneficiary end than industries whose assets are bound to the regime. The state and the welfare apparatus are agenda setters, not beneficiaries: they administer but do not collect animal bodies. No directionality override is declared, because the beneficiary/victim declarations plus exit options already carry the asymmetry.",
+    "mandatrophy_analysis": "The founding problem (settled human rules for animals under conditions of survival dependence) has outlived its necessity in the abolitionist reading's assessment, yet the arrangement persists. The six-questions mismatch check reads founding_problem_status contested against disappearance_verdict world_rearranges, which is not the dead-plus-rearranges capture signature. The classification question is whether the property regime is a genuine coordination structure that also extracts (tangled rope) or a cover story over extraction (snare). This file claims snare because the specific function of the property relation (title, transfer, kill authority) is not required by the human coordination problems it claims to solve (liability, food safety, custody), which guardianship and personhood-plus-trustee models can address; the coordination_or_cover omega holds this open. Calling it rope would mislabel coercion as mutual benefit; calling it piton would miss that concentrated industries do profit and actively defend it. The welfare apparatus is the mechanism that prevents the mandate from being declared dead: it converts status challenges into husbandry revisions. Coalition power among the victims is weak in the ordinary sense, since animals cannot organize or speak; the only coalition channels are human advocacy, consumer exit, and litigation.",
+    "kernel_context": "Kernel: animal_status_kernel. This story instantiates the abolitionist reading: animals are moral persons with a basic right not to be property, property status is the injustice, and all use is categorically impermissible regardless of welfare. Siblings (other constraints, not described by this file's metrics): property_reading (animals are property; considerability derives from ownership) and welfare_reading (sentient property; use acceptable if pain is minimized). This reading forecloses the property reading's grounding of moral status in ownership and coexists with the welfare reading as a rival live position held by different parties; the strategic dispute over whether welfare reforms delay or advance abolition is recorded as an omega."
+  },
+  "omegas": [
+    {
+      "id": "reading_locus_disagreement",
+      "question": "Where is the disagreement among the readings of the animal status kernel located: in moral status (who counts), in the permissibility of the property relation, or in strategy?",
+      "resolution_mechanism": "Compare the three declared readings structurally: the property reading grounds considerability in ownership, the welfare reading grounds it in sentience while retaining property, and the abolitionist reading grounds it in personhood and treats property as intrinsically wrong. Locate the disagreement at the status boundary or at the instrument of regulation.",
+      "impact": "If the disagreement is at the status boundary, the property and abolitionist readings foreclose one another and the welfare reading is a middle position; if it is about instruments, all three coexist and can be sequenced. This determines whether welfare reform is read as transition or as absorption.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Structural location of the disagreement among the kernel's three readings."
+    },
+    {
+      "id": "coordination_or_cover",
+      "question": "Is the animal property regime a genuine coordination structure that also extracts, or is the coordination story cover for extraction?",
+      "resolution_mechanism": "Counterfactual institutional analysis: identify which human coordination problems (liability, food safety, custody, disease control) actually require property in sentient beings and which can be solved by guardianship or personhood-plus-trustee models; compare jurisdictions that have extended personhood or limited property status.",
+      "impact": "If coordination persists without property, the regime is a snare; if property is load-bearing for coordination, it is a tangled rope and part of the measured extractiveness is coordination cost.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether animal property is coordination-plus-extraction or a cover story."
+    },
+    {
+      "id": "welfare_reform_delay_or_advance",
+      "question": "Do welfare reforms within the property regime delay abolition by legitimating continued use, or advance it by raising the moral status of animals and building institutional capacity?",
+      "resolution_mechanism": "Longitudinal comparison of jurisdictions with strong welfare regulation against those with weak regulation, measuring per-capita use, public attitudes toward property status, and personhood litigation; natural experiments from bans on specific practices such as gestation crates and fur farming.",
+      "impact": "If welfare reforms delay abolition, the welfare reading functions as an interpretive layer absorbing drift and the property regime's measured theater ratio is higher; if they advance it, the welfare reading influences abolition positively and the interpretation layer is a genuine transition path.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether incremental welfare reform delays or advances property abolition."
+    },
+    {
+      "id": "personhood_gradability",
+      "question": "Is moral personhood binary, a threshold that once crossed forbids property status, or gradable, with duties scaling to cognitive capacity?",
+      "resolution_mechanism": "Philosophical analysis of borderline cases (fish, cephalopods, insects) plus legal precedent from human personhood boundaries; test whether a graded framework can avoid re-admitting property-like instruments under another name.",
+      "impact": "A binary reading supports categorical abolition; a graded reading could reconcile with welfare protections and admit limited use, which would lower the abolitionist reading's extractiveness estimate.",
+      "confidence": "low",
+      "type_class": "preference",
+      "description": "Whether personhood is a threshold or a gradient."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "animal_status_kernel__property_reading",
+      "animal_status_kernel__welfare_reading"
+    ],
+    "dual_formulation_note": "Animal status decomposes into three readings of one kernel: property (considerability from ownership), welfare (sentient property regulated for suffering), abolition (personhood; property itself is the wrong). Each story authors its own epsilon over the same standing arrangement; this file is the abolitionist reading and links to its siblings so family and contamination analysis can propagate. The readings are not measurement variants of one constraint: their epsilon values, victim sets, and claimed types differ."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "property_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "welfare_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "animal_property_status_is_intrinsically_wrong",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "all_instrumental_use_is_categorically_impermissible",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      }
+    ],
+    "reference_frame": "animal_personhood_not_property",
+    "drift_state": {
+      "moment": "contemporary_legal_order",
+      "direction": "practice_drift",
+      "magnitude": "severe",
+      "acknowledged": false
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

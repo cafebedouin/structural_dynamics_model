@@ -1,0 +1,321 @@
+{
+  "header": {
+    "constraint_id": "catastrophe_proxy_sufficiency__hybrid_degradation_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "6434541f-32aa-43a7-be61-af592b4c5f9f"
+  },
+  "base_properties": {
+    "extractiveness": 0.55,
+    "suppression": 0.48,
+    "theater_ratio": 0.42,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.38,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Simulation-Based Competence Assurance with Generational Tacit-Knowledge Decay",
+    "topic_domain": "safety engineering / organizational learning / high-reliability organizations",
+    "requires_active_enforcement": true,
+    "emerges_naturally": false,
+    "beneficiaries": [
+      "certification_industry",
+      "operating_organizations"
+    ],
+    "victims": [
+      "next_generation_operators",
+      "exposed_public"
+    ],
+    "vindicated_propositions": [
+      "procedural_skill_transfers_from_simulator_to_operation"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "certification_industry",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Designs the curricula, owns or leases the simulators, and issues the recurrent certificates that employers and regulators accept as proof of competence. Its revenue is the recurring kind: every operator must be re-trained and re-certified on a schedule it largely sets. It could sell training into other markets, but its standing depends on the present standard being the standard, so its interest lies in the arrangement continuing rather than in the arrangement being tested against real-incident outcomes."
+    },
+    {
+      "name": "regulatory_oversight_board",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Writes and enforces the competency rules that make simulation-based certification mandatory and that authorize certificate-holders to operate. It answers to political principals after an accident and to the regulated industry continuously. It cannot easily drop the requirement, because employers lose their filter and the public loses its assurance, and it cannot easily raise the bar to real-exposure training, because the cost, the liability, and the absence of a catastrophe all argue against it."
+    },
+    {
+      "name": "operating_organizations",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Employ and insure the operators. Simulation-based certification gives them a legible hiring filter, a liability record, and insurance terms they could not obtain from supervised real operations alone. Their incentive is to keep the certificate rather than to interrogate what it certifies: a margin they cannot see does not appear in their costs until it fails."
+    },
+    {
+      "name": "next_generation_operators",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Learn the job mostly in simulators and on supervised routine runs. They can execute every checklist procedure correctly, but the situations that would teach them what the checklists are for are precisely the ones the training system removes. Leaving the profession is possible; practising it in any way that includes unsupervised real-uncertainty exposure is not, because the certificate is the job."
+    },
+    {
+      "name": "exposed_public",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Rides in the aircraft, is treated in the hospitals, lives near the plants. They never see the training system and cannot evaluate it; they receive the assurance claim through the regulator. What they hold is the residual risk that the certification margin quietly stopped covering."
+    },
+    {
+      "name": "catastrophe_experienced_veterans",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Have actually been in the situation, and their knowledge is largely unverbalized: what the noise sounded like, when to stop trusting the instrument, how the body behaves. They can still instruct, but what they teach does not fit the evaluation rubric, so their testimony is received as anecdote. They are aging out of the workforce and no substitute channel carries what they hold."
+    },
+    {
+      "name": "safety_margin_analysts",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Study the gap between what certification measures and what actually keeps the system safe: incident rates, near-miss distributions, loss-of-control events in trained crews, and the historical decline in real-incident exposure per career. They hold no authority over the curriculum, and their evidence arrives as papers and post-accident recommendations."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Maintains a workforce that can be trusted to execute high-consequence procedures without rehearsing real failures: it standardizes what 'competent' means, gives operators repeatable practice on rare scenarios, and lets employers and regulators verify competence at scale.",
+    "transfer_function": "Moves money and career time from operators and employers into recurrent training and certification, and moves assurance (legibility, liability cover, insurance terms) from the certification apparatus to employers and regulators. The deferred cost is the slow erosion of tacit and stress-response capacity, which transfers to future operators and to the people exposed to the systems those operators run.",
+    "absent_voices": "Operators who learned through real incidents, and the future operators who cannot speak in the present, are not in the curriculum conversation. catastrophe_experienced_veterans are the excluded seat; exposed_public is represented only through a regulator that is itself inside the assurance loop.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If simulation-based certification vanished overnight, employers would lose their liability shield and hiring filter, regulators their assurance metric, and operators their recurrent practice. The industry would reorganize around supervised real operations and incident-based training within a generation, with a sharp short-term increase in exposure.",
+    "founding_problem": "High-consequence work had to be trained without burning down the world to do it: real failures are rare, expensive, and unacceptable as practice, so competence had to be manufactured from safe proxies.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The certification industry attests the problem is live and that the simulator is the only acceptable answer. Corroboration from outside the beneficiary set comes from accident-investigation findings that repeatedly cite tacit-knowledge and stress-response gaps in fully certified crews, and from safety-margin researchers who document the per-career decline in real-incident exposure. The accident-free record cannot settle the question, because that record is exactly what the arrangement produces."
+  },
+  "interval": {
+    "start": 0,
+    "end": 40
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 8,
+      "value": 0.36
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 16,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.47
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 32,
+      "value": 0.51
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.15
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 8,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 16,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.33
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 32,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 8,
+      "value": 0.34
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 16,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 32,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.48
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where does the disagreement among this kernel's readings actually sit: in whether simulation can exercise the stress/uncertainty channel at all, in the fidelity of the simulation, or in the timescale over which tacit and stress-response capacity decay?",
+      "resolution_mechanism": "Longitudinal competence data across generations of operators, decomposed into procedural check performance versus tacit-knowledge and stress-response measures, in domains with different real-incident exposure rates.",
+      "impact": "If the disagreement resolves toward simulation_fidelity_threshold, this reading's decay becomes a technology parameter rather than a structural property; if it resolves toward catastrophe_necessity, the decay is faster and less reversible than authored here.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "This constraint is the hybrid_degradation_reading of kernel catastrophe_proxy_sufficiency; sibling readings are catastrophe_necessity_reading, simulation_as_proxy_catastrophe_reading, and simulation_fidelity_threshold. They differ on one structural element: whether real-uncertainty exposure is the mechanism maintaining tacit and stress-response capacity, or one input among others that simulation can substitute for."
+    },
+    {
+      "id": "tacit_knowledge_measurability",
+      "question": "Can tacit knowledge and stress-response capacity be measured independently of the outcomes they are supposed to prevent?",
+      "resolution_mechanism": "Within-career comparisons of crews with high versus low real-incident exposure on tasks requiring unverbalized judgement (upset recovery, ambiguous instrument failure), plus physiological stress-response measures in high-fidelity scenarios validated against line events.",
+      "impact": "If these capacities are observable only through catastrophic outcomes, the constraint's own metrics cannot distinguish maintained competence from maintained procedure, and the decay claim stays permanently underdetermined.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the capacities this reading says degrade are measurable at all before they fail."
+    },
+    {
+      "id": "catastrophe_absence_attribution",
+      "question": "Is the absence of catastrophes evidence that simulation-based training preserves competence, or evidence that catastrophes are rare enough that a generation can pass without testing the margin?",
+      "resolution_mechanism": "Base-rate modelling of catastrophic events per operating hour compared against the statistical power of the observed accident-free record, with near-miss and loss-of-control distributions read as earlier indicators.",
+      "impact": "If the record has low power, the arrangement's central assurance claim is unfalsifiable in practice, which raises the extractiveness of the constraint: it collects assurance in exchange for a margin it cannot demonstrate.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the accident-free record is evidence of maintained competence or of an untested margin."
+    },
+    {
+      "id": "certification_revenue_mandatrophy",
+      "question": "Has the certification apparatus's mandate shifted from transmitting competence to sustaining a revenue and liability structure that would persist even if it stopped transmitting competence?",
+      "resolution_mechanism": "Comparison of training volume and curriculum churn against measured competence outcomes over the same period, plus evidence from domains where certification persisted while incident rates attributable to tacit-knowledge failures rose.",
+      "impact": "If the mandate has shifted, the constraint is closer to a decayed institutional arrangement than to a working coordination mechanism, and the beneficiary structure becomes the primary explanation for its persistence.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether the certification apparatus persists because it trains, or because it certifies."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "In high-consequence work, competence is now produced mostly in simulators: pilots, reactor operators, anaesthetists, and emergency responders rehearse procedures against scripted scenarios, are examined on checkrides, and return every few months to be re-certified. The arrangement genuinely solves a coordination problem, since real failures are rare, expensive, and unacceptable as practice, and a workforce must nonetheless be made competent at scale. This reading holds that the procedural half of competence is preserved, and arguably improved, by simulation while the tacit and stress-response half is not exercised at all, and decays across generations because the people who carry it age out and the situations that would transmit it are engineered away. The decay is invisible on any individual career's timescale and is masked by an accident-free record that the arrangement itself produces. The expected structural delta is a tangled rope: a real coordination function whose persistence is maintained by an assurance and certification apparatus that collects continuously from it while the long-term safety margin is drawn down.",
+    "key_agents": [
+      "- certification_industry: Primary beneficiary and agenda setter (institutional/constrained) â designs curriculum, issues certificates, collects recurring revenue",
+      "- regulatory_oversight_board: Agenda setter (institutional/constrained) â mandates the regime and consumes its assurance",
+      "- operating_organizations: Beneficiary (institutional/constrained) â receives liability cover and a hiring filter",
+      "- next_generation_operators: Primary target (moderate/constrained) â pays career time, inherits a certificate without the experience",
+      "- exposed_public: Target (powerless/trapped) â bears residual risk without voice",
+      "- catastrophe_experienced_veterans: Excluded (moderate/constrained) â holds the tacit knowledge the rubric cannot score",
+      "- safety_margin_analysts: Analytical observer (analytical/analytical) â measures the gap between certificate and margin"
+    ],
+    "logic_rationale": "Extractiveness is authored at 0.55, rising from 0.30 across the interval, because the arrangement does more than cover its costs: it moves recurring money and career time out of operators and employers, and it transfers a deferred risk to parties who never agreed to carry it. Suppression is 0.48 and is structural rather than violent: the certificate is a condition of practice, so learning through real exposure is not merely discouraged but unavailable to pursue unsupervised, and veteran testimony is discounted by the evaluation rubric rather than by censorship. Theater is 0.42: a real and growing share of recurrent training activity maintains the certificate rather than the competence it certifies, and the ratio rises as the curriculum standardizes and decouples from incident-derived feedback. Accessibility collapse is 0.45 rather than higher because mentored real operations still exist in most domains; the alternative is restricted, not eliminated. Resistance is 0.38: safety researchers, some regulators after an accident, and the veterans themselves push back, but none of them controls the curriculum. The claimed type is tangled rope because both halves hold at once: the coordination function, making a workforce competent at scale without rehearsing real failure, is genuine, and the extraction, in revenue, career time, and a drawn-down margin, is asymmetric and actively maintained.",
+    "perspectival_gap": "The agenda-setter seats and the payer seats should compute differently. From the certification industry's position the constraint is a working standard that must be defended against cost-cutting; from the regulator's it is the only politically defensible assurance available; from the operator's it is the price of the job; from the public's it is an assurance claim they cannot audit. The sharpest same-level lateral gap is between next_generation_operators and catastrophe_experienced_veterans: both sit at moderate power, but one inherits a certificate without the experience and the other holds experience without certificate-valid form. That asymmetry, not global standing, is what differentiates their exit options.",
+    "directionality_logic": "Beneficiaries declared in base_properties are certification_industry (recurring revenue, agenda control) and operating_organizations (liability cover, hiring filter, insurance terms); both land near the beneficiary end, receiving subsidy from the arrangement. Victims are next_generation_operators (career time, and the tacit knowledge they never receive) and exposed_public (residual risk with no voice), both landing near the target end. The public's target weight is amplified by being trapped and powerless; the operators' is amplified by constrained exit, since the certificate is the job, but damped somewhat by their ability to leave the profession. catastrophe_experienced_veterans are declared excluded rather than victim: they are not primarily paying into the arrangement, they are being left out of it.",
+    "mandatrophy_analysis": "The live question is not whether the arrangement is extractive but whether its coordination function has atrophied into assurance. The evidence points to partial atrophy: procedural competence is genuinely produced, so the coordination story is not merely cover, but the part of competence that only real uncertainty transmits is neither produced nor measured. That is why this reading should not be flattened into pure extraction, and equally why it should not be read as pure coordination: the assurance product and the safety product have come apart, and the revenue structure persists on the assurance side. base_properties.mandatrophy_resolved is authored false because the underlying mandate, preparing people for rare high-consequence events, is still live; what has drifted is the means, not the goal. gain_flow is named to the certification industry because that is where the recurring revenue demonstrably lands, not because it is the only beneficiary, since the operating organizations capture the liability half. fixing_cost is prohibitive: the fix is technically available and modest in absolute terms (longer supervised exposure, preserved veteran mentorship, direct margin measurement), but its cost falls on the current generation of operators and regulators while its benefit stays invisible until it is too late.",
+    "kernel_context": "Kernel catastrophe_proxy_sufficiency: can manufactured experience substitute for catastrophe experience in maintaining competence? This story is the hybrid_degradation_reading. It does not claim simulation is useless (catastrophe_necessity_reading) nor that it is sufficient (simulation_as_proxy_catastrophe_reading); it claims simulation preserves the procedural component while failing to exercise the tacit and stress-response component, and that the failure becomes visible only over generational timescales. The sibling simulation_fidelity_threshold locates the disagreement in simulator technology; this reading locates it in the existence of a capacity that fidelity cannot reach. The shared referent is the standing arrangement of simulation-based certification, and Îµ is authored for that arrangement, not for the alternative this reading would endorse."
+  },
+  "boltzmann": {
+    "coordination_type": "identity_coordination"
+  },
+  "network": {
+    "affects_constraints": [
+      "catastrophe_proxy_sufficiency__simulation_as_proxy_catastrophe_reading",
+      "catastrophe_proxy_sufficiency__simulation_fidelity_threshold"
+    ],
+    "dual_formulation_note": "These are readings of one kernel, not separate topics: sibling constraint IDs follow the kernel__reading convention from this story's own ID. The edge to simulation_as_proxy_catastrophe_reading records the direct contest (this reading's decay mechanism is that reading's counter-hypothesis); the edge to simulation_fidelity_threshold records that this reading's magnitude depends on whether a fidelity threshold exists and is crossable. catastrophe_necessity_reading is not linked by an edge because this reading neither requires nor rules out its categorical claim, though evidence for this reading's mechanism would strengthen it."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reference_frame": "apprenticeship_under_real_uncertainty",
+    "drift_state": {
+      "moment": "contemporary_simulation_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "simulation_as_proxy_catastrophe_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "simulation_fidelity_threshold",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "catastrophe_necessity_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "tacit_and_stress_capacities_are_distinct_from_procedural_skill",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "generational_timescale_exceeds_feedback_horizon",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "header": {
+    "constraint_id": "software_source_status__pragmatic_development_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "e1d2de05-7e69-40a8-8ef5-1660f8d4fad1"
+  },
+  "base_properties": {
+    "extractiveness": 0.55,
+    "suppression": 0.72,
+    "theater_ratio": 0.38,
+    "accessibility_collapse": 0.48,
+    "resistance": 0.42,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Proprietary Source-Code Control Regime (pragmatic development reading)",
+    "topic_domain": "software engineering / intellectual property / political economy",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "proprietary_software_vendors",
+      "platform_consolidators"
+    ],
+    "victims": [
+      "software_users",
+      "downstream_developers",
+      "independent_security_researchers"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "proprietary_software_vendors",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Hold source closed by default and set the terms on which anyone else may read, modify, or redistribute it. Enforce through copyright, contract, and technical protection measures, and choose selectively when to open a component (usually to commoditize a complement) and when to re-close it. The code boundary is also the pricing boundary: support, warranty, and upgrade paths are sold downstream of it, and the vendor is the single accountable counterparty for defects."
+    },
+    {
+      "name": "platform_consolidators",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Consume permissively licensed code as free upstream input, operate it as a managed service, and keep the service layer proprietary. They need source open enough upstream that they do not pay for it and closed enough at their own layer to defend margin. Permissive licensing is the hinge they rest on, which is why this reading's tolerance for permissive licenses has a distributional consequence the reading itself does not measure."
+    },
+    {
+      "name": "software_users",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Buy or subscribe to software whose source they cannot inspect or change. They carry the price, the migration cost of switching, and the security exposure of defects that outside review could have found. Their leverage is aggregate exit, which is slow and individually irrational; the arrangement organizes them into a customer base rather than a negotiating party."
+    },
+    {
+      "name": "downstream_developers",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Integrate and maintain systems on code they are licensed to use but not to inspect or repair in the ways their own customers require. They absorb the patch burden when the vendor's release cycle does not match their deployment, and re-implementing around a closed component usually costs more than staying. Interoperability rights and reverse-engineering exemptions determine how much room they have."
+    },
+    {
+      "name": "independent_security_researchers",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Can find defects only where they are permitted to look. License terms and anti-circumvention rules make auditing closed binaries legally hazardous, and coordinated disclosure puts them downstream of the vendor's timetable and publication veto. Some are employed by the vendors, which changes whose findings are publishable."
+    },
+    {
+      "name": "open_source_maintainers",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Sustain the alternative this reading points to. They are cited as evidence that open development works while setting neither license policy nor anti-circumvention exemptions, and the permissive-license norm the consolidators depend on is largely made by parties who do not maintain the code. Their exit is nominal (anyone may fork) but socially and economically constrained."
+    },
+    {
+      "name": "free_software_advocates",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Argue that source access is a matter of freedom rather than defect rates, and that a proprietary license is an injustice regardless of product quality. They are a live faction in the same debate but not a party to licensing settlements, and this reading treats their premise as unnecessary rather than refuted."
+    },
+    {
+      "name": "courts_and_legislatures",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Adjudicate the scope of copyright in code, contract preemption, anti-circumvention exemptions, and interoperability rights. They hear from the other seats, though not equally, and their rulings set how tightly the code boundary can be enforced in each jurisdiction."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Allocates the returns from a non-rival good so that someone can be paid to write, maintain, document, and support software, and assigns an accountable party to a codebase. It furnishes a single responsible counterparty for defects, upgrades, and liability, and a versioned boundary that makes warrantied products possible.",
+    "transfer_function": "Moves license fees, subscriptions, and support revenue from users and downstream integrators to vendors and platform consolidators; moves maintenance and patch burden in the opposite direction, from vendors to the integrators and users who depend on the closed component. Also moves the value of community-authored code from permissive upstreams into proprietary service layers.",
+    "absent_voices": "Open-source maintainers and free-software advocates are excluded from the licensing and anti-circumvention forums where the boundary is drawn; users appear only as a customer base and independent researchers only as license-permitted visitors. The objecting voices would say that the code boundary is a rent boundary, and that the people keeping the alternative alive do not set its terms.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If source control vanished overnight, vendors would lose both the pricing boundary and the liability shield, integrators could patch and interoperate freely, security review would widen sharply, and commercial software investment would reorganize around services, support, and hosted delivery within a few years. The reorganization would be large but not catastrophic: an enormous share of deployed software is already written under open and mixed licenses, which is why this reading treats the arrangement as modifiable rather than foundational.",
+    "founding_problem": "Software is expensive to write and nearly free to copy. Without enforceable exclusion, anyone could capture the product of a development investment, and under-investment in writing, documenting, and supporting code would follow.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Proprietary vendors and their trade associations attest that the problem is live and that exclusion is load-bearing. Open-source maintainers, free-software advocates, and economic researchers outside the beneficiary set attest that it is substantially solved or displaced: support contracts, hosted services, dual licensing, brand, and hardware integration already fund large software efforts without source exclusion, and the same period saw open codebases become the majority of deployed infrastructure. The contest is empirical, not rhetorical: both sides can point to funded software."
+  },
+  "gain_flow": "proprietary_software_vendors",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.47
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.49
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.53
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.34
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.64
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.72
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.76
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.74
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.72
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_reading_underdetermination",
+      "question": "This story is one reading of kernel software_source_status. Would a sibling reading (freedom-imperative, property-rights, utilitarian-hybrid) change the structural classification of the same standing arrangement?",
+      "resolution_mechanism": "Cross-reading comparison of the sibling constraint files: same referent, independently authored epsilon and beneficiary/victim sets. Where two readings differ only in evaluation of identical structural data, the difference is a reading effect; where they differ in the data, the kernel is structurally underdetermined.",
+      "impact": "If the readings converge on structural data, the kernel is contested only evaluatively. If they diverge on beneficiary/victim sets, each reading is a genuinely distinct constraint and the family must be compared as such rather than averaged.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Kernel-reading under-determination: this is one of four declared readings of software_source_status."
+    },
+    {
+      "id": "recoupment_versus_rent_in_source_control",
+      "question": "How much of what source closure captures is recoupment of development cost, and how much is rent from market power and switching costs?",
+      "resolution_mechanism": "Compare margins and R&D intensity across software segments with high versus low source restriction; examine pricing of interoperability and of license renewals where switching costs differ; consult discovery material in copyright and antitrust litigation.",
+      "impact": "If mostly recoupment, epsilon should sit low and the arrangement is near a rope for this seat. If mostly rent, epsilon should rise and the extraction component of the tangled-rope claim dominates the coordination component. This is the single largest lever on the classification.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the source boundary prices investment or market power."
+    },
+    {
+      "id": "peer_review_quality_attribution",
+      "question": "How much of open development's measured quality advantage is attributable to source visibility itself, rather than to modularity, contributor selection, or the absence of a sales incentive?",
+      "resolution_mechanism": "Compare defect-detection rates in settings that vary source visibility while holding team, process, and codebase roughly constant: staged disclosure programs, security embargoes, inner-source corporate programs, and dual-licensed products with open and closed editions.",
+      "impact": "If source visibility carries little independent effect, this reading's foundational axiom is weak and the case for openness rests on other mechanisms (reuse, forkability) that also bound the property reading. If it carries a large effect, the pragmatic case is strong and the extraction component of closure is correspondingly higher.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Attribution of open development's quality advantage to visibility."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This constraint is the pragmatic-development reading of the software_source_status kernel. The standing arrangement under contest is the proprietary source-control regime: source withheld by default, access governed by copyright, contract, and technical protection measures, with open licensing available as a voluntary exception. From this seat the arrangement is not inherently illegitimate. Exclusion is what lets a non-rival good's development be funded, supported, and made somebody's accountable job, and permissive open licensing is a legitimate choice rather than a compromise. What the seat does measure is quality cost: restricted source narrows peer review, delays defect detection, and turns the codebase boundary into a rent boundary. Epsilon is therefore intermediate by construction, because the reading assesses the existing arrangement and not the open-development arrangement it favors. Committer note: this file is one reading of the kernel; the freedom-imperative, property-rights, and utilitarian-hybrid readings are separate constraints with their own epsilon, beneficiary sets, and types, linked here through network.affects_constraints.",
+    "key_agents": [
+      "proprietary_software_vendors: agenda_setter (institutional/arbitrage) â hold source closed, set license terms, enforce",
+      "platform_consolidators: beneficiary (institutional/arbitrage) â capture the surplus of re-closed open code",
+      "software_users: payer (powerless/constrained) â bear price, lock-in, and security exposure",
+      "downstream_developers: payer (moderate/constrained) â integrate without inspection rights, carry patch burden",
+      "independent_security_researchers: payer (moderate/constrained) â audit blocked or legally hazardous",
+      "open_source_maintainers: excluded (moderate/constrained) â sustain the alternative without setting its terms",
+      "free_software_advocates: excluded (organized/constrained) â hold the freedom reading, not party to settlements",
+      "courts_and_legislatures: observer (institutional/analytical) â adjudicate copyright scope and exemptions"
+    ],
+    "logic_rationale": "Extraction is authored at 0.55 rather than at either extreme because this reading grants the exclusion mechanism real work while measuring real surplus: the license premium is only partly tied to marginal service cost, and switching costs and interoperability barriers widen the gap. Suppression is higher (0.72) because persistence runs through active legal and technical enforcement, not through participant preference; anti-circumvention rules and contract terms are the operative machinery. Theater sits at 0.38 and rises across the interval: security review and quality assurance are genuine, but a growing share of enforcement activity defends the boundary itself rather than any user-facing function, and the open-source exception is increasingly performed as a compliance ritual while the service layer is re-closed. Accessibility collapse (0.48) and resistance (0.42) are middling because forks, reimplementation, and open alternatives genuinely exist and are genuinely costly. Fixing cost is authored as prohibitive because the exclusion is load-bearing for commercial funding of development, not because the legal change would be administratively hard. Measurements share one six-point grid so no metric is sampled at a time point where another is not, and the end-point values equal the base properties.",
+    "perspectival_gap": "Seats diverge structurally. From the vendor seat the arrangement is coordination it built and maintains: funding, warranty, and a name to blame. From the user and downstream-integrator seats the same structure reads as enforced extraction, because the price is set above what the service costs and the exit is a migration project. From the researcher seat it reads as a gate on evidence. From the maintainer seat it reads as an apparatus that cites their work as proof of concept while leaving them out of the room. The engine computes these divergences from the declared power and exit data; the authored claim does not adjudicate among them.",
+    "directionality_logic": "Vendors sit near the beneficiary end: they hold the source, set the terms, and collect the transfer, with arbitrage-grade freedom to choose how open to be. Platform consolidators are beneficiaries with a twist: they profit from permissive openness upstream and proprietary closure at their own layer, which is why the permissive-license tolerance in this reading is not distributionally neutral. Users, downstream developers, and independent researchers are targets: they pay, they cannot inspect, and their exits are constrained by switching cost, integration cost, and legal risk respectively. Courts and legislatures sit analytical, neither collecting nor paying. Maintainers and free-software advocates are excluded rather than directed against, which is why they are recorded here as absence rather than as extraction.",
+    "mandatrophy_analysis": "The classification matters because both simpler readings are available and each would mislabel the arrangement. A pure-extraction read would treat the source boundary as cover for rents and miss the genuine allocation and liability functions that make funded software products possible. A pure-coordination read would treat the boundary as neutral infrastructure and miss that the price is partly decoupled from service cost and that enforcement is directed at preserving the boundary rather than at serving users. Tangled rope holds both at once and requires the enforcement flag, which is exactly the structural fact: this arrangement must be actively defended. The R5 interview is deliberately left contested rather than dead, because the funding problem is plausibly still live for commercial software while the quality justification for closure is plausibly obsolete; the mismatch consumer should not flag a zombie here without cross-checking the maintainer and consolidator seats.",
+    "kernel_context": "Kernel software_source_status; this reading is pragmatic_development_reading. Siblings: freedom_imperative_reading (source access as a deontic requirement), property_rights_reading (source control as creator entitlement), utilitarian_hybrid_reading (licensing chosen to maximize aggregate welfare). The readings differ on where the justification of source status lives: in freedom, in quality (this one), in property, or in aggregate welfare. This reading is the one that treats freedom as instrumental, so it can accept permissive licenses and still argue open development is superior on defect detection and innovation velocity."
+  },
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "software_source_status__freedom_imperative_reading",
+      "software_source_status__property_rights_reading",
+      "software_source_status__utilitarian_hybrid_reading"
+    ],
+    "dual_formulation_note": "Constraint family software_source_status, decomposed per the epsilon-invariance principle: one kernel, four readings, each emitted as its own story with its own epsilon rather than one story with a measurement parameter. This reading assesses the standing proprietary source-control arrangement instrumentally; a sibling assessing it deontically will report a different epsilon over the same referent, which is a difference of reading, not of structure."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reference_frame": "quality_benchmarked_source_policy",
+    "drift_state": {
+      "moment": "contemporary_cloud_consolidation",
+      "direction": "axiom_overriding",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "freedom_imperative_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "property_rights_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "utilitarian_hybrid_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "openness_improves_defect_detection",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "proprietary_restriction_not_inherently_illegitimate",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "permissive_licensing_acceptable",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

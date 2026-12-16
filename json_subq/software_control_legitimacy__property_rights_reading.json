@@ -1,0 +1,334 @@
+{
+  "header": {
+    "constraint_id": "software_control_legitimacy__property_rights_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-15",
+    "status": "ACTIVE",
+    "story_uid": "3053eac9-d43b-404e-825c-14434354f16f"
+  },
+  "base_properties": {
+    "extractiveness": 0.45,
+    "suppression": 0.52,
+    "theater_ratio": 0.25,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Exclusive Software Rights and License Control",
+    "topic_domain": "software engineering / intellectual property / political economy",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "software_vendors",
+      "software_investors"
+    ],
+    "victims": [
+      "free_software_advocates",
+      "downstream_developers",
+      "end_users"
+    ],
+    "vindicated_propositions": [
+      "creator_entitlement_norm"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "software_vendors",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Hold the exclusive rights in the software they publish and draft the license terms under which everyone else may use it. They decide whether a license permits modification, redistribution, or commercial reuse, and they enforce those terms through compliance audits, litigation, and technical measures. License and subscription revenue flows to them directly, and their bargaining position rests on the legal exclusivity the regime grants."
+    },
+    {
+      "name": "software_investors",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Supply capital to software companies in exchange for a share of the returns that exclusive licensing makes possible. They do not write license terms, but the value of their holdings depends on the durability of exclusivity, so they press vendors to defend it. Their exit is comparatively easy: capital can move to other sectors or jurisdictions if the regime weakens."
+    },
+    {
+      "name": "free_software_advocates",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Organize around the position that users should be able to run, study, modify, and share software. They operate inside the same regime as everyone else: they hold copyright in their own code and use copyleft licenses to keep it open. What they bear is the legal and practical barrier to reusing or improving the proprietary software they depend on, plus the friction of working across incompatible license terms in the rest of the software world."
+    },
+    {
+      "name": "downstream_developers",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Build on libraries, SDKs, and platforms they do not control. License terms decide whether they may inspect, patch, fork, or ship modified versions, and distribution agreements add further restrictions. Their options are to accept the terms, buy a commercial license, or abandon the dependency and rebuild, which is rarely affordable for a small team."
+    },
+    {
+      "name": "end_users",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Use software under terms they did not negotiate, usually accepted in bulk through clickwrap or bundled with hardware. Payment, attention, and data flow from them; restriction on repair, modification, migration, and continuation after a vendor drops a product is what they bear. Exit is constrained by file formats, interoperability, and the difficulty of changing the systems their work and records depend on."
+    },
+    {
+      "name": "copyright_enforcement_institutions",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Legislatures, copyright offices, and courts define and adjudicate the scope of the exclusive rights. They hold no rights themselves, but they decide what counts as infringement, fair use, or circumvention, and they set statutory damages and remedies. Their decisions determine how much of the vendors' claimed control is actually enforceable."
+    },
+    {
+      "name": "interoperability_competitors",
+      "role": "excluded",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Would compete by making software that reads, writes, or interoperates with a proprietary product. Anti-circumvention rules and license restrictions keep them out of the conversation about compatibility, and they can be barred from even observing the behavior needed to interoperate. They have no seat at the table where the terms are set."
+    },
+    {
+      "name": "ip_policy_scholars",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Study the effects of software copyright, patent, and license terms on innovation, competition, and user welfare. They take no revenue from the regime and hold no rights in the software under dispute; their position lets them compare outcomes across jurisdictions and over time, though they have no authority to change the terms."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Establishes a legal mechanism that makes software investable: exclusive rights over copying, modification, and distribution let creators recoup the fixed cost of development from many cheap copies, and standard license terms let parties exchange software without negotiating every use. Warranty, support, indemnity, and compatibility obligations ride on the same contract structure.",
+    "transfer_function": "Moves money (license fees, subscriptions, royalties) and control (over use, modification, and redistribution) from users and downstream developers to rights holders, and from rights holders to investors as returns.",
+    "absent_voices": "Users who never negotiated the terms they accepted, future users of abandoned software whose source may be lost, interoperability competitors barred from the compatibility conversation, and people in low-enforcement jurisdictions who receive the terms without the services. They would argue for rights of repair, modification, continuation, and interoperability; they are absent because license terms are agreed between rights holder and purchaser, with no seat for third parties who later depend on the software.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Without enforceable exclusive rights, license-based revenue would collapse quickly: code could be copied and redistributed at will, subscription pricing would lose its legal basis, and investors would reprice the sector. Vendors would shift to service, hosting, hardware bundling, or telemetry-based models; open alternatives would expand; downstream developers and users would gain immediate freedom to modify and continue software. Software would still be written, but the bargaining position of every seat above would change within a product cycle.",
+    "founding_problem": "Software is costly to write and nearly free to copy; without some allocation of control, creators cannot capture returns and investment in development is underprovided.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The appropriability problem itself is attested from outside the beneficiary set: open-source foundations and free-software advocates concede that development costs money and fund it through licenses, donations, and employment, and independent IP scholars across the political spectrum document the fixed-cost structure of software. What is contested is the solution: vendors and investors attest that exclusive control is the durable funding mechanism, while free-software advocates, open-source foundations, and several economists attest that support models, dual licensing, public funding, and open development sustain substantial software without restricting modification."
+  },
+  "gain_flow": "software_vendors",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 50
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.34
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.41
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.43
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 50,
+      "value": 0.45
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.15
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.21
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.23
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 50,
+      "value": 0.25
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.28
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.36
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.46
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.54
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 50,
+      "value": 0.52
+    }
+  ],
+  "commentary": {
+    "narrative_context": "Software is protected by a bundle of exclusive rights: copyright over source and object code, license terms governing use and modification, and anti-circumvention rules protecting technical measures. This story treats that bundle as a property institution: creators hold legitimate authority over their works, may license them on chosen terms, and may exclude others from copying, modifying, or distributing them. The authority is claimed to protect investment, enable commercial sustainability, and give developers a stake in the quality and support of what they ship. The metrics below describe the arrangement as it operates on the parties it governs, not as its defenders or critics describe it: it coordinates (standard terms, distribution, warranty, support) and it extracts (restrictions on use and modification, lock-in, rent), and it requires active legal enforcement to hold.",
+    "key_agents": [
+      "software_vendors: rights holders and license setters (institutional / arbitrage-grade control of terms)",
+      "software_investors: capital beneficiaries (powerful / mobile)",
+      "free_software_advocates: organized targets who also use the same rights system (organized / constrained)",
+      "downstream_developers: individual targets (moderate / constrained)",
+      "end_users: least-negotiated targets (powerless / constrained)",
+      "copyright_enforcement_institutions: legal administrators with interpretive room (institutional / arbitrage)",
+      "interoperability_competitors: excluded from the compatibility conversation (powerful / trapped)",
+      "ip_policy_scholars: analytical observers (analytical)"
+    ],
+    "logic_rationale": "Base extractiveness is moderate (0.45): the rights bundle imposes real restrictions on use, modification, and redistribution and captures returns not tied to the marginal cost of the copies it governs, but it also performs genuine coordination work (standard license terms, distribution, warranty and support obligations, a legal basis for investment). Suppression is 0.52: the restriction is legal and structural rather than violent, and alternatives (open-source stacks, other jurisdictions, workarounds) exist but are costly to reach. Accessibility collapse is 0.45 for the same reason: once a developer understands the license, alternatives often exist, yet switching costs, interoperability, and platform bundling keep them partly closed. Resistance is 0.55: the free-software movement, right-to-repair campaigns, competition authorities, and scholars actively contest the scope of the rights, which is why enforcement has had to be renewed legislatively rather than simply inherited. Theater ratio is 0.25: most license text does routine contractual work, but clickwrap consent, the ritual of unread terms, and sporadically enforced anti-circumvention claims add a performative layer. requires_active_enforcement is true: persistence depends on courts, statutes, and technical measures, not on participants preferring the arrangement. The temporal series track enforcement capacity rather than a static picture: suppression_requirement rises while anti-circumvention and software patent enforcement were built up, then declines modestly as open-source normalization and fair-use rulings reduce the credible threat. The claimed type is tangled_rope because both the coordination function and the asymmetric extraction are real and run through the same structure; the metrics were authored independently of that claim.",
+    "directionality_logic": "software_vendors both administer the terms and collect the returns, so they sit near the beneficiary end even while holding agenda-setting power: the constraint subsidizes them. software_investors are pure beneficiaries with mobile capital, so their directionality is at the beneficiary end as well. free_software_advocates, downstream_developers, and end_users are on the paying side: they receive restrictions rather than returns, and their exit options are constrained rather than open, which pushes them toward the target end. interoperability_competitors sit at the extreme target end because they are excluded outright. copyright_enforcement_institutions are structural maintainers rather than beneficiaries or targets; their interpretive room gives them arbitrage-grade flexibility, so their directionality should compute as intermediate. ip_policy_scholars are analytical observers with no stake in the flow.",
+    "perspectival_gap": "From the vendor seat the arrangement is coordination: it funds development, defines obligations, and lets customers rely on support and indemnity. From the end-user seat the same terms arrive unnegotiated and mostly unread, and the practical experience is restriction on repair and migration. From the free-software advocate seat the regime is a barrier to the central practice of their community even though they hold rights under it themselves. The engine computes each seat from the structural data; this story does not adjudicate between them.",
+    "mandatrophy_analysis": "The founding mandate was to secure returns for creation. Whether the current scope (long terms, anti-circumvention, license restrictions extending beyond copying) still serves that mandate or has become a rent-preserving shell is what the R5 interview records. founding_problem_status is contested rather than dead, and the disappearance verdict is world_rearranges, so the mismatch consumer does not trigger a capture flag: the arrangement clearly organizes the seats, and the claim that its founding problem is obsolete is a live dispute rather than an established fact. If the problem were established as dead while the arrangement still organized everyone's positions, that mismatch would be the capture signal. Fixing cost is prohibitive for any single party: reform requires treaty-level and statutory change against concentrated beneficiaries, while the benefit of reform is diffuse and does not mobilize comparable resources.",
+    "kernel_context": "This constraint is the property_rights_reading of the software_control_legitimacy kernel. Its sibling readings are freedom_imperative_reading, pragmatic_openness_reading, and commons_reading. This reading locates legitimacy in creator entitlement plus the investment argument; the siblings locate it in user freedom, methodology efficacy, or collective governance. The readings differ on where the cost of the arrangement lands (creator restriction vs. user subordination vs. commons enclosure), which is why their victim sets and Îµ values differ even though the referent arrangement is the same."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_locus",
+      "question": "Where is the disagreement among readings of the software_control_legitimacy kernel actually located?",
+      "resolution_mechanism": "Classify each sibling reading (freedom_imperative, pragmatic_openness, commons) as its own constraint and compare their declared beneficiary and victim structures; the locus is whether the rights bundle is an entitlement, an ethical violation, a methodology choice, or a governance object.",
+      "impact": "If the disagreement is normative (entitlement vs. freedom), the readings coexist as political positions and no evidence resolves them; if it is empirical (does control produce better or worse software?), evidence could move parties between readings.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Records that this story is one reading of a contested kernel and where the readings diverge."
+    },
+    {
+      "id": "exclusion_necessity",
+      "question": "Does exclusive control actually drive investment in software, or would other funding models sustain comparable production?",
+      "resolution_mechanism": "Compare investment and output across software segments and jurisdictions with differing enforcement strength, and across firms funded by licenses versus support, services, or public funding.",
+      "impact": "If exclusion is not necessary for investment, the measured extraction is not coordination overhead and the arrangement moves toward pure extraction; if it is necessary, part of the extraction is the price of the coordination.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the property right's claimed investment function is empirically necessary."
+    },
+    {
+      "id": "foss_advocate_position",
+      "question": "Are free software advocates targets of the property regime or beneficiaries of it, given that copyleft depends on copyright?",
+      "resolution_mechanism": "Test whether copyleft-style licensing remains effective where copyright does not reach (weak-enforcement jurisdictions, public-domain code bases) and observe advocates' own use of the rights system.",
+      "impact": "If they are beneficiaries, their seat should move off the victim set and their directionality downward; if they are targets, the authored assignment stands.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether the FOSS seat is a target or a user of the same property regime."
+    },
+    {
+      "id": "enforcement_dependence",
+      "question": "How much of the arrangement's persistence comes from active legal enforcement versus network effects, switching costs, and voluntary compliance?",
+      "resolution_mechanism": "Observe licensing behavior in markets with weak enforcement, and measure the effect of enforcement changes (statutory damages, anti-circumvention, fair-use rulings) on price and compliance.",
+      "impact": "If persistence is mostly network effects, the authored suppression is too high and the arrangement operates closer to a de facto standard; if enforcement-dependent, the authored suppression stands.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the constraint holds by coercion or by inertia and interoperability."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "software_control_legitimacy__freedom_imperative_reading",
+      "software_control_legitimacy__pragmatic_openness_reading",
+      "software_control_legitimacy__commons_reading"
+    ],
+    "dual_formulation_note": "The software_control_legitimacy kernel decomposes into four structurally distinct readings, each with its own Îµ, victim set, and classification: property_rights (this story), freedom_imperative, pragmatic_openness, and commons. They share a referent (the standing arrangement of exclusive software rights) but differ in what they hold the arrangement to be, and therefore in who is counted as bearing its costs. This story treats the rights bundle as a legitimate creator entitlement; it links to all three siblings because the legal baseline it defends is the environment in which their claims are made."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reference_frame": "creator_property_entitlement_framework",
+    "drift_state": {
+      "moment": "contemporary_open_source_normalization",
+      "direction": "axiom_overriding",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "freedom_imperative_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "pragmatic_openness_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "commons_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "creator_entitlement_to_exclusive_control",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "excludability_sustains_commercial_development",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "header": {
+    "constraint_id": "combatant_status_definition__state_centric_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "bf28e160-2566-45a5-a97e-cd114f61d175"
+  },
+  "base_properties": {
+    "extractiveness": 0.72,
+    "suppression": 0.78,
+    "theater_ratio": 0.35,
+    "accessibility_collapse": 0.55,
+    "resistance": 0.62,
+    "claimed_type": "tangled_rope",
+    "human_readable": "State-Centric Combatant Status Determination (Geneva Convention III Article 4)",
+    "topic_domain": "legal/international-humanitarian-law",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "state_armed_forces_personnel",
+      "civilian_population_in_conflict_zones",
+      "detaining_state_governments"
+    ],
+    "victims": [
+      "non_state_armed_group_fighters",
+      "private_military_contractors"
+    ],
+    "vindicated_propositions": [
+      "combatant_civilian_distinction",
+      "reciprocal_pow_protection"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "state_armed_forces_personnel",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Members of a state's armed forces. When captured by an opposing state they hold prisoner-of-war status: immunity from prosecution for lawful acts of war, humane detention standards, and repatriation at the end of hostilities. Their protection is reciprocal and administered by peer states, and their own military justice system handles their misconduct."
+    },
+    {
+      "name": "non_state_armed_group_fighters",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "regional",
+      "situation": "Fighters of organized armed groups without formal state military organization. When captured they are not prisoners of war: they may be held without charge for the duration of hostilities, or prosecuted in domestic courts for killing or wounding government soldiers, acts for which a captured state soldier faces no criminal liability. Military strength of their group does not convert into legal standing, and group membership follows them into detention."
+    },
+    {
+      "name": "detaining_state_governments",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "The governments that capture, hold, and try fighters. They run the tribunals that determine status, classify a conflict as international or non-international, choose between detention and prosecution, and control the courts that hear the cases. The status gate is largely theirs to administer, and they gain security and legal latitude from the exclusion of non-state fighters."
+    },
+    {
+      "name": "civilian_population_in_conflict_zones",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "regional",
+      "situation": "People living where fighting happens. They benefit when fighters carry arms openly and wear distinctive signs, because the status rules reward separation from civilians. They also bear the cost when fighters, denied status anyway, have weaker reason to distinguish themselves. Their safety depends on incentives the status line creates for other people's conduct."
+    },
+    {
+      "name": "national_liberation_movements",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Organized movements fighting colonial, occupation, or racist regimes. They claim combatant status for their fighters and argue that organizational form should not decide protection. They are not seated in status determination; their legal position is argued through diplomats, treaty review conferences, and the ICRC rather than decided by them."
+    },
+    {
+      "name": "private_military_contractors",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Employees of private military companies working for states or corporations. They are civilians unless formally incorporated into a state's armed forces, and they lose civilian protection when they take direct part in hostilities. They can be prosecuted by the state that employs them or by the state where they operate, and the status line offers them no intermediate category."
+    },
+    {
+      "name": "international_committee_of_the_red_cross",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "The neutral humanitarian institution that visits detainees, publishes legal commentary on status questions, and advocates interpretations of the Geneva Conventions. It cannot determine status or compel release; its influence runs through confidentiality, persuasion, and legal doctrine."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Establishes a determinate, reciprocal status line in an anarchic system: it identifies who may be targeted as a fighter, who must be protected when captured, and it gives state forces a stable legal identity so that capture is answered by capture. It also underwrites the combatant/civilian distinction by tying privileged participation to visible markers and responsible command.",
+    "transfer_function": "Moves legal immunity from prosecution to state-organized fighters and moves criminal liability onto fighters without state organizational membership; it also shifts exposure to violence onto civilians where the distinction incentive is weakened.",
+    "absent_voices": "Fighters of non-state armed groups who comply with the laws of war, and the movements that claim their status, would argue that conduct rather than organizational form should decide protection. They are not in the room: status is decided by the detaining power's tribunals, and their claims reach legal forums only through the ICRC, human rights bodies, and scholars.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the status gate vanished overnight, the detention, prosecution, and repatriation regimes for captured fighters would reorganize within days: state militaries would lose the reciprocal protection they rely on, domestic courts would lose the jurisdictional basis for trying enemy fighters, and detention facilities would have to justify holding people under a different legal framework.",
+    "founding_problem": "How to regulate violence between organized armed forces without a world sovereign: protect captured soldiers, separate fighters from civilians, and create reciprocal incentives for restraint.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "State militaries and the ICRC attest that the distinction and reciprocal-protection problems remain live and that Article 4 still addresses them. Human rights tribunals, national liberation movements, and legal scholars outside the beneficiary set attest that the problem has shifted: most contemporary conflicts are non-international and fought by non-state groups, so a status line keyed to state membership no longer matches the violence it was built to regulate."
+  },
+  "gain_flow": "detaining_state_governments",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 60
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.58
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.62
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.66
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 50,
+      "value": 0.69
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 60,
+      "value": 0.72
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.15
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.27
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 50,
+      "value": 0.31
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 60,
+      "value": 0.35
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.62
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.66
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.72
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 50,
+      "value": 0.75
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 60,
+      "value": 0.78
+    }
+  ],
+  "commentary": {
+    "narrative_context": "Combatant status under the Geneva Conventions is allocated by a closed list of categories: members of the armed forces of a Party to the conflict, members of militias and volunteer corps satisfying the four Article 4A(2) criteria (responsible command, fixed distinctive sign, open carrying of arms, compliance with the laws of war), and a few accompanying categories. A fighter who belongs to an organized armed group without state military organization falls outside the list. On capture he is not a prisoner of war: he may be held for the duration of hostilities or prosecuted in a domestic court for acts that would be lawful for a state soldier, and the tribunal that decides his status is staffed and run by the detaining power. This story treats that allocation as one constraint with a real coordination core (a determinate status line, reciprocal treatment among peers, and the combatant/civilian distinction it underwrites) and a real asymmetric transfer (criminal exposure allocated by organizational form rather than by conduct).",
+    "key_agents": [
+      "state_armed_forces_personnel: primary beneficiary (organized/constrained) - hold POW immunity and reciprocal protection",
+      "non_state_armed_group_fighters: primary target (powerless/trapped) - bear detention and domestic prosecution for belligerent acts",
+      "detaining_state_governments: agenda setter and seat capturing the exclusion's material gain (institutional/arbitrage)",
+      "civilian_population_in_conflict_zones: beneficiary and payer (powerless/trapped) - protected by distinction rules, exposed when fighters lose the incentive to distinguish",
+      "national_liberation_movements: excluded (organized/constrained) - would contest the membership criterion but do not sit at the status table",
+      "private_military_contractors: payer (moderate/constrained) - no intermediate status category",
+      "international_committee_of_the_red_cross: analytical observer (institutional/analytical)"
+    ],
+    "logic_rationale": "Base extractiveness is 0.72 at the end of the interval because the costliest operation is not detention standards but the legal asymmetry: identical battlefield conduct yields immunity for a state soldier and criminal liability for a non-state fighter, and the asymmetry scales with how many conflicts are fought by non-state groups. Suppression is 0.78 because status determination is administered by the detaining power, with no neutral adjudicator and no enforceable remedy for a wrong determination; that coercion falls primarily on the payer seats rather than on all parties. Theater is moderate at 0.35: review tribunals and humanitarian language are partly functional and partly performative, and the performative share rises as detention outruns adjudication. Accessibility collapse is 0.55 because alternatives exist in doctrine (Common Article 3, AP I, human rights law) but are weakly enforceable inside detention. Resistance is 0.62, from excluded movements, rights litigants, and some domestic courts. The measurement series share one time grid (0, 10, 20, 30, 40, 50, 60) so every examined point carries a value for all three tracked metrics, and the terminal values equal the base_properties scores.",
+    "perspectival_gap": "From the state-soldier seat the constraint is a protective order: capture is survivable, repatriation is expected, and criminal liability for lawful combat does not arise. From the non-state fighter seat the same structure is a liability regime attached to identity: the same act that is privileged for a soldier is a domestic crime for him, and the tribunal deciding his status is his captor's. From the civilian seat it is double-edged: the distinctive-sign rules reduce the blurring of fighters into civilian space, while denying status to fighters removes their reason to keep carrying arms openly. The engine computes these seat differences from the stakeholder data; the story does not adjudicate them.",
+    "directionality_logic": "State armed forces personnel and the civilian population are beneficiaries: protection, reciprocity, and distinction flow to them, with civilians modulated upward in effective extraction by their trapped exit and their exposure. Non-state fighters and private military contractors are the targets: legal immunity is withheld and criminal exposure imposed, near the full-target pole for fighters because they are trapped and group membership is identity-marking. Detaining governments hold the administrative role and are the seat to which the exclusion's gain accrues, placing them on the beneficiary side despite setting the agenda. National liberation movements are excluded rather than coordinated, and the ICRC sits analytically: neither collecting nor paying.",
+    "mandatrophy_analysis": "The classification separates coordination from extraction rather than collapsing one into the other. Calling the constraint pure extraction would mislabel a genuine function: the status line gives states a workable, reciprocal answer to who is a fighter and who is protected, and the distinction rule it underwrites has real protective value. Calling it pure coordination would mislabel the asymmetric consequence: a fighter who complies with the laws of war can be prosecuted for lawful belligerency while his state counterpart cannot. Tangled rope carries both. On the genealogy question, the arrangement was built for inter-state warfare and persists into an era where most fighting is non-international; whether its founding problem is live or dead is contested between the states and ICRC that attest the distinction problem remains and the scholars, tribunals, and movements that attest the problem has changed shape. The fixing-cost judgment is prohibitive: any fix would require states to extend immunity to fighters they treat as insurgents and criminals, which touches the monopoly on legitimate violence and reciprocal deterrence, and the modest amendments attempted (AP I 1(4), human rights inroads) have not moved the status line itself.",
+    "kernel_context": "Kernel: combatant_status_definition. This constraint is the state_centric_reading: the reading that takes GC III Article 4's state-organized categories as exhaustive and treats non-state fighters as categorically outside POW protection. Sibling readings are national_liberation_reading (status extends to organized non-state groups fighting colonial, occupation, or racist regimes under AP I Article 1(4)) and functional_protection_reading (Common Article 3 minimums attach regardless of status). This reading forecloses the national-liberation reading's core premise, since categorical state membership cannot be held together with non-state membership grounding status in one framework. It influences the functional-protection reading rather than coexisting with it neutrally: the protection gap produced by the exclusion is what that reading responds to."
+  },
+  "omegas": [
+    {
+      "id": "reading_dependence_of_epsilon",
+      "question": "How much of the measured extraction depends on which reading of the combatant_status_definition kernel is adopted?",
+      "resolution_mechanism": "Compare the sibling readings on the same referent: the national_liberation_reading would extend status to organized self-determination fighters (lowering their extraction), and the functional_protection_reading would decouple protection from status (lowering extraction for all detainees irrespective of membership).",
+      "impact": "If either sibling reading were operative, the extraction borne by non-state fighters would fall substantially; the authored extractiveness is therefore a property of this reading, not of the underlying legal facts alone.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Extractiveness is indexed to the state-centric reading of the combatant status kernel."
+    },
+    {
+      "id": "compliance_versus_membership_criterion",
+      "question": "In practice, does protection track compliance with the laws of war or organizational membership?",
+      "resolution_mechanism": "Pairwise comparison of outcomes for similarly situated acts: state soldiers prosecuted for lawful combat acts versus non-state fighters prosecuted for the same acts, and compliant versus non-compliant fighters within each category.",
+      "impact": "If membership dominates, the reading's coordination justification (an incentive to distinguish and comply) is weakened and the extraction borne by the payer seats is higher than the reading's own account allows.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether conduct or membership governs protection in practice."
+    },
+    {
+      "id": "civilian_protection_effect_direction",
+      "question": "Does denying combatant status to non-state fighters increase or decrease protection for civilians?",
+      "resolution_mechanism": "Cross-conflict comparison of civilian harm under differing recognition practices, combined with field evidence on whether fighters in unrecognized groups carry arms openly more or less often than recognized ones.",
+      "impact": "A net protective effect would justify part of the extraction as the price of civilian protection; a net harmful effect would falsify the reading's claimed function on its own terms.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Sign of the civilian-protection effect of status denial."
+    },
+    {
+      "id": "reciprocity_in_detention_practice",
+      "question": "Is the reciprocity the reading invokes actually operative, or do states extend POW protection only to peers?",
+      "resolution_mechanism": "Audit of status determinations, detention reviews, and repatriation records by detainee origin, comparing state soldiers and non-state fighters held by the same power.",
+      "impact": "Selective application would narrow the beneficiary set to state militaries and raise effective extraction for everyone else, strengthening the asymmetric-transfer side of the classification.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether reciprocity among states is real or selective."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "combatant_status_definition__national_liberation_reading",
+      "combatant_status_definition__functional_protection_reading"
+    ],
+    "dual_formulation_note": "Constraint family for the combatant_status_definition kernel. This state-centric reading is the upstream, most established statement of the status line; the national-liberation reading contests the membership criterion and the functional-protection reading contests whether status should govern protection at all. The upstream reading influences the downstream ones because its exclusions are the facts they respond to, and the family members share a referent while authoring different extractiveness values."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "national_liberation_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "functional_protection_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "state_membership_necessary_for_combatant_status",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "protection_is_reciprocal_among_state_parties",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      }
+    ],
+    "reference_frame": "state_forces_membership_model",
+    "drift_state": {
+      "moment": "contemporary_predominantly_non_international_conflicts",
+      "direction": "authority_erosion",
+      "magnitude": "substantial",
+      "acknowledged": false
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

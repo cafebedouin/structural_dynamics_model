@@ -1,0 +1,340 @@
+{
+  "header": {
+    "constraint_id": "gpl_derivative_work_trigger__broad_copyleft_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "story_uid": "bb757a4e-cf93-4fe0-a42a-e48a0e277ebc"
+  },
+  "base_properties": {
+    "extractiveness": 0.58,
+    "suppression": 0.5,
+    "theater_ratio": 0.35,
+    "accessibility_collapse": 0.5,
+    "resistance": 0.6,
+    "claimed_type": "tangled_rope",
+    "human_readable": "GPL Derivative-Work Trigger, Broad Copyleft Reading (linking, including dynamic linking, creates a derivative work)",
+    "topic_domain": "software_licensing/copyright/open_source_governance",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "gpl_upstream_developers",
+      "commercial_gpl_vendors",
+      "downstream_source_recipients",
+      "license_compliance_vendors"
+    ],
+    "victims": [
+      "proprietary_linkers",
+      "device_hardware_vendors"
+    ],
+    "vindicated_propositions": [
+      "copyleft_reciprocity_norm"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "copyleft_stewards",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "identity_locked",
+      "spatial_scope": "global",
+      "situation": "Free-software foundations (the FSF and the Software Freedom Conservancy) hold copyright in substantial GPL code and publish the interpretive guidance that locates the derivative-work boundary. They draft the license text, run the compliance and litigation programs, and their institutional mission is fused with the copyleft project, so they cannot exit the boundary question without ceasing to be what they are. They bear enforcement costs (legal fees, donor relations) and hold no commercial claim on the source that disclosure produces."
+    },
+    {
+      "name": "gpl_upstream_developers",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Write and maintain GPL libraries and applications, and receive back improvements that downstream distributors are obliged to publish. Most never enforce their own copyrights and rely on stewards and on distributors' compliance programs. Leaving the copyleft commons for permissive licensing is always possible, but it forfeits the reciprocity their code depends on, so exit is real yet costly."
+    },
+    {
+      "name": "commercial_gpl_vendors",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Distributors, integrators and support businesses built on GPL code (Linux distributions, embedded consultancies). They take the commons at no license cost and sell integration, hardening and support rather than the code itself. Their exit is genuinely mobile: product lines can be relicensed or moved to permissive stacks, which is why they often favor a narrower boundary even while depending on copyleft."
+    },
+    {
+      "name": "downstream_source_recipients",
+      "role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Users, researchers and downstream developers who receive corresponding source when a distributor complies. They capture the broad reading's benefit with no seat at the table: they can inspect, modify and re-use the code, and can switch software freely, but they cannot compel any disclosure except through a rights holder's enforcement."
+    },
+    {
+      "name": "license_compliance_vendors",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Audit tooling firms, open-source program offices and copyleft lawyers who sell detection, remediation and compliance programs. Their revenue rises with the breadth of the trigger: the more linking counts, the more shipped code needs auditing. They do not enforce the license themselves and can pivot to permissive-stack compliance work, so their stake in the boundary is commercial rather than structural."
+    },
+    {
+      "name": "proprietary_linkers",
+      "role": "payer",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Closed-source vendors whose products link GPL libraries: a router firmware running the Linux kernel with closed modules, an appliance calling a GPL database driver. Under the broad reading, distributing the linked binary obliges them to license their own modules under the GPL and publish their source. They can avoid this by re-architecting, buying a commercial license, or changing dependencies, but each path costs real engineering time against a shipping product, so exit is constrained rather than open."
+    },
+    {
+      "name": "device_hardware_vendors",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Consumer-electronics and industrial manufacturers whose firmware is built on the GPL kernel. They take the kernel for free, then bear multi-year source-provision and written-offer obligations for devices already in customers' hands. Many want a narrow boundary for their own modules while relying on copyleft to keep kernel improvements shared with competitors, and their exit is constrained by the sunk cost of a shipped product line."
+    },
+    {
+      "name": "proprietary_product_users",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Buy and use the linked products. They never appear in the licensing dispute, though its outcome decides what they can repair, extend or keep after the vendor stops supporting a device. When vendors avoid GPL code to escape the broad reading, these users get fewer features or abandoned hardware; when vendors comply, users gain source they rarely know how to exercise."
+    },
+    {
+      "name": "adjudicating_courts",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Apply copyright and contract law to the license when a dispute is actually litigated. They are the only seat that can convert a reading into a holding, yet no court has ruled on whether linking creates a derivative work: the German VMware action settled, and US cases have resolved on other grounds. They see the full statutory structure but only through the record the parties bring."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Maintains a shared software commons by making the license's reciprocity condition follow the code: anyone who distributes a work built from GPL code must pass on the same freedoms, so contributors can invest in a common codebase without a downstream distributor privatizing it.",
+    "transfer_function": "Moves source code, and the value embedded in it, from distributors of derivative works into the commons: a vendor that links GPL code must release the corresponding source of the combined work, which flows to downstream recipients, competitors and future contributors. In the other direction the vendor receives the right to use and build on the GPL codebase.",
+    "absent_voices": "Users of the proprietary products that result from vendor avoidance, and developers in mixed codebases whose permissively licensed code is swept into a copyleft work without their deliberation. They are absent because the license conversation happens between rights holders: users have standing only as licensees, and permissive developers have no seat at all.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the derivative-work trigger vanished overnight, GPL code could be absorbed into proprietary products without reciprocity: the compliance industry would collapse, the stewards' leverage would evaporate, embedded vendors would stop publishing source, and the open-source economy would consolidate around permissive licensing and corporate stewardship. Most products would look identical to users; the production system behind them would reorganize.",
+    "founding_problem": "Collectively produced software needed a mechanism that prevents downstream distributors from privatizing the commons: a reciprocity obligation binding whoever distributes derivative works to keep them free.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The FSF and the copyleft stewards attest the problem is live, citing unreciprocated absorption of GPL code into proprietary products and pointing to enforcement actions (the SFC's Vizio and Neo4j matters). Permissive-license advocates (Apache Foundation, corporate open-source programs) and several open-source economists attest that permissive licensing solves the same production problem without the boundary cost. No court has adjudicated the linking question itself, so the boundary's status is corroborated only by settlements, by the German Hellwig v. VMware action over the Linux kernel (settled 2019), and by the FSF's own FAQ."
+  },
+  "gain_flow": "diffuse",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 34
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.4
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 7,
+      "value": 0.44
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 14,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 21,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 28,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 34,
+      "value": 0.58
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.1
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 7,
+      "value": 0.16
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 14,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 21,
+      "value": 0.27
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 28,
+      "value": 0.31
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 34,
+      "value": 0.35
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.25
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 7,
+      "value": 0.32
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 14,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 21,
+      "value": 0.43
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 28,
+      "value": 0.47
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 34,
+      "value": 0.5
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This constraint is the broad copyleft reading of the GPL derivative-work trigger: the position that linking a program against GPL-licensed code, including dynamic linking at runtime where no GPL code is copied into the binary but the two share an address space, function calls and data structures, produces a derivative work, so the distributor must license the combined work under the GPL and provide corresponding source. It is ONE reading of a contested kernel: the siblings place the boundary at a clean API (interface_boundary_reading) or deny that linking is derivation at all (narrow_linking_permissive_reading). The reading's structural shape is a tangled rope: a genuine coordination function (a reciprocity norm keeping a shared codebase from being privatized) carried by asymmetric cost imposition on parties that link (full source disclosure or costly avoidance), held in place by active copyright enforcement rather than by participant preference. The claim/metric separation is deliberate: the stewards describe the constraint as pure commons-building, and the metrics here are authored from the structure, not from that self-description.",
+    "key_agents": [
+      "copyleft_stewards: agenda setter (institutional/identity_locked) â publishes and enforces the boundary; mission fused with the license",
+      "proprietary_linkers: primary target (powerful/constrained) â bears the disclosure obligation or the cost of avoidance",
+      "device_hardware_vendors: dual seat (institutional/constrained) â takes the kernel as beneficiary, pays as distributor",
+      "gpl_upstream_developers: beneficiary (organized/constrained) â receives reciprocity, rarely enforces",
+      "commercial_gpl_vendors: beneficiary (institutional/mobile) â monetizes the commons, often prefers a narrower boundary",
+      "downstream_source_recipients: beneficiary (powerless/mobile) â receives source, cannot compel it",
+      "license_compliance_vendors: beneficiary (organized/mobile) â revenue scales with boundary breadth",
+      "proprietary_product_users: excluded (powerless/constrained) â affected, never in the conversation",
+      "adjudicating_courts: analytical observer (institutional/analytical) â the only seat that can convert a reading into a holding"
+    ],
+    "logic_rationale": "Extractiveness (0.58) is authored for the broad reading specifically: when the trigger fires the cost is not a fee but the whole value of the linked proprietary module, which must be GPL-licensed and published. It is not higher because the trigger is legally unadjudicated and compliance is uneven; not lower because the reading's bite is total on the works it reaches. Suppression (0.50) is the copyright-law backing of the license: the alternative of using GPL code without reciprocity is closed by injunction, while alternatives in software generally (permissive stacks, clean-room reimplementation, commercial licenses) stay open, so it sits at the midpoint rather than near the top. Theater (0.35) reflects the compliance apparatus: written offers never fulfilled, About-box notices, source drops of unmodified upstream tarballs while the shipped binary stays closed. Accessibility collapse (0.50) and resistance (0.60) are the contested-boundary signature: vendors actively resist (proprietary drivers, linking-exception lobbying, permissive-license migration), which is what a constraint whose scope is disputed looks like. Claimed type is tangled_rope rather than rope even though the stewards describe pure commons-building: the same structure that coordinates contributors imposes a one-directional cost on linkers and requires active enforcement to hold. The narrow reading is the one that computes cleanly as rope; the broad reading cannot, because it extracts from a class of agents that receives nothing from the link. Boltzmann coordination type is authored as identity_coordination (boundary maintenance: which code is 'in' the commons), though a case exists for enforcement_mechanism given the litigation backing; the choice reflects the dominant function, since the license's work is done by its definition of the boundary and enforcement only realizes it.",
+    "perspectival_gap": "Seat divergence here is structural, not attitudinal. From the stewards' seat the constraint is a reciprocity norm that costs nothing to anyone who does not try to privatize the commons; from the proprietary linker's seat the same rule is a forced transfer of private development to competitors, triggered by an act (linking) that copies no GPL code. The steward can leave the boundary unresolved indefinitely because ambiguity favors the broad claim; the linker cannot, because shipping a product puts the question on the table every release. Downstream recipients see only a benefit and hold no enforcement power; hardware vendors sit on both sides at once; courts see only the record the parties bring. One object, five different experiences of cost and benefit.",
+    "directionality_logic": "The beneficiaries are the seats that receive without bearing the trigger: upstream GPL developers get reciprocity, commercial GPL vendors get a free codebase, downstream recipients get source, compliance vendors get audit revenue. The victims are the seats the obligation lands on: proprietary linkers (full disclosure or costly avoidance) and hardware vendors (multi-year source obligations on shipped devices). The stewards are agenda setters, not beneficiaries in the rent sense (they hold no commercial claim on the disclosed code) and not targets, but their mission is fused with the boundary. Courts are observers with analytical exit. The same vendor can appear on both sides: hardware vendors take the kernel as beneficiaries and pay as distributors, which is why one seat carries a secondary role rather than being forced into a single column.",
+    "mandatrophy_analysis": "Is the mandate dead? The founding problem (a commons that can be privatized downstream) is not gone, and the reciprocity apparatus still returns source to the commons. What has atrophied is the boundary's determinacy: no court has ruled on linking, enforcement is selective (audits routinely find violations in shipped products while formal actions are few), and much of compliance is documentary. That justifies a substantial theater component without reducing the constraint to a piton, since vendors demonstrably restructure products around it. On the receipt surface: gain_flow is diffuse because the disclosed source enters a commons where competitors, downstream users and the paying vendor itself can draw, no named seat captures the extraction, and compliance vendors capture only fees. fixing_cost is prohibitive because resolving the boundary requires an adjudicated case or a new license version plus mass re-licensing, and the cost falls on whoever litigates while the benefit is diffuse. The cost cell that pairs diffuse receipt with prohibitive fixing is the piton cell, and this story does not reach it: the constraint is enforced and architecturally consequential. The cell describes cost structure, not classification; the divergence is a finding, not an error.",
+    "kernel_context": "Kernel gpl_derivative_work_trigger. This story is the broad_copyleft_reading: linking, including dynamic linking, creates a derivative work, so the GPL's source-disclosure obligation reaches the linked module. Siblings: narrow_linking_permissive_reading (linking is aggregation; only modification of GPL code triggers) and interface_boundary_reading (a clean API boundary keeps the works separate even under tight coupling). The readings differ on where the boundary is drawn, not on whether copyleft is legitimate: this reading locates it at functional integration, the interface reading at the architectural boundary, the narrow reading at modification of the licensed code itself."
+  },
+  "omegas": [
+    {
+      "id": "derivative_work_boundary_under_determination",
+      "question": "Where is the GPL derivative-work boundary located: at functional integration (this reading), at a clean API boundary, or only at modification of GPL code?",
+      "resolution_mechanism": "An adjudicated holding applying 17 U.S.C. 106(2) to a linked work in a GPL enforcement action, or a future license version codifying a linking rule; current evidence is settlements, the German VMware action (settled 2019), and the FSF FAQ.",
+      "impact": "Adoption of either sibling reading collapses the extractiveness of the linking case toward zero and reclassifies this constraint toward rope; retention of this reading keeps the compliance cost on linkers and the tangled_rope structure.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "This story is one reading of kernel gpl_derivative_work_trigger; the sibling readings place the boundary elsewhere."
+    },
+    {
+      "id": "dynamic_linking_statutory_basis",
+      "question": "Does a module that shares no code with a GPL program but exchanges function calls and data structures in one address space at runtime constitute a derivative work under copyright law?",
+      "resolution_mechanism": "Appellate adjudication or legislative clarification, plus comparative evidence from jurisdictions with actual holdings.",
+      "impact": "If dynamic linking is held non-derivative, this reading survives only as a contract claim under the license, with much lower effective reach and a different classification for every seat that links dynamically.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the broad reading has a statutory basis for the dynamic-linking case."
+    },
+    {
+      "id": "enforcement_selectivity",
+      "question": "Is enforcement so selective that the constraint operates as a compliance tax on visible vendors rather than as a general rule?",
+      "resolution_mechanism": "Systematic audit data comparing detected violations in shipped products against the number of formal enforcement actions, across vendors and jurisdictions.",
+      "impact": "High selectivity would push the constraint toward piton in practice (theatrical maintenance) while the formal rule stays broad, lowering effective extractiveness relative to the authored base.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the broad reading is really enforced or mostly administered."
+    },
+    {
+      "id": "arms_length_concession",
+      "question": "Does the FSF's own arm's-length doctrine (communication via pipes, sockets, command-line arguments or fork/exec creates separate programs) already concede an interface boundary inside the broad reading?",
+      "resolution_mechanism": "Textual comparison of the FSF FAQ position against the interface_boundary_reading's test on a boundary case where tightly coupled modules communicate only at arm's length.",
+      "impact": "If the concession is substantial, this reading's extractiveness is lower than authored and the broad and interface readings are not cleanly separable, weakening the claimed distinction between them.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Whether the broad reading already contains a narrow form of the interface reading."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "identity_coordination"
+  },
+  "network": {
+    "affects_constraints": [
+      "gpl_derivative_work_trigger__narrow_linking_permissive_reading",
+      "gpl_derivative_work_trigger__interface_boundary_reading"
+    ],
+    "dual_formulation_note": "Constraint family for kernel gpl_derivative_work_trigger: one kernel (the GPL's reference to derivative works under copyright law), three structurally distinct readings with different epsilon values. This broad reading is the most extractive of the three (full disclosure on linkers); the interface_boundary_reading is intermediate (boundary determined by architecture); the narrow_linking_permissive_reading is the least extractive (only modification triggers). They are separate constraints, not one constraint viewed from different angles: each has its own beneficiary/victim structure and its own seat classifications."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reference_frame": "linked_program_as_single_work",
+    "drift_state": {
+      "moment": "contemporary_permissive_license_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "narrow_linking_permissive_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "interface_boundary_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "functional_integration_defines_derivative_work",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "users_entitled_to_corresponding_source",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

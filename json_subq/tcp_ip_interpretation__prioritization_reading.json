@@ -1,0 +1,341 @@
+{
+  "header": {
+    "constraint_id": "tcp_ip_interpretation__prioritization_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-11",
+    "status": "ACTIVE",
+    "story_uid": "402ffebd-0ea8-4692-ac68-25eee41ffc38"
+  },
+  "base_properties": {
+    "extractiveness": 0.48,
+    "suppression": 0.62,
+    "theater_ratio": 0.42,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.65,
+    "claimed_type": "tangled_rope",
+    "human_readable": "TCP/IP Differentiated Service as Network Management (Prioritization Reading)",
+    "topic_domain": "technology/internet_policy/telecommunications_law",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "incumbent_access_isps",
+      "latency_sensitive_application_providers"
+    ],
+    "victims": [
+      "edge_content_providers",
+      "unfunded_edge_startups",
+      "residential_subscribers"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "incumbent_access_isps",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Own the last-mile access facilities every subscriber and edge provider must traverse. They operate the queueing policy, set interconnection and priority terms, and collect priority fees alongside broadband subscription revenue. From their seat the arrangement is authorization to manage their own network; there is nothing to exit, since the arrangement runs through their facilities."
+    },
+    {
+      "name": "latency_sensitive_application_providers",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Operate voice, video conferencing, gaming, remote-control, and telemedicine services. They receive usable latency from priority queueing where congestion would otherwise degrade them, and some of them pay for the priority they receive. Their alternative is to engineer around best-effort delivery with edge proximity and codec adaptation, which raises their costs."
+    },
+    {
+      "name": "edge_content_providers",
+      "role": "payer",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Large platforms and content services that terminate traffic into access networks. They choose between paying for priority and having their traffic treated as residual during congestion; interconnection disputes have shown their traffic can be held at the boundary. They argue they already pay at ingress for the traffic and that the priority charge is a terminating-access toll. They can litigate or route through intermediaries, but they cannot reach subscribers without the access facilities."
+    },
+    {
+      "name": "unfunded_edge_startups",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Small services that cannot afford priority fees and have no leverage in interconnection negotiation. Their packets occupy the residual class in every queue while funded rivals buy latency. They have no exit: the only path to users runs through the same access networks, and deprioritization is invisible to them from the outside."
+    },
+    {
+      "name": "residential_subscribers",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Buy broadband from one or two providers at their address. They get better real-time quality when priority works, and they pay indirectly when content providers pass priority fees into subscription prices; where an ISP favors its own affiliate services they experience the result without visibility. Switching means moving house or accepting a slower line."
+    },
+    {
+      "name": "telecom_regulators",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Write and enforce the rules that prohibit, permit, or condition differentiation: Title II orders, the 2017 Restoring Internet Freedom order, the EU Open Internet Regulation, state statutes. They receive comments from every other seat and oscillate between regimes with electoral cycles; their authority is real but bounded by litigation and by incumbents' political weight."
+    },
+    {
+      "name": "ietf_protocol_stewards",
+      "role": "observer",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Maintain the RFC corpus (IP, TCP, congestion control, differentiated services) that the kernel consists of. They set no commercial terms but define what a compliant network may do with priority bits, and every reading cites their documents selectively. Their seat is analytical: they shape the semantics, not the revenue."
+    },
+    {
+      "name": "competitive_access_entrants",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Municipal broadband providers, cooperatives, and overbuilders who would compete for last-mile subscribers. They are kept out by franchise, pole-access, and capital arrangements, and many are barred outright by state preemption. If admitted, the access chokepoint that gives priority pricing its value would erode, which is why they are not in the room."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Packet scheduling across heterogeneous flows: a shared best-effort datagram network needs queueing policy so that latency-sensitive traffic (voice, conferencing, real-time control) is not starved by bulk transfer during congestion. The Type of Service octet, DSCP markings, and per-hop behaviors are the coordination surface, alongside capacity planning and congestion control.",
+    "transfer_function": "Latency and bandwidth priority move from edge content providers (as priority fees or as accepted deprioritization) and from residential subscribers (as broadband prices that absorb content costs) toward access ISPs, which collect the priority revenue; a secondary flow of better service quality moves to latency-sensitive applications and to the subscribers who use them.",
+    "absent_voices": "Competitive and municipal access providers would object that the priority market exists only because the last mile is a chokepoint they are barred from contesting; they are excluded by franchise, pole-access, and preemption rules rather than by argument. Unfunded edge startups have no standing in standards or rate-setting bodies. Subscribers appear through comment processes but not in the interconnection negotiations where priority terms are set.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the authority to differentiate vanished overnight, paid priority products and their revenue would disappear; ISP capital plans and retail pricing would be repriced; latency-sensitive services would fall back on best-effort plus edge proximity and codec adaptation; the market for schedulers and policy engines would contract. The underlying congestion problem would remain and be handled with simpler queueing, so the world rearranges without collapsing.",
+    "founding_problem": "Early packet networks delivered a single best-effort class, so heterogeneous applications (bulk transfer, interactive terminal, voice) shared one queue; congestion and delay made real-time traffic unusable, and there was no standard way for a sender to signal urgency.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Network operators and the IETF's integrated and differentiated services documents attest the engineering problem is real. Independent measurement researchers, edge providers, and the non-discrimination reading's advocates attest that capacity growth, edge proximity, and modern congestion control have made paid priority unnecessary for the applications ISPs cite, and that the revenue motive is distinct from the engineering one. No source outside the benefiting parties corroborates the stronger claim that paid priority is required to solve the cited problem; the ISP coalition is its sole attestant."
+  },
+  "gain_flow": "incumbent_access_isps",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 2005,
+    "end": 2025
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2005,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2010,
+      "value": 0.41
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2015,
+      "value": 0.43
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2017,
+      "value": 0.45
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2020,
+      "value": 0.47
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2024,
+      "value": 0.47
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2025,
+      "value": 0.48
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2005,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2010,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2015,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2017,
+      "value": 0.35
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2020,
+      "value": 0.39
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2024,
+      "value": 0.39
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2025,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2005,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2010,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2015,
+      "value": 0.54
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2017,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2020,
+      "value": 0.61
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2024,
+      "value": 0.61
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2025,
+      "value": 0.62
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The TCP/IP suite specifies best-effort datagram delivery and carries a Type of Service octet (later DSCP) by which senders mark packets for different treatment; the differentiated services architecture explicitly defines per-hop behaviors and service classes. This constraint is the prioritization reading of the tcp_ip_interpretation kernel: it reads that design as permitting differentiated service quality as ordinary network management, so an access ISP may operate priority classes, charge for them, and defend the practice as engineering rather than discrimination. It is one reading with one epsilon over the standing arrangement under contest (differentiated service as network management, with access ISPs as the differentiating party), assessed by this reading's own lights. Sibling readings are separate constraints in the same family, linked through network.affects_constraints; they are not folded into this reading's metrics or hedged into its epsilon.",
+    "key_agents": [
+      "- incumbent_access_isps: Primary beneficiary and agenda setter (institutional/arbitrage) â owns the access facilities, operates queueing policy, collects priority revenue",
+      "- latency_sensitive_application_providers: Secondary beneficiary (moderate/constrained) â receives usable latency, sometimes pays for it",
+      "- edge_content_providers: Primary target (powerful/constrained) â pays priority fees or accepts deprioritization at termination",
+      "- unfunded_edge_startups: Primary target (powerless/trapped) â residual queue class with no alternative path to users",
+      "- residential_subscribers: Dual-positioned (powerless/constrained) â benefits from real-time quality, pays indirectly, cannot switch providers at an address",
+      "- telecom_regulators: Rule-setting authority (institutional/constrained) â prohibits, permits, or conditions differentiation, oscillating by electoral cycle",
+      "- ietf_protocol_stewards: Analytical seat (organized/analytical) â defines protocol semantics that every reading cites",
+      "- competitive_access_entrants: Excluded competitor (moderate/trapped) â municipal, cooperative, and overbuilder providers barred from contesting the chokepoint"
+    ],
+    "logic_rationale": "Extractiveness is authored at 0.48: this reading treats differentiation as service provision, but even on its own account the priority fee is collected at a chokepoint and is decoupled from the marginal cost of configuring queues. Suppression is 0.62 because the arrangement persists through facilities control, technical opacity (discrimination is hard to observe from outside), interconnection leverage, and a regulatory oscillation in which rules are made and unmade with electoral cycles. Theater is 0.42: queueing is real work, but a growing share of the differentiated-service apparatus is commercial packaging of classes whose engineering justification is thin. Accessibility collapse is 0.45 because alternative access paths exist but are constrained by franchise and preemption rules. Resistance is 0.65, given repeated advocacy-coalition, edge-provider, judicial, and state-legislative reversals. The measurement series share one time grid (2005, 2010, 2015, 2017, 2020, 2024, 2025) chosen so every tracked metric can be honestly asserted at every point; the suppression series records the regulatory oscillation rather than a monotone ratchet, and extractiveness rises slowly with consolidation and the diffusion of priority and sponsored-data products.",
+    "perspectival_gap": "From the access ISP's seat the arrangement is coordination it maintains: it owns the facilities, engineers the queues, and prices the service, and this reading gives that work legitimacy. From the edge provider's seat the same structure is a terminating-access toll: traffic already paid for at ingress is held at egress. From the subscriber's seat it is an invisible tax and an invisible benefit at once: better calls, higher content prices, no visibility into which queue carried what. From the unfunded startup's seat it is foreclosure: the residual class in every queue, competing against rivals who can buy latency. The engine computes these per-seat classifications from power and exit data; the authored claim does not adjudicate them.",
+    "directionality_logic": "incumbent_access_isps is the structural beneficiary and administrator (institutional power, arbitrage exit): directionality sits at the beneficiary end because the arrangement routes both priority revenue and broadband pricing through its facilities. latency_sensitive_application_providers sits toward the beneficiary end but less far: they receive usable latency yet pay for it and cannot route around access networks (moderate power, constrained exit). edge_content_providers is a target (powerful, constrained): it pays priority fees or accepts deprioritization and cannot reach subscribers otherwise. unfunded_edge_startups is the fullest target (powerless, trapped): neither money for priority nor any alternative path. residential_subscribers is dual-positioned (powerless, constrained): benefits from real-time quality, pays indirectly, cannot switch at an address. telecom_regulators and ietf_protocol_stewards sit near analytical: they set rules and semantics but collect nothing. competitive_access_entrants is excluded rather than coordinated; its exclusion is what maintains the chokepoint.",
+    "mandatrophy_analysis": "The founding problem (heterogeneous flows sharing a best-effort queue) is real, but its mandate is contested: capacity growth, edge proximity, and modern congestion control solve much of it without paid priority, while the priority market persists on the access position rather than on the engineering need. The R5 status is contested with a world_rearranges disappearance verdict, so the zombie flag (dead x world_rearranges) does not fire; the open question is carried by the qos_engineering_versus_rent_extraction omega instead. The hybrid classification prevents mislabeling in both directions: the coordination function is genuine, so this is not a pure extraction account, and the extraction is real and asymmetric, so it is not a clean coordination account. If priority fees were shown to track capacity cost, the balance would move toward coordination; if priority were degraded to manufacture scarcity, it would move toward extraction.",
+    "kernel_context": "Kernel: tcp_ip_interpretation. This constraint is the prioritization_reading: TCP/IP's service model, the Type of Service/DSCP octet, and differentiated services authorize differentiated service quality as network management. Sibling readings: neutrality_reading (the end-to-end argument is a non-discrimination mandate) and zero_rating_reading (differentiation extends to sponsored price exemptions). The disagreement is located at the normative status of the end-to-end argument and of the priority octet: constitutive commitment or engineering heuristic. This reading treats them as heuristics that predicted good design but do not bind operators."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_committer_ambiguity",
+      "question": "This story is one reading of the tcp_ip_interpretation kernel. Would the structural facts change under a sibling reading's framing, and where exactly is the disagreement located?",
+      "resolution_mechanism": "Compare the compiled constraint sets of the kernel's readings. If the same agents occupy opposed roles across readings, the disagreement is normative about one arrangement; if the agent set itself differs, the readings track different constraints. The disagreement here is located at the normative status of the end-to-end argument and of the Type of Service/DSCP octet.",
+      "impact": "Under the neutrality reading the access ISP would be the sole beneficiary and edge providers plus subscribers the primary victims, with higher suppression and a more extractive classification. Under the zero-rating reading the payer set would extend to subscribers of sponsored content and the beneficiary set to sponsors. This reading's hybrid structure is therefore reading-dependent, not a fact about the arrangement.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer-axis uncertainty: which reading of the TCP/IP kernel is adopted changes the beneficiary and victim structure."
+    },
+    {
+      "id": "qos_engineering_versus_rent_extraction",
+      "question": "How much of the differentiated-service regime is genuine congestion management and how much is terminating-access rent?",
+      "resolution_mechanism": "Compare priority-fee revenue against the marginal capacity cost of the classes sold, and measure latency improvement in priority classes under congestion on networks with and without paid priority.",
+      "impact": "If priority fees track capacity cost, the extraction is coordination cost and the classification moves toward a coordination-only reading. If fees are decoupled from cost and priority is degraded to manufacture scarcity, the regime is predominantly extractive.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Separates the coordination function from the extraction it carries."
+    },
+    {
+      "id": "prioritization_investment_effect",
+      "question": "Does priority revenue increase network capacity investment, or does it accrue to shareholders while capacity grows on its own demand-driven trajectory?",
+      "resolution_mechanism": "Panel analysis of ISP capital expenditure against priority revenue across jurisdictions with different regimes, controlling for demand growth.",
+      "impact": "This reading's central welfare claim is that differentiation funds investment. If refuted, the beneficiary justification weakens and the extraction account dominates.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the paid-priority regime funds capacity or only transfers rent."
+    },
+    {
+      "id": "end_to_end_normative_status",
+      "question": "Is the end-to-end argument a constitutive commitment that the architecture imposes on network operators, or an engineering heuristic that predicted good design?",
+      "resolution_mechanism": "Historical reading of the host-requirements documents and their drafters' intent, together with the standards community's subsequent codification of integrated and differentiated services. If the same community codified both the argument and its exceptions, the argument functions as a heuristic.",
+      "impact": "If constitutive, differentiation violates the architecture and the neutrality reading is correct. If heuristic, differentiation is ordinary management and this reading is correct.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "The kernel's core interpretive question: mandate or heuristic."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "tcp_ip_interpretation__neutrality_reading",
+      "tcp_ip_interpretation__zero_rating_reading"
+    ],
+    "dual_formulation_note": "Constraint family derived by the epsilon-invariance principle: the label 'TCP/IP interpretation' covers structurally distinct claims about what the architecture permits. This reading (prioritization) authors the arrangement as a hybrid of genuine queueing coordination and terminating-access extraction; the neutrality reading authors the same arrangement as a violated architectural commitment with higher suppression and a narrower beneficiary set; the zero-rating reading extends the differentiation logic to price exemptions. They are linked, not merged: each has its own epsilon, beneficiary/victim structure, and classification."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "distributed",
+    "reference_frame": "datagram_best_effort_with_qos_flexibility",
+    "drift_state": {
+      "moment": "post_diffserv_commercialization",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "neutrality_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "zero_rating_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "qos_differentiation_is_ordinary_network_management",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "access_competition_disciplines_priority_pricing",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

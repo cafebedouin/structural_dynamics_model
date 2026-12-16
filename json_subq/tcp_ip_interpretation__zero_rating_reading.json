@@ -1,0 +1,329 @@
+{
+  "header": {
+    "constraint_id": "tcp_ip_interpretation__zero_rating_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "story_uid": "8ce0a0cd-62b0-4195-9ea5-bad43b2d0581"
+  },
+  "base_properties": {
+    "extractiveness": 0.63,
+    "suppression": 0.55,
+    "theater_ratio": 0.4,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.62,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Sponsored-Data Exemption Regime under TCP/IP",
+    "topic_domain": "technology/internet policy/telecommunications law",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "isp_network_operators",
+      "incumbent_sponsored_platforms",
+      "data_cap_subscribers"
+    ],
+    "victims": [
+      "independent_content_providers",
+      "noncommercial_services"
+    ],
+    "vindicated_propositions": [
+      "protocol_billing_agnosticism"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "isp_network_operators",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Own the last-mile access network and set both the monthly data cap and the price of exempting traffic from it. They negotiate sponsorship directly with large content providers, bill subscribers for the cap, and operate the metering that decides which bytes count against it. Exit looks like diversifying into content or into adjacent markets, and they hold the physical asset either way."
+    },
+    {
+      "name": "incumbent_sponsored_platforms",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Own services popular enough to be worth sponsoring. They pay operators for cap exemptions, which makes their content cheaper for subscribers to consume and raises the share of attention they capture against unsponsored rivals. They can negotiate in several markets at once, absorb the fees, or decline and lose relative reach; the fee is a distribution cost, not a survival threat."
+    },
+    {
+      "name": "data_cap_subscribers",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Buy data in bundles, often prepaid, and see sponsored content consume none of the bundle. The exemption is a real discount on content they would consume anyway, but the menu they choose from is set by which providers paid, and the cap that makes the exemption valuable is set by the same operator that sells it. Leaving means changing carrier, not changing the arrangement."
+    },
+    {
+      "name": "independent_content_providers",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Publish services without the scale to buy exemptions. Their traffic counts against the subscriber's cap while a sponsored competitor's does not, so they face a price handicap on the user's side that they cannot match from their own side. They can absorb the disadvantage, raise money to fund sponsorship, or exit the market; they cannot leave the network."
+    },
+    {
+      "name": "noncommercial_services",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Libraries, public broadcasters, civic and educational services. They reach users over the same networks but have no revenue to buy exemptions and no subscribers to pass costs to. Their traffic is metered at full weight, which in capped markets means they are consumed last. They cannot exit the internet and have no sponsorship budget."
+    },
+    {
+      "name": "telecom_regulators",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Decide whether sponsored exemptions are lawful in a jurisdiction, run consultations, and can impose remedies. They take filings from operators and platforms, hear from advocates, and decide under both statutory standards and political pressure. Their authority over the question is what every other seat is arguing about."
+    },
+    {
+      "name": "digital_rights_advocates",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Argue in consultations and courts that exemption markets convert the operator's bottleneck into a gatekeeping toll. They have standing to speak but no seat at the bilateral deals, and the commercial terms are typically disclosed late or not at all."
+    },
+    {
+      "name": "ietf_engineering_community",
+      "role": "observer",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Wrote the protocol specifications that every side cites. The record specifies packet handling, addressing, and congestion behavior, not billing or pricing, and the community has generally avoided declaring the protocol normative for commercial discrimination. They can clarify the technical record but have no authority over tariffs."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "TCP/IP delivers packets best-effort with no built-in billing, admission control, or identity layer, so network operators must recover last-mile capacity costs and manage congestion some other way. Data tiers plus sponsored exemptions are a pricing mechanism: a content provider pays part of the subscriber's data cost, the operator recovers revenue, and price-sensitive users get more content inside the same bundle.",
+    "transfer_function": "Moves money and attention: sponsored platforms pay network operators for cap exemptions; subscribers' effective data prices fall on sponsored traffic and rise relatively on unsponsored traffic; unsponsored providers lose reach without any money changing hands with them.",
+    "absent_voices": "Small and noncommercial publishers, privacy advocates, and would-be competing access networks would object that the exemption market turns the operator's bottleneck into a gatekeeping toll and that the cap being exempted is itself the operator's choice. They sit outside the bilateral operator-platform deals, which are negotiated commercially and disclosed, if at all, after the fact.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "The TCP/IP stack itself would keep running unchanged, since the protocol is not what would change. The commercial layer would rearrange: operators would lose sponsorship revenue and might reprice tiers; large platforms would lose a reach advantage; subscribers would face different effective prices; unsponsored providers would face a less tilted field. Arrangements depend on the constraint, so the world rearranges even though the technical layer does not.",
+    "founding_problem": "Last-mile capacity is costly and unevenly used. Flat-rate pricing overcharges light users and undercharges heavy ones, and in markets where subscribers buy prepaid data in small increments a sponsored exemption lets a content provider lower the effective price of reaching its users without the operator raising the base price.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Operators and sponsored platforms attest that the capacity-cost problem is live and that exemptions expand access. Telecom regulators' market analyses and independent network economists dispute how much of the cap is exogenous congestion cost versus a chosen scarcity that makes the exemption valuable, and consumer groups note the benefit is contingent on the cap. The IETF record attests only that TCP/IP has no billing layer, not how its traffic should be priced."
+  },
+  "gain_flow": "isp_network_operators",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.34
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.44
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.51
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.56
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.6
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.63
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.16
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.27
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.32
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.36
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.44
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.49
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.55
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This story models one reading of what TCP/IP permits commercially: because the protocol is a best-effort transport with no billing, identity, or admission-control layer, an operator that prices data in tiers may let a content provider pay for the delivery of its own traffic. The arrangement is bilateral between network operators and sponsored platforms; subscribers receive the exemption as a discount, and unsponsored providers compete against traffic that is cheaper for the user without being cheaper to serve. The constraint is that whole arrangement: the cap, the exemption, and the billing and contractual machinery that enforce both. The claimed type and the metrics are authored independently: the claim is tangled coordination-and-extraction, and the metrics describe how the arrangement actually operates.",
+    "key_agents": [
+      "isp_network_operators: agenda setter and primary beneficiary (institutional/arbitrage) â sets the cap, sells the exemption, runs the metering",
+      "incumbent_sponsored_platforms: beneficiary (powerful/mobile) â buys exemptions and gains relative reach",
+      "data_cap_subscribers: mixed seat (moderate/constrained) â receives the discount, bears reduced competition and lock-in",
+      "independent_content_providers: target (moderate/constrained) â loses reach, receives nothing",
+      "noncommercial_services: target (powerless/trapped) â cannot pay, cannot leave",
+      "telecom_regulators: legal agenda setter (institutional/constrained) â authorizes or bans the arrangement",
+      "digital_rights_advocates: excluded voice (organized/constrained) â objects without a seat at the deals",
+      "ietf_engineering_community: analytical observer (organized/analytical) â authors of the protocol, cited by all sides, with no pricing authority"
+    ],
+    "logic_rationale": "Extractiveness (0.63) is substantial but not total: the exemption genuinely lowers effective prices for some subscribers, and operators genuinely price costly capacity, yet the sponsorship market concentrates reach advantage on those who can pay and leaves others with a relative handicap they cannot offset. Suppression (0.55) is moderate because the coercion is economic rather than legal: nothing bans unsponsored content, but the cap, the metering, and the lack of substitutable access make the disadvantage hard to escape. Theater (0.40) is moderate: the access-expansion justification is real for some users but carries an increasing share of activity devoted to defending the exemption market itself. Accessibility collapse (0.45) reflects that a payer's alternatives are few but nonzero (absorb, raise capital, exit). Resistance (0.62) reflects active opposition from advocates, small publishers, and several regulators. The measurement series share one time grid (0/6/12/18/24/30) so every metric is authored at every examined point; the rising suppression series records an enforcement ratchet as sponsorship programs, metering infrastructure, and regulatory authorization matured.",
+    "perspectival_gap": "Seats should compute differently. From the operator's seat the arrangement is ordinary price discrimination over an asset it owns, with no coercion at all. From the sponsored platform's seat it is a purchased distribution advantage. From the subscriber's seat it is a discount now and a narrower menu later. From the two payer seats the same structure looks like a toll: they are target-directional, have constrained or absent exit, and receive nothing, so their per-seat classification should read far more extractive than the story-level metrics. The engine computes this from the structural data; the story-level claim does not adjudicate it.",
+    "directionality_logic": "Operators sit nearest the beneficiary end: they set the cap, sell the exemption, and collect both subscription and sponsorship revenue. Sponsored platforms are net beneficiaries (they pay, but buy reach they could not otherwise get). Subscribers are structurally mixed: declared beneficiaries because the discount is real, with a secondary payer role because they bear the consequences of a narrower market and a cap set by the seller. Independent content providers and noncommercial services are pure targets, with noncommercial services nearest the full-target end because they have neither revenue nor exit. Regulators and the IETF are not parties to the transfer; their directionality is analytical rather than positional.",
+    "mandatrophy_analysis": "The founding problem (recovering capacity cost without punishing light users) is contested, not resolved. The mechanism that was built for it now also allocates market position among content providers, and the same operators that sell the exemption set the cap whose scarcity makes the exemption valuable. Classifying the arrangement as tangled coordination rather than pure extraction matters here: the access-expansion function is real and would survive the removal of the sponsorship market, while the reach-advantage function would not. The R5 mismatch check is the diagnostic: founding_problem_status is contested rather than dead, so no zombie flag is warranted, but if evidence showed the capacity problem was fully manufactured, the same structure would read as capture.",
+    "kernel_context": "This constraint is the zero_rating_reading of the tcp_ip_interpretation kernel. The kernel is the commercial meaning of TCP/IP: the protocol text is fixed and silent on billing, and the readings disagree about what that silence entails. Sibling readings are neutrality_reading (the end-to-end principle requires non-discrimination) and prioritization_reading (differentiated service quality is legitimate network management). This reading's structural delta: ISPs are authorized to partner with content providers for cap exemptions, incumbent platforms are advantaged, and competitive entry barriers rise."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_under_determination",
+      "question": "Which reading of TCP/IP governs commercial differentiation? This story instantiates the zero_rating_reading of kernel tcp_ip_interpretation: protocol silence on billing permits selective sponsored-content exemptions. The sibling readings neutrality_reading and prioritization_reading read the same record as requiring non-discrimination or as permitting QoS differentiation.",
+      "resolution_mechanism": "No internal technical resolution exists: the RFC record specifies packet handling, not pricing. Resolution is institutional (regulators, courts, standards bodies) and political. Comparing the structural data and epsilon of the three readings against a common deployment record would show which reading best describes the observed arrangement.",
+      "impact": "If neutrality_reading were adopted instead, the same deployment would be classified as an extractive discrimination regime with a different beneficiary/victim set and higher suppression; if prioritization_reading were adopted, the exemption would read as ordinary network management with a lower extraction story.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "TCP/IP text under-determines whether sponsored exemptions are discrimination, management, or ordinary pricing."
+    },
+    {
+      "id": "cap_artifact_ambiguity",
+      "question": "Are data caps an exogenous capacity constraint, or a chosen scarcity set by the same operator that sells the exemption?",
+      "resolution_mechanism": "Cost data on marginal congestion and network build versus cap levels, plus the record of caps being raised or waived when competitive pressure existed.",
+      "impact": "If caps are largely chosen scarcity, the exemption is a rent mechanism layered on a manufactured shortage and extraction should be read higher; if caps track real capacity cost, the exemption is closer to price discrimination that expands access.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the exemption relieves a real constraint or a manufactured one."
+    },
+    {
+      "id": "consumer_gain_vs_entry_barrier",
+      "question": "How much do subscribers actually gain from zero-rated content relative to what unsponsored providers lose?",
+      "resolution_mechanism": "Panel data on consumption shifts and subscription decisions in markets with and without zero-rating; entry and exit rates for small providers; prices of unsponsored data.",
+      "impact": "If consumer gains dominate, the coordination component is large and the constraint sits nearer the coordination side of the tangle; if entry barriers dominate with little welfare gain, the extraction component is larger and the subscriber seat moves toward payer.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the welfare transfer to subscribers outweighs the entry-barrier cost."
+    },
+    {
+      "id": "authority_framing_practice_vs_extraction",
+      "question": "Is the authority grounding for this reading best framed as practice (operators' deployed pricing behavior ratified by regulators) or as extraction (operators defending the kernel's ambiguity because they profit from it)?",
+      "resolution_mechanism": "Evidence on whether regulatory bodies independently adjudicate the pricing question or merely ratify operator practice; whether consultations change outcomes or formalize them.",
+      "impact": "Under the practice framing the reading is a legitimate interpretive tradition and the suppression story is weaker; under the extraction framing the same reading is rent-defending construction and suppression/accessibility_collapse should be read higher.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether ISP authority over TCP/IP's commercial meaning is practice or extraction."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "tcp_ip_interpretation__neutrality_reading",
+      "tcp_ip_interpretation__prioritization_reading"
+    ],
+    "dual_formulation_note": "Constraint family for the tcp_ip_interpretation kernel. The three readings share one protocol record but instantiate structurally different arrangements with different epsilon: neutrality_reading treats non-discrimination as required and reads the same deployment as an extractive discrimination regime; prioritization_reading treats differentiated service quality as ordinary management; this zero_rating_reading treats billing differentiation as outside the protocol's scope. They are linked rather than merged because epsilon is not invariant across them (DP-001): a single story with one epsilon would have to average over the readings and would classify none of them."
+  },
+  "cs_structure": {
+    "kernel_codification": "distributed",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "protocol_silence_on_billing",
+    "drift_state": {
+      "moment": "contemporary_platform_consolidation",
+      "direction": "repudiation_pressure",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "neutrality_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "prioritization_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "billing_differentiation_is_not_packet_discrimination",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "sponsored_exemptions_expand_consumer_access",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

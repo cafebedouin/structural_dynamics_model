@@ -1,0 +1,354 @@
+{
+  "header": {
+    "constraint_id": "ai_risk_prioritization__near_term_harms_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "592fe948-3661-4dfb-b47a-9c9a8b970ac1"
+  },
+  "base_properties": {
+    "extractiveness": 0.72,
+    "suppression": 0.68,
+    "theater_ratio": 0.55,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.6,
+    "claimed_type": "tangled_rope",
+    "human_readable": "AI Risk Prioritization Regime (Near-Term Harms Reading)",
+    "topic_domain": "technology_governance/ai_safety",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "frontier_ai_developers",
+      "catastrophic_risk_research_institutes"
+    ],
+    "victims": [
+      "welfare_and_housing_claimants",
+      "warehouse_and_gig_workers",
+      "racialized_surveillance_targets",
+      "fairness_accountability_researchers"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "frontier_ai_developers",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Builds and deploys frontier models, funds internal safety teams, and publishes the voluntary risk frameworks that define what counts as a serious AI risk. Gains regulatory and reputational cover from an agenda centered on future models, since scrutiny aimed at hypothetical systems does not constrain present products. Can move research, compute, and deployment across jurisdictions, so it is the least exposed seat to the arrangement's costs."
+    },
+    {
+      "name": "catastrophic_risk_research_institutes",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Academic and nonprofit institutes whose funding, prestige, and hiring pipelines are tied to the future-model framing. They produce the technical literature that defines the risk agenda and staff the advisory bodies that allocate attention. Their stake in the frame makes exit costly: shifting to present-harm work would mean competing in an already crowded, less-funded field."
+    },
+    {
+      "name": "welfare_and_housing_claimants",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Subject to automated eligibility, fraud-scoring, and risk-ranking systems in benefits and housing allocation. Errors in these systems cost them benefits, housing, or custody, and they have standing to contest an individual decision but not the model that produced it. They cannot exit the systems that assess them, and they are not seated in any AI risk prioritization venue."
+    },
+    {
+      "name": "warehouse_and_gig_workers",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Monitored by productivity and safety-scoring systems, and exposed to automation of their tasks. Their injuries, surveillance, and displacement are not counted as AI risk under the dominant framing, so no mitigation budget flows to them. They can change employers but not the class of systems that manages them."
+    },
+    {
+      "name": "racialized_surveillance_targets",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Subject to facial recognition, predictive policing, and risk assessment in policing and immigration enforcement. They bear the direct coercive consequences of deployed systems and have the least ability to avoid them. Their harms are documented by audits and litigation rather than by the risk assessment apparatus."
+    },
+    {
+      "name": "fairness_accountability_researchers",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Produce the audits and empirical studies that document present harms. They compete for the same safety funding as future-risk work and are routinely described as doing 'not real safety', which caps their resources and their access to standards bodies. They would gain from a present-harm prioritization but currently pay the arrangement's attention budget."
+    },
+    {
+      "name": "labor_unions_and_worker_centers",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Represent workers affected by deployment and surveillance. They have collective standing in labor law but no seat in AI risk standard-setting, where consultation typically runs through industry and academic bodies. They would argue that displacement and monitoring are already measurable risks rather than speculative ones."
+    },
+    {
+      "name": "national_ai_safety_institutes",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Government bodies mandated to evaluate frontier models and advise on standards. Their authority is recent and their remits are organized largely around compute thresholds and frontier capability evaluations, while consumer, labor, and civil-rights harms fall to sectoral regulators with no AI-specific expertise. They can convene the other seats but cannot reallocate the agenda on their own."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Maintains a shared risk agenda for a fast-moving technology: a common vocabulary for AI risk, evaluation methods for frontier models, incident-reporting norms, and a policy consensus that capability development warrants oversight. It lets labs, funders, regulators, and researchers work from one risk taxonomy instead of duplicating incompatible ones.",
+    "transfer_function": "Moves attention, talent, philanthropic and public funding, and regulatory legitimacy toward speculative future-model risk assessment, and in exchange grants deployment legitimacy to frontier developers who adopt voluntary safety commitments. Present-day harm remediation, labor protection, and surveillance limits receive what is left over.",
+    "absent_voices": "People subject to automated decision systems, warehouse and gig workers, and surveilled communities are rarely seated in AI risk prioritization venues, and labor unions and worker centers are excluded from standard-setting consultations. They would argue that the risks in question are already realized, attributable, and measurable, and that the prioritization has made their harms invisible rather than safe.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "The arrangement has organized dependents: safety institutes, frontier safety teams, funders, and a research field built around future-model evaluation. If it vanished overnight, that funding and talent would have to reallocate, frontier deployment would lose its voluntary-commitment cover, and present-harm work (audits, worker protection, surveillance regulation) would gain both resources and policy attention. The resulting landscape would not be recognizable as the current AI safety field.",
+    "founding_problem": "AI systems were becoming consequential and no shared method existed for judging which risks from them mattered, how to measure those risks, or who was accountable for them. The prioritization regime was built to give a fast-moving field a common risk agenda and a set of safety norms.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Frontier developers and catastrophic-risk institutes attest that the founding problem is still live and is fundamentally about future models. Civil-society AI justice coalitions, worker centers, and independent fairness researchers attest that it is answered for the speculative branch while the present-harm branch remains untouched. External corroboration for the present-harm side comes from the audit literature documenting measurable deployed-system harms and from sectoral regulators who process harm complaints without AI-specific authority; no party outside the benefiting set attests that the current allocation is proportioned to where the harm is."
+  },
+  "gain_flow": "frontier_ai_developers",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.45,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.52,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.6,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.66,
+      "basis": "projected"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.7,
+      "basis": "projected"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.72,
+      "basis": "projected"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.2,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.28,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.36,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.44,
+      "basis": "projected"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.51,
+      "basis": "projected"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.55,
+      "basis": "projected"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.3,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.38,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.48,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.56,
+      "basis": "projected"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.63,
+      "basis": "projected"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.68,
+      "basis": "projected"
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This story is ONE READING of the contested kernel ai_risk_prioritization: the near_term_harms_reading. The referent is the standing AI risk prioritization arrangement - the shared agenda that decides which AI risks get measured, funded, staffed, and regulated - assessed by this reading's own lights. From this seat the arrangement's extractiveness is high (0.72): deployed systems already produce discrimination, displacement, and surveillance in populations that have no seat at the table, while the dominant frame directs the field's attention to systems that do not yet exist. The sibling reading of the same kernel (existential_risk_reading, constraint ai_risk_prioritization__existential_risk_reading) interprets the SAME referent with a far lower epsilon, because from its seat the arrangement is what stands between humanity and extinction. The two are not one constraint viewed from two angles: their victim sets (present marginalized populations vs. future persons), timescales (0-5 years vs. civilizational), and beneficiary structures differ, and their epsilon values differ by a wide margin. They are linked through network.affects_constraints as a constraint family.",
+    "key_agents": [
+      "- frontier_ai_developers: agenda setter and primary collector (institutional/arbitrage) - writes the risk frameworks, receives deployment legitimacy, bears the least cost",
+      "- catastrophic_risk_research_institutes: agenda-adjacent beneficiary (organized/constrained) - staffing and funding flow from the future-model frame",
+      "- welfare_and_housing_claimants: primary target (powerless/trapped) - scored by deployed systems, no exit from assessment",
+      "- warehouse_and_gig_workers: target (powerless/constrained) - surveilled and displaced, uncounted as AI risk",
+      "- racialized_surveillance_targets: target (powerless/trapped) - direct coercive exposure to deployed systems",
+      "- fairness_accountability_researchers: target and rival claimant for resources (moderate/constrained) - documents the harms the agenda does not fund",
+      "- labor_unions_and_worker_centers: excluded organized voice (organized/constrained) - has standing in labor law, none in AI standard-setting",
+      "- national_ai_safety_institutes: institutional observer (institutional/constrained) - convenes the field but is mandated around frontier evaluation"
+    ],
+    "logic_rationale": "Extractiveness (0.72) is authored high because the arrangement transfers attention and money from harms that are measurable now to risks that are speculative on the relevant policy horizon, and because the transfer is not compensated to the populations bearing the present harms. Suppression (0.68) is high because the frame is maintained institutionally - funding gates, credibility norms, the routine description of present-harm work as 'not real safety' - rather than by participant preference. Theater (0.55) is moderate-high: voluntary commitments, red-teaming demonstrations, and published capability evaluations perform safety while binding deployment only weakly. Accessibility collapse (0.45) is moderate, not high: alternatives are not extinguished - sectoral regulators, audits, civil-society coalitions, and the EU-style statutory approach remain live - which is also why resistance (0.60) is substantial. The three measurement series share ONE time grid (0, 6, 12, 18, 24, 30; the first three points are observed record, the last three are projections of the same trajectory). suppression_requirement is authored because the enforcement capacity of the arrangement genuinely grew over the interval - evaluation institutes, compute thresholds, frontier safety frameworks - while staying oriented to the frontier frame. The leveled coercion grid is deliberately NOT authored: this story does not resolve coercion intensity separately at individual, organizational, class, and structural levels, and an absent grid is the honest state rather than a defect.",
+    "perspectival_gap": "The seats should compute differently from the same structure. From the frontier developer's position the arrangement is coordination it built and funds: shared evaluations, incident norms, a serious field. From the claimant's or surveillance target's position the same arrangement is an unaccountable scoring apparatus whose errors are final and whose designers are not in the room. From the fairness researcher's position it is a credibility gate that decides which evidence counts as safety. From the safety institute's position it is a mandate received, not chosen. The engine computes these divergences from power and exit; this commentary does not adjudicate them.",
+    "directionality_logic": "Beneficiaries sit near the beneficiary end: frontier developers (institutional, arbitrage exit) collect deployment legitimacy and can leave any jurisdiction; research institutes (organized, constrained) collect funding and prestige but are locked into the frame. Targets sit near the target end: claimants and surveillance subjects are powerless with trapped exit - the engine should place them closest to full-target directionality - while warehouse workers (constrained) and fairness researchers (moderate, constrained) sit somewhat less extreme. The excluded union seat is structurally outside the transfer, and the observer institute is neither collecting nor paying. No directionality overrides are authored because the beneficiary/victim declarations plus exit options already distinguish every seat; the two institutional seats differ by role rather than by an override the power atom could express.",
+    "mandatrophy_analysis": "The claim is tangled_rope, not snare, because a genuine coordination function survives: a shared risk vocabulary, evaluation methodology, and incident-reporting norms are real goods that would be costly to rebuild, and the arrangement is not pure cover. But it is not rope either: the same structure concentrates the gains with developers and the future-risk establishment while the costs land on people who never entered the conversation, and it requires active enforcement (funding gates, institutional legitimacy, publication norms) to hold. The founding-problem status is authored 'contested' rather than 'dead' precisely so the mismatch consumer does not read this as a zombie: the parties genuinely dispute whether the founding problem is solved, and the near-term reading's answer is that it is solved for the speculative branch and untouched for the present one. If the coordination function atrophied entirely, the engine should compute this as snare; if the extraction were compensated or exited freely, as rope.",
+    "kernel_context": "Kernel: ai_risk_prioritization. This story instantiates the near_term_harms_reading. Sibling: existential_risk_reading (ai_risk_prioritization__existential_risk_reading). This reading holds that AI risk is primarily present and measurable - discrimination, displacement, surveillance in deployed systems - and that justice interventions are paramount; it locates the victim set in present marginalized populations, the timescale in 0-5 years, the resource claim in bias audits, worker protections, and surveillance regulation, and the suppression mechanism in the framing of x-risk as speculative distraction from urgent present harms. The sibling locates the stake in humanity's survival over a civilizational horizon and alignment research as paramount. The disagreement is structural, not merely evaluative: it changes the beneficiary set, the victim set, the timescale, and therefore the epsilon the same referent carries under each reading."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where exactly do the near-term and existential readings of ai_risk_prioritization disagree structurally?",
+      "resolution_mechanism": "Cross-reading comparison of the two stories' beneficiary and victim declarations, time horizons, and authored epsilon over the same referent: if the disagreement is confined to priority weights, both readings share one constraint; if it changes the victim set and timescale, they are distinct constraints over a shared kernel.",
+      "impact": "If the readings differ only in weighting, a single constraint with an observer axis would suffice; if they differ in victim set, they are separate constraints and epsilon must be authored per reading rather than averaged.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Location of the kernel disagreement between the near-term and existential readings."
+    },
+    {
+      "id": "sibling_reading_structural_delta",
+      "question": "What would the existential_risk_reading change structurally if it were the authored reading?",
+      "resolution_mechanism": "Compare against the sibling story ai_risk_prioritization__existential_risk_reading: the expected changes are victim set (future persons rather than present populations), time horizon (civilizational), beneficiary set (humanity rather than developers), and a much lower epsilon for the same referent.",
+      "impact": "If the sibling's epsilon is near zero for the same referent, this reading's 0.72 is reading-indexed and the two must never be merged into a single score.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Structural delta between this reading and its sibling."
+    },
+    {
+      "id": "harm_measurability_asymmetry",
+      "question": "Are present deployed-system harms measurable and attributable enough to ground prioritization, and are existential risks measurable enough to justify their current share?",
+      "resolution_mechanism": "Audit and litigation records, injury and displacement statistics, and evaluation science for both risk classes, compared on the same evidence standard.",
+      "impact": "If present harms are well-measured and existential risks are not, the current allocation runs against the evidence; if both are poorly measured, the disagreement is about values rather than evidence and the classification should shift toward the preference axis.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the evidence base supports the current allocation."
+    },
+    {
+      "id": "substitution_vs_complementarity",
+      "question": "Are near-term harm mitigation and existential risk mitigation substitutes or complements?",
+      "resolution_mechanism": "Evidence on whether interpretability, evaluation, and governance capacity built for one agenda transfers to the other, tracked across funded programs.",
+      "impact": "If complements, the prioritization dispute is less zero-sum than either reading claims; if substitutes, the allocation is a direct transfer between victim groups and the extraction reading is strengthened.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the two risk agendas trade off against each other."
+    },
+    {
+      "id": "suppression_mechanism",
+      "question": "Is the marginalization of present-harm work structural (funding, institutional access) or internalized (researchers adopting the future-risk frame as the serious one)?",
+      "resolution_mechanism": "Post-exit trajectory: follow researchers who move into present-harm work and observe whether the credibility penalty follows them; compare funding outcomes for identical proposals under different framings.",
+      "impact": "If internalized, reallocating funding alone will not shift the agenda, and the suppression component of this story understates the constraint's durability.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Structural versus internalized suppression of present-harm work."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "ai_risk_prioritization__existential_risk_reading"
+    ],
+    "dual_formulation_note": "Constraint family over the ai_risk_prioritization kernel: this near-term harms reading and the existential risk reading are two constraints with different epsilons over one referent. They are linked rather than merged because changing the observable from present deployed-system harm to future catastrophic potential changes epsilon by a wide margin - which by the epsilon-invariance principle means the observer is looking at two constraints, not one."
+  },
+  "cs_structure": {
+    "kernel_codification": "distributed",
+    "authority_grounding": "distributed",
+    "reference_frame": "deployed_harm_accountability_baseline",
+    "drift_state": {
+      "moment": "contemporary_frontier_ai_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "existential_risk_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "present_harm_priority",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "justice_is_risk_mitigation",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "audit_alone_remediates_bias",
+        "role": "secondary",
+        "status": "overridden",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

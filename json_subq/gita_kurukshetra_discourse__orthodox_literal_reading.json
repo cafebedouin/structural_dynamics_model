@@ -1,0 +1,334 @@
+{
+  "header": {
+    "constraint_id": "gita_kurukshetra_discourse__orthodox_literal_reading",
+    "version": "1.0",
+    "generated_date": "2026-07-25",
+    "status": "ACTIVE",
+    "story_uid": "23c6b3c2-8cf5-4d02-8a75-e4e2c9124a75"
+  },
+  "base_properties": {
+    "extractiveness": 0.6,
+    "suppression": 0.55,
+    "theater_ratio": 0.38,
+    "accessibility_collapse": 0.6,
+    "resistance": 0.48,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Orthodox Literal Reading of the Gita's Kurukshetra Discourse: Varnashrama Duty and Dharmic War",
+    "topic_domain": "religious/textual-hermeneutics/ethical-philosophy",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "brahmin_interpretive_class",
+      "kshatriya_ruling_elite"
+    ],
+    "victims": [
+      "shudra_laboring_orders",
+      "avarna_outcastes",
+      "war_slain_kshatriyas",
+      "women_bound_to_dependent_dharma"
+    ],
+    "vindicated_propositions": [
+      "varnashrama_dharma_doctrine",
+      "dharmic_war_justification"
+    ]
+  },
+  "interval": {
+    "start": 0,
+    "end": 24
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.64
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.71
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.65
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.6
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.16
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.35
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.66
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.74
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.62
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.55
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_reading_commitment",
+      "question": "This story is one reading (orthodox_literal_reading) of kernel gita_kurukshetra_discourse. What would the sibling readings change structurally?",
+      "resolution_mechanism": "Compare against gita_kurukshetra_discourse__gandhian_allegorical_reading and gita_kurukshetra_discourse__universalist_devotional_reading: the Gandhian reading relocates the battlefield from Kurukshetra to the self and reads the war as inner struggle, collapsing the violence-legitimation component of extractiveness to near zero; the devotional reading detaches the soteriological subject from varna, collapsing the caste-extraction component.",
+      "impact": "If a sibling reading is authoritative, the measured extraction attaches to the Brahminical interpretive regime rather than to the text's plain sense: the Gandhian reading would move the constraint toward a coordination-dominant classification with a near-empty victim set, the devotional reading toward a lower-extractiveness hybrid with the caste order as an accretion rather than a mandate.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer structure: what the sibling readings would change, and where the disagreement is located."
+    },
+    {
+      "id": "battlefield_referent",
+      "question": "Is Kurukshetra a historical battlefield whose events prescribe kshatriya conduct, or a metaphor for inner conflict?",
+      "resolution_mechanism": "Textual-historical analysis of the Mahabharata frame plus the history of commentary: the literal reading is attested in the Mimamsa-Vedanta commentarial tradition and in the martial reception of the text; the allegorical reading is attested from medieval commentators and in Gandhi's reading.",
+      "impact": "If allegorical, the violence-legitimation component of extractiveness is an artifact of this reading, and the war-dead victims attach to the political order rather than to the text; if literal, the war ethic is a genuine mandate and the war dead are its direct cost-bearers.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "The referent of the battlefield: historical field or inner struggle."
+    },
+    {
+      "id": "caste_ordinance_revealed_or_historical",
+      "question": "Is the four-varna order in the text a revealed eternal ordinance, or a historically contingent social order retrospectively sanctified?",
+      "resolution_mechanism": "Historical-critical and comparative evidence on the formation of varna (the Purusha-sukta, Dharmashastra codification, early occupational fluidity) weighed against the orthodox claim of unauthored scriptural authority.",
+      "impact": "If historical, the interpretive class's authority by lineage is a rent on a constructed kernel and the extraction reading strengthens; if revealed, the extraction is the cost of a genuine cosmic coordination and the beneficiaries' seat is closer to a service role.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether the varna ordinance is revealed or constructed."
+    },
+    {
+      "id": "war_ethic_violence_contribution",
+      "question": "Does the legitimation of dharmic war measurably increase violence, or does it only give post-hoc meaning to violence that would occur anyway?",
+      "resolution_mechanism": "Comparative study of martial legitimation across traditions, and of the modern nationalist receptions of the text (Tilak, Savarkar, Aurobindo) against its nonviolent receptions.",
+      "impact": "If causal, the war-slain count as victims of this constraint; if merely expressive, they attach to the political order and the constraint's victim set narrows to those held by the caste order.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "The causal contribution of the war ethic to violence."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "One kernel, several readings: the Kurukshetra dialogue of the Bhagavad Gita is a single persisting commitment that different communities read differently, and each reading instantiates a different constraint. This story authors the orthodox literal reading. On it, Arjuna's collapse before battle is answered by Krishna's disclosure that the self is immortal, that the four varnas were brought forth by the divine, and that a warrior must perform his own dharma rather than renounce action out of grief. The text therefore mandates caste-based duty, reserves the interpretive seat to the Brahminical lineage, and legitimates violence when it is dharmic war. The referent for extractiveness is the standing arrangement this reading authorizes - the varna order and the warrior ethic as they have actually operated - not the reading's account of itself. The sibling readings are other constraints from the same verses, with different extractiveness and different victim sets; they are linked in network.affects_constraints and recorded in the omegas, not folded into this classification.",
+    "key_agents": [
+      "krishna_teacher: divine speaker (powerful/universal) - confers the text's authority and sets the frame",
+      "brahmin_interpretive_class: agenda setter and primary beneficiary (institutional/constrained) - holds the interpretive monopoly",
+      "kshatriya_ruling_elite: beneficiary (powerful/constrained) - receives the warrant for rule and for war",
+      "arjuna_addressee: dual seat (powerful/identity_locked) - the warrior the counsel binds and relieves",
+      "shudra_laboring_orders: primary target (powerless/trapped) - birth-assigned service with no Vedic access",
+      "avarna_outcastes: primary target (powerless/trapped) - outside the varna scheme entirely",
+      "war_slain_kshatriyas: target (moderate/trapped) - the dead of dharmic war",
+      "women_bound_to_dependent_dharma: target (powerless/trapped) - dependent dharma, no seat in the dialogue",
+      "rival_sramana_contesters: excluded (organized/mobile) - the contemporaneous ahimsa and anti-varna critique"
+    ],
+    "logic_rationale": "The constraint is claimed as tangled_rope: it performs a genuine coordination function (a role-specific ethics that answers moral paralysis, makes social expectation predictable, and ties action to a cosmic order) while carrying a genuine asymmetric extraction (the interpretive rent of the Brahmin class, the bodily risk of the warrior, the locked labor of the shudra and avarna). Extractiveness ends at 0.60, well below the Dharmashastra-era peak of 0.71 because constitutional abolition, anti-caste movements and the modern state stripped the order of legal enforcement while leaving it ritually and socially operative. Suppression (0.55) is the coercive capacity behind the order rather than its prestige: it rose with temple and Dharmashastra institutionalization and fell with colonial reform and constitutional repudiation. Theater (0.38) rises because a growing share of interpretive activity now maintains the form - recitation, ritual, commentarial elaboration - while the operative force is legally gone. Accessibility collapse (0.60) is partial: within the reading's own frame alternatives are foreclosed ('better one's own dharma imperfectly performed than another's well'), but bhakti, sramana and modern egalitarian options remained available. Resistance (0.48) is the real opposition the order has met, from Buddhist and Jain critique at composition to Dalit anti-caste movements today. All three series run on one shared time grid so every metric is authored at every examined point.",
+    "perspectival_gap": "From the agenda setter's seat the arrangement is a revealed order that holds society together and the interpretive labor is service; from the payer seats the same arrangement assigns station by birth and explains the cost as karmic debt, which makes the extraction appear as justice; from Arjuna's seat it is a duty that cannot be refused without losing the self that would refuse it. The engine computes this divergence from power, exit and the beneficiary/victim declarations; the authored claim does not adjudicate it.",
+    "directionality_logic": "The Brahmin interpretive class and the kshatriya ruling elite are declared beneficiaries: the first collects the interpretive rent, the second the sovereign warrant. Shudras, avarnas, war-slain kshatriyas and women under dependent dharma are declared victims: they bear the order's costs with trapped or identity-locked exits. Arjuna sits near symmetric - the counsel relieves him and binds him to killing - which is why his seat carries both roles.",
+    "mandatrophy_analysis": "The founding problem is contested rather than dead: the warrior's crisis before kin-killing persists in every war, while the caste-justification component has been repudiated from outside the benefiting parties. Since the disappearance verdict is world_rearranges, the mismatch consumer should read the contested status as an unresolved genealogy rather than a zombie capture. The classification prevents two misreadings: pure extraction would ignore the real coordination the text performs for its adherents, and pure coordination would ignore the birth-assigned victims who cannot exit. Fixing cost is authored as prohibitive because the seat that could fix it - the interpretive class - would lose its standing and its cosmology entirely, while the external fix required defeating the whole order.",
+    "kernel_context": "Kernel gita_kurukshetra_discourse. This constraint is the orthodox_literal_reading: the battlefield is Kurukshetra, the war is real, varna duty is divinely ordained, and the Brahminical lineage is the normative interpreter. Siblings are the gandhian_allegorical_reading (battlefield as the self; nonviolence) and the universalist_devotional_reading (bhakti accessible regardless of caste)."
+  },
+  "boltzmann": {
+    "coordination_type": "identity_coordination"
+  },
+  "network": {
+    "affects_constraints": [
+      "gita_kurukshetra_discourse__gandhian_allegorical_reading",
+      "gita_kurukshetra_discourse__universalist_devotional_reading"
+    ],
+    "dual_formulation_note": "The Gita kernel decomposes into readings that are structurally distinct constraints: the literal reading carries a war-legitimation and a caste-extraction component, the Gandhian reading relocates the battlefield inward and near-empties the violence component, and the devotional reading detaches salvation from varna. They share a kernel and differ in extractiveness, victim set and beneficiary set; each is authored separately per the invariance principle."
+  },
+  "stakeholders": [
+    {
+      "name": "krishna_teacher",
+      "role": "agenda_setter",
+      "power": "powerful",
+      "time_horizon": "civilizational",
+      "exit_options": "mobile",
+      "spatial_scope": "universal",
+      "situation": "Speaks as the divine charioteer and resolves Arjuna's paralysis by disclosing the immortal self, the discipline of acting without attachment to fruits, and the divine origin of the four social orders. His voice is the authority-conferring source of the text; the lineage that later owns the text speaks in his name and administers what he is held to have said."
+    },
+    {
+      "name": "brahmin_interpretive_class",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Holds the transmitted monopoly on reading and commenting on the text through its lineages. Patronage, priestly office and ritual fees flow to it because the text's authority cannot be exercised without its custodianship. Its exit is constrained: its standing is fused with the continuation of the order it interprets, so abandoning the reading would cost it the seat from which it speaks."
+    },
+    {
+      "name": "kshatriya_ruling_elite",
+      "role": "beneficiary",
+      "secondary_role": "agenda_setter",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Receives the warrant for sovereign rule and for violence in war when duty-bound. It funds the interpretive class and enforces the order with arms. It can leave by conquest or renunciation, but not by dropping the warrior's role without loss of standing."
+    },
+    {
+      "name": "arjuna_addressee",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "powerful",
+      "time_horizon": "immediate",
+      "exit_options": "identity_locked",
+      "spatial_scope": "regional",
+      "situation": "The warrior addressed. He is offered the answer that killing kin is not killing when done as duty to the imperishable self, and that not fighting is itself a fault. His identity as a warrior is what makes the counsel binding on him; renunciation appears in the text only as a lower-ranked path for one who cannot fight."
+    },
+    {
+      "name": "shudra_laboring_orders",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Assigned service and labor by birth, with no access to recitation of the Vedic corpus and no path to the warrior's role. The order's merit economy explains their station as the fruit of past action, so the cost is borne in this life and deferred to the next. Exit is through death and rebirth only, and only if the doctrine is believed."
+    },
+    {
+      "name": "avarna_outcastes",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Outside the four-order scheme entirely, barred from the ritual order and from the interpretive seats. They bear the heaviest costs of the hierarchy with the least standing to contest it; the text's framework gives them no seat from which to argue."
+    },
+    {
+      "name": "war_slain_kshatriyas",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "regional",
+      "situation": "Die on the field in wars whose warrant is duty. The counsel addresses the survivor's conscience, not the dead: they pay with their bodies for an account of violence that assigns merit to the warrior's duty and loss to the warrior's line."
+    },
+    {
+      "name": "women_bound_to_dependent_dharma",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Assigned a dependent role tied to household and lineage, with no seat in the dialogue and no interpretive authority. The text's single mention of women groups them with low orders as recipients of grace, not as holders of independent duty. Exit is through household roles only."
+    },
+    {
+      "name": "rival_sramana_contesters",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "regional",
+      "situation": "Buddhist and Jain communities contemporaneous with the text's composition, whose nonviolence critique and rejection of the birth hierarchy challenged the sacrificial and warrior order. They are not addressed in the dialogue; the synthesis is written as though the objection were already answered. They can and did attract patronage elsewhere, which is why their exit is open."
+    }
+  ],
+  "gain_flow": "brahmin_interpretive_class",
+  "fixing_cost": "prohibitive",
+  "six_questions": {
+    "coordination_function": "Provides a shared framework of role-specific duty that makes social expectation predictable, gives the warrior a coherent answer to moral paralysis in combat, and links action to a cosmic order of action and rebirth so that present station and present suffering are intelligible.",
+    "transfer_function": "Moves interpretive and ritual authority - and the material surplus that supports it - upward to the Brahmin interpretive class; moves military service and bodily risk onto the kshatriya warriors; assigns the heaviest labor with the least ritual standing to shudras and avarnas; and assigns dependent household duty to women.",
+    "absent_voices": "Shudras, avarnas and women are absent from the dialogue's seats; the sramana critics were contemporaneous and excluded; Dalit anti-caste thinkers are the later voice of the same objection. They would argue that duty assigned by birth is extraction dressed as cosmology, and that the war ethic serves the elite who survive it.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the orthodox reading's authority vanished, the commentary lineages, the temple priesthood's warrant, the warrior ethic and the merit economy explaining birth would lose their scriptural ground within a generation. Recitation, funeral rites drawn from the text, and the modern nationalist war reading would all reorganize. The verses would survive; the social order they authorize would not.",
+    "founding_problem": "Arjuna's collapse before battle: the warrior order faced a crisis of legitimacy about killing kin, and the social order needed a framework reconciling duty-bound violence with cosmic justice through action, rebirth and social role.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The text's own narrative attests the warrior's crisis. The caste-justification function is corroborated from outside the benefiting parties by Dalit and anti-caste testimony, by the sramana traditions that contested the order contemporaneously, and by the modern constitutional order that abolished it in law. The interpretive class is the only seat attesting that the order serves all parties; no independent source supports that claim."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reference_frame": "revealed_sanatana_dharma_order",
+    "drift_state": {
+      "moment": "contemporary_constitutional_republic",
+      "direction": "authority_erosion",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "gandhian_allegorical_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "universalist_devotional_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "varna_dharma_divinely_ordained",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "theological"
+      },
+      {
+        "atom": "svadharma_overrides_consequentialist_ahimsa",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "lineage_commentary_is_normative_authority",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

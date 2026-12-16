@@ -1,0 +1,361 @@
+{
+  "header": {
+    "constraint_id": "bitcoin_whitepaper__p2p_cash_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-04",
+    "status": "ACTIVE",
+    "story_uid": "a9608ede-516a-42fb-8cc8-52ad73bb6ba1"
+  },
+  "base_properties": {
+    "extractiveness": 0.68,
+    "suppression": 0.6,
+    "theater_ratio": 0.4,
+    "accessibility_collapse": 0.55,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Bitcoin as Peer-to-Peer Electronic Cash (p2p_cash_reading)",
+    "topic_domain": "economic/technological/monetary",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "mining_pools",
+      "full_node_operators",
+      "large_holders_and_custodians",
+      "layer2_and_custodial_intermediaries"
+    ],
+    "victims": [
+      "small_value_transactors",
+      "merchants_and_payment_processors",
+      "unbanked_remittance_users"
+    ],
+    "vindicated_propositions": [
+      "nakamoto_consensus_without_trusted_third_party",
+      "permissionless_utxo_verification"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "core_protocol_maintainers",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Hold merge authority over the reference implementation and set the practical agenda for consensus changes. They declined block size increases between 2015 and 2017, adopted SegWit in 2017, and treat the layered architecture (on-chain settlement plus Lightning) as the legitimate scaling path. Their stated position is that consensus changes require near-universal agreement, which they judged absent. They pay no transaction fees and hold no block space, but their authority depends on continuing to be seen as neutral stewards of the protocol."
+    },
+    {
+      "name": "mining_pools",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Produce blocks and collect both the block subsidy and the transaction fees that clear the block space auction. A capped block size converts congestion into fee revenue, and pool concentration plus regulated-pool template filtering also determine whose transactions get confirmed and when. Capital is sunk in ASICs and facilities, so they must keep mining to recover it; they cannot idle without losing the race for blocks."
+    },
+    {
+      "name": "full_node_operators",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Run validating nodes that enforce the consensus rules, including the block size cap. A smaller chain keeps validation within consumer hardware and bandwidth, so the cap lowers their ongoing cost and makes the self-sovereign verification story easier to sustain. They can stop running a node at any time with no loss of funds, which makes their participation voluntary."
+    },
+    {
+      "name": "large_holders_and_custodians",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Hold large balances, often through custodial intermediaries, and benefit from the scarcity narrative that block space restriction supports. They transact rarely enough that fees are a small cost of their position, and they can liquidate or rotate into other assets whenever they choose."
+    },
+    {
+      "name": "layer2_and_custodial_intermediaries",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Operate payment channels, custodial wallets, and exchange settlement that absorb users priced out of on-chain block space. Their business grows with congestion: customers reach them precisely because on-chain fees are high, and they can shift to other networks or services if the demand moves."
+    },
+    {
+      "name": "small_value_transactors",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Pay per-transaction fees set by the block space auction, often a large fraction of a small transfer. They have no vote in protocol decisions and no way to expand capacity themselves; their options are paying the fee, waiting for a quiet block, routing through a custodian or Lightning, or not transacting at all."
+    },
+    {
+      "name": "merchants_and_payment_processors",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Accept bitcoin and settle to fiat or hold it. They bear fees on customer payments and on consolidation of received coins, and they depend on finality and censorship resistance for the value proposition they sell. Leaving means dropping a payment rail whose customer base is small but real, and staying means absorbing a cost that fluctuates with congestion."
+    },
+    {
+      "name": "unbanked_remittance_users",
+      "role": "payer",
+      "secondary_role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Live where banking access is poor or the local currency is unstable, and would use direct transfers if the cost were low enough. At prevailing fee levels a remittance-sized transfer is often uneconomic on-chain, so they reach bitcoin through custodians or not at all. Their local alternatives are cash, informal transfer networks, or nothing, and they have no seat in any of the decisions that set the fee level."
+    },
+    {
+      "name": "big_block_advocates",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "identity_locked",
+      "spatial_scope": "global",
+      "situation": "Argued that the block size cap should be raised and that on-chain fees threatened the cash function. Their proposals were not merged into the reference implementation, and the 2017 fork gave them a separate chain but not the network effect. Their position is fused with a vision of what bitcoin is for, so returning to the main chain means abandoning the commitment that made them advocates, while leaving the ecosystem means abandoning bitcoin altogether."
+    },
+    {
+      "name": "nation_state_regulators",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Set the legal perimeter around exchanges, custodians, and mining, including sanctions compliance that shapes which transactions pools will template into blocks. They do not decide consensus rules, but they shape who can touch the network's edges and under what conditions, and they analyze the network from outside rather than transacting or paying fees within it."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Maintains a single permissionless ledger of value transfers: a shared ordering that no party can unilaterally rewrite or exclude, verifiable by anyone without a trusted intermediary, and producing finality without a central issuer.",
+    "transfer_function": "Moves value from transactors to block producers as transaction fees (alongside the block subsidy), and moves control over settlement ordering from transactors to miners; block space is rationed by price rather than by queue position or identity.",
+    "absent_voices": "Small-value transactors in the fee queue and would-be users in remittance and weak-currency economies have no seat in protocol governance. Big-block advocates, who would argue for capacity expansion, were kept out of the reference implementation's decision process and forked away in 2017; their objection is recorded on another chain rather than in this one.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the network vanished overnight, miners would lose fee and subsidy revenue, custodians and channel operators would lose their settlement anchor, holders would lose a scarcity asset, and transactors would fall back to card networks, custodial rails, and other chains. The property that would not be trivially replaced is permissionless finality without an issuer, which is why the arrangement is not simply redundant infrastructure.",
+    "founding_problem": "Online payments depended on trusted third parties. The whitepaper's problem was double-spending without an intermediary, plus the cost and irreversibility limits of the chargeback model.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The founding text attests the problem, and the maintenance layer attests it is solved and now scales through layers. Outside the beneficiary set, big-block advocates, payments-first researchers, and merchants priced off-chain attest that the exchange half of the problem has been displaced by the fee market rather than solved. No party outside the beneficiary set attests that the founding problem is dead."
+  },
+  "interval": {
+    "start": 2009,
+    "end": 2024
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2009,
+      "value": 0.12
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2012,
+      "value": 0.25
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2015,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2018,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2021,
+      "value": 0.62
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2024,
+      "value": 0.68
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2009,
+      "value": 0.05
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2012,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2015,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2018,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2021,
+      "value": 0.35
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2024,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2009,
+      "value": 0.05
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2012,
+      "value": 0.12
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2015,
+      "value": 0.22
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2018,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2021,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2024,
+      "value": 0.6
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The bitcoin network is a proof-of-work settlement ledger whose consensus rules are enforced by full nodes and whose block space is limited by a size cap. This story is the p2p_cash_reading of the bitcoin_whitepaper kernel: it holds that the network's purpose is direct electronic exchange, that the size cap was an anti-spam parameter rather than a monetary policy, and that the fee market which emerged has priced out the small-value and remittance use cases for which the system was built. The reading does not deny the coordination achievement (permissionless, censorship-resistant settlement without a trusted intermediary); it denies that the achieved arrangement still delivers the cash function it claims. The measured extraction is the block-space and fee rent; the measured suppression is the consensus and social-layer enforcement that holds the cap in place. The claim is tangled_rope because both halves are structurally present: a real settlement coordination and a real administered scarcity riding on it.",
+    "key_agents": [
+      "core_protocol_maintainers: agenda setter (organized/constrained) - hold merge authority and the consensus-change agenda, including the block size cap",
+      "mining_pools: primary beneficiary (institutional/constrained) - collect the fees that clear the block space auction",
+      "full_node_operators: beneficiary (moderate/mobile) - enforce the cap and get cheap validation from a small chain",
+      "large_holders_and_custodians: beneficiary (powerful/mobile) - benefit from the scarcity narrative, rarely pay fees",
+      "layer2_and_custodial_intermediaries: beneficiary (organized/mobile) - absorb users priced off-chain",
+      "small_value_transactors: primary target (powerless/constrained) - bear fees with no voice in governance",
+      "merchants_and_payment_processors: target (moderate/constrained) - bear fee costs and depend on the settlement property",
+      "unbanked_remittance_users: target (powerless/trapped) - excluded from on-chain access by fee levels",
+      "big_block_advocates: excluded (organized/identity_locked) - lost the 2017 consensus fight and forked",
+      "nation_state_regulators: analytical observer (institutional/analytical) - shape the legal perimeter around the network's edges"
+    ],
+    "logic_rationale": "Extractiveness is 0.68 for the standing arrangement: block space is administratively capped, demand exceeds supply, and the clearing fee is a price paid by transactors to block producers, with the cap maintained by consensus rules rather than by a physical limit. Suppression is 0.60: the cap is held by node consensus plus the social-layer norm that a consensus change requires near-universal agreement, and the 2017 outcome showed that exit to a forked chain did not restore the cash function at the network-effect center. Theater is 0.40: settlement coordination is real and functioning, but 'peer-to-peer cash' is increasingly performed at the edge by custodial and channel intermediaries while on-chain settlement operates as a wholesale market. Accessibility collapse is 0.55 because alternatives (other chains, Lightning, custodians, fiat rails) exist and are used, though none replicates the settlement assurance. Resistance is 0.55 because of the continuing payments-first constituency, the forked chain, and users routing around fees. All three series are authored on one shared grid (2009, 2012, 2015, 2018, 2021, 2024) so no metric is sampled at a point where another is absent.",
+    "perspectival_gap": "From the maintainer and large-holder seats the arrangement looks like a successful settlement network whose fee market funds security and whose scarcity is a feature. From the small-transactor and remittance seats the same rules look like a priced gate on the only permissionless rail they can reach. From the mining seat the cap is inventory. The engine computes these seats from the declared power and exit data rather than from the claim, and that divergence is the measurement this story exists to take.",
+    "directionality_logic": "Maintainers, miners, node operators, holders, and intermediaries are declared beneficiaries: each collects something from the arrangement as it stands (agenda control, fees, cheap validation, scarcity premium, congestion-driven demand). Small transactors, merchants, and unbanked remittance users are declared victims: each pays the fee or is shut out by it. This is not a moral ranking. Miners are beneficiaries who also carry capital risk, and merchants are victims who also benefit from censorship-resistant settlement. Because the derivation keys on beneficiary/victim declarations plus exit options, the trapped remittance seat sits nearest the full-target end and the mobile holder seat nearest the beneficiary end.",
+    "mandatrophy_analysis": "The block size cap began as an anti-spam and denial-of-service limit when bandwidth was scarce. Bandwidth and storage costs fell by orders of magnitude while the cap remained, and the fee market it produces became both a revenue stream and, for many participants, a monetary-policy instrument. That is the mandatrophy shape: the founding rationale is dead or contested, but the cost to change the rule across miners, nodes, maintainers, and holders exceeds what any single party bears, so it persists. Classifying this as tangled_rope rather than snare keeps the genuine coordination achievement in view: no trusted intermediary, no unilateral rewrite, permissionless verification. Classifying it as rope would absorb the fee rent into coordination cost and hide the administered scarcity.",
+    "kernel_context": "Kernel: bitcoin_whitepaper. This story instantiates the p2p_cash_reading: the whitepaper's stated purpose is direct electronic exchange, so low transaction fees are prioritized and block size expansion is legitimate. Sibling readings: digital_gold_reading (bitcoin as a scarce asset optimized for store of value and inflation hedging) and protocol_ossification_reading (changes illegitimate absent near-universal consensus; stability the primary virtue). The readings agree on the network's observable facts and disagree about the purpose clause of the same founding text and about the legitimacy of changing consensus parameters, which moves epsilon, the beneficiary set, and the victim set. The p2p cash program is also the change pressure against which the ossification norm consolidated after 2017, which is why the relation to that sibling is declared as influence rather than plain coexistence."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Which reading of the bitcoin_whitepaper kernel is being classified, and what would the sibling readings change structurally?",
+      "resolution_mechanism": "Compare this story against the digital_gold_reading and protocol_ossification_reading stories of the same kernel: the readings differ on the purpose clause (medium of exchange vs store of value) and on the legitimacy of protocol change, which shifts the beneficiary and victim sets and the epsilon of the standing arrangement.",
+      "impact": "Under the digital gold reading the fee market is the security budget rather than an extraction mechanism and the victim set largely collapses; under the ossification reading the block size cap is a legitimate constitutional constraint rather than administered scarcity.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "This story is one reading of the bitcoin_whitepaper kernel; siblings are digital_gold_reading and protocol_ossification_reading."
+    },
+    {
+      "id": "block_size_cap_naturalness",
+      "question": "Is the block size limit a technical anti-spam necessity or a policy choice that manufactures block space scarcity?",
+      "resolution_mechanism": "Engineering analysis of bandwidth, storage, and validation costs over time, plus archival evidence of the stated intent when the limit was introduced in 2010.",
+      "impact": "If it is a necessity, much of the measured extraction is inherent coordination cost and the arrangement approaches rope; if it is policy, the fee market is a rent on an administered scarcity and the arrangement is snare-flavored.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the block space limit is a technical limit or an administered one."
+    },
+    {
+      "id": "custodial_settlement_ratio",
+      "question": "What fraction of economic transactions is settled on-chain by the transacting user directly, versus through custodians and layer-2 intermediaries?",
+      "resolution_mechanism": "Chain analysis combined with exchange and custodian reserve data, comparing self-custodied UTXO movement against internal ledger transfers.",
+      "impact": "If most settlement is custodial or channel-mediated, the direct peer-to-peer claim is performed rather than operative, which raises the theater ratio and weakens the coordination half of the classification.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Share of transactions actually peer-to-peer versus intermediary-settled."
+    },
+    {
+      "id": "censorship_resistance_effectiveness",
+      "question": "Is transaction-level censorship resistance operational, or has it been eroded by mining concentration and relay-level filtering?",
+      "resolution_mechanism": "Measurement of sanctions-compliant block templates, relay policy filtering, and time-to-confirmation for flagged UTXOs.",
+      "impact": "If flagged transactions are reliably delayed, the coordination function is weaker than claimed and the extraction is less offset by real censorship resistance, shifting the seat classification toward the target end.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the censorship-resistance function survives at the transaction level."
+    },
+    {
+      "id": "fee_market_incidence",
+      "question": "Who ultimately bears the fee burden: transactors, or holders whose asset value depends on the security budget that fees fund?",
+      "resolution_mechanism": "Incidence analysis of fee revenue against the block subsidy, and the relationship between fee levels and holding-period behavior.",
+      "impact": "If fees are largely a transfer from transactors to miners and holders, the beneficiary set is concentrated; if fees are the shared cost of security, the directionality of the holder seat shifts toward symmetric.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Incidence of the fee burden across transactors, miners, and holders."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "bitcoin_whitepaper__digital_gold_reading",
+      "bitcoin_whitepaper__protocol_ossification_reading"
+    ],
+    "dual_formulation_note": "Constraint family for the bitcoin_whitepaper kernel: this story is the p2p_cash_reading, siblings are digital_gold_reading and protocol_ossification_reading. Same referent (the bitcoin network's standing arrangement), different purpose clauses and change-legitimacy premises, therefore different epsilon values, different beneficiary and victim sets, and different seat classifications. The readings are linked rather than merged, per the epsilon-invariance principle."
+  },
+  "gain_flow": "mining_pools",
+  "fixing_cost": "prohibitive",
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reference_frame": "peer_to_peer_electronic_cash",
+    "drift_state": {
+      "moment": "post_blocksize_wars",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "digital_gold_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "protocol_ossification_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "transactional_access_primary_function",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "low_fees_required_for_cash_function",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

@@ -1,0 +1,380 @@
+{
+  "header": {
+    "constraint_id": "gpl_copyleft_scope__enforcement_vacuum_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "1c72177e-9e78-4aee-84da-e37a1a2ba93e"
+  },
+  "base_properties": {
+    "extractiveness": 0.28,
+    "suppression": 0.22,
+    "theater_ratio": 0.48,
+    "accessibility_collapse": 0.3,
+    "resistance": 0.42,
+    "claimed_type": "tangled_rope",
+    "human_readable": "GPL Copyleft Scope Under Enforcement Vacuum",
+    "topic_domain": "legal/technological",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "linux_kernel_community",
+      "commercial_gpl_consolidators",
+      "compliance_tooling_vendors"
+    ],
+    "victims": [
+      "embedded_product_startups",
+      "downstream_device_owners",
+      "independent_maintainers"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "fsf_license_custodian",
+      "role": "agenda_setter",
+      "secondary_role": "payer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Drafts and publishes the GPL, holds copyright in many works licensed under it, and issues interpretive guidance on what the license requires. Its authority rests on custody of the text rather than on any court's endorsement. It bears stewardship and enforcement costs it cannot recover, and it has chosen selective enforcement, prioritizing quiet compliance over litigation that might produce a bad holding."
+    },
+    {
+      "name": "software_freedom_conservancy",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "identity_locked",
+      "spatial_scope": "global",
+      "situation": "Finances and staffs litigation on behalf of contributors whose works are distributed under copyleft. It pursues compliance suits against device makers that ship GPL code without source, funded by donors rather than by damages, and it cannot obtain a scope ruling on its own because defendants settle or the cases turn on narrower grounds. Its mission defines what it is; abandoning the role would mean abandoning the reason it exists."
+    },
+    {
+      "name": "linux_kernel_community",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Maintains the largest GPLv2 codebase and depends on the license's reciprocity to keep contributions pooled. Its culture tolerates proprietary loadable modules and permissive-licensed firmware blobs, so its practice is narrower than the FSF's reading while its existence depends on the license. It does not adjudicate linking scope; individual maintainers do compliance triage."
+    },
+    {
+      "name": "commercial_gpl_consolidators",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Ship GPL code at scale in devices and services. They run compliance programs that produce notices, source offers, and SBOMs, satisfy the letter of the license, and retain the value of the code without reciprocal disclosure of the parts they care about. Because they can absorb litigation risk and negotiate directly with enforcement organizations, ambiguity costs them least and leaves them room to architect around the contested boundary."
+    },
+    {
+      "name": "compliance_tooling_vendors",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Sell scanning, audit, and SBOM products to adopters who need to demonstrate diligence. Their market grows with procurement requirements and with the absence of clear rules: they do not need the scope question resolved, only the risk to stay visible enough that buyers keep paying to manage it."
+    },
+    {
+      "name": "embedded_product_startups",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Build products that link or bundle GPL components and need a yes-or-no answer to ship. Counsel gives them risk ranges; they either release more than they believe is required or bet on never being contacted. The cost of clarity is large relative to their size, and they cannot negotiate with an enforcement organization from a position of strength."
+    },
+    {
+      "name": "downstream_device_owners",
+      "role": "payer",
+      "secondary_role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Buy devices that contain GPL code. The license promises them access to source; what they receive is a notice and a written offer, and the source they can request is rarely buildable. They have no practical standing to enforce anything and no way to know what was withheld."
+    },
+    {
+      "name": "independent_maintainers",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Hold copyright in small GPL projects and do compliance work in their spare time. They receive requests from companies and from enforcement organizations, have no legal budget, and are the ones who must decide whether to push back. Their interests are not represented in negotiations between large vendors and enforcement organizations."
+    },
+    {
+      "name": "security_researchers",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Need source access to audit embedded devices and would argue that the scope question is a safety question, not only a freedom question. They are not parties to license negotiations or to litigation, and their findings rarely enter the compliance record that vendors produce."
+    },
+    {
+      "name": "us_federal_appellate_courts",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Have addressed peripheral GPL questions, such as enforceability as a copyright condition, antitrust, and whether the license is a contract, without reaching whether dynamic linking creates a derivative work. Standing, settlement, and the expense of appellate litigation keep the scope question from arriving in a clean posture; their silence is what the other seats' strategies are built around."
+    },
+    {
+      "name": "european_civil_law_courts",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "continental",
+      "situation": "Have adjudicated GPL disputes in Germany and France, including enforceability and linking-adjacent questions, under procedural rules that differ from US practice and without binding effect in the US. They supply persuasive authority that the communities with enforcement capacity cite selectively."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Standardizes reciprocal obligations across a code commons so that contributions can flow between projects without per-project negotiation: the license text works as a shared protocol specifying what recipients may do with derivative works.",
+    "transfer_function": "Moves source code and modification rights from contributors to recipients; under unresolved scope it also moves compliance risk and legal cost from large adopters to smaller vendors, maintainers, and end users, and moves enforcement labor onto donor-funded organizations.",
+    "absent_voices": "Device owners who never receive buildable source, maintainers without legal budgets, security researchers who need source to audit hardware, and developers outside the jurisdiction whose courts are silent. They would argue that reciprocity is not being delivered, but they are not parties to the negotiations that set de facto compliance norms.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "The kernel, the toolchain, and thousands of projects would have to relicense or restructure; compliance programs and the tooling market built around them would lose their object; the FSF and Conservancy would lose their reason for existence; and the commons would fragment into permissive and proprietary zones or be reconstituted under a different text. Every seat is organized around this license.",
+    "founding_problem": "Prevent free-riding on a shared code commons while preserving recipients' freedom to use, study, modify, and share: reciprocity at scale without per-project negotiation.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The FSF and Conservancy attest the problem is live, citing locked devices and withheld source. Industry compliance bodies and vendors attest it is largely solved through process compliance rather than litigation. No court attests either. The independent corroboration that exists is the persistence of non-compliant devices found by auditors, which supports the live reading on the user-freedom axis and the solved reading on the vendor-reciprocity axis."
+  },
+  "gain_flow": "commercial_gpl_consolidators",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 34
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.1
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.14
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.18
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 17,
+      "value": 0.21
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 22,
+      "value": 0.24
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 27,
+      "value": 0.26
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 34,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.15
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 17,
+      "value": 0.36
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 22,
+      "value": 0.42
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 27,
+      "value": 0.46
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 34,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.05
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.1
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.16
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 17,
+      "value": 0.2
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 22,
+      "value": 0.18
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 27,
+      "value": 0.21
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 34,
+      "value": 0.22
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The GPL attaches reciprocal obligations to 'work based on the Program,' and no US appellate court has decided whether a proprietary module that is dynamically linked to GPL code is such a work. Because the text is fixed and the courts are silent, the operative constraint is supplied by whichever interpretive community has enforcement capacity in a given context: FSF-aligned projects read linking as copyleft-triggering and rely on moral authority plus sporadic, donor-funded litigation; industry-dominated ecosystems read the boundary narrowly in practice and rely on compliance programs that satisfy the letter. This story is one reading of the gpl_copyleft_scope kernel (enforcement_vacuum_reading). It does not adjudicate the scope question; it models the arrangement that the absence of adjudication produces. The reading is deliberately not folded into its siblings: the extractiveness authored here describes the vacuum arrangement, not the strong-copyleft or narrow-scope arrangements.",
+    "key_agents": [
+      "- fsf_license_custodian: Interpretive authority and text custodian (institutional/constrained) - sets the reading, bears unrecovered cost",
+      "- software_freedom_conservancy: Litigation enforcer (organized/identity_locked) - pursues compliance suits, cannot obtain a scope ruling",
+      "- linux_kernel_community: Primary commons beneficiary (organized/constrained) - pools contributions under the license, tolerates a narrower practice",
+      "- commercial_gpl_consolidators: Primary beneficiary (powerful/mobile) - captures commons value under letter compliance",
+      "- compliance_tooling_vendors: Secondary beneficiary (organized/mobile) - monetizes the uncertainty",
+      "- embedded_product_startups: Payer (moderate/constrained) - clarity-seeking adopters bearing disproportionate legal cost",
+      "- downstream_device_owners: Payer and absent party (powerless/trapped) - promised source, receive notices",
+      "- independent_maintainers: Payer (powerless/constrained) - copyright holders without legal resources",
+      "- security_researchers: Excluded voice (moderate/constrained) - would reframe scope as a safety question",
+      "- us_federal_appellate_courts: Analytical observer (institutional/analytical) - silent on the scope question",
+      "- european_civil_law_courts: Analytical observer (institutional/analytical) - persuasive but non-binding adjudications"
+    ],
+    "logic_rationale": "Claim and metrics are independent authored facts. The claimed type is tangled_rope because the license genuinely coordinates a commons while distributing cost asymmetrically. Extractiveness is 0.28: the transfer the license actually enforces is small relative to the value pooled, and the extraction is the uncertainty premium plus the reciprocity value large adopters retain. Suppression is 0.22: participation is voluntary and alternatives (permissive, proprietary, dual-licensed) are cheap, so coercion is contractual and rarely exercised; the suppression series dips at T=22 as enforcement capacity decentralized, then rises with institutional litigation. Theater is 0.48: notices, boilerplate headers, scanner output, and written offers nobody can build from are a growing share of compliance activity. Accessibility collapse is 0.30 because alternatives remain real; resistance is 0.42 because vendors re-architect around the boundary (user-space drivers, replacement libc, loadable modules) and push permissive relicensing. All series share one time grid, so no metric is silently backfilled at an earlier time point. Receipt: the gains of the vacuum land with commercial_gpl_consolidators, which retains the reciprocity value; fixing is prohibitive because no party with standing has both the incentive and the resources to litigate the linking question to judgment, and the parties best able to litigate benefit from leaving it unresolved.",
+    "perspectival_gap": "From the FSF's seat the arrangement is a coordination promise being eroded by non-enforcement; from a consolidator's seat it is a compliance cost with a low probability of consequence; from a startup's seat it is a risk premium priced by lawyers who cannot give a yes-or-no answer; from a device owner's seat it is a license that never delivers anything usable. The engine computes these per-seat divergences from power and exit data; the authored claim does not adjudicate which seat is right.",
+    "directionality_logic": "Beneficiary seats (linux_kernel_community, commercial_gpl_consolidators, compliance_tooling_vendors) sit toward the beneficiary end: the arrangement subsidizes them, most sharply for consolidators, which have mobile exit and can absorb risk. Payer seats sit toward the target end: downstream_device_owners are trapped, embedded_product_startups and independent_maintainers are constrained, and none can set the compliance terms. The FSF and Conservancy are agenda setters with partial exposure: they set interpretation but cannot recover enforcement costs, so their derived directionality should land mid-range. The courts are analytical seats that neither collect nor pay. No explicit override is authored because the beneficiary/victim declarations plus exit options already distinguish the seats.",
+    "mandatrophy_analysis": "The vacuum invites two misreadings: pure coordination (everyone shares the standard, so extraction is merely transaction cost) or pure extraction (the freedom rhetoric is cover for vendor capture). Tangled rope holds both and forces the corpus to keep the evidence for each. Mandatrophy is live: the founding reciprocity problem is plausibly dead for large vendors whose compliance programs satisfy the letter, while the user-freedom problem remains live. The R5 status is authored as contested rather than dead, so the mismatch consumer should not fire a zombie flag; if corroboration later showed the reciprocity problem dead while the arrangement persists for defensive and market reasons, the honest drift would be toward piton, and if extraction concentrated while the freedom justification persisted, toward snare.",
+    "kernel_context": "Kernel gpl_copyleft_scope. This story instantiates enforcement_vacuum_reading: no definitive judicial precedent fixes the derivative-work boundary, so the operative constraint is supplied by whichever interpretive community holds enforcement capacity in a given context. Sibling readings strong_copyleft_reading (the FSF's broad derivative-work position, authority grounded in lineage) and narrow_scope_reading (the traditional copyright boundary as industry practice applies it) are other constraints over the same text. This reading coexists with both: it asserts that neither is adjudicated, that both remain licensed, and that local enforcement capacity decides which one operates where."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_commitment",
+      "question": "This constraint is one reading (enforcement_vacuum_reading) of the gpl_copyleft_scope kernel: does the operative scope of the GPL's derivative-work clause live in the text, or in the enforcement capacity of whichever interpretive community is present?",
+      "resolution_mechanism": "A definitive appellate holding on dynamic linking, or a comparative study of outcomes across FSF-aligned projects and industry-dominated ecosystems operating under the same license text.",
+      "impact": "If the text determines scope, this reading collapses into strong_copyleft_reading or narrow_scope_reading and its uncertainty premium disappears; if enforcement capacity determines scope, the sibling readings describe local equilibria rather than the constraint itself.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "One reading of the gpl_copyleft_scope kernel; sibling readings would relocate the derivative-work boundary and the beneficiary/victim set."
+    },
+    {
+      "id": "precedent_collapse_direction",
+      "question": "If a US appellate court decides whether dynamic linking creates a derivative work, which way would the vacuum collapse?",
+      "resolution_mechanism": "Track the next appellate decision and the reactions of the compliance industry, the FSF, and commercial adopters.",
+      "impact": "A broad-scope holding raises effective extraction for proprietary module vendors and converts their exit from mobile to trapped; a narrow-scope holding lowers extraction for commercial consolidators and turns the FSF's interpretation into one position among many.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Direction the vacuum would collapse if adjudicated."
+    },
+    {
+      "id": "enforcement_capacity_vs_text",
+      "question": "In a specific dispute, is the operative outcome determined by the license text or by which community can enforce it?",
+      "resolution_mechanism": "Compare outcomes across contexts: FSF-aligned projects where Conservancy litigation is possible versus industry-dominated ecosystems where compliance programs and cross-licensing set norms, and across jurisdictions (US versus German and French civil litigation).",
+      "impact": "If capacity dominates, the same text yields different effective constraints per context, and the analysis must be decomposed per interpretive community rather than per license.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether text or enforcement capacity fixes operative meaning."
+    },
+    {
+      "id": "pluralism_benign_or_regressive",
+      "question": "Is licensed pluralism a stable low-friction equilibrium, or a redistribution of risk from large adopters to small vendors and end users?",
+      "resolution_mechanism": "Measure the distribution of compliance costs and enforcement outcomes by adopter size, and assess how often downstream users actually receive maintainable source.",
+      "impact": "If benign, the constraint is near pure coordination and the extraction is a transaction cost; if regressive, it is a low-extraction hybrid trending toward extraction for the smallest seats.",
+      "confidence": "medium",
+      "type_class": "preference",
+      "description": "Whether the vacuum is efficient flexibility or regressive risk allocation."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "information_standard"
+  },
+  "network": {
+    "affects_constraints": [
+      "gpl_copyleft_scope__strong_copyleft_reading",
+      "gpl_copyleft_scope__narrow_scope_reading"
+    ],
+    "dual_formulation_note": "Constraint family over the single GPL derivative-work kernel. The enforcement-vacuum reading models the arrangement produced by the absence of adjudication (low extractiveness, plural interpretive authority); the strong-copyleft reading models the FSF's broad boundary; the narrow-scope reading models the traditional copyright boundary. They are separate stories because their extractiveness, beneficiary sets, and authority structures differ: a court ruling would not re-measure this constraint, it would replace it with one of its siblings."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "distributed",
+    "reference_frame": "licensed_interpretive_pluralism",
+    "drift_state": {
+      "moment": "contemporary_compliance_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "strong_copyleft_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "narrow_scope_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "precedent_vacuum_licenses_plural_readings",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "enforcement_capacity_fixes_operative_scope",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      }
+    ]
+  },
+  "uke_scope": {
+    "epsilon_bin": "low",
+    "hypothesis": "tangled_rope",
+    "downstream_of": [
+      "gpl_copyleft_scope__strong_copyleft_reading",
+      "gpl_copyleft_scope__narrow_scope_reading"
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

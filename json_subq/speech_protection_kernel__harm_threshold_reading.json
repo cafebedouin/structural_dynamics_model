@@ -1,0 +1,338 @@
+{
+  "header": {
+    "constraint_id": "speech_protection_kernel__harm_threshold_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-11",
+    "status": "ACTIVE",
+    "story_uid": "c713ce59-7d02-4f51-82c2-8f72acb57938"
+  },
+  "base_properties": {
+    "extractiveness": 0.55,
+    "suppression": 0.6,
+    "theater_ratio": 0.3,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.45,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Harm-Threshold Speech Protection",
+    "topic_domain": "constitutional_law/political_philosophy/communication_rights",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "harm_targets",
+      "reputational_plaintiffs",
+      "speech_regulating_legislatures"
+    ],
+    "victims": [
+      "speakers_under_harm_determination",
+      "marginalized_speakers",
+      "audiences_deprived_of_expression"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "harm_targets",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "People who are the object of threats, defamation, targeted harassment, or incitement. They can petition courts and regulators for protection, and a finding in their favor stops the expression, awards damages, or imposes a penalty. Their protection depends on whether the injury fits a recognized category and whether they can afford to litigate; many never reach a forum at all."
+    },
+    {
+      "name": "reputational_plaintiffs",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Wealthy individuals and firms who sue for defamation, commercial disparagement, or harassment. They choose the forum and the claim framing, can sustain years of litigation, and often obtain retractions or settlements before any finding is made. The same machinery that protects ordinary targets gives them an instrument for silencing critics, and they bear little of the cost they impose on the other side."
+    },
+    {
+      "name": "speech_regulating_legislatures",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Define the statutory categories of unprotected expression (incitement, threats, harassment, obscenity, defamation) and set the penalties attached to them. They answer to electorates that favor visible protection of victims, and they rarely bear the litigation or enforcement costs their statutes generate. Their authority over the categories is the main lever that moves the protection boundary."
+    },
+    {
+      "name": "adjudicating_courts",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Apply the categories case by case, deciding whether a claimed injury is demonstrable and whether it outweighs the speaker's interest. They are bound by text and precedent, reverse each other, and their doctrinal formulations become the operative threshold. They carry the legitimacy cost of every determination, and their dockets are dominated by litigants who can afford to appear."
+    },
+    {
+      "name": "speakers_under_harm_determination",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Journalists, authors, activists, and ordinary people who are defendants in harm-based actions. They must show that their expression was protected or that the claimed injury is not attributable to them, usually at their own expense. Most settle or withdraw rather than litigate to judgment, and the expected cost shapes what they publish before any claim is filed."
+    },
+    {
+      "name": "marginalized_speakers",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "People with the least access to counsel, the fewest alternative channels, and the most exposure to enforcement. Their expression is policed in more settings (streets, schools, workplaces, custody), and their injury claims are least legible when they are the target. They sit on both sides of the machinery and are served least by either side of it."
+    },
+    {
+      "name": "audiences_deprived_of_expression",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "The readers, viewers, and listeners who would have received restricted expression. They have no standing to contest most restrictions, and their loss is not weighed in the harm determination, which balances only the target's injury against the speaker's interest."
+    },
+    {
+      "name": "unrecognized_harm_claimants",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "People injured by expression in ways the threshold does not recognize: diffuse group defamation, cumulative exposure, structural denigration. They have injury but no category, and often no counsel. Their claims are not part of the doctrinal conversation, which makes the operative concept of harm look more determinate than it is."
+    },
+    {
+      "name": "comparative_constitutional_scholars",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Analyze how different jurisdictions draw the harm boundary and how the same text sustains different thresholds. They litigate nothing, but their codings of what courts count as injury feed the parties' arguments and the record on which the boundary moves."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Adjudicates between two claims on the same act of expression: a speaker's interest in communicating and a target's interest in not being injured. It supplies a shared threshold for deciding when the second overrides the first, and replaces private retaliation with a public forum that must produce a reasoned determination.",
+    "transfer_function": "Moves the burden of expression from targets to speakers. Targets and their lawyers receive injunctions, damages, retractions, and removal of the expression; speakers pay defense costs, damages, and the pre-publication cost of anticipated liability. Administrators receive authority over the boundary and the caseload that comes with it.",
+    "absent_voices": "Unrecognized harm claimants, whose injuries do not fit the recognized categories, and speakers who never litigate because the expected cost settles the matter before a claim exists. Audiences are absent as well: they have no standing in the harm determination, which weighs only target and speaker.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the harm threshold vanished overnight, defamation, harassment, threat, and incitement actions would have no operative standard. Targets would lose the public forum for redress and face private retaliation or nothing; platforms and employers would adjudicate injury themselves without a legal benchmark; speakers would gain expression but lose the boundary that tells them where liability begins. The injury-redress architecture around expression would reorganize around some other criterion or none.",
+    "founding_problem": "Private injury from expression with no public remedy: targets of defamation, threats, and incitement had only self-help or violence, and speakers had no articulated boundary between expression and injury.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Harm targets and victims' advocates attest the problem is still live and under-served. From outside the beneficiary set, civil-liberties litigators, comparative speech scholars, and empirical studies of chilling effects attest that the threshold now also protects powerful complainants and that the problem it solves has partly become the problem it creates. No single source settles the status; the two corroborating communities are reading different parts of the same record."
+  },
+  "interval": {
+    "start": 0,
+    "end": 50
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.46
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 50,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 50,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.56
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.54
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 50,
+      "value": 0.6
+    }
+  ],
+  "commentary": {
+    "narrative_context": "A constitutional order in which expression is presumptively protected only while it causes no demonstrable harm to victims. The protection boundary is drawn by statutory categories (incitement, threats, harassment, defamation, obscenity) and moved case by case by courts asking whether an injury is real, attributable, and serious enough to outweigh the speaker's interest. The reading treats the target's injury as the operative fact: where harm is shown, the speaker's autonomy claim yields and the category of protected expression narrows accordingly.",
+    "key_agents": [
+      "harm_targets: protected seat (moderate/constrained) â receives the determination's remedy",
+      "speakers_under_harm_determination: primary target seat (moderate/constrained) â bears defense costs and liability",
+      "marginalized_speakers: target seat on both sides (powerless/trapped) â most policed, least legible as victims",
+      "reputational_plaintiffs: beneficiary seat (powerful/arbitrage) â converts the threshold into settlements and silence",
+      "speech_regulating_legislatures: agenda-setter seat (institutional/mobile) â defines the categories and collects the political benefit",
+      "adjudicating_courts: agenda-setter seat (institutional/constrained) â fixes the operative meaning of harm and carries legitimacy cost",
+      "audiences_deprived_of_expression: target seat (moderate/constrained) â bears the loss without standing",
+      "unrecognized_harm_claimants: excluded seat (powerless/trapped) â injured outside the recognized categories",
+      "comparative_constitutional_scholars: analytical seat (analytical/analytical) â codes how jurisdictions draw the boundary"
+    ],
+    "logic_rationale": "Extraction is authored at 0.55 because the harm determination shifts the cost of expression onto speakers through defense costs, damages, and expected liability while the target receives the remedy. Suppression is 0.60 because compliance is backed by coercive remedies (injunctions, damages, criminal penalties, platform removal), not by preference alone. Theater is 0.30: injury findings do real work, but a visible share of harm discourse is expressive legislation and moral disapproval dressed as empirical finding. Accessibility collapse is 0.45 because appeals, counterspeech, and alternative fora remain available; resistance is 0.45 because the regime is broadly popular while a well-organized free-expression bar contests it. The claimed type is tangled rope: the constraint has a genuine coordination function (public adjudication of injury instead of private retaliation) and an asymmetric extraction channel (an elastic harm determination falls hardest on speakers with the least litigation capacity and is most usable by the most resourced claimants). Measurements share one six-point grid; suppression requirement dips at the midpoint during a retrenchment episode in which several categories were narrowed, then rises again as platform-mediated enforcement expanded.",
+    "perspectival_gap": "From the harm target's seat the constraint is protective coordination: the only public mechanism that converts an injury into a remedy, and its expansion reads as responsiveness. From the speaker's seat the same machinery is an enforced cost: the harm concept is elastic, the burden is asymmetric, and expected cost suppresses expression before any finding. From the reputational plaintiff's seat it is an available instrument; from the marginalized speaker's seat it is a net drain in both directions, since their injury claims are less legible and their expression more policed. The engine computes these divergences from the structural data; this story does not adjudicate between them.",
+    "directionality_logic": "Declared beneficiaries are harm targets (protected by the determination), reputational plaintiffs (who convert the threshold into injunctions and settlements), and the legislatures that define the categories and collect the political benefit of visible victim protection. Declared victims are speakers under harm determinations (who bear defense costs and liability), marginalized speakers (who bear both enforcement exposure and unrecognized injury), and audiences deprived of restricted expression (whose loss has no standing in the determination). Beneficiaries derive low d; victims derive high d; the institutional seats sit nearer the middle because they carry legitimacy and reversal costs alongside the authority they gain.",
+    "mandatrophy_analysis": "The classification question is whether the harm threshold is coordination (a shared standard solving a real problem) or extraction (an elastic instrument serving the parties who administer and invoke it). Claiming rope would misread the asymmetry: the burden is not shared, and the harm concept moves with the resources of the claimant. Claiming snare would misread the protective function: real injuries are redressed, and the alternative to the threshold is not freedom but private retaliation and platform discretion. Tangled rope records both, since the coordination is genuine and the extraction runs through the same structure. Inertia is not the persistence mechanism: enforcement is active and expanding, even though the receipt surface shows diffuse gains and prohibitive fixing costs.",
+    "kernel_context": "This constraint is one reading of speech_protection_kernel, the contested commitment that a polity protects expression against its own regulation. This is the harm_threshold_reading: protection is conditional on the absence of demonstrable harm to victims, so the protection boundary narrows whenever an injury can be shown. Sibling readings are absolutist_reading (harm is never grounds for restriction), marketplace_reading (protection serves truth-discovery and counterspeech), dignity_reading (protection is conditioned on not structurally subordinating target groups), and democratic_participation_reading (protection is strongest for political expression). The readings differ on where the boundary sits and what justifies it; this one locates the boundary at demonstrated victim injury."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where is the disagreement between this reading and its siblings located, and would a sibling reading change the constraint's structure or only its protection boundary?",
+      "resolution_mechanism": "Read the sibling constraints (absolutist_reading, marketplace_reading, dignity_reading, democratic_participation_reading) as separate epsilon-invariant stories and compare their beneficiary and victim sets against this one. Each reading is a distinct constraint, not a parameter of this one.",
+      "impact": "If the disagreement is only at the boundary (how much harm justifies restriction), the readings can coexist within one framework. If it is foundational (whether harm is a legitimate ground at all), the absolutist reading forecloses this one.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer structure: this story is one reading of speech_protection_kernel; sibling readings move the protection boundary, not the enforcement machinery."
+    },
+    {
+      "id": "harm_determinacy",
+      "question": "Is demonstrable harm an empirical threshold, or a normative construction administered by the same institutions that benefit from its expansion?",
+      "resolution_mechanism": "Comparative coding of harm findings across jurisdictions and claimant types: does the success rate of harm claims track measured injury, or the resources and standing of the claimant?",
+      "impact": "If determinations track claimant resources rather than injury, effective extraction is higher than the authored base and the victim-protection function is partly cover.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the harm threshold is measured or administered."
+    },
+    {
+      "id": "chilling_effect_magnitude",
+      "question": "How much expression is suppressed before any adjudication, by the expected cost of defending a harm claim?",
+      "resolution_mechanism": "Survey and docket studies of unlitigated withdrawal, pre-publication self-censorship, and settlement rates, compared against jurisdictions with cost-shifting or early-dismissal protections.",
+      "impact": "If the pre-adjudication effect dominates, suppression is higher than the enforcement record shows and the theater ratio is lower than the visible docket suggests, since the machinery works largely off-stage.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "The unmeasured share of suppression that occurs before adjudication."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "speech_protection_kernel__absolutist_reading",
+      "speech_protection_kernel__marketplace_reading",
+      "speech_protection_kernel__dignity_reading",
+      "speech_protection_kernel__democratic_participation_reading"
+    ],
+    "dual_formulation_note": "This constraint is one member of the speech_protection_kernel family. The family decomposes one colloquial label into structurally distinct constraints because the readings carry different epsilons, beneficiary and victim sets, and classifications: the absolutist reading (no harm exception), the marketplace reading (truth-discovery justification), the dignity reading (structural subordination test), the democratic-participation reading (function-based tiering), and this harm-threshold reading (protection conditional on absence of demonstrable harm). Members are linked rather than merged, since a single story spanning them would have to hedge epsilon across readings and could not be classified."
+  },
+  "gain_flow": "diffuse",
+  "fixing_cost": "prohibitive",
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reference_frame": "demonstrable_injury_boundary",
+    "drift_state": {
+      "moment": "platform_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "absolutist_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "marketplace_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "dignity_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "democratic_participation_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "demonstrable_victim_harm_overrides_speaker_autonomy",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "harm_threshold_requires_attributable_victim_injury",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "header": {
+    "constraint_id": "liability_attribution__developer_liability",
+    "version": "1.0",
+    "generated_date": "2026-08-15",
+    "status": "ACTIVE",
+    "story_uid": "927ebb9c-bf5f-40b7-8680-a227af6b4200"
+  },
+  "base_properties": {
+    "extractiveness": 0.68,
+    "suppression": 0.45,
+    "theater_ratio": 0.42,
+    "accessibility_collapse": 0.5,
+    "resistance": 0.62,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Developer-Primary Liability Attribution for Capability Harms",
+    "topic_domain": "technology_governance/legal_theory/regulatory_design",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "downstream_deployers",
+      "liability_insurers",
+      "harm_claimants"
+    ],
+    "victims": [
+      "frontier_ai_developers",
+      "open_source_maintainers"
+    ],
+    "vindicated_propositions": [
+      "creator_responsibility_principle"
+    ]
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_seat_allocation",
+      "question": "Which seat in the value chain bears primary liability for a harm produced by a general-purpose capability - the creator of the capability, the party that controls deployment, or both in proportion to contribution?",
+      "resolution_mechanism": "This story instantiates the developer_liability reading of the liability_attribution kernel. The sibling readings (deployer_liability, shared_liability) are separate constraints with their own epsilon, beneficiary sets, and stakeholder surfaces; comparing their computed classifications resolves which reading the structural evidence supports in a given jurisdiction.",
+      "impact": "If deployment-context control dominates causal contribution, the deployer_liability reading absorbs this one and the developer victim set inverts into a beneficiary set; if causal contribution dominates, this reading stands and deployers remain externalized-risk beneficiaries.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Which seat bears primary liability - one reading of the liability_attribution kernel."
+    },
+    {
+      "id": "opacity_burden_allocation",
+      "question": "Is the opacity of a model the developer's burden to manage or disclose, or an irreducible property shared by everyone who uses it?",
+      "resolution_mechanism": "Evidence that interpretability, evaluation, and documentation practices materially reduce harm at the developer stage; or evidence that harms are determined by deployment context that developers cannot observe.",
+      "impact": "If opacity is irreducible, developer-primary liability penalizes creators for information they cannot possess and pushes toward shared liability; if it is manageable, the developer is the cheapest cost avoider and this reading is strengthened.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether opacity is a developer-controlled variable."
+    },
+    {
+      "id": "open_source_liability_incidence",
+      "question": "Does developer-primary liability actually land on open-source maintainers, or is it absorbed by downstream commercial deployers through indemnity and contract?",
+      "resolution_mechanism": "Insurance underwriting data and litigation records showing which party named in claims against open-weight models actually pays.",
+      "impact": "If incidence stays upstream, the extractiveness and suppression of this reading are higher than the nominal victim set suggests; if downstream absorption occurs, the beneficiary structure is closer to deployer_liability in practice.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether liability incidence matches the formal allocation."
+    },
+    {
+      "id": "liability_cost_pass_through",
+      "question": "Can developers pass liability costs to deployers through pricing, API terms, and indemnity, inverting the beneficiary structure?",
+      "resolution_mechanism": "Comparison of contract terms and price movements after liability-relevant regulatory changes; actuarial analysis of who ultimately funds premiums.",
+      "impact": "Full pass-through would make deployers the real payers and developers nominal targets, moving this constraint toward a rope-like classification; no pass-through leaves the developer as the true target.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether liability costs flow back downstream."
+    },
+    {
+      "id": "causal_contribution_vs_control_axis",
+      "question": "Should attribution follow causal contribution to the capability or control over the deployment decision?",
+      "resolution_mechanism": "Comparative analysis of jurisdictions that have adopted each principle and of the outcomes for harm reduction and recovery.",
+      "impact": "This axis is where this reading diverges from its siblings: contribution favors developer_liability, control favors deployer_liability, and a documented split favors shared_liability.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "The allocation principle separating the kernel readings."
+    }
+  ],
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2,
+      "value": 0.45
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 4,
+      "value": 0.51
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.57
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 8,
+      "value": 0.61
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.65
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.68
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 4,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 8,
+      "value": 0.34
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.2
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2,
+      "value": 0.24
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 4,
+      "value": 0.29
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.33
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 8,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.45
+    }
+  ],
+  "interval": {
+    "start": 0,
+    "end": 12
+  },
+  "stakeholders": [
+    {
+      "name": "frontier_ai_developers",
+      "role": "payer",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Build and release the general-purpose models whose behavior determines what harms are possible downstream. Under this allocation they are the primary defendant for capability-level defects, carrying damages, insurance, and disclosure duties. They can absorb or litigate the cost, shape the standard through lobbying and model documentation, and price the risk into API contracts; they cannot exit the liability regime, only negotiate its terms."
+    },
+    {
+      "name": "open_source_maintainers",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Publish model weights and code without the legal, actuarial, or insurance infrastructure of a commercial developer. The same attribution that reaches the frontier lab reaches them, but they have no capacity to comply with documentation and testing duties, no indemnity from a deployer, and no realistic path to abandoning the artifacts their communities depend on. A single claim would end both them and the model."
+    },
+    {
+      "name": "downstream_deployers",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Integrate the capability into products and services and choose where, how, and on whom it is used. Under developer-primary attribution the capability-level risk they would otherwise carry is externalized upstream onto the party that produced the model, and their contractual indemnities from developers are strengthened. They can switch vendors, self-host open weights, or relocate operations; the liability that remains for them is deployment-specific and comparatively bounded."
+    },
+    {
+      "name": "liability_insurers",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Underwrite the exposure that developer-primary attribution concentrates into a small number of upstream firms. They collect premiums against capability-level risk, set the documentation and testing conditions that developers must satisfy to be insurable, and can withdraw coverage or reprice it. They bear no liability themselves while shaping what compliance looks like."
+    },
+    {
+      "name": "regulatory_agencies",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Draft and enforce the statutory allocation of responsibility across the value chain, and investigate harms after the fact. They set who must disclose what, who must test, and who is presumed liable. Their mandate is public protection; their capacity is limited relative to the industry, and their interpretive choices determine which reading of liability attribution is operative."
+    },
+    {
+      "name": "harm_claimants",
+      "role": "beneficiary",
+      "secondary_role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Have been injured by a deployed system and seek recovery. Developer-primary attribution gives them a solvent, well-resourced defendant rather than an opaque deployment chain, which is a real advantage in court. They have no seat at the rulemaking table, cannot inspect the model, and depend on courts and counsel to translate their injury into a cognizable claim."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Assigns responsibility for capability-level harm to a definite party so that injured users have a solvent defendant, developers internalize some of the cost of unsafe release, and deployers can rely on a known upstream allocation when deciding what to build.",
+    "transfer_function": "Moves money - damages, insurance premiums, compliance and documentation costs - from developers toward harmed claimants and toward insurers, and moves capability-level risk from deployers onto developers.",
+    "absent_voices": "People harmed by deployed systems, and open-source contributors who never negotiated the allocation, are absent from the rulemaking; they would object that the seat bearing the cost is not the seat that chose the use. The harm_claimants stakeholder is the partly-included version of that voice, admitted as a beneficiary of recovery but not as a participant.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If developer-primary liability vanished overnight, deployers would immediately carry capability-level risk, insurance underwriting would reprice across the chain, indemnity and API contracts would be rewritten, and claimants would face a much more fragmented set of defendants - the arrangement of responsibility, not the technology, would reorganize.",
+    "founding_problem": "General-purpose capabilities produce harms that cannot be traced to a single deployment decision; some party must be responsible for defects that originate in the model itself.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Developers and insurers attest that capability-level defects exist and are only visible upstream; deployers, some regulators, and economic analysts attest that harm is realized at deployment and that upstream attribution over-collects from creators. No independent evidence establishes that developer-primary attribution actually reduces harm - that claim is asserted by the benefiting and paying parties, not corroborated from outside them."
+  },
+  "gain_flow": "downstream_deployers",
+  "fixing_cost": "prohibitive",
+  "commentary": {
+    "narrative_context": "This story is the developer_liability reading of the liability_attribution kernel: when a capability built upstream causes harm downstream, the creator of the capability is the primary bearer of liability. The reading has real coordination content - it concentrates responsibility on the party that builds and best understands the model, gives injured claimants a solvent defendant, and creates an incentive to test before release. It also has asymmetric extraction: the same rule that reaches a frontier lab with counsel and insurance reaches an unaffiliated open-source maintainer with neither, while deployers who choose the use, the user, and the context are relieved of the capability-level risk they would otherwise carry. The metrics describe that mixed operation; the claimed type is tangled_rope because both components are genuinely present and the enforcement machinery is what holds the allocation in place.",
+    "key_agents": [
+      "frontier_ai_developers: Primary target (powerful/constrained) - bears primary liability for capability-level defects",
+      "open_source_maintainers: Primary target (powerless/trapped) - bears the same liability without the capacity to absorb it",
+      "downstream_deployers: Primary beneficiary (organized/mobile) - receives externalized capability risk",
+      "liability_insurers: Secondary beneficiary (institutional/arbitrage) - underwrites and prices the concentrated exposure",
+      "regulatory_agencies: Agenda setter (institutional/analytical) - allocates responsibility by statute",
+      "harm_claimants: Beneficiary and absent voice (powerless/constrained) - gains a solvent defendant but no seat at rulemaking"
+    ],
+    "logic_rationale": "Extractiveness 0.68: liability costs are decoupled from any single developer's marginal contribution and are concentrated on whoever ships the weights. Suppression 0.45: a developer cannot opt out of tort exposure; compliance takes the form of documentation, evaluation, and insurance conditions rather than formal coercion, so suppression is moderate but real. Theater 0.42: a growing share of developer compliance activity is disclosure and model-card production whose safety effect is unverified, while the functional core - testing before release - remains real. Accessibility collapse 0.5: alternatives (contractual indemnity, open-weight self-hosting, jurisdictional arbitrage) remain partly open. Resistance 0.62: developers, open-source communities, and deployer advocates all contest the allocation. The measurement series (base_extractiveness, theater_ratio, suppression_requirement) are authored on one shared seven-point grid over the interval so no metric is sampled on a grid another metric does not share.",
+    "perspectival_gap": "From the developer seat the regime is an enforced transfer with an unpayable tail; from the deployer seat it is relief from the risk of using the capability; from the insurer seat it is a premium pool with underwriting leverage; from the claimant seat it is a rare solvent path to recovery. The same structure computes differently by seat because directionality is derived from beneficiary/victim declarations and exit options, not from the claim.",
+    "directionality_logic": "Frontier developers are declared victims/payers: they pay damages, insurance, and compliance costs and cannot exit the regime (constrained), though their power to shape terms is real - the directionality override for the powerful atom (0.62 rather than near 1.0) records that they are targets who partly write the rules, not trapped targets. Open-source maintainers are the same nominal role with no shaping capacity at all (powerless/trapped), so they sit near the full-target end. Deployers are mobile and organized and receive the externalized risk, so they sit near the beneficiary end. Insurers are institutional with arbitrage-grade exit; they collect premiums without bearing the liability. Claimants are beneficiaries of the recovery path but structurally excluded from rulemaking.",
+    "mandatrophy_analysis": "The classification prevents two mislabels. It prevents a pure-extraction mislabel (snare) because the coordination function is real: claimants do recover, and developers do test more when they bear the cost of failure. It also prevents a pure-coordination mislabel (rope) because the allocation is not costless for the parties it lands on and is held in place by enforcement and insurance rather than by the participants' agreement - open-source maintainers pay without having been part of any bargain. The founding problem (capability-level harm with no single deployment to blame) remains contested; if it were judged dead while the arrangement persisted, the R5 mismatch consumer would flag a captured/zombie regime and the theater ratio would be the evidence to check.",
+    "kernel_context": "This is one reading of the liability_attribution kernel, not the kernel itself. The developer_liability reading holds that the creator of the capability is the primary bearer because creation is the causal origin of the harm and the creator has the information advantage. The deployer_liability reading instead locates primary responsibility in the party that chose to deploy, on the ground that deployment context and decision authority determine the harm. The shared_liability reading distributes responsibility along the chain by causal contribution and control. The readings differ on one structural element - which seat occupies the payer role - and each is generated as a separate epsilon-invariant constraint; the sibling ids are recorded in cs_structure.reading_relations and linked through network.affects_constraints."
+  },
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "deployer_liability",
+      "shared_liability"
+    ],
+    "dual_formulation_note": "The liability_attribution kernel decomposes into deployer_liability, developer_liability, and shared_liability. They share a referent - the standing arrangement of responsibility for capability harms - but differ in the seat assigned the payer role, so each has its own epsilon and its own beneficiary/victim declaration. The three are linked by affects_constraints so that a change in one reading's legitimacy propagates to the others."
+  },
+  "directionality_overrides": [
+    {
+      "power_atom": "powerful",
+      "d_value": 0.62
+    }
+  ],
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "creator_responsibility_framework",
+    "drift_state": {
+      "moment": "contemporary_general_purpose_deployment",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "deployer_liability",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "shared_liability",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "capability_creation_grounds_primary_duty",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "opacity_is_developer_burden",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

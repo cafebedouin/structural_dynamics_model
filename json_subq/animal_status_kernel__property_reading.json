@@ -1,0 +1,359 @@
+{
+  "header": {
+    "constraint_id": "animal_status_kernel__property_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "61cefb9b-1d30-4c64-9c61-9273b4f39a65"
+  },
+  "base_properties": {
+    "extractiveness": 0.85,
+    "suppression": 0.8,
+    "theater_ratio": 0.45,
+    "accessibility_collapse": 0.65,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Animal Property Status â ownership-grounded moral considerability",
+    "topic_domain": "moral_philosophy/animal_ethics/legal_theory",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "animal_owners_of_record",
+      "commercial_animal_industries",
+      "companion_animal_households"
+    ],
+    "victims": [
+      "farmed_animal_workers",
+      "rural_communities_near_facilities",
+      "small_scale_keepers"
+    ],
+    "vindicated_propositions": [
+      "anticruelty_as_property_protection",
+      "economic_value_as_sole_measure"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "animal_owners_of_record",
+      "role": "beneficiary",
+      "secondary_role": "agenda_setter",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Hold legal title to animals and with it the decision rights over use, breeding, transfer, labor, and killing. The law protects their interest against third parties who injure the animal, and anti-cruelty statutes are enforced largely as protection of their property. They can sell, give away, or abandon title; the animal cannot."
+    },
+    {
+      "name": "commercial_animal_industries",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Concentrated holders and processors in food, fiber, research, and entertainment. They shape the statutory exemptions, inspection regimes, and enforcement priorities that determine how far anti-cruelty law reaches, and they capture the surplus value of animal bodies and labor. Capital is mobile across jurisdictions; the animals are not."
+    },
+    {
+      "name": "companion_animal_households",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "local",
+      "situation": "Ordinary people holding title over animals kept for companionship. They receive affection, labor, and status, and they bear veterinary and care costs. The same title that protects them against a neighbor who harms their animal also lets them surrender, rehome, or euthanize it. The animal's protection depends on their continuing ownership."
+    },
+    {
+      "name": "farmed_animal_workers",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Do the confinement, transport, and killing work that converts animals into products. They bear high injury rates, repetitive strain, respiratory exposure, low wages, and psychological strain, while the surplus goes to the holders of the animals and the processors. Leaving means losing income in regions where this is one of few employers."
+    },
+    {
+      "name": "rural_communities_near_facilities",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Live with water and air impacts from concentrated animal operations. Their property values, health, and land use are shaped by a regime in which mass confinement is legally ordinary and complaints are processed as nuisance or trespass questions. Relocating is costly; their leverage over the operations is limited."
+    },
+    {
+      "name": "small_scale_keepers",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Hold title to a few animals and both benefit from the ownership form and pay for it: compliance costs, liability exposure, and consolidation pressure from larger holders. Their title gives them the same rights in principle as the largest operator, while enforcement and market structure treat them very differently."
+    },
+    {
+      "name": "farmed_animals",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Are the substrate of the arrangement: their bodies, labor, reproduction, and lives are what is allocated. They cannot be a party, have no voice in the forum that decides their use, and hold no recognized interest separate from their owner's. If the conversation admitted them they would be its strongest objector; under this arrangement they are not in it."
+    },
+    {
+      "name": "non_owner_advocates",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Organizations and individuals who would speak for animals they do not own. They generally lack standing to sue on an animal's behalf, depend on an owner or a state cruelty statute to act, and are resisted by the holders whose conduct they challenge. They can move between jurisdictions and forums, but the animal's interest enters court only through someone else's title."
+    },
+    {
+      "name": "anticruelty_enforcement_agencies",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "immediate",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Investigate complaints, seize animals, and prosecute neglect. Their authority is bounded by statutory exemptions for farm animals in many jurisdictions, by owner property protections, by budgets, and by the need to place seized animals. They enforce a statute courts often read as protecting the owner's property as much as the animal."
+    },
+    {
+      "name": "animal_law_scholars",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Study and testify about the structure: how title functions, where anti-cruelty law is property-protective, and what alternatives (guardianship, legal personhood, state custody) have been tried. They hold no animals and set no rules; their position lets them see the whole arrangement and its alternatives at once."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Allocates custody, upkeep, and liability for animals living within human society: it answers who feeds, houses, insures, and pays for an animal, who is liable when the animal causes harm, and who decides on care, transfer, and death. It also creates a single legal party who can be sued or prosecuted in connection with the animal.",
+    "transfer_function": "Moves animal bodies, labor, and products (meat, milk, eggs, fiber, research data, companionship) from animals to title-holders and downstream industries, and routes any legal protection of the animal through the owner: a third party who injures the animal owes the owner, not the animal.",
+    "absent_voices": "The animals themselves cannot be parties, cannot testify, and are owed no reasons under this reading; non-owner advocates who would speak for them lack standing except through an owner or a state cruelty statute; farm workers and affected communities have little voice relative to the holders. The excluded seats in the stakeholder list record where those voices sit.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Ownership is the load-bearing structure of food production, veterinary practice, companion custody, research, and liability. If it vanished overnight, millions of animals would be left without an assigned caretaker, livestock and research systems would halt, and courts would face disputes with no party of record. The world would reorganize rather than continue unchanged.",
+    "founding_problem": "How to assign responsibility for animals living among humans: who bears upkeep costs, who is liable for harm the animal causes, who decides on care and killing, and how to avoid a commons in which no one is responsible for an animal's welfare.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Owners and the industries that hold animals attest the problem is still live, pointing to strays, neglect, hoarding, and liability disputes. Legal historians and animal-law scholars outside the beneficiary set testify that the property form solved the responsibility problem by making the animal's welfare derivative of one owner's interest, and that it could be solved otherwise (guardianship, legal personhood, state custody), as some jurisdictions have begun to try. No one attests the founding problem from the animal's own seat: the animals cannot be heard in the forum that assigns them."
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.62
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.68
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.74
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.79
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.82
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.85
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.1
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.15
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.6
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.64
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.7
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.74
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.78
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.8
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This constraint is the property reading of the animal status kernel: the standing arrangement in which animals are legal property and their moral considerability is carried by the ownership relation. Under it an animal's protection runs through its owner: a third party who injures the animal wrongs the owner, and anti-cruelty statutes are enforced largely as protections of property value rather than of an animal's own interest. The arrangement allocates custody, upkeep, liability, and decision rights over hundreds of millions of animals and coordinates a vast range of human activity (food, fiber, research, transport, companionship, veterinary care) around one legal form. Extractiveness here refers to that standing arrangement as it operates, not to any alternative a critic would prefer. The reading presents itself as a natural order (animals exist for human use); the framework records the presentation without accepting it: the arrangement requires active enforcement and produces identifiable cost-bearers, so it is not authored as a natural law.",
+    "key_agents": [
+      "- animal_owners_of_record: Primary beneficiary and title-holder (powerful/mobile) â decision rights, protected interest, captures use value",
+      "- commercial_animal_industries: Primary agenda-setter and beneficiary (institutional/arbitrage) â shapes exemptions and enforcement, captures surplus",
+      "- companion_animal_households: Beneficiary (moderate/mobile) â ordinary title-holders receiving companionship, bearing care costs",
+      "- farmed_animal_workers: Payer (powerless/constrained) â occupational injury and strain, low leverage",
+      "- rural_communities_near_facilities: Payer (moderate/constrained) â environmental burden, limited leverage",
+      "- small_scale_keepers: Payer and secondary beneficiary (moderate/constrained) â compliance costs, consolidation pressure",
+      "- farmed_animals: Excluded (powerless/trapped) â the substrate of the arrangement, with no standing to be a party",
+      "- non_owner_advocates: Excluded (organized/mobile) â would speak for animals they do not own, lack standing",
+      "- anticruelty_enforcement_agencies: Agenda-setter, constrained (institutional/constrained) â enforce a largely property-protective statute within exemptions and budgets",
+      "- animal_law_scholars: Analytical observer (analytical/analytical) â see the whole structure and its alternatives"
+    ],
+    "logic_rationale": "Extractiveness is high (0.85 at interval end) because no countervailing moral constraint on use exists in this reading: the animal's body, labor, reproduction, and life sit within the owner's disposal, and anti-cruelty law adds only a narrow limit that courts frequently read as protecting the owner's property. Suppression is 0.80: animals have no exit, standing rules route their interests through owners, farm animals are statutorily exempt in many jurisdictions, and enforcement is discretionary and budget-bounded. The theater ratio is 0.45 and rising: welfare administration, inspection, and labeling expand while the scale of use expands faster, so a growing share of the machinery manages appearances relative to the lives actually governed. Accessibility collapse is 0.65 (alternatives such as sanctuaries, guardianship statutes, or personhood litigation exist but are institutionally hard to reach), and resistance is 0.55 (advocacy, litigation, welfare science, and alternative food markets are real but weak relative to the holders). The temporal series share one grid (0, 6, 12, 18, 24, 30) so every tracked metric is authored at every examined point: extraction rises with industrialization and consolidation, theater rises as welfare administration matures, and suppression rises as the statutory apparatus of exemptions and enforcement priorities hardens. The drift is monotonic, not cyclical. Claim and metrics are authored independently: tangled_rope is claimed from the structural read (a genuine custody-and-liability function plus asymmetric extraction plus active enforcement), not tuned to the numbers.",
+    "perspectival_gap": "The same legal form reads as protection from the owner's seat and as total exposure from the animal's. The owner experiences a stewardship relation with rights, responsibilities, and a protected sphere; the industry experiences a regulated production system with compliance costs and mobile capital; the worker experiences a livelihood with bodily cost and little leverage; the community experiences an externality. The animal experiences no seat at all, because the protection is a relation between the animal and third parties mediated by the owner, not a claim the animal holds. The engine computes per-seat classifications from the structural data; the excluded seat produces none, and that absence is this reading's central structural fact.",
+    "directionality_logic": "Beneficiaries get low directionality: owners, industries, and companion households are subsidized by the arrangement, and owners' mobile exit (they can transfer title at will) pushes them toward the beneficiary end. Payers get higher directionality: workers, neighboring communities, and small keepers bear costs with constrained exit. The excluded seats (farmed animals, non-owner advocates) do not feed the derivation: excluding animals from the victim set is a property of this reading, recorded in the victim_set_admission omega rather than smuggled into the directionality math. If animals were admitted to the victim set, a trapped, powerless agent would derive near the full-target end and the extraction profile would look very different; that counterfactual is exactly what the sibling readings of this kernel measure.",
+    "mandatrophy_analysis": "The founding problem (assigning responsibility for animals among humans) is still partly served: stray, neglected, and disputed animals still need an assigned caretaker, and title supplies one. But the mandate has drifted: the claim that ownership grounds considerability is contested while the administrative function persists. Classifying as tangled_rope blocks two mislabels. Reading the custody function as pure extraction would ignore that the arrangement does solve a real allocation problem. Reading it as pure coordination would ignore that the surplus runs one way and that the arrangement must be actively enforced. Note also the false-summit risk: the reading presents itself as natural order, but a natural-law claim carrying these declared beneficiaries would be a false summit, since a genuine natural law does not concentrate gains in identifiable holders.",
+    "kernel_context": "animal_status_kernel is the persisting commitment that animals have some moral status. This constraint is the property reading: status derives from ownership. Sibling readings are welfare_reading (sentience grounds status, use is constrained, property is retained) and abolitionist_reading (personhood grounds status, property itself is the injustice). The readings diverge at two structural points: the grounding of considerability, and the boundary of the victim set. This reading grounds considerability in ownership and admits no animal to the victim set; the welfare reading grounds it in sentience and admits animals as patients whose suffering constrains owners; the abolitionist reading grounds it in personhood and admits animals as rights-holders for whom property status is itself the violation."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Is the disagreement among this kernel's readings located at the grounding of moral considerability (ownership vs sentience vs personhood), at the victim-set boundary, or at the permitted-use rule?",
+      "resolution_mechanism": "Compare the constraint structures emitted by each reading over the same referent: if victim sets and directionality values differ, the disagreement is at standing; if only use conditions differ, it is at permitted treatment.",
+      "impact": "If the disagreement is primarily at the victim-set boundary, then classifying this reading by its metrics alone understates the structural distance between readings, because excluded parties never feed directionality.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Where the property reading structurally diverges from its siblings."
+    },
+    {
+      "id": "considerability_grounding",
+      "question": "Does moral considerability attach to sentience, to ownership, or to personhood?",
+      "resolution_mechanism": "Not empirically resolvable: it turns on which property grounds moral status. Empirical work on animal cognition can inform the sentience premise but cannot settle the normative step.",
+      "impact": "If sentience grounds considerability, this reading's exclusion of animals from the victim set is an artifact of property law rather than a fact about animals, and the constraint should be read as substantially more extractive than the property frame presents.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "The grounding question that separates the kernel's three readings."
+    },
+    {
+      "id": "anticruelty_statute_function",
+      "question": "Do anti-cruelty statutes protect animals' interests or owners' property value?",
+      "resolution_mechanism": "Case-law coding of outcomes where the animal's interest and the owner's interest diverge: neglect prosecutions, farm exemptions, and damages awards when a third party injures the animal.",
+      "impact": "If the statutes are purely property-protective, the theater ratio is higher than authored and the reading's claim that considerability derives from ownership is descriptively complete; if they protect animal interests independently, the welfare reading is already partly operative inside the same legal system.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the cruelty statute layer is property-protective or animal-protective."
+    },
+    {
+      "id": "victim_set_admission",
+      "question": "Is the exclusion of animals from the victim set a structural fact of the arrangement or an artifact of this reading's normative premises?",
+      "resolution_mechanism": "Author the sibling readings over the same referent and compare their victim sets; the difference isolates what the reading's premises contribute from what the arrangement does.",
+      "impact": "If the exclusion is an artifact, the directionality values derived for the human seats understate the extraction concentrated on the excluded class, and this constraint's classification should be read as a lower bound on extractiveness.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether the animal's absence from the victim set is structure or reading."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "animal_status_kernel__welfare_reading",
+      "animal_status_kernel__abolitionist_reading"
+    ],
+    "dual_formulation_note": "animal_status_kernel decomposes into three readings over one referent (the standing arrangement of animal use under law), each with its own extractiveness, victim set, and stakeholders. This property reading grounds considerability in ownership and admits animals to no victim set; the welfare reading grounds it in sentience and constrains use while retaining property; the abolitionist reading grounds it in personhood and rejects property itself. The readings are linked here rather than merged, because changing the observable from ownership to sentience or personhood changes extractiveness and would otherwise violate Îµ-invariance."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reference_frame": "ownership_grounds_considerability",
+    "drift_state": {
+      "moment": "contemporary_welfare_statute_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "welfare_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "abolitionist_reading",
+        "relation": "forecloses"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "ownership_grounds_moral_considerability",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "economic_value_exhausts_animal_value",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "absolute_owner_discretion",
+        "role": "secondary",
+        "status": "overridden",
+        "grounding_type": "conventional"
+      }
+    ]
+  },
+  "gain_flow": "commercial_animal_industries",
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

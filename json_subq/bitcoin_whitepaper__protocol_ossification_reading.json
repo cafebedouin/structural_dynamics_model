@@ -1,0 +1,341 @@
+{
+  "header": {
+    "constraint_id": "bitcoin_whitepaper__protocol_ossification_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-10",
+    "status": "ACTIVE",
+    "story_uid": "a5cb0932-37a1-4dd3-825f-ca5333c47747"
+  },
+  "base_properties": {
+    "extractiveness": 0.55,
+    "suppression": 0.6,
+    "theater_ratio": 0.42,
+    "accessibility_collapse": 0.55,
+    "resistance": 0.4,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Bitcoin Protocol Ossification Norm (near-universal consensus required for protocol change)",
+    "topic_domain": "economic/technological/governance",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "long_term_holders",
+      "institutional_custodians",
+      "mining_pools",
+      "higher_layer_builders"
+    ],
+    "victims": [
+      "base_layer_change_proponents",
+      "fee_pressured_users"
+    ],
+    "vindicated_propositions": [
+      "non_discretionary_monetary_rule"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "bitcoin_core_maintainers",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Hold the merge keys and the review queue for consensus changes. Their authority under the norm is chiefly the authority to decline: a proposal without overwhelming support has no path, and a maintainer who merges a contested change forfeits legitimacy. They are criticized from both directions and are themselves bound by the norm they administer."
+    },
+    {
+      "name": "long_term_holders",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Hold coins acquired on the expectation that the monetary policy and property rules will not change. The norm shields the value of their holdings from dilution and from rule changes that could invalidate what their coins are. They can sell at any time, so the norm serves them without binding them."
+    },
+    {
+      "name": "institutional_custodians",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Package and custody the asset for regulated buyers. Their products rest on the claim that no party can alter the monetary rule-set, and they cite the absence of discretionary governance in filings and prospectuses. They collect fees from an asset whose investment case is the norm's continued operation."
+    },
+    {
+      "name": "mining_pools",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Earn the issuance subsidy and transaction fees. Congestion raises fee revenue and stability protects the value of what they mine, but they have no formal route to change the rules either: capital is sunk in hardware, and the outcome of the block-size conflict demonstrated that hash power confers no protocol authority."
+    },
+    {
+      "name": "higher_layer_builders",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Build payment channels, wallets, and side systems on a base layer whose rules they can predict. They inherit a stable foundation and the demand that congestion pushes upward. They also absorb the cost: every feature the base layer cannot express must be engineered around, and their products carry the base layer's fee market to their users."
+    },
+    {
+      "name": "base_layer_change_proponents",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Propose protocol changes (covenants, new opcodes, alternative commitments) and shepherd them through review. Their proposals sit for years without a decision, reviews never close, and the practical choice is to abandon the work, build around the limitation, or move to another chain. Their professional standing depends on the same process that blocks them."
+    },
+    {
+      "name": "fee_pressured_users",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Pay for scarce block space whenever they settle on the base layer, with fees set by congestion they cannot vote on. Their exits are custodial accounts, higher-layer channels with their own liquidity costs, or other chains, each of which re-imports some trust they came to the system to avoid."
+    },
+    {
+      "name": "large_block_faction",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Argued for larger blocks and lost the public conflict over them. Their proposals are now treated as outside the definition of the project, and the chains they forked are labeled as different assets. They had an exit, took it, and remain a live objection that the venue does not seat."
+    },
+    {
+      "name": "protocol_governance_researchers",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Study how changes actually happen: who proposes, who blocks, what thresholds were operative in past activations. Their analyses are read by every seat and bind none of them; they can compare the stated unanimity rule against observed decisions without standing to alter either."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Maintains a single canonical rule-set that every participant can verify and predict. It gives mutually distrusting parties a shared answer to 'which rules am I holding under', removes the need to trust any operator or developer not to change the monetary policy, and prevents the network from splitting every time a coalition proposes something.",
+    "transfer_function": "Moves the cost of forgone protocol capability onto those who need base-layer changes and onto transactors paying for scarce block space, while protecting the value of existing holdings, custody products, mining revenue, and businesses built on a stable foundation. It also concentrates decision authority in the review process and in whoever can credibly claim to speak for broad refusal.",
+    "absent_voices": "Users priced out of on-chain settlement, would-be users in jurisdictions without custodial access, proponents of base-layer features who have been dismissed or have left for other chains, and future users who inherit the rule-set without ever having been party to it. The excluded are kept out by the same process that defines consensus; the priced-out are absent because participation in the debate tracks participation in the fee market.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the norm vanished overnight, contentious changes would proceed on developer or miner initiative, a chain split would be expected rather than avoided, custody and fund products would reprice against discretionary governance, and the block-size conflict's settlement would be reopened. Every seat's holdings and business model is priced against the norm's persistence.",
+    "founding_problem": "How to prevent any concentrated coalition (miners, developers, companies, or a state) from altering the monetary rules of a system that has no sovereign, after the block-size conflict showed that a change could be driven by a well-organized minority with capital and hash power.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Maintainers and long-term holders attest the capture risk is live and that the norm is what answers it. Outside the beneficiary set, participants who lost the block-size conflict, developers of the exchange-focused reading, and academic governance researchers attest that the norm has shifted into entrenchment: the arbitrary-change problem was solved for one vector, and the same threshold now blocks changes nobody in the founding dispute contemplated. Mining-pool testimony and published governance analyses corroborate that hash power had no formal authority, which supports both readings at once."
+  },
+  "interval": {
+    "start": 0,
+    "end": 10
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2,
+      "value": 0.44
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 4,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 8,
+      "value": 0.53
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 4,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.34
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 8,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 4,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.57
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 8,
+      "value": 0.59
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.6
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This story is the governance reading of the bitcoin whitepaper kernel: the claim that a protocol change is illegitimate unless it approaches universal consensus, and that stability outranks capability as a virtue. The norm emerged from a real conflict over block size and has since hardened into the operating constitution of the project. It coordinates genuinely: it gives holders a credible promise that the rules will not change under them and prevents a split on every proposal. It also distributes costs unevenly: those who need base-layer changes, and those who pay for scarce block space, bear the price of the stability that protects incumbent positions and the businesses built on them. The interval is abstract (0-10); I read it as roughly a decade, one unit per year, from the mid-2010s conflict to the contemporary post-Taproot, post-inscription state. That is an assumption, stated here rather than hidden.",
+    "key_agents": [
+      "bitcoin_core_maintainers: agenda setter (organized/constrained) - administers the merge gate; their authority is largely the authority to decline",
+      "long_term_holders: primary beneficiary (powerful/mobile) - protected by the rule-set's immutability, free to leave",
+      "institutional_custodians: beneficiary (institutional/mobile) - sell the asset's non-discretionary governance as the investment case",
+      "mining_pools: beneficiary and payer (organized/constrained) - earn fees and protected coin value, hold no protocol authority",
+      "higher_layer_builders: beneficiary and payer (moderate/constrained) - inherit a stable base layer and its congestion",
+      "base_layer_change_proponents: primary target (moderate/constrained) - proposals stalled indefinitely, careers exposed",
+      "fee_pressured_users: target (powerless/constrained) - pay for scarce block space they cannot influence",
+      "large_block_faction: excluded (moderate/arbitrage) - lost the public conflict and forked out",
+      "protocol_governance_researchers: analytical observer (analytical/analytical) - can compare stated and operative thresholds, binds nothing"
+    ],
+    "logic_rationale": "The constraint is claimed as tangled_rope because both halves are real: a genuine coordination function (a shared, verifiable, non-discretionary rule-set among parties who do not trust each other) and asymmetric distribution of its costs (change proponents, priced-out transactors) with active social enforcement. Extractiveness 0.55: substantial but far from total, because the protected property is real and the coordination benefit is not a cover story. Suppression 0.60: this is social, not physical - moderation, delegitimization, the label 'not Bitcoin', career risk for proponents - but it is persistent and effective. Theater 0.42: review is functional (it catches real defects) yet a growing share of activity is process that never reaches a decision, proposals discussed for years with no terminal state. Accessibility collapse 0.55: base-layer change is effectively foreclosed, while exits (higher layers, custody, other chains) remain open at a cost. Resistance 0.40: change proponents keep pushing, but the resistance is dispersed and never coalesces around a single demand. The measurement series share one grid (0, 2, 4, 6, 8, 10) so every metric is authored at every examined point; extractiveness rises as the norm outlives its founding conflict, the theatrical share rises as more proposals are dead-lettered, and suppression requirement rises as enforcement capacity hardened after the block-size settlement. The claim and the metrics are authored independently; where the engine's computed type diverges from tangled_rope, that divergence is the measurement.",
+    "perspectival_gap": "From the maintainer seat the norm is stewardship: a difficult, thankless gate that protects a system from being captured. From long-term holders it is protection of property. From base-layer proponents it is a veto exercised by people who bear none of the cost of the foregone capability, delivered through a process with no accountable decision point. From fee-pressured users it is an unaddressed price. From the excluded faction it is a definitional maneuver: losing a debate and then being told the debate was never about the project. The seats do not merely disagree about whether the norm is good; they disagree about what counts as a decision under it.",
+    "directionality_logic": "Beneficiary declarations (holders, custodians, miners, higher-layer builders) push those seats toward the beneficiary end; victim declarations (change proponents, fee-pressured users) push those seats toward the target end, with the powerless and constrained-exit users nearest full-target. The maintainers sit near the middle without an override: they administer the norm and are bound by it, and the canonical fallback for their power level reflects that ambivalence rather than a clean alignment. The large-block faction is excluded rather than governed, so its d is high but its constraint surface is largely the fork it took. No explicit overrides are authored because the beneficiary/victim declarations plus exit options already separate these seats structurally, and a per-power-atom override would lump unlike agents together.",
+    "mandatrophy_analysis": "The founding problem - a concentrated coalition changing the monetary rules - has plausibly been solved, and the norm now also blocks changes that problem never distinguished (privacy, expressiveness, scaling beyond the base layer). Whether that is mandatrophy or a still-live defense depends on whether capture risk is viewed as continuing or spent, which is why founding_problem_status is contested rather than dead. Classifying this as tangled_rope rather than snare prevents mislabeling real coordination as pure extraction; classifying it as tangled_rope rather than rope prevents treating a cost-bearing asymmetry as a commons. The piton reading is rejected: the constraint is not atrophied theater, it actively stops things.",
+    "kernel_context": "This constraint is one reading of the bitcoin_whitepaper kernel - the protocol_ossification_reading: protocol changes are illegitimate without near-universal consensus, and stability is the primary virtue. The sibling readings are p2p_cash_reading (Bitcoin as a censorship-resistant medium of exchange) and digital_gold_reading (Bitcoin as a scarce store of value). All three read the same fixed text; the whitepaper does not adjudicate between them. This reading's relation to p2p cash is influences: it does not logically forbid exchange, but it forecloses the base-layer route the exchange reading depends on and pushes it to higher layers. Its relation to digital gold is coexists_with: the two are held simultaneously by overlapping parties and neither rules out the other, though the ossification norm is what makes the store-of-value claim credible."
+  },
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "bitcoin_whitepaper__p2p_cash_reading",
+      "bitcoin_whitepaper__digital_gold_reading"
+    ],
+    "dual_formulation_note": "The bitcoin_whitepaper kernel decomposes into three structurally distinct constraints with different referents and different extraction profiles: the exchange reading (high cost where base-layer capacity is fixed), the store-of-value reading (low cost where rule stability is the product), and this governance reading (the norm itself). This story's epsilon is authored for the standing arrangement under contest - the consensus norm as it operates - assessed from the ossification reading's own seat, not for a hypothetical alternative governance regime. The family is linked so contamination analysis can follow influence from the governance reading into both use-oriented readings."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_individuation",
+      "question": "This story instantiates the protocol_ossification_reading of the bitcoin_whitepaper kernel. What would the sibling readings (p2p_cash_reading, digital_gold_reading) change structurally, and where is the disagreement located?",
+      "resolution_mechanism": "Compare the three stories' authored extractiveness, beneficiary and victim sets, and claimed types side by side. The disagreement is located in the referent's purpose - medium of exchange, store of value, or stability norm - not in the whitepaper text, which underdetermines all three.",
+      "impact": "If the readings were measured as one constraint, extractiveness would average across incompatible referents and the victim set would be unassignable. Keeping them separate preserves the invariance principle: same kernel, three constraints.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Kernel committer structure: one whitepaper, three readings with different referents."
+    },
+    {
+      "id": "blocking_coalition_measurement",
+      "question": "What fraction of economic stakeholders can actually block a protocol change under the operating process, as opposed to the norm's stated near-universal-consensus threshold?",
+      "resolution_mechanism": "Case analysis of past activations and failures (SegWit, Taproot, the abandoned SegWit2x), measuring which parties' opposition was sufficient to stop or to force a change.",
+      "impact": "If a small, well-positioned minority can block, the norm operates as asymmetric extraction in coordination's clothing. If blocking genuinely requires broad opposition, the coordination reading is supported and extractiveness should be revised downward.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Stated unanimity versus effective veto power."
+    },
+    {
+      "id": "diffuse_victim_visibility",
+      "question": "Are the costs of ossification concentrated on identifiable parties (change proponents, priced-out transactors) or diffuse across future users who never appear in the debate?",
+      "resolution_mechanism": "Attribute forgone capability and fee incidence across the interval, distinguishing costs borne by organized parties who can object from costs borne by unrepresented users.",
+      "impact": "If diffuse, the costs are real but unmobilizable, and resistance stays low regardless of how large the costs are - which would make the constraint's extraction systematically under-measured by any method that reads only participants.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the cost-bearing parties can appear in the process that assigns their costs."
+    },
+    {
+      "id": "stability_priority_is_value_choice",
+      "question": "Is 'stability is the primary virtue' a factual claim about what preserves the system's properties, or a value choice between predictability and capability?",
+      "resolution_mechanism": "Nothing empirical settles it. It is resolved only by which properties a party prioritizes, and different parties answer differently without error.",
+      "impact": "If a value choice, the constraint's classification cannot be settled by data alone and this reading's extractiveness is preference-indexed rather than purely descriptive.",
+      "confidence": "high",
+      "type_class": "preference",
+      "description": "Whether the ranking of stability above capability is empirical or evaluative."
+    }
+  ],
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "settled_protocol_rule_set",
+    "drift_state": {
+      "moment": "contemporary",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "p2p_cash_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "digital_gold_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "near_universal_consensus_threshold",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "stability_over_capability",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "gain_flow": "long_term_holders",
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

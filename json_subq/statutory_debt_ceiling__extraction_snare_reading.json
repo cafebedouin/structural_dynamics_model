@@ -1,0 +1,341 @@
+{
+  "header": {
+    "constraint_id": "statutory_debt_ceiling__extraction_snare_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-04",
+    "status": "ACTIVE",
+    "story_uid": "023014f2-9f88-4240-aed3-baca7a403f67"
+  },
+  "base_properties": {
+    "extractiveness": 0.82,
+    "suppression": 0.8,
+    "theater_ratio": 0.5,
+    "claimed_type": "snare",
+    "human_readable": "Statutory Debt Ceiling as Hostage Mechanism (Extraction Reading)",
+    "topic_domain": "constitutional_law/political_economy/fiscal_governance",
+    "requires_active_enforcement": true,
+    "accessibility_collapse": 0.55,
+    "resistance": 0.6,
+    "beneficiaries": [
+      "hostage_taking_faction",
+      "opposition_party_leadership"
+    ],
+    "victims": [
+      "federal_transfer_recipients",
+      "federal_employees_and_contractors",
+      "treasury_securities_holders",
+      "future_taxpayers"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "hostage_taking_faction",
+      "role": "beneficiary",
+      "secondary_role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "immediate",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "A bloc of legislators whose votes are needed to raise the statutory limit. It conditions its vote on spending cuts, program changes, or procedural concessions, and it signals through leadership and the chamber floor that a lapse is acceptable if its demands are not met. Its members face no direct payment interruption themselves, and its leverage lasts only as long as the limit binds."
+    },
+    {
+      "name": "opposition_party_leadership",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Sets the negotiating posture for the party aligned with the bloc withholding the limit vote. It converts the standoff into bargaining leverage, media attention, and campaign material, while managing the risk that a lapse is blamed on its side. It can end the standoff at any time by supplying votes for a clean increase, at the cost of the leverage."
+    },
+    {
+      "name": "treasury_department",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Administers the statutory limit. It runs extraordinary measures to keep borrowing under the cap, publishes the projected exhaustion date, and prepares payment prioritization plans it has no clear authority to implement. It neither sets the limit nor profits from it, and it is legally bound to comply with it."
+    },
+    {
+      "name": "federal_transfer_recipients",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Rely on Social Security, Medicare, veterans' benefits, SNAP, or other federal payments. Their benefits are among the obligations at risk if the limit binds, and they have no vote in the limit increase, no legal claim heard in the standoff, and no alternative source of the payment. The threat alone does not stop their payments, but it puts their continuity in the hands of a negotiation they are not part of."
+    },
+    {
+      "name": "federal_employees_and_contractors",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "immediate",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Work for agencies whose operations depend on appropriated funds. They face furlough, delayed pay, and back-pay uncertainty during a standoff, and contractors face delayed invoices and canceled work. They have some voice through unions and professional associations but are barred from striking and cannot compel a vote."
+    },
+    {
+      "name": "treasury_securities_holders",
+      "role": "payer",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Hold Treasury debt: pension funds, money market funds, insurers, foreign official holders, and individuals. A standoff raises the risk of a missed payment on some obligations, and even a technical lapse would reprice the securities they hold. They can sell individual securities, but they cannot exit the asset class that a lapse would reprice, and they do not negotiate the limit."
+    },
+    {
+      "name": "future_taxpayers",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Will service the debt issued after the standoff and will pay the higher interest costs that follow a risk premium or a downgrade. They have no seat at the negotiation and no way to refuse the obligation, and their horizon extends well beyond the political cycle that drives the standoff."
+    },
+    {
+      "name": "credit_rating_agencies",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Assess the probability that the Treasury will miss a payment and publish ratings and outlooks that move borrowing costs. They take no side in the negotiation, but their assessments are inputs to the repricing that falls on securities holders and future taxpayers, and their horizon is longer than the election cycle."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Consolidates federal borrowing authority under a single statutory limit, gives Congress a periodic checkpoint on Treasury issuance, and schedules a recurring occasion for fiscal negotiation between the branches.",
+    "transfer_function": "Moves policy concessions, agenda control, and political capital to the bloc that withholds the limit vote, and moves the costs of the default threat (repricing, delayed payments, higher debt service) onto Treasury holders, transfer recipients, federal employees, and future taxpayers, none of whom are party to the bargain.",
+    "absent_voices": "The seats that would object are the ones bearing the threat: transfer recipients, federal employees and contractors, bondholders, and future taxpayers. They are absent because the limit vote is a closed procedural step in which only legislators vote, because bondholders speak only through prices, and because federal employees are barred from striking. Future taxpayers have no representative at all.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the limit vanished overnight, the hostage mechanism would vanish with it: the bloc would lose its scheduled leverage point, Treasury would issue debt under the appropriations already enacted, and the recurring brinksmanship and its repricing effects would end. Appropriations, the deficit, and the debt would remain; what would reorganize is the bargaining structure and the seats that live on it.",
+    "founding_problem": "Created in the World War I-era borrowing acts and consolidated in 1939-1941 to give Congress one legislative handle on federal borrowing instead of dozens of piecemeal bond authorizations, and to retain a legislative check on executive debt issuance.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The hostage-taking faction and its allies attest that the check is live and that the limit enforces fiscal discipline. From outside the beneficiary set, Treasury officials, budget-process scholars, and Government Accountability Office analyses attest that the limit does not restrain spending, because appropriations are enacted before the limit binds and the real controls are the budget resolution and the appropriations process. Market repricing around standoffs corroborates the cost claim. The parties dispute whether the founding problem is dead or merely dormant."
+  },
+  "gain_flow": "hostage_taking_faction",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.4
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 5,
+      "value": 0.46
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.54
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.66
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.75
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 25,
+      "value": 0.8
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.82
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 5,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.4
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.48
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 25,
+      "value": 0.5
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.35
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 5,
+      "value": 0.44
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 15,
+      "value": 0.64
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.73
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 25,
+      "value": 0.78
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.8
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "This constraint is one reading of the statutory_debt_ceiling kernel: which structural element carries the disagreement between the extraction_snare_reading, the coordination_scaffold_reading, and the constitutional_nullity_reading?",
+      "resolution_mechanism": "Compare the readings over the same referent (the standing ceiling arrangement): test whether the borrowing-authorization consolidation function can be measured independently of the binding-limit standoff, and whether the legal force of the limit is separable from its political use.",
+      "impact": "If the coordination function is real and separable, this story's extractiveness should fall and the arrangement is at least a tangled rope; if the limit has no legal force, the beneficiary/victim structure changes and the hostage mechanism is political only. If neither separability holds, the extraction reading stands.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Where the kernel contest is located: is the ceiling's operative function coordination, nullity, or extraction?"
+    },
+    {
+      "id": "concession_receipt_attribution",
+      "question": "Do the concessions extracted at ceiling standoffs demonstrably accrue to the hostage-holding faction rather than to the broader party coalition or to deficit reduction generally?",
+      "resolution_mechanism": "Trace enacted concessions after each standoff (spending caps, sequester terms, program changes) to the factions that demanded them, and compare with the faction's stated demands and its subsequent fundraising and primary outcomes.",
+      "impact": "If the concessions are diffuse or go to the broader party, gain_flow is diffuse and the beneficiary claim weakens; if they concentrate, the named-seat receipt stands.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the gains from the standoff land on the faction that holds the limit vote."
+    },
+    {
+      "id": "market_repricing_attribution",
+      "question": "How much of the observed increase in Treasury borrowing costs and the credit downgrades is attributable to ceiling standoffs rather than to fiscal trajectory, monetary policy, or global demand?",
+      "resolution_mechanism": "Event-study estimates of term premia around standoff dates, controlling for deficit projections and monetary policy; compare with downgrade timing and with sovereigns that lack a comparable limit.",
+      "impact": "If the repricing is mostly attributable, the costs borne by treasury_securities_holders and future_taxpayers are larger and the asymmetry sharpens; if not, the victim-side metrics are over-attributed.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Attribution of the ceiling's market costs."
+    },
+    {
+      "id": "suppression_mechanism_ambiguity",
+      "question": "Is the coercion that holds the ceiling in place structural (statutory procedure, no alternative vote path) or internalized (participants treating a lapse as unthinkable and the limit as a legitimate check)?",
+      "resolution_mechanism": "Post-crisis trajectory: if suppression persists after a legal or procedural alternative is established (statutory repeal or an executive-branch legal interpretation), reclassify as partially internalized.",
+      "impact": "If internalized, effective suppression is higher than the structural measure suggests and persistence is partly self-enforced.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Structural versus internalized suppression."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The statutory debt ceiling is a legislated maximum on outstanding federal debt. Because appropriations are enacted before the limit binds, Treasury can keep paying obligations already owed only by continuing to borrow, and Congress must vote to raise the limit. This story is the extraction-snare reading of that arrangement: the ceiling's operative function is a recurring hostage point at which a legislative bloc, unable to enact its preferences through the ordinary budget process, extracts concessions under the credible threat of a lapse. The coordination story is thin by this reading's lights, because the ceiling restrains payment rather than spending, and the costs of the standoff fall on parties who are not at the table. The metrics describe the standing arrangement as this reading sees it, not the alternative the reading's advocates would put in place. The claim and the metrics are authored independently; the engine computes per-seat classifications from the structural data.",
+    "key_agents": [
+      "hostage_taking_faction: Primary beneficiary and agenda setter (organized/constrained) â withholds the limit vote and collects concessions",
+      "opposition_party_leadership: Beneficiary (powerful/constrained) â converts the standoff into leverage and campaign material",
+      "treasury_department: Administrator (institutional/constrained) â runs extraordinary measures under statutory compulsion",
+      "federal_transfer_recipients: Primary target (powerless/trapped) â payment continuity held hostage",
+      "federal_employees_and_contractors: Target (moderate/constrained) â furlough and back-pay risk",
+      "treasury_securities_holders: Target (powerful/constrained) â repricing and technical-lapse risk",
+      "future_taxpayers: Target (powerless/trapped) â higher debt service",
+      "credit_rating_agencies: Analytical observer (institutional/analytical) â ratings and outlooks"
+    ],
+    "logic_rationale": "Extractiveness is high (0.82 at the end of the interval) because the standoff converts a routine financing vote into a bargaining chip that has repeatedly produced policy concessions, and because the costs of the threat are imposed on non-consenting third parties. Suppression is 0.80: the mechanism is coercive by construction, since the alternative to the vote is a lapse on sovereign obligations, and the procedural path is a single vote the bloc can withhold. Theater is 0.50: the ceiling vote is largely performative as budget control (the spending decisions were made earlier), yet the standoff is not theater, because the lapse threat is real and the concessions are real; the two components pull in opposite directions. Accessibility collapse is 0.55: technical alternatives (prioritization, premium coinage, invoking the Fourteenth Amendment, statutory repeal) exist, but each is politically or legally contested, so the alternative set is partly, not fully, collapsed. Resistance is 0.60: Treasury, market participants, some legislators, and legal commentators actively resist the mechanism, and the bloc itself must be actively recruited to hold the line. The measurement grid is shared across all three tracked metrics so every metric is authored at every examined time point; the drift shows extraction and suppression accumulating as the standoff became a routine instrument after the 2010-2011 cycle, with theater rising more slowly.",
+    "perspectival_gap": "Seats should compute differently. From the hostage-taking faction's seat the ceiling is a legitimate constitutional check and a rare source of leverage; from the transfer recipient's seat the same structure is an unaccountable threat to payments they have no power to protect. Treasury experiences it as an unadministrable statute that forces accounting improvisation, and the bondholder experiences it as a systemic risk that reprices assets regardless of the holder's own conduct. The engine computes each seat from power, exit options, and the beneficiary/victim declarations rather than from the reading's claim, so divergence across seats is expected and is the measurement.",
+    "directionality_logic": "Two seats are declared beneficiaries. The hostage-taking faction collects policy concessions and agenda power while bearing little of the lapse risk, so its d sits near the beneficiary end; the opposition party leadership converts the standoff into negotiating leverage and campaign material and is a beneficiary for the same structural reason. Four seats are declared victims: federal transfer recipients, federal employees and contractors, Treasury securities holders, and future taxpayers. None negotiates the terms of the standoff, and their exit options are trapped or constrained (a bondholder can sell an individual security but cannot exit the asset class a lapse would reprice; a beneficiary cannot exit a statutory payment), so their d sits near the target end. Treasury is neither beneficiary nor victim: it administers the limit under statutory compulsion, which is why it is seated as agenda_setter rather than as a collector. The credit rating agencies observe and publish, and are seated as analysts.",
+    "mandatrophy_analysis": "The ceiling's founding mandate was legislative control of federal borrowing. Because appropriations precede the limit, the ceiling cannot restrain spending; the actual controls live in the annual appropriations process and the budget resolution. What persists is the bargaining institution, and its exercise is valuable chiefly to the seats that wield it. Classifying the arrangement as coordination (rope) would mistake the procedural form for the function; classifying it as a fixed natural fact (mountain) would miss that the confrontation is a choice made by identifiable actors. The extraction reading marks persistence as a function of the beneficiaries' returns: the mechanism survives not because the mandate is live but because the stake is worth holding. Fixing is costly for whoever could fix it: repeal requires the votes the mechanism itself organizes against, and the executive route carries unresolved legal risk, so the cost class is prohibitive relative to the diffuse benefit.",
+    "kernel_context": "This constraint is one reading of the statutory_debt_ceiling kernel: the extraction_snare_reading. Sibling readings are the coordination_scaffold_reading (the ceiling as a procedural coordination device for Treasury operations) and the constitutional_nullity_reading (the ceiling as void under Section 4 of the Fourteenth Amendment). This reading locates the disagreement in the ceiling's operative function and in who bears its costs: it declares the hostage-taking faction as beneficiary and transfer recipients, employees, bondholders, and future taxpayers as victims, and authors a high extractiveness for the standing arrangement. A sibling reading would change the beneficiary/victim declarations and therefore the per-seat directionality, not just the prose."
+  },
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "statutory_debt_ceiling__coordination_scaffold_reading",
+      "statutory_debt_ceiling__constitutional_nullity_reading"
+    ],
+    "dual_formulation_note": "The statutory_debt_ceiling kernel decomposes into three readings sharing one referent (the standing ceiling arrangement) and differing in extractiveness, beneficiary/victim structure, and type: coordination_scaffold_reading, constitutional_nullity_reading, and extraction_snare_reading. Per the epsilon-invariance principle they are separate stories linked as a family, not one story with a measurement parameter."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "coordination_scaffold_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "constitutional_nullity_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "ceiling_cannot_control_spending_only_payment",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "default_threat_transfers_agenda_power_to_minority",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "hostage_bargaining_over_sovereign_credit_is_illegitimate",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

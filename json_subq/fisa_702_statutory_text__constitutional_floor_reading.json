@@ -1,0 +1,361 @@
+{
+  "header": {
+    "constraint_id": "fisa_702_statutory_text__constitutional_floor_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-04",
+    "status": "ACTIVE",
+    "measurement_id_prefix": "fisa_702_constitutional_floor",
+    "story_uid": "88846397-34e9-4380-8709-fa8ccf0f31ba"
+  },
+  "base_properties": {
+    "extractiveness": 0.25,
+    "suppression": 0.82,
+    "theater_ratio": 0.5,
+    "accessibility_collapse": 0.7,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Section 702 Query Access to U.S. Person Communications Content (Constitutional-Floor Reading)",
+    "topic_domain": "constitutional_law/national_security",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "executive_intelligence_agencies"
+    ],
+    "victims": [
+      "us_persons_in_collected_corpus",
+      "telecom_and_platform_providers",
+      "criminal_defendants"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "executive_intelligence_agencies",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "NSA and FBI design the targeting and query procedures, certify them to the FISA Court, execute U.S. person queries against stored content, and consume the resulting intelligence and investigative leads. They argue a query is not a separate search because the collection was lawfully authorized and the data was held by third parties, and they hold the only complete record of how often queries occur. Leaving the arrangement would mean abandoning collection and query capacity they regard as irreplaceable."
+    },
+    {
+      "name": "foreign_intelligence_surveillance_court",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Reviews certifications and minimization procedures ex parte and issues the classified opinions that define what queries are allowed; its 2018 query opinion held that U.S. person queries need not be preceded by probable cause. It sees only the government's submissions, no adverse party appears before it, and its reasoning is largely classified. Its authority depends on the executive bringing it applications it can approve."
+    },
+    {
+      "name": "telecom_and_platform_providers",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Are compelled by directive to produce communications and assist acquisition. They bear engineering and legal compliance costs, are bound by nondisclosure obligations that restrict what they may tell customers, and can contest directives only in a specialized court under procedural limits. Refusal means contempt; the communications of their users flow through them regardless of what they would choose."
+    },
+    {
+      "name": "us_persons_in_collected_corpus",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Their communications with foreign targets, and in upstream collection their incidental traffic, sit in stored databases where analysts may search the content without any individualized probable cause. They get no notice that a query occurred, cannot learn what is held without government disclosure, and cannot route their communications around every provider under directive. The cost falls on them as a class regardless of wrongdoing."
+    },
+    {
+      "name": "criminal_defendants",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Face prosecution where query-derived information may have informed the investigation or the evidence. They can challenge a query only if the government discloses it through Rule 16 or CIPA, must show standing by proving collection of their own communications, and litigate against classified ex parte submissions their counsel cannot fully see. Their exposure is concrete; their exit depends on the court's disclosure rulings, not on their own choice."
+    },
+    {
+      "name": "civil_liberties_litigants",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Privacy organizations, scholars, and defense amici who would contest the query standard but are not parties to the ex parte FISC proceedings. They litigate in ordinary courts, seek amicus appointments, and publish analyses. Standing is repeatedly denied for lack of proof of collection, and what they know comes from declassified documents rather than from the record of any query."
+    },
+    {
+      "name": "privacy_and_civil_liberties_oversight_board",
+      "role": "observer",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Reviews the program from outside the intelligence community, has accessed classified query practice, and has recommended that U.S. person queries require individualized probable cause or a higher approval standard. It advises but does not decide, and its reports are one of the few public windows into how queries are actually conducted."
+    }
+  ],
+  "gain_flow": "executive_intelligence_agencies",
+  "fixing_cost": "prohibitive",
+  "six_questions": {
+    "coordination_function": "Compels U.S. service providers to produce communications directed at non-U.S. persons abroad, and makes the resulting material usable for foreign-intelligence and criminal investigations, through judicial authorization and minimization rather than per-target warrants.",
+    "transfer_function": "Moves communications content from providers and from U.S. persons who correspond with targets into executive databases, then moves query results into intelligence products and criminal cases. The benefit accrues to the agencies that search; the cost falls on the persons searched without individualized review.",
+    "absent_voices": "The U.S. persons whose content is in the corpus cannot appear: the FISC is ex parte and classified, queries are not disclosed to them, and standing requires proof of collection they cannot obtain without the disclosure they are trying to compel. Civil liberties organizations appear only when the court appoints amici; foreign targets have no standing in U.S. courts at all.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Overnight disappearance would end the provider directives, the query workflow, and the FISC certification process; thousands of U.S. person queries would stop, leads derived from them would vanish, and the executive would have to return to individualized warrants or abandon the queries. Providers would litigate their obligations immediately and Congress would face pressure to reconstruct a statutory basis.",
+    "founding_problem": "Foreign-intelligence collection aimed at non-U.S. persons abroad needed a lawful way to compel U.S. service providers to produce overseas-directed communications and to make the material usable, without the individualized probable cause showing required of domestic criminal warrants.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The executive's certifications and Congress's statutory findings attest the intelligence problem. Outside the benefiting parties, the Privacy and Civil Liberties Oversight Board, the DOJ Inspector General (whose 2019 audit found FBI queries violating even internal rules), the FISC's own 2018 query opinion, and the amici in United States v. Moalin attest that warrantless searching of U.S. person content is a distinct practice the founding collection problem does not require. No corroborating source outside the executive attests that the query channel itself was the problem Section 702 was built to solve."
+  },
+  "interval": {
+    "start": 0,
+    "end": 16
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.13,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 4,
+      "value": 0.16,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 8,
+      "value": 0.19,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.2,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.22,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 14,
+      "value": 0.26,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 16,
+      "value": 0.25,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.3,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 4,
+      "value": 0.34,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 8,
+      "value": 0.4,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.43,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.47,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 14,
+      "value": 0.53,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 16,
+      "value": 0.5,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.7,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 4,
+      "value": 0.72,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 8,
+      "value": 0.77,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.76,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.79,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 14,
+      "value": 0.82,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 16,
+      "value": 0.82,
+      "basis": "observed"
+    }
+  ],
+  "commentary": {
+    "narrative_context": "Section 702 of FISA authorizes the government to compel U.S. service providers to produce communications directed at non-U.S. persons abroad; the material is stored and can be queried by NSA and FBI analysts against U.S. person identifiers. This story is one reading of that kernel: however the statute is construed, a query of stored content is a Fourth Amendment search, so individualized probable cause review must precede it, and neither the foreign/domestic distinction nor the lawfulness of the underlying collection bears on that requirement. The standing arrangement the reading is about is the warrantless query regime: administered ex parte by the FISC, enforced by directives and nondisclosure, consumed by the executive. The story is CLAIMED as tangled rope because the collection coordinates a real foreign-intelligence problem while the query channel extracts from persons who are not its targets. The metrics are authored independently of that claim and describe what this reading sees: modest base extraction, high suppression, moderate theater, real but ineffective resistance.",
+    "key_agents": [
+      "executive_intelligence_agencies: agenda setter and beneficiary (institutional/constrained) - runs collection and queries, consumes the intelligence",
+      "foreign_intelligence_surveillance_court: authorizing seat (institutional/constrained) - ex parte review, defines the query standard",
+      "telecom_and_platform_providers: payer (organized/constrained) - compelled production, gagged, narrow litigation route",
+      "us_persons_in_collected_corpus: primary target (powerless/trapped) - searched without individualized review, no notice",
+      "criminal_defendants: payer (moderate/trapped) - face query-derived evidence, challenge depends on disclosure",
+      "civil_liberties_litigants: excluded voice (organized/constrained) - would contest but is not in the FISC room",
+      "privacy_and_civil_liberties_oversight_board: analytical observer (organized/analytical) - outside review and recommendation"
+    ],
+    "logic_rationale": "extractiveness 0.25: the incremental extraction is the difference between querying without individualized probable cause and querying with it; most of what Section 702 does is foreign-intelligence collection that coordinates a real problem, so the program's whole epsilon is not near 1. Under this reading the extraction can also be booked as executive compliance cost forgone (speed and secrecy), which is the smaller number; an omega records that booking the rights-deprivation instead would raise epsilon substantially, so 0.25 is the conservative value. suppression 0.82: no notice, classified proceedings, standing doctrine, and nondisclosure directives mean the person searched usually cannot contest the search. theater_ratio 0.50: minimization and FISC review do real work but the query opinions show that review never reaches probable cause, and the 2019 Inspector General audit found queries violating even the internal rules. accessibility_collapse 0.70: a person cannot route communications around every provider under directive, though the legal alternative of a warrant regime remains live in courts. resistance 0.55: litigants, some judges, the PCLOB, and the Inspector General press toward reform while the executive and the reauthorization coalition resist; the resistance is real but has not moved the query standard. Time grid: 0-16 spans 2008-2024, one unit per year; points at 0, 4, 8, 10, 12, 14, 16 are shared by all three series so no metric is backfilled from its end state. The theater ratio's final dip reflects the partial query-approval restrictions added in the 2024 reauthorization, and the extractiveness dip reflects the same, not a decline in underlying query capacity.",
+    "perspectival_gap": "From the executive seat, a query is a modest increment on a lawful collection program and the Fourth Amendment question is settled by third-party doctrine plus FISC authorization; the agency experiences coordination, not extraction. From the FISC seat the proceeding is adversarial in form only: it sees certifications, never the persons affected. From the payer seats the same structure is a search of private communications with no individualized showing, invisible and largely unchallengeable. The engine computes per-seat classification from the power and exit data; the authored claim does not adjudicate the divergence.",
+    "directionality_logic": "executive_intelligence_agencies is the declared beneficiary: it consumes the intelligence and controls the procedures, so its directionality sits near the beneficiary end even though it is also the agenda setter. us_persons_in_collected_corpus, telecom_and_platform_providers, and criminal_defendants are declared victims and sit near the target end: the corpus is trapped by lack of notice and unavoidable network presence, providers are constrained (compelled and gagged but able to litigate in one court), and defendants are trapped in practice because their challenge depends on government disclosure. The FISC, the PCLOB, and civil liberties litigants are neither declared beneficiaries nor victims. No directionality override is authored: overrides are keyed by power atom, so an institutional override would hit the executive and the FISC at once and an organized override would hit providers and litigants at once, collapsing exactly the distinctions this story depends on. The derivation from beneficiary/victim declarations plus exit options already separates them.",
+    "mandatrophy_analysis": "The question is whether the query channel still serves the mandate that created Section 702 or is an inertial extension of it. If the query channel were required by the intelligence function, the arrangement would be a rope; if it were pure rent-seeking riding a real collection program, it would be a snare. This reading claims tangled rope because both hold in one structure: the collection coordinates a genuine problem and the query channel extracts from U.S. persons who are not its targets. A piton reading is possible and is what the separability omega tests: if the FISC can issue individualized warrants cheaply, warrantless querying persists by institutional inertia rather than function and the type moves toward piton or snare. The classification is not tuned to any of those outcomes; the metrics are authored as they appear under this reading.",
+    "kernel_context": "Kernel: fisa_702_statutory_text. This story instantiates the constitutional_floor_reading: a query is a search, a warrant (or individualized FISC probable cause review) is required, and the foreign/domestic distinction and collection legality are irrelevant to that requirement. Sibling readings: incidental_collection_reading (foreign-intelligence purpose justifies warrantless retention and query of incidentally collected U.S. person data) and foreign_target_strict_reading (the statute's foreign-target language limits collection and incidental U.S. person data must be minimized and inaccessible for domestic purposes). The readings share one statutory text but locate their disagreement in different structural elements: the search question, the purpose justification, and the targeting limits."
+  },
+  "omegas": [
+    {
+      "id": "kernel_disagreement_location",
+      "question": "Where is the disagreement among the readings of Section 702 located: in whether a query is a search, in whether foreign-intelligence purpose justifies a warrantless search, or in how far the statute's targeting language limits collection?",
+      "resolution_mechanism": "A controlling Fourth Amendment holding on database queries of lawfully acquired content, plus comparison of the FISC's query opinions against magistrate-level probable cause practice.",
+      "impact": "If queries are not searches, this reading's warrant requirement never arises and the incidental_collection reading governs; if queries are searches, the next disagreement is whether foreign-intelligence purpose supplies an exception (incidental_collection) or not (this reading); the foreign_target_strict reading relocates the dispute to minimization rather than to the warrant.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Location of the disagreement among readings of kernel fisa_702_statutory_text (this story: constitutional_floor_reading)."
+    },
+    {
+      "id": "sibling_reading_structural_delta",
+      "question": "What changes structurally if a sibling reading is instantiated instead of this one?",
+      "resolution_mechanism": "Compare the compiled family stories: victim sets, exit options, and the pre-query standard each reading implies.",
+      "impact": "This reading puts the pre-query standard at individualized probable cause and makes collection legality irrelevant; the foreign_target_strict reading keeps collection as the pivot and relies on minimization; the incidental_collection reading removes the pre-query barrier for foreign-intelligence purposes. The victim set shifts from all U.S. persons in the corpus (this reading) to incidentally collected persons (strict reading) to almost none (incidental reading).",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Structural delta among the sibling readings of the Section 702 kernel."
+    },
+    {
+      "id": "standing_without_notice",
+      "question": "Can a person establish injury-in-fact to challenge a query without notice from the government?",
+      "resolution_mechanism": "Track how often query-derived material is disclosed under Rule 16 or CIPA, and whether courts accept probabilistic standing based on a person's communications with a targeted individual.",
+      "impact": "If standing is effectively unavailable, suppression is structural rather than contingent and the resistance metric overstates contestability; if standing is available, the arrangement must be defended in ordinary courts and the FISC's monopoly on review weakens.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether exclusion from judicial review is structural or contingent."
+    },
+    {
+      "id": "extraction_referent",
+      "question": "Should extractiveness be measured as the executive's forgone speed and secrecy under a warrant, or as the deprivation of individualized review borne by U.S. persons?",
+      "resolution_mechanism": "Separate the operational cost of a probable-cause process (query volume, approval latency) from the rights-deprivation (number of queries without individualized review, error rate from the 2019 Inspector General audit).",
+      "impact": "The compliance-cost measure gives the authored epsilon of 0.25; the rights-deprivation measure would give a substantially higher epsilon and push the classification toward snare. The reading's own premise supports the second measure, so the authored value is the conservative one.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "What the extractiveness refers to under this reading."
+    },
+    {
+      "id": "query_warrant_separability",
+      "question": "Is a warrant requirement for queries administratively separable from the collection program, or does individualized review destroy the query channel's intelligence value?",
+      "resolution_mechanism": "Compare FISC individualized-order throughput against U.S. person query volume, and examine whether the FBI's queries are few enough to be warranted or numerous enough that a warrant regime would be prohibitive.",
+      "impact": "If separable, the fixing cost falls toward cheap and the arrangement looks inertial (piton-like); if not separable, the coordination function and the extraction are bound together and the tangled rope claim strengthens.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether a pre-query warrant regime is operationally feasible."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "fisa_702_statutory_text__incidental_collection_reading",
+      "fisa_702_statutory_text__foreign_target_strict_reading"
+    ],
+    "dual_formulation_note": "The Section 702 kernel decomposes into three readings, each with its own epsilon and victim set: constitutional_floor_reading (queries are searches; warrant required; epsilon booked as executive compliance cost), foreign_target_strict_reading (statutory targeting limits plus minimization; epsilon from incidental collection), incidental_collection_reading (foreign-intelligence purpose justifies warrantless retention and query; lowest epsilon). They are linked because all three cite the same statutory text and each reading's legitimacy claim is used to defend or attack the others."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reference_frame": "fourth_amendment_warrant_default",
+    "drift_state": {
+      "moment": "post_carpenter_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "incidental_collection_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "foreign_target_strict_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "stored_content_query_is_a_fourth_amendment_search",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "foreign_intelligence_purpose_does_not_suspend_warrant_clause",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

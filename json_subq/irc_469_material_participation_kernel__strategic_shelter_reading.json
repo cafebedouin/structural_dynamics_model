@@ -1,0 +1,329 @@
+{
+  "header": {
+    "constraint_id": "irc_469_material_participation_kernel__strategic_shelter_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-04",
+    "status": "ACTIVE",
+    "story_uid": "220394ea-f256-4159-adc4-3bad9ba4243a"
+  },
+  "base_properties": {
+    "extractiveness": 0.6,
+    "suppression": 0.35,
+    "theater_ratio": 0.55,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.3,
+    "claimed_type": "tangled_rope",
+    "human_readable": "IRC Â§469 Material Participation Gateway (strategic shelter reading)",
+    "topic_domain": "tax law / real estate investment / regulatory interpretation",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "high_income_rental_investors",
+      "tax_planning_professionals"
+    ],
+    "victims": [
+      "general_tax_base_wage_earners",
+      "unadvised_small_landlords"
+    ]
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where is the disagreement between this reading and the strict-gatekeeper sibling located structurally?",
+      "resolution_mechanism": "Compare the two readings as separate constraints on the same kernel: the sibling narrows the qualifying population by raising the evidentiary bar for hours, while this reading keeps the population broad by accepting reconstructed records and grouping elections. Locate the divergence at Â§1.469-5T(f)(4) (reasonable means of proof) and at Â§1.469-4 (grouping).",
+      "impact": "If the sibling reading were adopted, measured extraction would fall for the sheltered class and rise as compliance cost for small landlords, and the beneficiary set would narrow to taxpayers who keep contemporaneous records.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer structure: this story is one reading of the Â§469 material participation kernel, and the disagreement is located at the evidentiary standard."
+    },
+    {
+      "id": "hour_evidence_verifiability",
+      "question": "What share of qualifying hours are contemporaneously recorded rather than reconstructed after the return is filed?",
+      "resolution_mechanism": "Audit samples plus published Tax Court opinions applying the reasonable-means standard; compare accepted and rejected logs across cases.",
+      "impact": "If most hours are reconstructed, the permissive reading rests on an evidentiary convention rather than on verified labor, and the strict reading's demand for verifiable substantial labor would reclassify many taxpayers.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether broad qualification is produced by real labor or by the standard of proof."
+    },
+    {
+      "id": "grouping_election_substance",
+      "question": "Do grouping elections change the economic substance of a taxpayer's activities or only their labels for participation purposes?",
+      "resolution_mechanism": "Compare pre- and post-grouping participation percentages against the underlying labor actually performed; examine whether grouping is ever used to manufacture participation that would not exist otherwise.",
+      "impact": "If grouping is purely nominal, the shelter is an artifact of regulatory permission rather than of genuine participation, and the strategic-shelter reading is strengthened against the gatekeeper reading.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether grouping elections reflect real activity boundaries or relabeling."
+    },
+    {
+      "id": "passive_loss_incidence",
+      "question": "Who ultimately bears the burden of the tax deferred or eliminated by passive loss deductions?",
+      "resolution_mechanism": "Distributional incidence analysis using revenue estimates: compare the rate classes of shelter users against those financing the deferred revenue, and track recapture on disposition.",
+      "impact": "If the burden falls on wage earners and future taxpayers, the extraction component of the tangled-rope classification is confirmed; if the deductions are largely recaptured on sale, the extraction is deferral rather than exclusion and Îµ should be revised downward.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the shelter is exclusion or deferral, and who pays for it."
+    }
+  ],
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.44
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.58
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.6
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.35
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.42
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.48
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.52
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.46
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.36
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.35
+    }
+  ],
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "commentary": {
+    "narrative_context": "IRC Â§469 disallows losses from passive activities against wages and portfolio income unless the taxpayer materially participates. The tests of Â§1.469-5T are satisfiable by several routes â 500 hours, 100 hours where no one else is more involved, 'substantially all' participation, aggregation of a spouse's hours â and the regulations accept 'reasonable means' of proof, including reconstructed logs. Grouping elections under Â§1.469-4 let a taxpayer set what the relevant activity is, and Â§469(c)(7) lets real estate professionals with 750 hours and more than half their services in real property treat rentals as non-passive. This story is the strategic-shelter reading of that kernel: the threshold is permissive, the qualifying population is broad, compliance friction is low, and the systematic consequence is passive loss deduction as a wealth-preservation mechanism. The sibling reading, the strict gatekeeper, would require verifiable substantial personal labor against a high documentation bar. Both readings are live positions held by different parties in an ongoing institutional dispute; the engine computes the divergence from structural data, not from the claim.",
+    "key_agents": [
+      "high_income_rental_investors: Primary beneficiary (powerful/mobile) â converts passive losses into deductions against active income",
+      "tax_planning_professionals: Secondary beneficiary (organized/mobile) â sells the documentation, elections, and defense",
+      "unadvised_small_landlords: Target (moderate/constrained) â bears compliance cost and suspended losses without the advisory capacity to clear the gateway",
+      "general_tax_base_wage_earners: Target (powerless/constrained) â bears the shifted burden and never encounters the tests directly",
+      "internal_revenue_service: Agenda setter and enforcer (institutional/constrained) â administers and examines",
+      "treasury_office_of_tax_policy: Agenda setter (institutional/constrained) â writes the tests and could narrow the evidentiary standard",
+      "congress_tax_committees: Agenda setter (institutional/constrained) â statutory author, the only seat that can change the architecture",
+      "article_i_tax_courts: Analytical observer (institutional/analytical) â adjudicates which reading prevails",
+      "limited_partners: Excluded (moderate/constrained) â statutorily presumed not to participate"
+    ],
+    "logic_rationale": "Extractiveness is authored at 0.60: the arrangement moves real value from the general revenue base to capital owners while retaining a genuine coordination core, since the passive/active boundary is not arbitrary. Suppression is 0.35: the enforcement apparatus is real (examinations, substantiation, the limited-partner presumption, the phased-out allowance) but thin relative to the planning surface, and the governed taxpayer's dominant experience is a documentation burden rather than an obstacle. Theater is 0.55: reconstructed hour logs, grouping elections that relabel, and 'substantially all' arguments are performative records of participation rather than measures of it. Accessibility collapse is 0.45: the rule is compulsory, but there are several structuring routes around it. Resistance is 0.30: the governed taxpayer mostly wants the constraint permissive, so sustained resistance comes from the Service and from courts. The interval 0â30 is a normalized span from the regulations' effective operation to the contemporary period, and every metric is authored on ONE shared six-point grid so no metric is sampled at a time point another metric omits. Extraction rises as planning technique matures while the suppressive requirement declines; the series endpoints equal the base_properties scalars.",
+    "perspectival_gap": "From the investor's seat the test is a checklist the advisory infrastructure satisfies; from the Service's seat the same test is an evidentiary standard it cannot verify without an examination; from the small landlord's seat it is a documentation wall; from the wage earner's seat it is invisible and yet borne; from the limited partner's seat it is a door that is closed by presumption rather than by fact. The engine computes these per-seat classifications from power, exit, and role; the authored claim does not adjudicate them.",
+    "directionality_logic": "Investors and the advisory industry are declared beneficiaries, so their directionality sits near the beneficiary end: the constraint subsidizes them. Wage earners and unadvised small landlords are declared victims, so their directionality sits toward the target end: they bear the shifted burden and the compliance cost. The Service, Treasury, Congress, and the courts administer rather than collect and sit nearer the symmetric middle; limited partners are excluded from the gateway rather than extracted from or subsidized by it. No directionality overrides are authored, because the beneficiary/victim declarations plus exit options already produce the correct ordering.",
+    "mandatrophy_analysis": "The founding function of Â§469 was to stop losses from passive ventures erasing wages. Under this reading the gateway meant to distinguish genuine participation from mere investment has become a document-production ritual: the tests can be satisfied by aggregation, election, and reconstruction rather than by verified labor. That is mandatrophy in the participation tests specifically. It is not a full piton classification, because the arrangement still coordinates something real (the passive/active boundary) and because beneficiaries profit enough to maintain it while the Service still enforces enough to keep it from becoming a nullity. Treating it as a pure snare would overstate extraction and miss the coordination still performed for wage earners; treating it as a pure rope would miss the asymmetric benefit. Tangled rope keeps both facts.",
+    "kernel_context": "Kernel: irc_469_material_participation_kernel. This story instantiates the strategic_shelter_reading: material participation as a permissive threshold achievable through aggressive hour-counting and grouping elections. Sibling: irc_469_material_participation_kernel__strict_gatekeeper_reading (material participation requires verifiable, substantial personal labor with a high documentation bar). The readings differ on the evidentiary standard of Â§1.469-5T(f)(4) and on whether grouping elections are substantive character choices or label manipulation; they are held by different parties in an ongoing dispute and neither eliminates the other."
+  },
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "irc_469_material_participation_kernel__strict_gatekeeper_reading"
+    ],
+    "dual_formulation_note": "This story and irc_469_material_participation_kernel__strict_gatekeeper_reading are two readings of one kernel (IRC Â§469 material participation). The permissive reading accepts reconstructed hours and grouping elections, producing broad qualification and low friction; the strict reading demands verifiable substantial labor, producing narrow qualification and high documentation cost. They are modeled as separate constraints with separate Îµ because the standing arrangement each describes differs, not because one arrangement is observed two ways."
+  },
+  "stakeholders": [
+    {
+      "name": "high_income_rental_investors",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Own rental real estate and other passive holdings, often through LLCs. They assemble hour logs, elect grouping, and where possible qualify as real estate professionals so that losses offset wages and portfolio income. The advisory infrastructure that produces the documentation sits inside their cost structure, and they can restructure holdings or shift investments if a position is challenged."
+    },
+    {
+      "name": "tax_planning_professionals",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "CPA and tax attorney firms that design participation documentation, grouping elections, cost segregation studies, and real estate professional elections. They collect fees for designing and defending positions whether or not the shelter is sustained, and their product is the evidentiary record itself."
+    },
+    {
+      "name": "unadvised_small_landlords",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Own one or two rental units and do the maintenance and management themselves. They lack contemporaneous records, entity structure, and advisory capacity, so their losses are suspended under the passive loss rules: the documentation burden is real while their access to the participation gateway is thin. The active-participation allowance phases out as income rises, and they cannot readily produce the logs an examination would demand."
+    },
+    {
+      "name": "general_tax_base_wage_earners",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Earn wages and salaries that are fully taxable. They finance the revenue deferred by passive loss deductions through higher effective rates or public borrowing, and they never encounter the participation tests directly. They are not represented in rulemaking except through diffuse electoral channels."
+    },
+    {
+      "name": "internal_revenue_service",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Examines returns and challenges participation claims, demands substantiation, and litigates the reasonable-means standard. Its capacity determines whether the permissive reading is actually policed. It administers the statute and collects nothing from the shelter."
+    },
+    {
+      "name": "treasury_office_of_tax_policy",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Drafts and revises the regulations defining the participation tests, grouping, and the real estate professional election. It could narrow the evidentiary standard without new legislation, but its rulemaking must survive comment, industry contest, and litigation."
+    },
+    {
+      "name": "congress_tax_committees",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Wrote the passive loss rules and could amend them. Members weigh the real estate lobby, revenue estimates, and the diffuse tax base; statutory change is the only route to altering the foundational architecture, and any change must be scored for revenue."
+    },
+    {
+      "name": "article_i_tax_courts",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Adjudicate whether reconstructed hours count, whether grouping was valid, and whether a real estate professional election is bona fide. Their opinions determine which reading prevails in practice, but they see only the cases the Service chooses to bring."
+    },
+    {
+      "name": "limited_partners",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Invest capital in partnerships but are statutorily presumed not to materially participate. They would argue their work is real, but the presumption keeps them outside the permissive gateway unless they fit an exception."
+    }
+  ],
+  "gain_flow": "high_income_rental_investors",
+  "fixing_cost": "prohibitive",
+  "six_questions": {
+    "coordination_function": "Defines a shared, administrable boundary between passive and active income so that losses from investments a taxpayer does not work in cannot indiscriminately offset wages, and defines what counts as working in an activity so taxpayer and Service can apply the same test.",
+    "transfer_function": "Moves tax liability: passive losses, including depreciation, are released against non-passive income for taxpayers who can document participation, while the deferred tax is carried by the general revenue base and recaptured, if at all, on disposition; advisory fees move from investors to tax professionals.",
+    "absent_voices": "Tenants whose rent funds the sheltered income, wage earners with no capital to shelter, limited partners statutorily presumed passive, and future taxpayers inheriting deferred depreciation. They are absent from the rulemaking conversation, which is organized around the advisory industry and real estate interests.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Removing the material participation gateway would restore broad loss offset against wages, reprice rental real estate on an after-tax basis, eliminate a large advisory practice area, and force Congress to reenact some limitation almost immediately. The rental housing market and the planning industry would both reorganize, so the world does not continue unchanged.",
+    "founding_problem": "Before 1986, investors deducted losses from passive ventures against salaries, so the income tax base paid for tax-driven rather than productive investment.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The Service and Congress attest that the problem is live and that the participation tests are the guardrail. The strategic-shelter reading is corroborated from outside the benefiting parties by revenue-estimate analysis of passive losses, published Tax Court opinions applying Â§1.469-5T(f)(4) to reconstructed logs, studies of the real estate professional election, and the Service's own compliance guidance. No party outside the beneficiary set attests that the permissive reading is a coordination success rather than a shelter."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "strict_gatekeeper_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "participation_threshold_is_administrative_not_labor_verifying",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "grouping_elections_are_substantive_character_choices",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ],
+    "reference_frame": "permissive_hours_based_threshold",
+    "drift_state": {
+      "moment": "contemporary_planning_maturity",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

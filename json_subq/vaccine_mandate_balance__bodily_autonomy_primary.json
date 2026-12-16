@@ -1,0 +1,538 @@
+{
+  "header": {
+    "constraint_id": "vaccine_mandate_balance__bodily_autonomy_primary",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "e5d9ba3f-5a13-436b-af2d-5b3a65e7dd2e"
+  },
+  "base_properties": {
+    "extractiveness": 0.8,
+    "suppression": 0.78,
+    "theater_ratio": 0.3,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Compulsory Medical Intervention Mandate (Bodily Autonomy Reading)",
+    "topic_domain": "public_health_ethics/constitutional_law/political_philosophy",
+    "requires_active_enforcement": true,
+    "accessibility_collapse": 0.6,
+    "resistance": 0.62,
+    "beneficiaries": [
+      "state_public_health_authorities",
+      "vaccine_manufacturers",
+      "immunocompromised_high_risk"
+    ],
+    "victims": [
+      "unvaccinated_coerced_individuals",
+      "children_subject_to_school_mandates"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "state_public_health_authorities",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Sets and enforces vaccination requirements as conditions of schooling, employment, and in some periods movement. Justifies the requirement by outbreak control and protection of the vulnerable. Receives compliance, purchasing authority, and expanded jurisdiction; answers to legislatures and courts."
+    },
+    {
+      "name": "mandated_institutional_employers",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Hospitals, school districts, and large employers translate state requirements into conditions of attendance or employment. They administer exemption requests they did not design, bear the staffing and liability consequences, and are themselves subject to the state's rules."
+    },
+    {
+      "name": "vaccine_manufacturers",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Supply the products that mandated demand purchases. They benefit commercially from a stable, predictable market and from liability protections, without administering the requirement. They can move investment between jurisdictions and do not answer for the compulsion their products carry."
+    },
+    {
+      "name": "immunocompromised_high_risk",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Depend on population immunity they cannot generate themselves, and benefit when transmission is reduced. Under this reading, others' refusal does not wrong them: accepting infection risk is part of living freely among people, so their vulnerability does not supply the warrant for coercing anyone. They have little influence over how the requirement is designed."
+    },
+    {
+      "name": "unvaccinated_coerced_individuals",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Adults who decline vaccination on grounds of bodily integrity, religious commitment, or medical history. They keep the legal right to refuse and lose schooling access, employment, and in some periods movement as a result. Exemption decisions are made by the same authorities that set the requirement, and their refusal is recorded as a risk factor."
+    },
+    {
+      "name": "children_subject_to_school_mandates",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Depend on adults and school systems for access. Decisions about their bodies are made by parents or guardians and can be overridden by the state. They cannot refuse on their own account and cannot leave the schooling system without exclusion."
+    },
+    {
+      "name": "medical_contraindication_patients",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Have documented contraindications and depend on exemption processes to avoid the requirement. Those processes are slow, discretionary, and rarely include them in the deliberation that defines the exemption categories. They would object to being counted as served by a requirement they cannot safely satisfy."
+    },
+    {
+      "name": "constitutional_courts",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Adjudicate challenges to the requirement under constitutional and statutory law. They weigh bodily integrity against state authority, receive evidence from all parties, and can narrow or sustain the requirement. They do not administer it."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Raises population immunity against a transmissible pathogen, reducing severe outcomes in people who cannot mount their own protection; solves a collective-action problem in which individually rational non-uptake underprovides a population-level good.",
+    "transfer_function": "Moves decisional authority over medical intervention from individuals to state and institutional authorities, and moves the material costs of refusal (employment, schooling, movement) onto the people who refuse; also directs public and private purchasing to vaccine manufacturers.",
+    "absent_voices": "People with contraindications, people without access to the mandated product, and children subject to decisions made for them are weakly represented in the deliberation that sets mandates; the unvaccinated whose refusal is grounded in bodily integrity appear as defendants and statistics rather than as participants. They would argue that a requirement enforced through livelihood and schooling is compulsion whatever it is called.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the requirement vanished overnight, school, hospital, and employer policies would re-open within weeks, exemption bureaucracies would dissolve, and vaccine purchasing would shift toward voluntary demand; public-health authorities would lose a primary enforcement lever and the immunization schedule would depend on persuasion alone. The rearrangement is institutional more than epidemiological.",
+    "founding_problem": "Prevent transmission of a severe pathogen to people who cannot protect themselves, at a point when voluntary uptake leaves population immunity below the level required to interrupt outbreaks.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "State public-health authorities and epidemiological models attest the problem is live for seasonal and novel outbreaks. Constitutional courts, civil-liberties organizations, and independent ethicists outside the benefiting set attest that improved treatment, prior immunity, strain evolution, and the availability of less restrictive measures have changed the problem the requirement was built for, leaving the compulsion machinery in place as the emergency warrant has weakened."
+  },
+  "gain_flow": "state_public_health_authorities",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.61
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.67
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.72
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.76
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.8
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.16
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.27
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.61
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.67
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.71
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.75
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.78
+    }
+  ],
+  "coercion_grid": {
+    "t0": 0,
+    "tn": 30,
+    "points": [
+      {
+        "metric": "accessibility_collapse",
+        "level": "individual",
+        "time_point": 0,
+        "value": 0.45
+      },
+      {
+        "metric": "accessibility_collapse",
+        "level": "organizational",
+        "time_point": 0,
+        "value": 0.4
+      },
+      {
+        "metric": "accessibility_collapse",
+        "level": "class",
+        "time_point": 0,
+        "value": 0.35
+      },
+      {
+        "metric": "accessibility_collapse",
+        "level": "structural",
+        "time_point": 0,
+        "value": 0.3
+      },
+      {
+        "metric": "accessibility_collapse",
+        "level": "individual",
+        "time_point": 30,
+        "value": 0.65
+      },
+      {
+        "metric": "accessibility_collapse",
+        "level": "organizational",
+        "time_point": 30,
+        "value": 0.7
+      },
+      {
+        "metric": "accessibility_collapse",
+        "level": "class",
+        "time_point": 30,
+        "value": 0.6
+      },
+      {
+        "metric": "accessibility_collapse",
+        "level": "structural",
+        "time_point": 30,
+        "value": 0.55
+      },
+      {
+        "metric": "stakes_inflation",
+        "level": "individual",
+        "time_point": 0,
+        "value": 0.35
+      },
+      {
+        "metric": "stakes_inflation",
+        "level": "organizational",
+        "time_point": 0,
+        "value": 0.45
+      },
+      {
+        "metric": "stakes_inflation",
+        "level": "class",
+        "time_point": 0,
+        "value": 0.4
+      },
+      {
+        "metric": "stakes_inflation",
+        "level": "structural",
+        "time_point": 0,
+        "value": 0.3
+      },
+      {
+        "metric": "stakes_inflation",
+        "level": "individual",
+        "time_point": 30,
+        "value": 0.7
+      },
+      {
+        "metric": "stakes_inflation",
+        "level": "organizational",
+        "time_point": 30,
+        "value": 0.65
+      },
+      {
+        "metric": "stakes_inflation",
+        "level": "class",
+        "time_point": 30,
+        "value": 0.75
+      },
+      {
+        "metric": "stakes_inflation",
+        "level": "structural",
+        "time_point": 30,
+        "value": 0.5
+      },
+      {
+        "metric": "suppression",
+        "level": "individual",
+        "time_point": 0,
+        "value": 0.45
+      },
+      {
+        "metric": "suppression",
+        "level": "organizational",
+        "time_point": 0,
+        "value": 0.4
+      },
+      {
+        "metric": "suppression",
+        "level": "class",
+        "time_point": 0,
+        "value": 0.35
+      },
+      {
+        "metric": "suppression",
+        "level": "structural",
+        "time_point": 0,
+        "value": 0.3
+      },
+      {
+        "metric": "suppression",
+        "level": "individual",
+        "time_point": 30,
+        "value": 0.82
+      },
+      {
+        "metric": "suppression",
+        "level": "organizational",
+        "time_point": 30,
+        "value": 0.74
+      },
+      {
+        "metric": "suppression",
+        "level": "class",
+        "time_point": 30,
+        "value": 0.78
+      },
+      {
+        "metric": "suppression",
+        "level": "structural",
+        "time_point": 30,
+        "value": 0.6
+      },
+      {
+        "metric": "resistance",
+        "level": "individual",
+        "time_point": 0,
+        "value": 0.28
+      },
+      {
+        "metric": "resistance",
+        "level": "organizational",
+        "time_point": 0,
+        "value": 0.18
+      },
+      {
+        "metric": "resistance",
+        "level": "class",
+        "time_point": 0,
+        "value": 0.32
+      },
+      {
+        "metric": "resistance",
+        "level": "structural",
+        "time_point": 0,
+        "value": 0.12
+      },
+      {
+        "metric": "resistance",
+        "level": "individual",
+        "time_point": 30,
+        "value": 0.68
+      },
+      {
+        "metric": "resistance",
+        "level": "organizational",
+        "time_point": 30,
+        "value": 0.52
+      },
+      {
+        "metric": "resistance",
+        "level": "class",
+        "time_point": 30,
+        "value": 0.78
+      },
+      {
+        "metric": "resistance",
+        "level": "structural",
+        "time_point": 30,
+        "value": 0.38
+      }
+    ]
+  },
+  "commentary": {
+    "narrative_context": "This story is the bodily_autonomy_primary reading of the vaccine_mandate_balance kernel: individual consent is inviolable, and the state may not compel medical intervention regardless of collective benefit. The standing arrangement under contest is the legal mandate apparatus that conditions schooling, employment, and in some periods movement on vaccination. Following the epsilon-invariance rule, the referent for extractiveness is that standing arrangement as this reading sees it, not the voluntary regime the reading would put in its place. Sibling readings are public_health_primary (collective protection supersedes consent when voluntary compliance fails to protect vulnerable people from lethal exposure) and proportionality_reading (mandates permissible only when severity, transmission risk, and vaccine safety meet strict thresholds, with robust exemptions). The readings share one referent but not one epsilon: this reading counts the coerced as the harmed set and registers high extraction from the compulsion mechanisms; public_health_primary counts the exposed as the harmed set and would register extraction near the coordination floor; proportionality_reading makes extraction conditional on the threshold findings. The immunocompromised-exposed are deliberately NOT in this reading's harmed set: risk acceptance is treated as inherent to liberty, so exposure is a shared condition of free association rather than an imposition that grounds coercion.",
+    "key_agents": [
+      "state_public_health_authorities: agenda setter and beneficiary (institutional/constrained) â sets and enforces the requirement",
+      "mandated_institutional_employers: secondary agenda setter (organized/constrained) â translates the requirement into conditions of work and schooling",
+      "vaccine_manufacturers: beneficiary (powerful/mobile) â receives mandated demand without administering the rule",
+      "immunocompromised_high_risk: beneficiary, not harmed party under this reading (moderate/constrained) â protected by others' immunity, powerless over the rule's design",
+      "unvaccinated_coerced_individuals: primary target (powerless/constrained) â bears the material penalties of refusal",
+      "children_subject_to_school_mandates: secondary target (powerless/trapped) â no standing, no exit from schooling",
+      "medical_contraindication_patients: excluded (powerless/constrained) â depends on exemption processes they do not shape",
+      "constitutional_courts: analytical observer (institutional/analytical) â adjudicates the requirement's limits"
+    ],
+    "logic_rationale": "Metrics are authored for the standing mandate arrangement as this reading sees it. Extractiveness is high (0.80) because the requirement reaches the body itself and attaches material penalties to refusal; nothing is taken in exchange that the refusing person asked for. Suppression is high (0.78) because enforcement runs through institutions people cannot avoid (schools, employers, hospitals) and exemption is granted by the same authority that imposes the rule; the suppression series tracks the enforcement machinery maturing from emergency orders into standing administrative practice. Theater is moderate (0.30): safety review and consultation do real work, but the exemption process and the language of voluntary consent carry a growing share of the enforcement burden. Accessibility collapse (0.60) is moderate rather than total: a person can refuse and accept exclusion, litigate, or move, but each alternative costs schooling, livelihood, or care. Resistance (0.62) is substantial and organized. The claimed type is tangled_rope: the arrangement genuinely coordinates protection of people who cannot protect themselves, and it genuinely extracts from the people it compels. The claim is authored independently of the metrics; if the extraction reading is right the engine will find it, and if the coordination reading is right it will find that instead. The leveled coercion grid is authored because compulsion in this domain is level-resolved: the individual faces the sharpest direct pressure, the organizational seats administer it, the unvaccinated as a class face coordinated exclusion, and the structural level carries the legal authority that makes the rest operate.",
+    "perspectival_gap": "Seats diverge structurally. The state authority sets the rule and collects compliance; from that seat the arrangement looks like ordinary public administration. A person who declines stands inside the same rule as its object, with exemption decisions made by the authority that imposed the requirement; from that seat the arrangement is a condition on livelihood and schooling. The immunocompromised beneficiary receives protection and has no power over the rule's design. The manufacturer receives revenue and can leave. The courts see the whole structure but only in the adversarial shape the parties bring. The engine computes each seat's type from power, exit, and directionality rather than from this prose.",
+    "directionality_logic": "Beneficiaries are declared where the arrangement's operation flows to an agent: the state (compliance and jurisdiction), manufacturers (mandated demand), and the immunocompromised (protection). Each derives toward the beneficiary end, with manufacturers lowest because they are mobile and do not administer the rule. The coerced are the target set: constrained exit for adults (refuse and lose access), trapped for children (no standing and no exit from schooling). Both derive near the target end. The immunocompromised are beneficiaries without being extractors, so no override is needed to move them; the derivation from beneficiary status alone is correct under this reading, which is precisely why the reading refuses to treat exposure as a claim. No overrides are authored because the beneficiary/harmed declarations already carry the true structural relationships.",
+    "mandatrophy_analysis": "The founding problem is contested rather than dead: the pathogen still circulates, but treatment, prior immunity, strain evolution, and less restrictive alternatives have changed what the requirement is doing. Classifying the arrangement as tangled_rope prevents two errors. Treating it as pure coordination would hide the compulsion of people whose refusal costs them schooling and work. Treating it as pure extraction would hide the real protection delivered to people who cannot mount their own immunity. The R5 mismatch check reads only the pair (founding_problem_status, disappearance_verdict): contested plus world_rearranges will not fire a zombie flag, but the drift state records the unacknowledged gap between the consent reference frame and current practice.",
+    "kernel_context": "One reading of the vaccine_mandate_balance kernel. This story instantiates bodily_autonomy_primary: consent is a precondition of medical intervention and collective benefit cannot supply the warrant for compulsion. Sibling readings: public_health_primary (collective protection supersedes consent when voluntary compliance fails) and proportionality_reading (mandates only under strict severity, transmission, and safety thresholds with robust exemptions). The readings share the standing arrangement as referent and differ in harmed set and extractiveness."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_contest",
+      "question": "This constraint is one reading of the vaccine_mandate_balance kernel: does the standing mandate arrangement warrant compulsion when collective protection is at stake, and where exactly does the disagreement with the public_health_primary and proportionality_reading siblings lie?",
+      "resolution_mechanism": "Compare the sibling readings side by side: the same standing arrangement is re-read with a different referent for the harmed set (the coerced versus the exposed) and a different epsilon. Resolution is by which reading's structural account survives constitutional and ethical scrutiny, not by a single measurement.",
+      "impact": "If the public_health_primary reading is adopted, the unvaccinated-exposed rather than the unvaccinated-coerced populate the harmed set and extractiveness falls toward the coordination floor; if the proportionality_reading is adopted, extractiveness is conditional on disease severity and product safety and the mandate's extraction is capped by a least-restrictive-means test. This story authors 0.80 for the standing arrangement as the bodily-autonomy reading sees it.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Kernel contest: which reading of the mandate arrangement fixes the harmed set and the extraction value."
+    },
+    {
+      "id": "coercion_threshold_definition",
+      "question": "What counts as compulsion: a fine, exclusion from schooling or employment, or physical administration? Is a mandate voluntary when refusal is legally permitted but materially punished?",
+      "resolution_mechanism": "Legal analysis of the penalty structure plus empirical study of uptake attributable to each mechanism (fine, exclusion, requirement-with-exemption).",
+      "impact": "If exclusion from livelihood is compulsion, the whole mandate apparatus falls under the coercion analysis and the authored extraction stands; if only physical administration is compulsion, most mandates are non-coercive and extraction collapses toward the coordination floor.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether material penalties count as compulsion."
+    },
+    {
+      "id": "risk_acceptance_vs_exposure_duty",
+      "question": "Does accepting the risk of infection belong to liberty, so that the exposed are not wronged by the unvaccinated, or does avoidable exposure create a duty that grounds coercion?",
+      "resolution_mechanism": "Normative analysis of the difference between imposing risk and imposing harm, plus legal comparison across jurisdictions that treat bodily integrity as absolute versus defeasible.",
+      "impact": "If exposure creates a duty, the immunocompromised-exposed enter the harmed set and the public_health_primary reading gains structural support; if risk acceptance is inherent to liberty, they remain beneficiaries only and this reading's harmed set stands.",
+      "confidence": "low",
+      "type_class": "preference",
+      "description": "Whether the exposed are wronged by refusal or bearers of a shared risk."
+    },
+    {
+      "id": "marginal_uptake_effect",
+      "question": "How much observed uptake is attributable to the mandate rather than to voluntary demand, access, and social norms?",
+      "resolution_mechanism": "Natural experiments from jurisdictions that removed or suspended mandates, compared with matched voluntary-uptake periods.",
+      "impact": "If marginal uptake is small, the coordination function is thin and the measured extraction is nearly pure compulsion; if it is large, part of the extraction is the price of a real coordination good.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the mandate adds uptake beyond voluntary demand."
+    },
+    {
+      "id": "grid_level_judgment_uncertainty",
+      "question": "How reliable are the level-resolved coercion judgments in the grid, particularly the class-level values, which rest on inference about how similarly positioned people experience exclusion rather than on direct observation?",
+      "resolution_mechanism": "Survey and administrative data on the material consequences of refusal by level (individual, employer, class, legal structure), compared against the authored grid.",
+      "impact": "If class-level suppression is lower than authored, the arrangement looks more like administratively administered individual burden; if higher, the class-coordination of penalties is the dominant mechanism and the structural reading strengthens.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Uncertainty in the level-resolved coercion grid values."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "public_health_primary",
+      "proportionality_reading"
+    ],
+    "dual_formulation_note": "vaccine_mandate_balance decomposes into three readings sharing one referent (the standing mandate arrangement): bodily_autonomy_primary (this story), public_health_primary, and proportionality_reading. They are not one constraint viewed from three angles: their harmed sets and extraction values differ. This story reads the arrangement as coercive extraction of bodily decisional authority (0.80); public_health_primary reads the same arrangement as coordination protecting the exposed (extraction near the floor); proportionality_reading reads it as conditionally extractive, capped by strict scrutiny and robust exemptions."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "public_health_primary",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "proportionality_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "informed_consent_is_precondition",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "collective_benefit_insufficient_for_compulsion",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "exposure_risk_not_actionable_harm",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      }
+    ],
+    "reference_frame": "informed_consent_precondition",
+    "drift_state": {
+      "moment": "post_emergency_mandate_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

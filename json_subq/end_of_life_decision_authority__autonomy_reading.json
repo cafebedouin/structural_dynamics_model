@@ -1,0 +1,325 @@
+{
+  "header": {
+    "constraint_id": "end_of_life_decision_authority__autonomy_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-15",
+    "status": "ACTIVE",
+    "story_uid": "ff235a1f-7993-4c87-a7ca-050ac9864e1f"
+  },
+  "base_properties": {
+    "extractiveness": 0.66,
+    "suppression": 0.58,
+    "theater_ratio": 0.42,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.48,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Sovereign Authority Over One's Own Death (Autonomy Reading)",
+    "topic_domain": "medical ethics / bioethics / end-of-life policy",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "attending_clinicians",
+      "healthcare_institutions",
+      "conscience_objecting_providers"
+    ],
+    "victims": [
+      "suffering_patients_denied_access",
+      "family_caregivers"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "suffering_patients_denied_access",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Competent adults with a terminal diagnosis or irremediable suffering who ask for help hastening death and cannot obtain it: outside a permissive jurisdiction, without a participating provider, judged to lack capacity, or dead before a waiting period ends. They bear the suffering of the interval plus the costs of travel, secrecy, or an unaided attempt. Their exits are to endure, stop eating and drinking, travel, or act outside the law."
+    },
+    {
+      "name": "family_caregivers",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Partners and adult children who provide care through the final illness, watch the suffering the request was meant to end, and absorb the practical work of finding providers and institutions. The arrangement gives them no authority and exposes them to investigation if they assist. Their exit is limited by the relationship itself."
+    },
+    {
+      "name": "attending_clinicians",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Physicians and advanced practice clinicians who certify prognosis, judge capacity, counsel patients, and decide whether to write the prescription. Their judgment opens or closes access; participation brings legal protection and professional standing, and objection lets them decline while the patient must find someone else. They carry liability exposure, documentation burden, and moral risk."
+    },
+    {
+      "name": "healthcare_institutions",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Hospitals, hospices, and health systems whose policies decide whether aid in dying is offered on their premises. They can prohibit participation outright and define the administrative process; the arrangement spares them the patient's suffering while entrenching their control over access. Opting out costs them nothing."
+    },
+    {
+      "name": "conscience_objecting_providers",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Clinicians, pharmacists, and religiously affiliated facilities that refuse to participate on moral grounds. They keep their standing and their moral satisfaction while the patient absorbs the delay and the search for another provider; where no duty to refer exists, refusal costs them nothing."
+    },
+    {
+      "name": "state_regulatory_authorities",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Legislatures, medical boards, and courts that write eligibility criteria, capacity standards, waiting periods, and reporting rules. They set the terms patients and clinicians act under and can tighten or loosen them, while facing organized pressure from both directions."
+    },
+    {
+      "name": "patients_lacking_decisional_capacity",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "People who cannot speak in the process because of dementia, delirium, or injury, and whose end-of-life wishes are carried by advance directives, surrogates, and clinicians. Their own account of their suffering has no seat at the table, and they cannot exit the process that decides for them."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Adjudicates irreversible, high-stakes decisions at the end of life: establishing who is competent, whether a request is voluntary and informed, what the prognosis is, and providing a lawful process and legal protection for patients and the clinicians who act with them.",
+    "transfer_function": "Moves decisional authority over the timing of death between patients, clinicians, institutions, and the state, and with it the suffering of the interval, the liability exposure, and the professional and institutional standing that comes from controlling access.",
+    "absent_voices": "The excluded seat is held by patients lacking decisional capacity: they would object to decisions made in their name but cannot enter the conversation. Also unrepresented in the clinical encounter are dying people in jurisdictions where the practice remains criminal and patients without a participating provider; they bear the same suffering without any legal channel.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the authority structure vanished overnight, decisions would not stop; they would migrate to informal channels such as family discretion, terminal sedation, stopping food and fluids, or undisclosed hastening. Legal protections for patients and clinicians would disappear and the risk of both unauthorized killing and untreated suffering would rise, so the world would rearrange rather than stay the same.",
+    "founding_problem": "Dying patients had no recognized authority to shape the timing and manner of their deaths, and clinicians had no lawful path to honor a competent request to hasten death; decisions were made informally by families and doctors while patients bore the consequences.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Patient and family testimony, litigation records, and hospice clinicians outside the gatekeeping institutions attest that the founding problem persists as denial and delay. Administering institutions and medical boards attest that it has been addressed by palliative care and by the safeguards they operate. No beneficiary party corroborates the persistence claim."
+  },
+  "gain_flow": "healthcare_institutions",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.82
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 5,
+      "value": 0.78
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.74
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.72
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.7
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 25,
+      "value": 0.68
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.66
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 5,
+      "value": 0.32
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.35
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.37
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.4
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 25,
+      "value": 0.41
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.88
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 5,
+      "value": 0.82
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.75
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 15,
+      "value": 0.7
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.65
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 25,
+      "value": 0.62
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.58
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This constraint is the autonomy reading of end-of-life decision authority: the competent person is the sovereign over the timing and manner of death, and the legal-medical apparatus is judged by whether it serves or obstructs that sovereignty. The apparatus is real and consequential: statutes set eligibility, clinicians certify prognosis and capacity, institutions decide whether to participate, and objecting providers may refuse. From this seat the costs of protection fall on the dying, whose remaining life is consumed by waiting periods and assessments while authority, liability protection, and standing accrue to those who administer the process. The victim set is therefore populated by people whose suffering is prolonged when access is denied or delayed, and healthcare professionals appear as facilitators whose gatekeeping is a structural inheritance rather than a moral office. The risk of abuse is treated as a regulatory problem borne outside the patient rather than as a reason to withhold the patient's authority.",
+    "key_agents": [
+      "suffering_patients_denied_access: primary target (powerless/trapped) - bears prolonged suffering while awaiting, searching, or being denied access",
+      "family_caregivers: secondary target (moderate/constrained) - carries care work and witness; no authority, exposure if they assist",
+      "attending_clinicians: gatekeeper and beneficiary (organized/constrained) - certifies eligibility; holds legal protection and professional standing",
+      "healthcare_institutions: institutional agenda setter and beneficiary (institutional/mobile) - sets participation policy, can veto access, captures authority",
+      "conscience_objecting_providers: beneficiary (organized/mobile) - may refuse at no cost while the patient absorbs the delay",
+      "state_regulatory_authorities: agenda setter (institutional/constrained) - writes eligibility, capacity, and reporting rules",
+      "patients_lacking_decisional_capacity: excluded (powerless/trapped) - cannot speak; surrogates and clinicians decide"
+    ],
+    "logic_rationale": "The metrics are authored independently of the tangled_rope claim. Extractiveness is high (0.66) because the costs of protection are transferred to the dying: waiting periods consume the patient's remaining life, capacity judgments can override stated wishes, prognosis limits exclude whole classes of suffering, and institutional vetoes can close access entirely. It is not near 1.0 because lawful access is real and expanding. Suppression (0.58) reflects criminal prohibition in many jurisdictions, the absence of any duty to provide or refer, and the practical scarcity of participating providers; it sits below a total ban because treatment refusal and stopping food and fluids remain available exits. Theater (0.42) is the share of safeguard activity with weak evidence of detecting coercion while still consuming the patient's time. Accessibility collapse (0.45) and resistance (0.48) reflect that alternatives persist at a cost and that patients, families, and litigants actively push back. The temporal series runs on one shared grid: every metric is authored at every point, and the final values match the base properties. The cs_structure records this reading's diagnosis that the authority adjudicating the kernel is extraction-grounded: the apparatus preserves its interpretive role by absorbing autonomy claims into procedural safeguards, with clinicians, ethics committees, and courts forming the interpretation layer that keeps the kernel from appearing to be revised.",
+    "directionality_logic": "The patient seat is the full target: it pays the suffering of the interval, has trapped exits, and receives no authority from the process. Family caregivers are secondary targets: they pay care work and witness with constrained exit. Attending clinicians are mixed: gatekeeping authority and legal protection on the beneficiary side, liability and moral burden on the payer side, which the constrained exit encodes. Healthcare institutions and conscience-objecting providers sit near the beneficiary end: they collect authority, standing, or moral satisfaction without bearing the patient's cost. State regulators are agenda setters who neither pay the suffering nor capture its gains; their d is near symmetric.",
+    "perspectival_gap": "From the patient seat the same statute reads as enforced denial: a rule that consumes the remaining life and closes exits. From the institution seat it reads as ordinary governance: a policy that limits liability and protects vulnerable people. From the clinician seat it is a liability and moral dilemma managed by protocol. The seats stand in opposite relationships to the same transfer, so the engine should compute divergent types from the same structural data; the authored claim does not adjudicate between them.",
+    "mandatrophy_analysis": "The founding problem is no lawful authority for the dying. In permissive jurisdictions it is partly solved while the apparatus persists and thickens; elsewhere it is untouched. Declaring the status contested is the honest position: the parties dispute whether the remaining restrictions are the solution or the continuation of the problem. If the founding problem were ever declared dead while the world still rearranges around the constraint, that combination is the signature of an apparatus surviving its mandate, and the R5 mismatch check exists to catch it. The tangled_rope claim keeps the genuine coordination in view and prevents the analysis from collapsing into pure-extraction labeling; the extraction and suppression metrics prevent it from collapsing into pure-coordination labeling.",
+    "kernel_context": "This constraint is the autonomy reading of the contested kernel end_of_life_decision_authority. It holds that the competent individual is sovereign over the timing of death. Sibling readings, not generated here, are sanctity_reading, which locates value in life independent of will, and vulnerability_protection_reading, which distributes authority across institutional checkpoints to prevent both denial and coercion."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_locus_autonomy",
+      "question": "This constraint is the autonomy reading of kernel end_of_life_decision_authority: where is the disagreement with the sibling readings located, and what would they change structurally? The sanctity reading relocates the protected interest from the patient's will to life itself, which would remove suffering-prolonged patients from the victim set and cast professionals as moral gatekeepers rather than facilitators. The vulnerability-protection reading distributes authority across institutional checkpoints, which would make those checkpoints protections rather than extractors and keep the patient's will as one input among several.",
+      "resolution_mechanism": "Compare the three readings' stories on the same kernel: their beneficiary and victim sets, their authority_grounding, and the roles assigned to clinicians and institutions.",
+      "impact": "If the kernel is best read as a locus of will, the standing arrangement's gatekeeping is extraction; if best read as a locus of life's intrinsic value, the same gates are duties; if best read as distributed protection, the gates are coordination. The classification of the same legal apparatus flips across readings.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Where the autonomy reading locates the kernel disagreement and what sibling readings would change structurally."
+    },
+    {
+      "id": "capacity_assessment_neutrality",
+      "question": "Do capacity and prognosis assessments function as neutral safeguards, or do they override competent patients' stated wishes?",
+      "resolution_mechanism": "Prospective concordance studies between standardized capacity instruments and treating-clinician judgments, disaggregated by depression, demoralization, and disability status.",
+      "impact": "If assessments systematically override competence, the arrangement's extraction is higher than its defenders claim, the theater ratio rises, and the victim set expands to patients judged incapacitated.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether capacity gates protect or override the patient's will."
+    },
+    {
+      "id": "coercion_prevalence",
+      "question": "How common is coercion or family pressure behind requests for hastened death?",
+      "resolution_mechanism": "Post-hoc confidential case review in permissive jurisdictions, with family interviews and financial-abuse screening.",
+      "impact": "If coercion is rare, the justification for the gates weakens and the extraction reading strengthens; if it is common, the gates are load-bearing coordination and externalizing the risk to regulatory monitoring is unsafe.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "The empirical base of the protection-versus-extraction dispute."
+    },
+    {
+      "id": "slippery_slope_risk_bearing",
+      "question": "Who bears the risk that eligibility expands beyond competent, terminally ill adults?",
+      "resolution_mechanism": "Longitudinal review of statutory eligibility changes and of non-terminal cases across jurisdictions, compared against the autonomy reading's externalized monitoring model.",
+      "impact": "If expansion is documented, the claim that the risk is externalized to regulatory processes fails and the arrangement shifts toward a snare for vulnerable classes; if expansion is not documented, the protection gates look more like theater.",
+      "confidence": "low",
+      "type_class": "preference",
+      "description": "Whether slippery-slope risk is borne by the patient, the regulatory process, or vulnerable classes."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reference_frame": "sovereign_self_determination_over_death",
+    "drift_state": {
+      "moment": "contemporary_medicalized_dying",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "sanctity_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "vulnerability_protection_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "competent_person_sovereign_over_timing_of_death",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "protective_gates_must_justify_the_suffering_they_impose",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

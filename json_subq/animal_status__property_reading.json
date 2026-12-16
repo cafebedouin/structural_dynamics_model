@@ -1,0 +1,322 @@
+{
+  "header": {
+    "constraint_id": "animal_status__property_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-12",
+    "status": "ACTIVE",
+    "story_uid": "205a6ad7-65b8-4e9a-ba70-4be4c023d18c"
+  },
+  "base_properties": {
+    "extractiveness": 0.05,
+    "suppression": 0.2,
+    "theater_ratio": 0.22,
+    "accessibility_collapse": 0.3,
+    "resistance": 0.3,
+    "claimed_type": "rope",
+    "human_readable": "Animal Status as Property: Legal Objecthood Without Independent Standing",
+    "topic_domain": "ethics/legal/political-economy",
+    "beneficiaries": [
+      "livestock_and_production_operators",
+      "companion_animal_households"
+    ]
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.03
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 5,
+      "value": 0.03
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.04
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.04
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.04
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 25,
+      "value": 0.05
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.05
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.15
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 5,
+      "value": 0.16
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.17
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 25,
+      "value": 0.21
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.22
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.08
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 5,
+      "value": 0.1
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.12
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 15,
+      "value": 0.14
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.16
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 25,
+      "value": 0.18
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.2
+    }
+  ],
+  "stakeholders": [
+    {
+      "name": "livestock_and_production_operators",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Hold title to large numbers of animals used for food, fiber, and byproducts. Title gives them the right to possess, breed, move, sell, and slaughter, bounded by statutory minimums on housing, transport, and killing methods. They carry the compliance cost of those minimums and the inspection burden that comes with them. Leaving the activity means writing off specialized capital, so they mostly stay and absorb the rules rather than exit."
+    },
+    {
+      "name": "companion_animal_households",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "local",
+      "situation": "Hold title to animals kept for companionship. They receive affection and take on daily care duties, plus vaccination, licensing, and anti-cruelty requirements. In a divorce or dispute the animal is distributed along with the rest of the property; the household can rehome, but the animal cannot leave with a claim of its own. Exit is genuinely available: they can simply choose not to keep animals."
+    },
+    {
+      "name": "animal_welfare_regulators",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Administer the cruelty statutes: write standards, license premises, inspect, seize, and prosecute. Their authority runs against owners, not for animals; the statutory mandate is written as a limit on human conduct, and an animal's condition enters the file as evidence of that conduct. Budget, statutory text, and political direction bound what they can actually enforce."
+    },
+    {
+      "name": "civil_courts",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Adjudicate disputes between humans over animals: title, sale, injury to a kept animal, liability when an animal damages a third party, and in some systems custody in family proceedings. They hear no testimony from animals and weigh an animal's interest only insofar as it bears on a human's duty or on property value."
+    },
+    {
+      "name": "animals_as_legal_objects",
+      "role": "excluded",
+      "agent": false,
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Are the thing owned. They cannot bring or join a claim, hold property, or assert an interest a court must weigh on its own account. Their condition reaches the legal record through the owner's conduct and the regulator's findings. Whatever they would say is not part of the proceeding."
+    },
+    {
+      "name": "animal_advocacy_organizations",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Argue that animals should hold rights, or at least interests courts must weigh. They lobby, publish, campaign around welfare standards, and litigate where they can, though standing is usually denied when they sue on an animal's behalf. They can move the statutory minimums but not the objecthood that makes those minimums the only route in."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Assigns control over animals that can be possessed, moved, used, and injured, so that humans do not compete over them; and sets a statutory floor on the manner of use so that owners do not impose unlimited costs on public sensibility, on neighbours, or on each other.",
+    "transfer_function": "Moves title and use value over animals to the humans who hold them, and moves the income from animal use to title holders; in the other direction it moves compliance costs onto owners as welfare duties, and moves compensation from owners to third parties when an animal damages person or property.",
+    "absent_voices": "The animals. They are not parties and cannot be heard as themselves; their condition appears only through owners' accounts, regulators' findings, and advocates' claims made on their behalf. Advocacy organizations are the nearest human proxy and they lack standing in most systems.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If animal property disappeared overnight, livestock and byproduct supply chains, companion households, veterinary practice, research protocols, and the welfare statutes that attach to ownership would all have to be rebuilt on some other allocation rule; the statutes that regulate use would lose their addressee. The allocation function is real even though its costs fall on entities this reading does not count.",
+    "founding_problem": "Animals are mobile, useful, possessable, and can be harmed. Without a rule assigning control, humans would compete for them, no one could invest in keeping them, and no one would be answerable for their treatment.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Legal-historical scholarship outside the benefiting parties attests that animal rules descend from general possession and property doctrine rather than from any animal-specific policy, and veterinary and shelter practitioners attest the care-investment function. Animal-law scholars and advocacy organizations dispute the framing, arguing that ownership created the competition it claims to solve. The title-holding parties are the least reliable witnesses to the founding problem's status."
+  },
+  "gain_flow": "livestock_and_production_operators",
+  "fixing_cost": "prohibitive",
+  "omegas": [
+    {
+      "id": "reading_location_standing_of_the_animal",
+      "question": "Where does the disagreement between the property, welfare, and abolitionist readings of animal_status actually sit?",
+      "resolution_mechanism": "Structural comparison of the three readings' party sets: the property reading counts no animal as a party, the welfare reading admits animal interests as a constraint on use, the abolitionist reading makes animals the primary rights-bearing party.",
+      "impact": "If the disagreement were only about enforcement intensity, the readings would collapse into one constraint with different metrics. Because it is about who counts as a party, they are structurally distinct constraints with different epsilon for the same referent.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Whether the kernel disagreement is about standing or about enforcement intensity."
+    },
+    {
+      "id": "naturalness_of_object_status",
+      "question": "Is animals-as-legal-objects a structural feature of the moral order, or a constructed legal convention that benefits title holders?",
+      "resolution_mechanism": "Comparative legal study of jurisdictions that have replaced property status with guardianship or sentience-based models, asking whether the allocation functions performed differ in kind or only in form.",
+      "impact": "If constructed, the near-zero extractiveness measures this reading's frame rather than the arrangement's operation, and a false-summit critique of the objecthood claim applies.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether objecthood is natural or constructed-and-benefiting."
+    },
+    {
+      "id": "invisible_cost_bearers",
+      "question": "Do the arrangement's costs fall on entities this reading excludes from the victim set?",
+      "resolution_mechanism": "Independent welfare-science measures of animal morbidity under standard confinement, transport, and killing practices, compared against this reading's zero animal victim count.",
+      "impact": "If substantial, the same referent arrangement classifies as extraction under the abolitionist reading while remaining near-zero here; the divergence isolates the role of standing in classification rather than the role of facts.",
+      "confidence": "high",
+      "type_class": "empirical",
+      "description": "Whether uncounted parties bear the arrangement's costs."
+    },
+    {
+      "id": "welfare_statute_functionality",
+      "question": "Do welfare statutes functionally constrain animal use, or are they largely expressive?",
+      "resolution_mechanism": "Enforcement data: inspection rates, prosecution rates, and penalties relative to the value of the regulated activity.",
+      "impact": "If largely expressive, the theater ratio rises and the 'except by welfare statutes' clause is closer to performance than to a real limit on ownership.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the welfare exception actually binds."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This story is one reading of the animal_status kernel: the property reading, in which animals are legal objects with no independent moral standing and human ownership is unrestricted except by welfare statutes. The constraint it instantiates is the standing legal arrangement by which animals are owned, transferred, and used, with cruelty statutes operating as human-directed limits on the manner of use. The referent for extractiveness is that standing arrangement, assessed by this reading's own lights: because the reading locates all moral interest on the human side, the arrangement extracts almost nothing from the parties it recognizes (about 0.05), and its costs fall on entities the reading does not count as parties. Sibling readings of the same kernel (welfare_reading, abolitionist_reading) share the referent but not the epsilon: the welfare reading treats animal sentience as a legally cognizable interest (moderate extraction), and the abolitionist reading treats the same arrangement as a rights-violating extraction from animals (high extraction). They are separate constraints in one family, linked through network.affects_constraints, not one constraint with a measurement parameter. The interval is a normalized three-decade window (t=0 is roughly the mid-1990s; t=30 is the present).",
+    "key_agents": [
+      "livestock_and_production_operators: primary beneficiary and cost bearer (organized/constrained) - capture use value, absorb welfare compliance",
+      "companion_animal_households: beneficiary and cost bearer (moderate/mobile) - non-market benefit, genuinely easy exit",
+      "animal_welfare_regulators: agenda setter (institutional/constrained) - enforce cruelty statutes against owners",
+      "civil_courts: observer (institutional/analytical) - resolve human-to-human property disputes",
+      "animals_as_legal_objects: excluded non-agent seat (powerless/trapped) - owned, no standing",
+      "animal_advocacy_organizations: excluded (organized/constrained) - would object, lacks standing"
+    ],
+    "logic_rationale": "Extraction is near zero (0.05) by this reading's own accounting: the only measured transfers run among humans - welfare compliance costs from owners toward the public, compensation from owners to third parties - and these are small relative to the value of settled allocation. Suppression is low (0.20) because compliance is mostly voluntary and the human parties have alternatives, including the alternative of not keeping animals. Theater is moderate (0.22) and rising across the series: the allocation function is genuine, but cruelty statutes carry a large expressive share relative to enforcement capacity. Accessibility collapse (0.30) is low because other allocation regimes (guardianship, communal tenure, wild sovereignty) remain conceivable and exist somewhere. Resistance (0.30) comes from advocates pressing for standing and from owners resisting welfare tightening. The temporal series runs on one shared seven-point grid so every metric is authored at every examined time; the rising suppression series tracks the growth of welfare enforcement machinery over the interval, and the final points match the story-level scalars.",
+    "perspectival_gap": "From the title holder's seat the arrangement is a settled allocation that also carries obligations; from the regulator's seat it is a chronically under-resourced statutory mandate; from the advocate's seat it is a closed door; from the animal's position it is simply the wall. The same structure reads as coordination from one seat and as confinement from another. The engine computes that divergence from power and exit options, not from this prose.",
+    "directionality_logic": "Title holders are the declared beneficiaries: the constraint grants them use rights, so their directionality sits near the beneficiary end. Companion households are beneficiaries too, but with less at stake and easier exit, so they sit nearer the middle. Regulators administer without collecting; courts neither collect nor pay. The animals, if counted as agents, would derive as full targets (powerless, trapped) - which is precisely why they are authored with agent set to false under this reading: they are not parties to the derivation at all. That exclusion, not any metric, is where this reading differs from its siblings.",
+    "mandatrophy_analysis": "The classification question here is whether the arrangement is a functioning allocation, a vestigial formality, or an extraction dressed as allocation. This story's metrics place it at the coordination end: extraction sits at the coordination floor for resource allocation, theater is low, and the allocation function still operates. The vestigial hypothesis is not idle, though - welfare statutes could be expressive rather than functional, which is why the welfare_statute_functionality omega exists. The classification prevents two errors: reading near-zero epsilon as proof that no one bears costs (that number comes from the reading's frame, not from the arrangement's facts), and reading the abolitionist epsilon back into this reading (which would collapse three structurally distinct constraints into one)."
+  },
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "animal_status__welfare_reading",
+      "animal_status__abolitionist_reading"
+    ],
+    "dual_formulation_note": "The animal_status kernel decomposes into three readings sharing one referent (the standing arrangement of animal use) but not one beneficiary/victim structure: the property reading counts only humans as parties, the welfare reading admits animal interests as constraints, and the abolitionist reading makes animals the primary victims. Because epsilon is reading-indexed, the three carry very different values for the same arrangement - they are separate constraints, not one constraint measured three ways."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "animals_as_objects_of_property",
+    "drift_state": {
+      "moment": "contemporary_statutory_welfare_regime",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "welfare_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "abolitionist_reading",
+        "relation": "forecloses"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "animals_lack_independent_moral_standing",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "welfare_duties_are_human_directed",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "unrestricted_dominion_over_animals",
+        "role": "secondary",
+        "status": "overridden",
+        "grounding_type": "conventional"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

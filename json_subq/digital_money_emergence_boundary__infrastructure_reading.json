@@ -1,0 +1,317 @@
+{
+  "header": {
+    "constraint_id": "digital_money_emergence_boundary__infrastructure_reading",
+    "version": "1.0",
+    "generated_date": "2026-07-25",
+    "status": "ACTIVE",
+    "story_uid": "59c2335c-1b45-4a17-9154-9dd9fb327f9a"
+  },
+  "base_properties": {
+    "extractiveness": 0.55,
+    "suppression": 0.45,
+    "theater_ratio": 0.35,
+    "accessibility_collapse": 0.55,
+    "resistance": 0.4,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Digital Money Emergence Boundary (Infrastructure Reading): Interbank Electronic Transfer as the Threshold",
+    "topic_domain": "monetary_economics/financial_history/technology_governance",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "banking_infrastructure_providers",
+      "commercial_banks"
+    ],
+    "victims": [
+      "retail_depositors",
+      "merchants_and_corporate_payees",
+      "non_bank_payment_providers"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "banking_infrastructure_providers",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Operate and govern the transfer rails: the SWIFT cooperative membership, the ACH operators, and the ATM network owners. They write the message standards, set admission rules and prices, and settle through central-bank accounts. Fee and float income flows to them, and they can change the terms of access without bearing the cost of doing so."
+    },
+    {
+      "name": "commercial_banks",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Issue the electronic deposits that count as digital money under this boundary. They gain the deposit franchise and the ability to create money in the act of lending, and they must hold reserve and settlement balances and follow clearing rules to keep the privilege. Leaving the rails is not a real option for a bank; the alternative is to stop being a bank in the payment sense."
+    },
+    {
+      "name": "central_banks",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Define the monetary aggregates (including the broad M4/M5 series that blur as electronic deposits spread), operate settlement accounts and in some countries the ACH itself, and supervise the members. They collect seigniorage and gain control over the money supply, but they are bound to the system they measure and cannot abandon it."
+    },
+    {
+      "name": "retail_depositors",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Hold bank deposits and reach them through ATMs, branches and later cards. They get convenience and safety relative to cash, and they pay account, transaction and overdraft fees while holding no digital instrument of their own. They can switch banks but not the payments system."
+    },
+    {
+      "name": "merchants_and_corporate_payees",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Accept electronic payments and pay acceptance, interchange and reconciliation costs. They gain faster settlement and lose a share of each transaction; refusing electronic payment increasingly means losing customers."
+    },
+    {
+      "name": "non_bank_payment_providers",
+      "role": "payer",
+      "secondary_role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Build digital payment products (e-money issuers, prepaid card programmes, early digital-cash ventures) but are denied direct settlement membership and must rent access from a bank or a network at someone else's price. Their exclusion is what admission rules exist to maintain, and they bear the cost of the boundary without being inside it."
+    },
+    {
+      "name": "financial_historians",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Reconstruct when digital money emerged from archival records of the payment systems and the e-money experiments. They take no flow from the constraint and bear no direct cost; their interpretations compete over where the boundary belongs."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Standardized, authenticated interbank messaging plus agreed netting and central-bank settlement: a payment clears without bilateral reconciliation between each pair of banks, and a bank needs one membership rather than thousands of correspondent relationships.",
+    "transfer_function": "Moves fees, float income and admission rents from depositors, merchants and non-member institutions to the infrastructure operators and member banks, and moves the 'money' label onto electronic bank deposits while withholding it from consumer-held digital instruments.",
+    "absent_voices": "Non-bank e-money issuers, consumer advocates for direct digital holdings, and cryptography researchers who argued for consumer-held digital cash. They were outside the standards bodies and settlement membership through the interval, holding observer status at best. They would argue the boundary is drawn to keep the rails in charge, and their absence is why the boundary looks uncontroversial.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the boundary and the rails it rides on vanished overnight, interbank settlement would fall back to bilateral correspondence, cheques and cash; cross-border payments would become orders of magnitude slower and costlier; the monetary aggregates would have to be rebuilt around physical currency; and the infrastructure and member-bank seats would lose their fee and float base. The world rearranges because many parties' arrangements depend on it.",
+    "founding_problem": "Interbank value transfer was paper-bound, slow, geographically bounded and prone to reconciliation error; payments needed authenticated messaging and reliable settlement to scale with growing transaction volumes.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Central-bank and BIS payment-system studies, from outside the beneficiary set, corroborate that the pre-electronic transfer problem was real and severe. Excluded issuers and consumer advocates corroborate a different status: that moving value was substantially solved by 1977 and what persists serves admission control and fee collection as much as the founding need. The infrastructure providers themselves attest the problem is still live, citing security, fraud and finality. No single source settles it; outside the beneficiary set the weight leans toward 'solved'."
+  },
+  "gain_flow": "banking_infrastructure_providers",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 1967,
+    "end": 2000
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1967,
+      "value": 0.34
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1972,
+      "value": 0.4
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1977,
+      "value": 0.44
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1985,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1992,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2000,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1967,
+      "value": 0.15
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1972,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1977,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1985,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1992,
+      "value": 0.32
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2000,
+      "value": 0.35
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1967,
+      "value": 0.22
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1972,
+      "value": 0.28
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1977,
+      "value": 0.33
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1985,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1992,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2000,
+      "value": 0.45
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This constraint is the infrastructure reading of the contested digital-money emergence boundary: digital money is dated from the moment banks could move value electronically, marked by ATMs (1967), the automated clearing house (1972), and SWIFT's cross-border messaging network (1977). On this reading money is already digital once the interbank rails authenticate and settle transfers, even though consumers hold only bank liabilities rather than digital instruments. The reading's structural consequence is a middle boundary: it sits after the conceptual possibility of digital cash and before direct consumer holdings, and it turns the blurring of the broad monetary aggregates (the M4/M5 collapse as electronic deposits spread) into a measurement consequence of a transition treated as already complete. The seat that captures the gains is the banking infrastructure layer that controls admission to the rails. This story is one reading of the digital_money_emergence_boundary kernel; the conceptualization and consumer-holdings readings are other constraints, not other views folded into this one.",
+    "key_agents": [
+      "banking_infrastructure_providers: primary beneficiary and agenda setter (institutional/arbitrage) - operate and govern the transfer rails, collect fees, control admission",
+      "commercial_banks: beneficiary (institutional/constrained) - issue the electronic deposits that are the digital money, must use the rails",
+      "central_banks: agenda setter and settlement operator (institutional/constrained) - define aggregates, settle interbank balances, supervise",
+      "retail_depositors: primary target (organized/constrained) - hold bank deposits, pay fees, cannot hold digital money directly on this reading",
+      "merchants_and_corporate_payees: target (moderate/constrained) - pay acceptance and interchange costs",
+      "non_bank_payment_providers: excluded target (moderate/trapped) - denied direct settlement membership despite technical capability",
+      "financial_historians: analytical observer (analytical/analytical) - interpret the boundary, not a party to it"
+    ],
+    "logic_rationale": "Claimed type is tangled_rope: the rails perform a real coordination function (authenticated interbank messaging, netting, settlement finality) while admission to them is controlled and priced by incumbents, so someone is coordinated and someone pays through the same structure. Extractiveness (0.55) is moderate-high because fees and float are decoupled from marginal processing cost while the service is genuine; suppression (0.45) is moderate because exclusion is real (non-banks cannot settle directly) but partial substitutes (cash, cheques, correspondent accounts, card networks) keep alternatives from fully collapsing (accessibility_collapse 0.55). Resistance (0.40) comes from excluded issuers and from fee-bearing merchants and depositors. Theater_ratio (0.35) is moderate: security, finality and efficiency work is real, but a growing share of standards activity defends membership boundaries rather than improving payments. The temporal series run on one shared grid (1967, 1972, 1977, 1985, 1992, 2000) and all rise: extraction accumulates as the rails entrench, suppression capacity grows with anti-money-laundering, know-your-customer and licensing regimes, and theater grows as justification outlives the founding problem. Fixing cost is prohibitive because replacing the messaging and settlement rails, or re-periodizing official money statistics around a different boundary, costs far more than any single actor could recover. The metrics were authored independently of the claim; if the engine computes a different type, that divergence is the measurement.",
+    "perspectival_gap": "Seat divergence is structural: from the infrastructure-provider seat the boundary is merely descriptive ('money is what the system moves'), and the rails look like a utility whose costs must be recovered. From the depositor and merchant seats the same boundary is an enclosure: the label 'money' is granted to a bank liability the household cannot hold directly, while the fees for moving it are charged to them. The excluded issuer seat sees the boundary as an admission rule enforced against it. The central-bank seat sees it as a statistical convenience that has become embarrassingly hard to reconcile. The engine computes each seat's classification from power and exit; this story only declares the structure.",
+    "directionality_logic": "banking_infrastructure_providers sit near the beneficiary end (low d): they set standards, charge for access and collect float, with arbitrage-grade freedom to change the terms. commercial_banks also sit beneficiary-side but less extremely: they gain the deposit franchise the 'money' label enables while being constrained to the rails. retail_depositors, merchants_and_corporate_payees and non_bank_payment_providers sit target-side (high d): they bear fees and exclusion and their exit is bounded by the system's universality. central_banks are near symmetric: they gain control of aggregates and seigniorage while being bound to the system they supervise. The derivation from beneficiary/victim declarations plus exit options is expected to produce this ordering without overrides; if it flattens the institutional seats together, an override splitting the central-bank seat is the recorded remedy (see the central_bank_seat_direction omega).",
+    "mandatrophy_analysis": "The classification separates three stories the bare boundary label conflates. If the messaging function had atrophied while admission fees persisted, the constraint would be a piton (theater-dominant, no concentrated capturer). If the coordination story were cover for pure exclusion, it would be a snare. The authored metrics support tangled_rope: coordination is real and capture is real. The R5 interview is where the mandatrophy question is asked properly: the founding problem is authored 'contested' rather than 'dead', so the dead-plus-world_rearranges zombie rule does not fire and no capture flag is manufactured; the corroboration field names central-bank/BIS payment-system studies and the excluded issuers as sources outside the beneficiary set. If later evidence shows the founding problem dead while the arrangements persist, that flag would fire and the piton/theater path should be re-examined.",
+    "kernel_context": "Kernel: digital_money_emergence_boundary. This story instantiates the infrastructure_reading: digital money emerges when interbank transfer infrastructure makes electronic movement of bank money possible (ATMs 1967, ACH 1972, SWIFT 1977). Siblings: conceptualization_reading (1960s telecommunications advances and Chaum's 1985 formalization make digital money thinkable) and consumer_holdings_reading (1990s e-purses and the 2000 E-Money Directive make it directly holdable). The readings disagree on the layer at which the boundary is fixed, not on the dates of the events; this one places the boundary at the settlement layer and treats consumer access as distribution."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "At which layer of the payment stack is the emergence boundary fixed: conceptual possibility, interbank transfer infrastructure, or direct consumer holdings?",
+      "resolution_mechanism": "Cross-reading comparison on shared borderline cases (electronic Fedwire transfers before ATMs; bank deposits before e-purses; e-purses before internet wallets) and on which layer's absence makes the other layers inconceivable.",
+      "impact": "If the boundary is layer-relative, all three readings are correct under different criteria and the kernel has no single answer; if infrastructure dominates, the consumer-holdings reading describes distribution rather than emergence and the M4/M5 blur is a completed transition rather than an open one.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "This constraint is one reading (infrastructure_reading) of the digital_money_emergence_boundary kernel; the disagreement is located at the layer at which the boundary is set."
+    },
+    {
+      "id": "aggregate_collapse_significance",
+      "question": "Does the M4/M5 blur after electronic deposits spread reflect a real change in what money is, or a measurement artifact of aggregate definitions?",
+      "resolution_mechanism": "Reconstruct the aggregates with and without electronic deposits and compare their stability and policy usefulness across the 1970s-1990s.",
+      "impact": "If an artifact, the boundary's economic significance is overstated; if real, the infrastructure reading correctly identifies a monetary regime change whose beneficiaries include the statistical authorities as much as the rails.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the M4/M5 collapse evidences a genuine monetary regime shift."
+    },
+    {
+      "id": "rail_rent_vs_coordination_cost",
+      "question": "Do the infrastructure providers' gains reflect the cost of genuine coordination services (messaging, netting, settlement finality) or rent from controlling admission?",
+      "resolution_mechanism": "Compare SWIFT and ACH fee revenue with the cost of operating comparable messaging and settlement infrastructure, and examine admission pricing and denial records.",
+      "impact": "If rent, the access layer is snare-like and the convenient middle boundary is a cover for it; if cost, the arrangement is closer to a rope with modest distributional effects and directionality toward the infrastructure seat should fall.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether rails beneficiaries collect coordination cost or monopoly rent."
+    },
+    {
+      "id": "central_bank_seat_direction",
+      "question": "Is the central bank a beneficiary of the electronic-money boundary (seigniorage, aggregate control) or a neutral settlement provider whose public ACH operation disciplines private operators?",
+      "resolution_mechanism": "Examine central-bank ACH pricing, the history of aggregate redefinitions, and revenue from reserve and currency issuance across the interval.",
+      "impact": "If beneficiary, the public settlement layer is itself a capture seat and the institutional power atom's directionality should be split by an override; if neutral, the institutional seat is symmetric.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the public settlement operator is neutral or benefiting."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "global_infrastructure"
+  },
+  "network": {
+    "affects_constraints": [
+      "digital_money_emergence_boundary__conceptualization_reading",
+      "digital_money_emergence_boundary__consumer_holdings_reading"
+    ],
+    "dual_formulation_note": "Constraint family: the digital_money_emergence_boundary kernel is decomposed into three readings. This infrastructure reading is the middle boundary (settlement capability before consumer holdings). It links to the conceptualization reading (earlier boundary; the idea precedes the rails) and the consumer-holdings reading (later boundary; the rails precede direct holding). They are separate constraints because the epsilon referent differs by reading: the same historical arrangement extracts differently depending on where the boundary is drawn."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "conceptualization_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "consumer_holdings_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "settlement_rails_constitute_digital_money",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "consumer_access_is_a_distribution_layer",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      }
+    ],
+    "reference_frame": "interbank_settlement_primacy",
+    "drift_state": {
+      "moment": "contemporary_fintech_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

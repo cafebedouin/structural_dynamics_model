@@ -1,0 +1,355 @@
+{
+  "header": {
+    "constraint_id": "nsl_legal_text__jurisdictional_capture_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-04",
+    "status": "ACTIVE",
+    "story_uid": "a2f63279-8258-468c-a9dd-c514d4dbaaf5"
+  },
+  "base_properties": {
+    "extractiveness": 0.71,
+    "suppression": 0.78,
+    "theater_ratio": 0.42,
+    "accessibility_collapse": 0.72,
+    "resistance": 0.45,
+    "claimed_type": "tangled_rope",
+    "human_readable": "National Security Law as Mainland Legal Transplant into Hong Kong's Common Law Order",
+    "topic_domain": "constitutional_law/political_sociology/international_relations",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "npc_standing_committee",
+      "mainland_security_apparatus",
+      "hong_kong_residents"
+    ],
+    "victims": [
+      "hong_kong_judiciary",
+      "hong_kong_legal_profession",
+      "national_security_defendants",
+      "foreign_non_permanent_judges"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "npc_standing_committee",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Enacted the National Security Law and placed it in Annex III of the Basic Law, so it took effect without passing through Hong Kong's legislature. Holds final power to interpret its provisions, and no Hong Kong court can review them. Its interpretations bind every court in the territory, and the arrangement leaves it above the constraints it sets for others."
+    },
+    {
+      "name": "mainland_security_apparatus",
+      "role": "beneficiary",
+      "secondary_role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Operates the Office for Safeguarding National Security and related central security organs in Hong Kong. Its officers act outside the jurisdiction of local courts and direct intelligence and case handling. It can request removal of a case from the Hong Kong courts for trial under mainland procedure, and it gains operational control that no local body can review."
+    },
+    {
+      "name": "hksar_government",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Administers the law inside Hong Kong: the Chief Executive appoints designated judges from a list after consulting the Committee for Safeguarding National Security, issues certificates for foreign counsel, and answers to the central government for implementation. It gains room to prosecute but has little room to decline, and its authority depends on the central government's."
+    },
+    {
+      "name": "hong_kong_judiciary",
+      "role": "payer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "identity_locked",
+      "spatial_scope": "local",
+      "situation": "Hears most national security cases through designated judges and applies the NSL, but its jurisdiction is bounded: it cannot question the law's consistency with the Basic Law or the Bill of Rights, the NPCSC can displace its reading of the text, and a case can be moved to the mainland. Judges who stay must apply a law they cannot fully review; leaving means giving up the bench."
+    },
+    {
+      "name": "hong_kong_legal_profession",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Barristers, solicitors, and their professional bodies practice under a transplanted security framework. Defence work in national security cases carries professional risk and restriction, since foreign counsel needs an executive certificate, and some lawyers have faced pressure. Practice is tied to the local jurisdiction, so moving means rebuilding a career; many have stayed and some have left."
+    },
+    {
+      "name": "national_security_defendants",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Face prosecution for the four NSL offences. Bail is denied unless the court is satisfied there is no risk of continuing the offence, juries are not used, judges are designated by the Chief Executive, and some have been held for years before trial. They cannot change the forum or the law, and leaving the territory may mean abandoning family, case, and home."
+    },
+    {
+      "name": "foreign_non_permanent_judges",
+      "role": "payer",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Serve part-time on the Court of Final Appeal from common law jurisdictions. The new framework asks them to uphold a law their home legal systems treat as displacing judicial review, and they can decline renewal or resign and return to secure positions elsewhere; several have done so. Their exit is easy compared with local judges, and their departure removes common law experience from the top court."
+    },
+    {
+      "name": "foreign_counsel_in_ns_cases",
+      "role": "excluded",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Senior overseas barristers who want to represent defendants in national security cases. They need a certificate from the Chief Executive, which has been refused, and their participation has been contested and ended by interpretation. They can work elsewhere, but they cannot be heard in the cases they are qualified for."
+    },
+    {
+      "name": "hong_kong_residents",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Live under a security law that was promised to restore order after 2019. They get visible policing of protests and reduced public disorder, and they also lose protections: speech, assembly, and press freedoms have narrowed, and civic organizations have disbanded. Emigration has risen, and those who stay cannot opt out of the legal order."
+    },
+    {
+      "name": "united_nations_human_rights_committee",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Reviews Hong Kong's compliance with the ICCPR and has found that the NSL's provisions on speech, association, and fair trial fall short of treaty standards. It can issue findings and questions but cannot alter the law or hear individual cases from Hong Kong."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Provides one legal basis for national security enforcement in Hong Kong, where the local legislature had not enacted Article 23 legislation: it defines four offences, creates enforcement organs, and allocates cases between local courts and central authorities. It also gives the central government a route to act when it judges local handling inadequate, coordinating security policy across a border between two legal orders.",
+    "transfer_function": "Moves adjudicative authority from Hong Kong courts and the local legal profession toward the NPC Standing Committee, the Office for Safeguarding National Security, and the Chief Executive, who designates national security judges and certifies foreign counsel. It moves risk onto defendants through bail denial and long pre-trial detention, and onto judges and lawyers who must apply a law they cannot fully review.",
+    "absent_voices": "Defendants in OSNS custody, foreign counsel refused certification, common law judges who have resigned from the Court of Final Appeal, and residents who cannot challenge the law's constitutionality in court. The UN Human Rights Committee comments from outside the jurisdiction without binding effect. These parties would contest the jurisdiction allocation but are excluded by the architecture itself.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the NSL and its machinery vanished overnight, pending prosecutions and detentions under it would have no legal basis, the OSNS would lose standing in Hong Kong, designated judges would return to ordinary jurisdiction, and the Chief Executive's certification powers would lapse. Courts, defendants, and lawyers would revert to ordinary criminal procedure. The central government could legislate again, but the present allocation of authority depends on this law.",
+    "founding_problem": "After the 2019 unrest, the central government concluded that Hong Kong could not safeguard national security: the local legislature would not pass Article 23 legislation, and local courts were seen as unable or unwilling to handle security cases. The NSL was built to supply an enforceable legal basis that would not depend on local political consent or local judicial control.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The central and HKSAR governments attest that security risk is live, citing 2019 and later cases. Outside the beneficiary set, the Hong Kong Bar Association, the UN Human Rights Committee, foreign governments, and former CFA judges attest that the security justification now carries a jurisdictional transfer, and legal scholars document the mainland procedural imports. The courts' own holding that they cannot review the NSL corroborates the structural account independently of anyone's intent."
+  },
+  "gain_flow": "npc_standing_committee",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 60
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.6,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.64,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.67,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 36,
+      "value": 0.69,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 48,
+      "value": 0.7,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 60,
+      "value": 0.71,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.2,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.26,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.32,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 36,
+      "value": 0.36,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 48,
+      "value": 0.4,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 60,
+      "value": 0.42,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.6,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.65,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.72,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 36,
+      "value": 0.75,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 48,
+      "value": 0.77,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 60,
+      "value": 0.78,
+      "basis": "observed"
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This story reads the Hong Kong National Security Law (enacted 30 June 2020 by the NPC Standing Committee and inserted into Annex III of the Basic Law) as a vehicle for mainland legal-system transplantation into a common law jurisdiction. The structural core is jurisdictional: final interpretation sits with the NPCSC, the Office for Safeguarding National Security operates outside local court jurisdiction, Article 55 permits removal of cases to mainland procedure, and the Chief Executive designates national security judges and certifies foreign counsel. The local judiciary and legal profession are the primary institutional targets, since they must apply a law they cannot review, through judges selected by the executive, with counsel restricted. The mainland security apparatus and the central legal authority are the structural beneficiaries. The metrics describe moderately high extractiveness with genuine security coordination, which is why the story claims tangled rope rather than pure extraction.",
+    "kernel_context": "Kernel nsl_legal_text. This story is the jurisdictional_capture_reading: the NSL as a vehicle for mainland legal-system transplantation that erodes common law autonomy. Sibling readings are sovereignty_restoration_reading (the NSL as a legitimate sovereign security instrument restoring order after 2019) and democratic_enclosure_reading (the NSL as permanent closure of democratic space and criminalization of dissent). The readings disagree mainly about where the constraint's center of gravity lies: in restored sovereignty, in closed political space, or in transferred adjudicative authority.",
+    "logic_rationale": "Extractiveness is 0.71 (moderate high): the arrangement transfers final adjudicative authority and disciplines the local profession, but ordinary civil and commercial adjudication still runs on common law lines, so the capture is institutional rather than total. Suppression is 0.78: bail is denied unless the court is satisfied there is no risk of continued offending, juries are not used in NS cases, prosecutions and press closures have been real, and the law cannot be reviewed. Theater is 0.42: common law forms are maintained publicly (reasoned judgments, adversarial hearings, a functioning bar) while the decisive questions are settled outside them by executive designation and NPCSC interpretation. Accessibility collapse is 0.72: a defendant cannot change forum or challenge the law, and a lawyer cannot practice common law advocacy in NS cases without an executive certificate. Resistance is 0.45: the Bar Association, the UN committee, resigning judges, and some court rulings have pushed back, but at real professional cost. The claimed type and these metrics are authored independently: the security coordination is treated as genuine, and the metrics are what they are; the engine computes the seat types.",
+    "perspectival_gap": "From the NPCSC seat this is completion of a sovereign legal order for a special administrative region; from the OSNS seat it is operational control that local courts cannot second-guess; from the judiciary seat it is a statutory duty that conflicts with its constitutional role under Basic Law articles 19 and 85; from the legal profession it is a narrowing of practice with career risk attached; from the defendant seat it is a system with no exit and no forum change; from the foreign judge seat it is a voluntary role that can be declined. The engine derives these different directions from the beneficiary and victim declarations and the exit options rather than from any single narrative.",
+    "directionality_logic": "The NPC Standing Committee and the mainland security apparatus are beneficiaries with arbitrage-grade positions: neither is subject to the jurisdiction it administers, and both gain adjudicative or operational authority. Residents sit near symmetric: they receive public order benefits and bear narrowed liberties, so they are declared as both beneficiary and payer. The judiciary, legal profession, defendants, and foreign judges are targets: they bear the costs, and their exit options (identity_locked, constrained, trapped, mobile) modulate how close to the full-target end each sits. Foreign judges and the UN committee sit nearer the mobile or analytical end because of their observational positions. No directionality override is declared: an override keyed to a power atom would blur the institutional seats that the beneficiary and victim declarations already distinguish.",
+    "mandatrophy_analysis": "The founding security problem (2019 unrest and the absence of Article 23 legislation) is contested rather than dead: violence and secessionist activity existed, while the arrangement's ongoing jurisdictional expansion is hard to derive from that problem alone. Because the story claims tangled rope and the R5 status is contested, the mismatch consumer does not read this as a zombie mandate. The classification keeps the story from being read as pure extraction (there is real security coordination and a public order benefit) and from being read as simple coordination (the adjudicative transfer is asymmetric, unreviewable, and enforced). If the security function were shown to be purely performative while the jurisdiction transfer continued, the theater ratio and the R5 mismatch would move the seat classification toward the piton or snare side."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_committer_structure",
+      "question": "This constraint is one reading of the nsl_legal_text kernel; what would the sibling readings change structurally?",
+      "resolution_mechanism": "Compare the three readings' authored beneficiary and victim sets, extractiveness values, and claimed types. The disagreement is located in the allocation of adjudicative authority: whether the NSL is read as an exercise of sovereign security power, as a closure of political space, or as a transplant of mainland legal categories.",
+      "impact": "Under the sovereignty reading the judiciary stays nearer the coordinating side and residents move into the beneficiary set; under the enclosure reading the victim set centers on dissidents and civil society and extractiveness runs higher. This reading keeps the judiciary and legal profession in the victim set and places extractiveness at moderate high.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer structure for the nsl_legal_text kernel reading."
+    },
+    {
+      "id": "common_law_form_versus_substance",
+      "question": "Is the surviving common law form (published reasoning, adversarial hearings, ordinary civil adjudication) evidence of retained autonomy or a shell around a transplanted security jurisdiction?",
+      "resolution_mechanism": "Track how often NS cases use designated judges without juries, how often NPCSC interpretation displaces local rulings, and whether non-NS adjudication remains independent. Compare with the rate at which local NS rulings are reversed.",
+      "impact": "If the form is a shell, extractiveness is understated and accessibility collapse nearer full; if autonomy is genuine within the form, the current values stand.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether common law form marks autonomy or its simulation."
+    },
+    {
+      "id": "judicial_compliance_source",
+      "question": "Is the judiciary's application of the NSL compelled by the architecture or sustained by internalized institutional identity?",
+      "resolution_mechanism": "Observe resignations, recusals, and limit-testing judgments, and the post-exit trajectories of judges who leave, then compare with the legal profession.",
+      "impact": "If identity locked, effective extraction from the judiciary is higher than the structural measure suggests and persists after formal exit.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Structural versus internalized constraint on the judiciary."
+    },
+    {
+      "id": "gain_receipt_ambiguity",
+      "question": "Do the jurisdictional gains accrue to the central legal authority (NPCSC) or to the security apparatus (OSNS)?",
+      "resolution_mechanism": "Trace who exercises the final decision in each pathway: Article 55 removals, OSNS operational control, and NPCSC interpretations of the NSL.",
+      "impact": "If the apparatus captures, gain_flow names mainland_security_apparatus; if the legal authority captures, gain_flow names npc_standing_committee. The beneficiary set is unchanged either way.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Which seat receives the transferred jurisdiction."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "nsl_legal_text__sovereignty_restoration_reading",
+      "nsl_legal_text__democratic_enclosure_reading"
+    ],
+    "dual_formulation_note": "The nsl_legal_text kernel is decomposed into three readings of one text. This reading (jurisdictional capture) is linked to the sovereignty restoration and democratic enclosure readings as a constraint family: each instantiates a different constraint with its own extractiveness and beneficiary/victim structure, and they are compared as separate stories rather than averaged."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reference_frame": "common_law_adjudicative_autonomy",
+    "drift_state": {
+      "moment": "post_article_23_legislation",
+      "direction": "authority_erosion",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "sovereignty_restoration_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "democratic_enclosure_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "common_law_judicial_finality_is_constitutive",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "national_security_interpretation_remains_with_local_courts",
+        "role": "secondary",
+        "status": "overridden",
+        "grounding_type": "conventional"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

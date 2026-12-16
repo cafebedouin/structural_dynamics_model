@@ -1,0 +1,305 @@
+{
+  "header": {
+    "constraint_id": "rogers_commission_findings__actuarial_risk_acceptance",
+    "version": "1.0",
+    "generated_date": "2026-08-04",
+    "status": "ACTIVE",
+    "story_uid": "7e784e96-c548-468c-a129-ff28dec77a97"
+  },
+  "base_properties": {
+    "extractiveness": 0.62,
+    "suppression": 0.56,
+    "theater_ratio": 0.4,
+    "accessibility_collapse": 0.6,
+    "resistance": 0.5,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Actuarial Risk Acceptance Requirement for Launch Decisions",
+    "topic_domain": "organizational safety / technology governance / regulatory compliance",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "mission_planners",
+      "nasa_launch_managers"
+    ],
+    "victims": [
+      "flight_crew",
+      "categorical_safety_norms"
+    ]
+  },
+  "interval": {
+    "start": 0,
+    "end": 40
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 8,
+      "value": 0.43
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 16,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.53
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 32,
+      "value": 0.58
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.62
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.14
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 8,
+      "value": 0.19
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 16,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.29
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 32,
+      "value": 0.34
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.33
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 8,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 16,
+      "value": 0.43
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 32,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.56
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_reading_underdetermination",
+      "question": "This story reads rogers_commission_findings as an actuarial requirement: a flight is acceptable if the failure probability is documented and accepted by informed decision-makers (actuarial_risk_acceptance). Sibling readings locate the same requirement in a technical limit (engineering_absolute_threshold: no flight until the joint is certified redesigned) or in a process narrative (management_compliance_narrative: documented awareness and mitigation suffice to proceed). Which reading does the text support?",
+      "resolution_mechanism": "Compare the commission's recommendations with what the institution actually implemented: whether the operative gate after the findings was an accepted-risk record, a redesign certification, or a compliance file. Textual analysis of the report's findings against each implementation artifact.",
+      "impact": "Under the engineering reading the beneficiary set narrows toward the crew and extraction falls on program management; under the compliance reading the arrangement is mostly a legitimating narrative and its theater ratio rises. This story's suppression and directionality values are specific to the actuarial frame and would move under either sibling. The disagreement is located at the referent of 'acceptable': a probability bound, a certified design, or a satisfactory file.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Kernel-reading underdetermination: actuarial acceptance vs. technical threshold vs. compliance narrative readings of the Rogers findings."
+    },
+    {
+      "id": "probability_estimate_validity",
+      "question": "Are the documented failure probabilities traceable to evidence, or are they institutional numbers produced to satisfy the acceptance procedure?",
+      "resolution_mechanism": "Independent engineering audit of the estimates: the O-ring erosion history, the temperature dependence of joint resiliency, and the derivation of the figures presented to the launch decision.",
+      "impact": "If the numbers are not evidence-bearing, 'informed' acceptance is nominal and the constraint's extraction moves toward the snare end; if they are, the acceptance procedure is doing genuine epistemic work and its coordination component is larger.",
+      "confidence": "high",
+      "type_class": "empirical",
+      "description": "Whether accepted probabilities are evidence-bearing or institutional."
+    },
+    {
+      "id": "risk_bearer_consent_gap",
+      "question": "Does acceptance by informed decision-makers legitimate a launch when the people who bear the catastrophic consequence are not among the acceptors?",
+      "resolution_mechanism": "Normative analysis plus institutional comparison: whether an acceptance requirement that includes crew representation, a crew veto, or an independent safety authority with refusal power produces different outcomes.",
+      "impact": "If acceptance without the risk-bearers is insufficient, the arrangement's suppression is higher and its coordination component smaller; if acceptance by accountable officials is sufficient, the crew seat's directionality drops toward symmetric and the extraction is mostly epistemic rather than structural.",
+      "confidence": "medium",
+      "type_class": "preference",
+      "description": "Whether legitimate acceptance must include the risk bearers."
+    },
+    {
+      "id": "exclusion_mechanism",
+      "question": "Is the engineers' exclusion from the launch decision structural (review chain, sign-off authority) or internalized (once the process asks for a number, dissent is reshaped into an estimate and then discounted)?",
+      "resolution_mechanism": "Exit-trajectory comparison: whether dissenters who leave the review still raise objections publicly, and whether objections framed as probabilities fare differently from objections framed categorically.",
+      "impact": "If exclusion is internalized, the constraint's effective suppression is higher than the structural measure suggests and persists even when engineers are formally heard; if structural, opening a channel would materially change the outcome.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Structural vs. internalized exclusion of engineering dissent."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The Rogers Commission was chartered after the loss of Challenger to reconstruct why a launch went ahead over known joint failure modes. Its findings did not forbid flying; they described a decision process in which engineering estimates and managerial probabilities were handled in ways that made a launch look acceptable. This story is one reading of that text: the requirement it establishes is that a flight is acceptable when the failure probability is documented and accepted by informed decision-makers. Under that reading the operative artifact is the accepted-risk record rather than the joint, and the constraint's work is to convert unquantified dread into a comparable number that an accountable official can sign. The reading is genuinely coordination-serving -- it creates a shared risk currency and an audit trail for decisions that cannot be risk-free -- and genuinely extractive: the number is accepted by seats that do not fly, and the categorical objection is disqualified as an input rather than answered. The interval spans the pre-loss flight history through the return-to-flight regime; the measurement grid is a normalized flight-history index, not calendar years, and the base_properties values equal the final grid point.",
+    "key_agents": [
+      "- nasa_launch_managers: administers and signs the acceptance (institutional/constrained) -- agenda setter that also collects program benefit",
+      "- mission_planners: primary beneficiary (organized/constrained) -- mission throughput depends on a launch that can be justified on paper",
+      "- flight_crew: primary target (powerless/identity_locked) -- the probability is about them and they are not among the acceptors",
+      "- o_ring_engineers: excluded seat (moderate/constrained) -- their estimate enters as one number among others or not at all",
+      "- categorical_safety_norms: non-agent cost-bearer (analytical/analytical) -- the position that a known catastrophic failure mode disqualifies flight regardless of accepted probability",
+      "- rogers_commission: analytical observer (institutional/analytical) -- authors the fixed text the requirement is read out of"
+    ],
+    "logic_rationale": "Extraction at the interval end (0.62) is substantial but not total: the acceptance procedure performs real coordination work -- it forces failure modes into explicit estimates and creates an accountable record -- while the estimate that justifies acceptance was not evidence-bearing and the seats that bear the consequence were not among the acceptors. Suppression (0.56) is non-violent but real: a categorical objection cannot enter the procedure except as a number, dissent carries career cost inside the hierarchy, and grounding the fleet is not seriously formulable inside the review. Theater (0.40) rises across the interval because documentation grows faster than verification: the accepted-risk record becomes richer while its numbers become less traceable. Accessibility collapse (0.60) and resistance (0.50) describe a decision frame that is hard to think outside of and that engineering dissent pushed against without moving. All three tracked metrics share one time grid (0, 8, 16, 24, 32, 40); no metric is sampled on a grid of its own.",
+    "perspectival_gap": "The seats diverge structurally. From the launch manager's position the requirement is a working decision procedure: it makes risk explicit, assigns a signer, and lets the program continue. From the flight crew's position the same procedure documents a probability about them and transfers the decision to people who will not experience the outcome; their exit is identity-locked rather than practical, so they sit near the full-target end. From the engineers' position it is a hearing format: dissent is admitted only as an estimate, and an estimate can be discounted without being refuted. Planners collect mission throughput and see the procedure as enabling. The categorical safety position is not a seat at all -- it cannot speak in the required currency -- and its absence is what lets the acceptance appear unanimous.",
+    "directionality_logic": "Mission planners sit on the beneficiary side: launches proceeding is the condition of their work having an object, and their exit from the program is costly but available. Launch managers are beneficiaries in receipt and agenda setters in function -- they administer the procedure and their careers track its throughput -- which is why they carry a secondary beneficiary role. Flight crew sit at the target end: the extraction is the transfer of catastrophic risk, their exit is identity-locked, and they are absent from the acceptance act. The categorical safety norm is a non-agent cost-bearer: it is reframed rather than consulted, and because it can neither collect nor consent it is authored with agent=false and does not feed the directionality arithmetic. Engineers are excluded rather than targeted: the procedure reaches them for input without giving them a decision.",
+    "mandatrophy_analysis": "The live question is whether the acceptance requirement is coordination that has atrophied into ritual or coordination that genuinely carries extraction. The authored structure says the coordination function is real -- a large technical organization does need a shared risk currency and an audit trail -- and that extraction rides on it asymmetrically: the acceptors do not bear the consequence, and the estimates that justified acceptance came from seats that disputed them. That is a hybrid, so the claim is tangled_rope: not piton, because the function is not inert even though theater rises; not snare, because the coordination story is not merely cover. If the probability numbers prove uncheckable in practice the classification should drift toward snare, and the omegas mark that fork. The fixing-cost asymmetry supports the same reading: converting to an absolute threshold would have grounded the fleet, prohibitive for the seats that could have made the change until the accident made the status quo more expensive than the fix.",
+    "kernel_context": "Kernel: rogers_commission_findings -- the fixed report text about the Challenger loss. This story instantiates the actuarial_risk_acceptance reading: what the findings establish is that a flight is acceptable when the failure probability is documented and accepted by informed decision-makers. Sibling readings of the same kernel: engineering_absolute_threshold (the findings establish a technical limit -- no flight until the joint is certified redesigned) and management_compliance_narrative (the findings establish a process -- documented awareness and mitigation sufficient to proceed). The readings share the referent, the standing launch-decision arrangement, and differ on where the requirement is located: in a probability bound, in a certified design, or in a satisfactory file. This reading's distinguishing commitment is that acceptance itself confers legitimacy, which is why better paperwork can satisfy it."
+  },
+  "boltzmann": {
+    "coordination_type": "information_standard"
+  },
+  "network": {
+    "affects_constraints": [
+      "rogers_commission_findings__engineering_absolute_threshold",
+      "rogers_commission_findings__management_compliance_narrative"
+    ],
+    "dual_formulation_note": "Shared kernel rogers_commission_findings; three readings instantiate different epsilon values on the same referent (the standing launch-decision arrangement). This actuarial reading locates legitimacy in documented acceptance and therefore measures extractiveness through risk transfer and estimate validity; the engineering reading locates the requirement in a technical limit and would attribute extraction to managerial override of engineering judgment; the compliance reading makes the arrangement mostly a legitimating narrative and would show a higher theater component. They are linked so that contamination or degradation of one reading's evidence propagates to the others."
+  },
+  "stakeholders": [
+    {
+      "name": "nasa_launch_managers",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Run the flight-readiness review and sign the launch decision. Under this requirement their signature is the operative legitimating act: once a failure probability is on paper and they have seen it, the launch is defensible afterward. Authority and program continuity flow to them; the acceptance that moves the consequences of being wrong onto the people who fly flows from them. They are embedded in a hierarchy they cannot cheaply step out of."
+    },
+    {
+      "name": "mission_planners",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Build the flight manifest and the rationale for each mission. A launch that happens is their unit of work; a grounded fleet strands everything they have planned. The requirement is the procedure that lets a mission proceed with a paper trail, so they collect mission throughput and program relevance from it while the physical downside lands on other seats. Leaving the program is formally possible and costs them their professional world."
+    },
+    {
+      "name": "flight_crew",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "identity_locked",
+      "spatial_scope": "national",
+      "situation": "Fly the vehicle. The probability being documented is a probability about them, and they are not in the room where it is accepted. Their commitment is deep and self-selected; quitting is formally available and would dissolve who they understand themselves to be. They receive the mission they trained for, and they bear the consequence of the accepted risk in their bodies within minutes."
+    },
+    {
+      "name": "o_ring_engineers",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "immediate",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Watch the joint erode on recovered hardware and estimate a failure probability two to three orders of magnitude higher than the figure the managers carry. Their objection can only be heard in the actuarial language the requirement installs, and their estimate is discounted as pessimistic when it is not simply left out of the final recommendation. They have no authority to accept or refuse; the process asks them for numbers and then decides elsewhere."
+    },
+    {
+      "name": "categorical_safety_norms",
+      "role": "payer",
+      "agent": false,
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "universal",
+      "situation": "The position that a known failure mode with catastrophic consequence disqualifies flight regardless of an accepted probability. It is not an actor: it cannot negotiate, produce a number, or sit in the review. It bears the cost of being reframed as one input among others, and its absence from the room is what makes the acceptance look unanimous."
+    },
+    {
+      "name": "rogers_commission",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Investigates the loss and writes the commission report. It does not fly, fund, or accept risk; it reconstructs what the decision chain knew and recommends structural change. Its report is the fixed text under which the requirement operates, and what that text requires is settled by the institutions that read it."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Solves the problem of deciding under irreducible uncertainty in a large technical organization: it forces failure modes into explicit probability estimates, routes them to accountable officials, and records who accepted what, so that a launch is neither paralyzed by unquantified dread nor undertaken on silence.",
+    "transfer_function": "Moves catastrophic physical risk from the decision chain that accepts it to the crew that flies it, and moves institutional benefit -- launch cadence, program continuity, budget, career -- toward the planners and managers who accept it; it also moves the categorical safety claim from a veto to an input.",
+    "absent_voices": "The flight crew, who bear the consequence but are not among the acceptors; the contractor engineers whose estimate was orders of magnitude higher and who were excluded from the final recommendation; and the categorical safety position, which cannot speak in probability terms and is therefore not in the room. These seats are named in stakeholders[].",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the requirement vanished overnight, launch decisions would revert to unquantified managerial judgment or to absolute engineering veto. Either way the review chain, the accepted-risk record, and the allocation of accountability would reorganize within a flight campaign. The physical risk to the crew would not vanish; what would vanish is the paperwork that legitimizes it, and the seats that produce and dispute it.",
+    "founding_problem": "How a large technical organization can commit to flying a vehicle whose failure modes are known and not fully eliminable, without either paralysis or an unaccountable gamble: how to make risk explicit, comparable, and owned by someone.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The Rogers Commission itself attests the problem is live and attests that the documentation did not work: probability figures were not traced to evidence and decision-makers were unaware of the engineers' estimates. Program management corroborates the actuarial answer but belongs to the benefiting set. Engineers and crew-side safety advocates, outside that set, attest that the actuarial form is the wrong frame rather than a working solution. No source outside the beneficiaries attests that the accepted-risk form has solved the problem it was built for."
+  },
+  "gain_flow": "mission_planners",
+  "fixing_cost": "prohibitive",
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "engineering_absolute_threshold",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "management_compliance_narrative",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "quantified_probability_is_the_currency_of_accountable_risk",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      },
+      {
+        "atom": "informed_acceptance_confers_launch_legitimacy",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "unquantified_objection_has_no_decision_standing",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

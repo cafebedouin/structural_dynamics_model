@@ -1,0 +1,304 @@
+{
+  "header": {
+    "constraint_id": "beta_designation_doctrine__expansive_shield_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "story_uid": "54d910a6-6257-46dd-8205-9096571840c5"
+  },
+  "base_properties": {
+    "extractiveness": 0.82,
+    "suppression": 0.72,
+    "theater_ratio": 0.58,
+    "accessibility_collapse": 0.65,
+    "resistance": 0.48,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Beta Designation as Comprehensive Liability Waiver (Expansive Shield Reading)",
+    "topic_domain": "technology_law/software_liability/consumer_protection",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "software_developers",
+      "sophisticated_beta_testers"
+    ],
+    "victims": [
+      "software_users",
+      "downstream_third_parties"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "software_developers",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Write the beta designation into the license, ship under it, and decide when or whether to drop it. Every defect cost avoided by the waiver accrues to them as avoided liability, insurance, and recall expense. They can leave the arrangement at any time by issuing a general-availability release, so the designation's persistence reflects their choice rather than any constraint on them."
+    },
+    {
+      "name": "software_users",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Accept clickwrap terms to use the software and carry the consequences of its defects: data loss, downtime, security exposure, lost work. They cannot negotiate the clause, often cannot tell which components are beta, and their practical alternative is abandoning software their employer, bank, or device requires. Their recourse after a defect is whatever consumer-protection law still reaches past the waiver."
+    },
+    {
+      "name": "downstream_third_parties",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Never see the license and never assent to it: patients served by hospital software, customers whose payments run through a beta processor, people whose records sit in a beta service. The waiver's costs reach them through failures of software they did not choose. They have no exit because they are not in the relationship at all, and no notice because the designation runs between the developer and the direct user."
+    },
+    {
+      "name": "sophisticated_beta_testers",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "moderate",
+      "time_horizon": "immediate",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Seek early access, influence over the roadmap, and free or discounted use in exchange for tolerating instability. They knowingly bear the instability and often gain from it, keep backups, and can leave at any time. They are the one seat for whom the testing story is descriptive rather than a formality."
+    },
+    {
+      "name": "consumer_protection_regulators",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Review standard-form terms for unfairness and deception, bring enforcement actions, and can require that critical software not be disclaimed wholesale. They take complaints from users, read the licenses, and can alter the designation's legal effect, but they do not sit in the transaction and their reach stops at their jurisdiction's border."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Let developers ship immature software under a marked pre-release status so that sophisticated users can opt into instability in exchange for early access and influence, and so that defects surface across a wide population before general availability.",
+    "transfer_function": "Moves defect costs (crashes, data loss, security exposure, and in the limit financial or physical harm) from the developers who shipped the software to the users and third parties who depend on it, in exchange for a label and a clickwrap assent.",
+    "absent_voices": "Downstream third parties are absent from the contracting relationship entirely and would object that they never assented; injured users without litigation resources are absent in practice; would-be competitors who ship stable software at higher cost are absent from the conversation. Their objection is structural, not incidental: the waiver's reach depends on their not being in the room.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the designation stopped operating as a comprehensive waiver overnight, developers would have to internalize defect costs or buy insurance, release schedules would slow or prices would rise, and injured users and third parties would gain a cause of action they currently lack. The software market's risk allocation, not merely its paperwork, is organized around the shield.",
+    "founding_problem": "Pre-release software was distributed without any legal allocation of the risk of its defects; developers needed to test in public without assuming unlimited liability, and users needed notice that the software was unfinished.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Developers attest the problem is still live, citing security patching and continuous deployment. No party outside the benefiting set attests that an indefinite, all-contexts waiver is needed for testing: consumer-protection regulators, plaintiff-side commentators, and independent software-engineering research attest that perpetual beta is a commercial label rather than a testing phase. Corroboration for the live status comes only from the beneficiaries; corroboration for the shifted function comes from outside them."
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.45
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 5,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.6
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.68
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.74
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 25,
+      "value": 0.79
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.82
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 5,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.46
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 25,
+      "value": 0.53
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 5,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.6
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 15,
+      "value": 0.64
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.68
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 25,
+      "value": 0.7
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.72
+    }
+  ],
+  "commentary": {
+    "narrative_context": "Beta designation is the practice of shipping software under a pre-release label with a warranty disclaimer attached to it. This constraint is the expansive shield reading of the beta-designation kernel: the label is a comprehensive waiver of defect liability, it may remain in force indefinitely, and it applies to every software context, including medical, financial, and safety-critical systems. Under this reading no testing phase, duration limit, or subject-matter exclusion conditions the waiver; accepting the terms once is enough. The metrics describe the arrangement this reading governs, not the reading's normative endorsement. Extraction is high because defect costs are externalized onto users and onto third parties who never see the license; suppression is substantial because the terms are non-negotiable clickwrap and the label is frequently invisible in embedded software; the theater ratio rises across the interval as the testing justification and the testing practice diverge. Claim and metrics are authored independently: the claim is that a genuine coordination function (public testing, staged risk, informed early access) coexists with asymmetric extraction, and the engine computes each seat's classification from the structural data.",
+    "key_agents": [
+      "software_developers: primary agenda-setter and beneficiary (organized/mobile) â write the designation and collect the avoided liability",
+      "software_users: primary payer (moderate/constrained) â accept the terms and absorb defect costs",
+      "downstream_third_parties: payer without privity (powerless/trapped) â harmed by defects but never party to the waiver",
+      "sophisticated_beta_testers: beneficiary and secondary payer (moderate/mobile) â knowingly trade instability for early access",
+      "consumer_protection_regulators: analytical observer (institutional/analytical) â enforce unfairness limits within a bounded jurisdiction"
+    ],
+    "logic_rationale": "Extractiveness is 0.82 at the interval's end: the waiver shifts essentially all defect costs (data loss, downtime, security exposure, and in the limit physical or financial harm) onto the party least able to inspect the software or bear the loss, while the developer keeps the revenue and drops the liability. Suppression is 0.72: this is not physical coercion but a closed set of alternatives â the terms cannot be negotiated, beta status is often undisclosed or permanent, and much software is mandatory by employment, banking, or medical context. Accessibility collapse is 0.65 because once a user understands the clause there is usually nothing to do about it short of not using essential software. Resistance is 0.48: regulators and some courts push back, but enforcement is jurisdiction-bound and complaint-driven. Theater is 0.58 and rising: the testing function is real in some releases and purely nominal in others (perpetual beta), so a growing share of the label's activity is the liability shield rather than the test. The series runs on one shared time grid (0, 5, 10, 15, 20, 25, 30) so every metric is authored at every examined point, and the endpoint values equal the base properties.",
+    "perspectival_gap": "From the developer seat the designation is a legitimate allocation of risk: the user is warned, the user clicks, the user may stop. From the direct-user seat the same structure is a take-it-or-leave-it term attached to software they cannot avoid, with recourse that ends at the waiver. From the third-party seat it is invisible exposure: no notice, no assent, no exit. The engine computes these divergent per-seat classifications from power, exit options, and beneficiary/victim position; the authored claim does not adjudicate them.",
+    "directionality_logic": "software_developers sit near the beneficiary end (low d): avoided liability, insurance, and recall exposure accrue to them, and they can drop the label at will. software_users sit near the target end (high d): they bear defect costs with constrained exit. downstream_third_parties sit nearest full target (highest d): powerless, trapped, and not even in the contracting relationship. sophisticated_beta_testers sit near symmetric (d about 0.5): they receive early access and influence but knowingly carry instability, and they can leave. consumer_protection_regulators are analytical: neither collecting nor paying, with an institutional mandate that can change the constraint's legal effect across a limited scope.",
+    "mandatrophy_analysis": "The classification question is whether the beta designation is still a testing coordination or has become a liability shield wearing a testing label. Reading it as pure extraction would miss the real coordination in genuine beta programs: defect discovery, staged exposure, informed early access. Reading it as pure coordination would miss that the expansive reading requires no test at all: the waiver is comprehensive, indefinite, and context-blind, so the label's persistence is explained by the shielded liability rather than by any testing function. The hybrid classification keeps both facts visible, and the perpetual-beta omega tracks the possibility that the coordination half atrophies: if the label becomes permanent, the same structure computes closer to pure extraction, and the engine's per-seat computation shows that drift rather than the label's self-description.",
+    "kernel_context": "Kernel: beta_designation_doctrine. This constraint instantiates the expansive_shield_reading: the designation is a comprehensive, indefinite, all-contexts liability waiver. Sibling readings are narrow_warning_reading (time-bounded testing disclosure with base product liability preserved) and severity_carve_out_reading (the designation is categorically unavailable for life-safety and other critical systems). The disagreement is located in three structural elements: the waiver's scope (all defects versus preserved base liability), its duration (indefinite versus a genuine testing phase), and its subject-matter availability (all software versus a critical-system exclusion). The relation to the narrow reading is foreclosure: a comprehensive waiver and preserved base liability cannot both hold of the same designation within one framework. The relation to the severity carve-out is coexistence: the carve-out can operate as a subject-matter exception layered on a generally expansive waiver, and a regime can maintain the general waiver while excluding critical systems."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_identity",
+      "question": "Which reading of the beta-designation kernel does a given jurisdiction or contract actually instantiate?",
+      "resolution_mechanism": "Comparative reading of license text, statutes, and case law across jurisdictions, classifying each into one of the three readings.",
+      "impact": "The reading determines the victim set and the extraction value: the expansive reading puts users and third parties in the victim set with no carve-outs, the severity carve-out removes critical systems from the waiver, and the narrow reading preserves base liability.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer structure: this constraint is one reading of the beta_designation_doctrine kernel."
+    },
+    {
+      "id": "perpetual_beta_duration",
+      "question": "Does the beta designation ever terminate in practice, or does the expansive reading authorize a permanent label?",
+      "resolution_mechanism": "Longitudinal sample of products carrying the beta label, measuring time to general availability and the share that never exit beta.",
+      "impact": "If the label is permanent in practice, the testing coordination function has atrophied and the arrangement moves from hybrid coordination/extraction toward pure extraction.",
+      "confidence": "high",
+      "type_class": "empirical",
+      "description": "Whether indefinite duration is theoretical or the operating norm."
+    },
+    {
+      "id": "waiver_enforceability_truncation",
+      "question": "Do courts and regulators actually enforce a comprehensive, indefinite, all-contexts waiver, or do unconscionability, public policy, and mandatory consumer law truncate it?",
+      "resolution_mechanism": "Case-law and enforcement survey across jurisdictions, comparing the reading's stated scope to the remedies actually granted.",
+      "impact": "If the text is regularly truncated, effective extraction is lower than the doctrine's stated scope and the constraint operates closer to the narrow reading than its form suggests.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "The gap between the reading's text and its enforcement."
+    },
+    {
+      "id": "third_party_binding",
+      "question": "Can a waiver between developer and direct user bind third parties who never assented?",
+      "resolution_mechanism": "Doctrinal analysis of privity, strict product liability, and third-party beneficiary rules, compared against outcomes for downstream claimants.",
+      "impact": "If third parties are not bound, the victim set narrows to direct users and the extraction on the powerless seat is mediated rather than direct.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether the waiver reaches parties outside the contracting relationship."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "information_standard"
+  },
+  "network": {
+    "affects_constraints": [
+      "narrow_warning_reading",
+      "severity_carve_out_reading"
+    ],
+    "dual_formulation_note": "The beta_designation_doctrine kernel decomposes into three readings of the same designation clause. Each reading is a separate constraint with its own extraction value and victim set; this file instantiates the expansive shield reading and links to its family members."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "narrow_warning_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "severity_carve_out_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "beta_label_is_comprehensive_assumption_of_risk",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "waiver_scope_is_indifferent_to_duration_and_criticality",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      }
+    ]
+  },
+  "gain_flow": "software_developers",
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

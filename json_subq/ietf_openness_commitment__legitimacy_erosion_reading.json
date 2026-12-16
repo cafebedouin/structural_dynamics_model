@@ -1,0 +1,310 @@
+{
+  "header": {
+    "constraint_id": "ietf_openness_commitment__legitimacy_erosion_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "0ae1b8a6-59f3-4769-9a79-be0e78a8fd62"
+  },
+  "base_properties": {
+    "extractiveness": 0.72,
+    "suppression": 0.55,
+    "theater_ratio": 0.52,
+    "accessibility_collapse": 0.48,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "IETF Rough Consensus Process as Legitimacy-Extraction Mechanism",
+    "topic_domain": "technology governance / internet standards / institutional economics",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "well_resourced_vendor_bloc"
+    ],
+    "victims": [
+      "unaffiliated_participants",
+      "open_source_implementers"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "well_resourced_vendor_bloc",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Employs many of the engineers who write drafts and chair working groups, hosts meetings, and funds fellowships, so it can keep people in every room and on every list. It does not run the process, but the standards that emerge tend to fit its product lines, and it can afford IPR counsel and multi-year appeals. Its exit is easy: if a standard goes against it, it can still ship a de facto alternative."
+    },
+    {
+      "name": "working_group_chairs",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Judge whether rough consensus exists. There is no vote to count, so the chair decides when a document is ready and whether an objection is sustained. Chairs are volunteers who usually hold jobs at the same companies that participate most, and the pool of people with time to chair is drawn from employers who can spare them. They absorb the blame for contested calls."
+    },
+    {
+      "name": "iesg_area_directors",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Approve or reject documents, appoint chairs, and hear the first appeals. They are accountable to the community through the nominations process, but the pool of eligible nominees comes from the same participant base. They carry a heavy review load and own the judgment that a published standard represents community consent."
+    },
+    {
+      "name": "ietf_llc_board",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Oversees the legal, financial, and administrative side and hears the last appeal. It can change process rules when the community reaches consensus to do so, but it is charged with the institution's legal integrity rather than the technical legitimacy of any particular consensus call."
+    },
+    {
+      "name": "unaffiliated_participants",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Self-funded volunteers. They read the lists on their own time, cannot attend every interim, and fall behind on document volume. Their sustained objections can be judged unpersuasive by a chair who works for a company with an interest in the outcome. Leaving means giving up on standards they depend on."
+    },
+    {
+      "name": "open_source_implementers",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Must implement whatever the process publishes. Their interoperability interest is the main practical check on the process, but they have no formal weight beyond the list, and network effects bind them to the resulting registries. They can fork or implement alternatives, at the cost of not interoperating."
+    },
+    {
+      "name": "end_users_of_internet_protocols",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Live with the consequences of protocol choices (privacy, security, market structure) but have no seat in the discussion. Their interests appear only when someone else chooses to carry them. Exit is not available: they cannot opt out of the internet's shared protocols."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Produces shared, royalty-free technical specifications that independent implementers can adopt without permission, by aggregating expertise from anyone on an open mailing list and publishing one authoritative text per protocol; it also administers shared registries and an IPR-disclosure process so that the internet does not fragment into incompatible private dialects.",
+    "transfer_function": "Moves procedural legitimacy (the presumption that a published standard expresses the internet community's will rather than a faction's) from the participant commons to the well-resourced factions whose engineers author most texts and chair most groups; alongside it, moves volunteer engineering labor into documents that resourced implementers ship first, and allocates implementation advantage to whoever can staff every working group.",
+    "absent_voices": "End users, who bear privacy, security, and market consequences, have no seat. Self-funded participants outside the main employer ecosystem cannot sustain presence across interims and mailing-list volume. Dissenters whose sustained objections were judged unpersuasive often leave rather than appeal. They would object that rough consensus is declared rather than measured.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the rough consensus mechanism vanished overnight, the mailing lists, working groups, RFC publication, and registry administration would have to reorganize; standards would be set by de facto vendor dominance or other standards bodies, interoperability would shift toward whatever the largest implementers ship, and the legitimacy claim that a standard is open and permissionless would lose its institutional carrier. The mechanism's outputs are widely adopted, so many arrangements depend on it.",
+    "founding_problem": "How to produce interoperable internet standards without a royalty-bearing gatekeeper, given that no one is obliged to adopt them: aggregate voluntary technical expertise across competing organizations and publish specifications that any implementer can adopt.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The IETF's own process documents and leadership attest the founding problem is live: security, privacy, and interoperability still need a neutral forum. Outside the benefiting parties, open-source implementers who must ship the resulting protocols and academic analysts of standards capture attest that the interoperability problem is substantially solved and that the process now mainly allocates who gets to define the terms. No beneficiary-independent source attests that the mechanism currently functions exactly as designed."
+  },
+  "gain_flow": "well_resourced_vendor_bloc",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.54
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.6
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.65
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.69
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.72
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.33
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.4
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.46
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.41
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.55
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The IETF sets internet standards by rough consensus: open mailing lists, no voting, no membership fee, chairs who judge whether objections are sustained, and appeals up through the IESG to the LLC board. This constraint is the legitimacy_erosion_reading of the ietf_openness_commitment kernel. It holds that the consensus mechanism itself is contested and vulnerable to organized capture despite those safeguards: well-resourced vendors can staff every working group, draft most documents, and supply many chairs, and procedural legitimacy then ratifies outcomes that serve the participants who could afford to be present. The epsilon referent is the standing arrangement as it operates, not a reformed alternative. The reading does not deny that usable standards are produced; it denies that production is the whole function.",
+    "key_agents": [
+      "well_resourced_vendor_bloc: Primary beneficiary (powerful/mobile) - collects legitimacy ratification and standards outcomes aligned with its product lines",
+      "working_group_chairs: Agenda setter (organized/constrained) - judges consensus with no vote to count",
+      "iesg_area_directors: Agenda setter (institutional/constrained) - approves documents, appoints chairs, hears appeals",
+      "ietf_llc_board: Observer / oversight (institutional/analytical) - legal and administrative integrity, final appeal",
+      "unaffiliated_participants: Primary target (powerless/constrained) - bears the cost of documents they did not write",
+      "open_source_implementers: Secondary target (moderate/constrained) - must implement whatever is published",
+      "end_users_of_internet_protocols: Excluded seat (powerless/trapped) - bears consequences, has no voice"
+    ],
+    "logic_rationale": "Extractiveness is high (0.72) because the mechanism converts participation into authority over shared technical infrastructure while the costs fall on those without employer support; it is not maximal because the outputs remain public, royalty-free, and adoptable by outsiders. Suppression (0.55) is procedural rather than coercive: sustained objections can be judged unpersuasive, appeals consume years, and meeting schedules exclude self-funded participants. Theater (0.52) rises over the interval as transparency and appeal machinery grows while authorship and chairing concentrate. Accessibility collapse (0.48) is moderate: alternative standards bodies and de facto open-source implementations exist, but network effects keep implementers bound to the IETF's registries. Resistance (0.55) is real: dissent on lists, appeals, and external critique. The claimed type is tangled_rope because a genuine coordination function (one interoperable standard) and asymmetric extraction (credibility taken by resourced factions) operate through the same structure; if the coordination output were merely cover, the constraint would be a snare. The metrics are authored independently of the claim.",
+    "perspectival_gap": "From the vendor bloc's seat the process is civic participation plus technical leadership; from the unaffiliated participant's seat the same process looks like a ratification machine whose consensus calls arrive after the text is written. Chairs experience themselves as neutral judges of dissent, while dissenters experience the same judgment as the decision. The engine computes these seats separately from the structural data; the authored claim does not adjudicate between them.",
+    "directionality_logic": "The vendor bloc is declared a beneficiary: it collects the legitimacy of a published standard and can sustain presence everywhere, so its d sits near the beneficiary end. Unaffiliated participants and open-source implementers are declared victims: they bear the cost of documents they did not write and cannot outlast, so their d sits near the target end, modulated by constrained exit. IESG members and the LLC board are neither declared: the one override (institutional, d=0.4) records that the administrative seats depend on the mechanism's credibility while their composition is drawn from the same resourced ecosystem, so a neutral derivation would overstate their distance from the beneficiaries. Chairs (organized power) sit near symmetric: they administer the judgment but also absorb its legitimacy risk, with employment ties pulling them toward the beneficiary side.",
+    "mandatrophy_analysis": "The mechanism's founding mandate is to produce interoperable standards without gatekeepers. The mandate is not dead: standards are still produced and adopted. But the ratification function has partly outlived the deliberative function it was meant to serve: documents arrive largely written, consensus calls ratify them, and appeals rarely reverse. That is not a piton, because the coordination output remains real and the safeguards are not purely theatrical; it is a tangled rope whose extraction is concentrated in the credibility commons. The founding-problem status (contested) with disappearance verdict world_rearranges is a live dispute rather than the dead-mandate zombie signature: the arrangement is load-bearing even if its justification has drifted.",
+    "kernel_context": "This constraint is one reading of the ietf_openness_commitment kernel: the legitimacy_erosion_reading. Sibling readings are commons_stewardship_reading (open standards as public infrastructure preserving interoperability for all implementers) and capture_substrate_reading (the standards process as a coordination substrate where resource advantage becomes encoded gatekeeping). This reading holds the rough consensus mechanism itself to be contested and vulnerable to organized capture despite procedural safeguards; the disagreement with its siblings is located in what the mechanism chiefly produces - credibility extraction versus public interoperability versus technical gatekeeping."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_legitimacy_erosion",
+      "question": "This constraint is one reading of the ietf_openness_commitment kernel: is the rough consensus mechanism's legitimacy produced by genuine open deliberation, or extracted from a credibility commons by organized factions? The sibling readings (commons_stewardship_reading, capture_substrate_reading) answer differently.",
+      "resolution_mechanism": "Compare the three readings' predictions on the same evidence: employment and authorship distributions of document editors, chair appointment paths, appeal outcomes, and whether objections from unaffiliated participants are sustained at the same rate as objections from resourced participants.",
+      "impact": "If legitimacy is produced rather than extracted, this reading collapses toward the commons_stewardship reading; if extraction dominates, the capture_substrate reading's gatekeeping account is confirmed and the mechanism is a snare rather than a tangled rope.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Kernel location: legitimacy produced versus extracted across the three readings."
+    },
+    {
+      "id": "vendor_expertise_vs_capture",
+      "question": "Is the well-resourced bloc's dominance explained by genuine technical labor and expertise, or by resource-enabled agenda control?",
+      "resolution_mechanism": "Measure document authorship share against implementation-market share; test whether working-group outcomes systematically favor the employers of chairs and editors; compare with standards bodies that cap employer concentration.",
+      "impact": "If expertise explains it, extractiveness is lower and the coordination component larger; if agenda control explains it, the constraint is closer to a snare with credibility as the victim.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether vendor dominance is expertise or capture."
+    },
+    {
+      "id": "consensus_judgment_measurability",
+      "question": "Rough consensus is judged, not counted: does chair judgment aggregate dissent or suppress it?",
+      "resolution_mechanism": "Audit sustained-objection decisions against the objector's affiliation and against later implementation outcomes; compare with recorded dissent registries or voting experiments.",
+      "impact": "If judgment suppresses dissent, suppression is higher than authored and the safeguards are theater; if it aggregates, suppression is lower and the mechanism is closer to a rope.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether unmeasured consensus judgment aggregates or suppresses dissent."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "information_standard"
+  },
+  "network": {
+    "affects_constraints": [
+      "ietf_openness_commitment__commons_stewardship_reading",
+      "ietf_openness_commitment__capture_substrate_reading"
+    ],
+    "dual_formulation_note": "Constraint family decomposition of the ietf_openness_commitment kernel: three readings of one persisting commitment, each a separate constraint with its own epsilon. This reading (legitimacy_erosion) treats the consensus mechanism's credibility as the extracted good; commons_stewardship treats the openness commitment as public interoperability infrastructure; capture_substrate treats the process as a coordination substrate that converts resource advantage into encoded gatekeeping. The readings share a referent (the standing IETF consensus arrangement) but disagree on what it produces and for whom, so they are linked rather than merged."
+  },
+  "directionality_overrides": [
+    {
+      "power_atom": "institutional",
+      "d_value": 0.4
+    }
+  ],
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "commons_stewardship_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "capture_substrate_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "rough_consensus_capturable_despite_safeguards",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "consensus_credibility_is_a_held_in_trust_commons",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      }
+    ],
+    "reference_frame": "rough_consensus_running_code_norm",
+    "drift_state": {
+      "moment": "contemporary",
+      "direction": "authority_erosion",
+      "magnitude": "substantial",
+      "acknowledged": false
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

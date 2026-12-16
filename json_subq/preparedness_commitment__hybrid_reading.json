@@ -1,0 +1,360 @@
+{
+  "header": {
+    "constraint_id": "preparedness_commitment__hybrid_reading",
+    "version": "1.0",
+    "generated_date": "2026-07-25",
+    "status": "ACTIVE",
+    "story_uid": "53bf640a-497e-4b17-bc37-dc895d85bf8d"
+  },
+  "base_properties": {
+    "extractiveness": 0.52,
+    "suppression": 0.35,
+    "theater_ratio": 0.38,
+    "accessibility_collapse": 0.3,
+    "resistance": 0.4,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Layered Disaster Preparedness Commitment System (Memorial + Competence Layers)",
+    "topic_domain": "institutional/public_safety/commitment_systems",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "emergency_management_agencies",
+      "preparedness_contractors"
+    ],
+    "victims": [
+      "frontline_responders",
+      "at_risk_residents",
+      "unfunded_local_jurisdictions"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "emergency_management_agencies",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Administers the preparedness regime: writes doctrine and exercise requirements, distributes grants, certifies jurisdictions as ready, and keeps the institutional memory of past disasters that justifies the budget line. Receives appropriations and statutory authority; is judged on visible exercises and on outcomes after events. Leadership turns over with administrations, but the institution cannot leave its role."
+    },
+    {
+      "name": "legislative_budget_committees",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Sets appropriations and attaches conditions to grants. Money follows attention: anniversary years, recent disasters, and visible exercises move it more reliably than risk assessments do. Members answer to voters rather than to residents in exposed places, and can shift priorities without leaving office."
+    },
+    {
+      "name": "preparedness_contractors",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Sells exercise design, planning software, training, logistics, and reconstruction services under contracts that scale with program budgets. Is not obligated to remain in the field and can move to other markets or other agencies. Collects revenue from the readiness budget whether or not the capability it supports is later exercised in an event."
+    },
+    {
+      "name": "frontline_responders",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Staffs drills, submits to evaluations, is recalled for activations, and performs the work the plans describe. Receives training, equipment, and professional standing; absorbs schedule disruption, uncompensated hours, and physical exposure. Can leave the profession, but not without losing pension and the identity built into it."
+    },
+    {
+      "name": "at_risk_residents",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Lives in the exposed place, pays for the system through taxes and insurance, is told a plan exists, and finds out at the event whether it does. Cannot easily relocate because home, work, and family are sunk in place. Has almost no voice in what is drilled or where the money goes."
+    },
+    {
+      "name": "unfunded_local_jurisdictions",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "regional",
+      "situation": "Is legally responsible for local response, must meet the same exercise and reporting requirements as better-resourced peers, and receives grants whose continuation depends on documented compliance. Cannot decline the responsibility. Its staff time goes to paperwork that demonstrates readiness about as often as to training that produces it."
+    },
+    {
+      "name": "survivor_and_memorial_communities",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Keeps the record of what happened: families, museum boards, anniversary organizers, local historians. Supplies the moral weight that sustains the program, receives recognition and small commemoration budgets, and performs unpaid memory work. Is consulted mainly at anniversaries and is not positioned to audit whether memorial spending has substituted for capability."
+    },
+    {
+      "name": "oversight_and_audit_bodies",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Reviews readiness claims from outside the operating chain, publishes findings on the gap between documented capability and demonstrated performance, and holds no operational authority. Its work is cited by the other seats and acted on selectively."
+    },
+    {
+      "name": "evacuation_incapable_residents",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "People without vehicles, people with disabilities, people in care institutions, and people who work during evacuations. Their needs appear in planning annexes rather than in drill scenarios built around the evacuable homeowner. They would say the plan assumes a resident who does not exist in their case; they are not seated in the process that designs the exercises."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Standardizes warning, evacuation, resource staging, incident command, and mutual aid so that thousands of independent jurisdictions and organizations can act coherently under uncertainty; the memorial layer propagates the reason to maintain that capability across generations so it is not dismantled between disasters.",
+    "transfer_function": "Moves appropriated money, statutory authority, and public attention toward agencies and vendors; moves uncompensated labor (drill time, recall, volunteer hours) and residual risk onto responders, local jurisdictions, and residents in exposed places.",
+    "absent_voices": "Residents who cannot evacuate themselves (no vehicle, disability, institutionalization), renters without insurance, and future victims of hazards not yet imagined. They would argue that planning assumptions and memorial narratives are built around the evacuable homeowner. They appear in planning annexes but not as seats with standing; the excluded stakeholder records one such group.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Warning systems, mutual-aid compacts, incident command, stockpiles, and trained staff would all have to be reinvented; within a season, response to a moderate hazard would revert to ad hoc local effort. The memorial layer's disappearance would matter more slowly: commitment would decay over a generation rather than overnight. That asymmetry is itself evidence for the layered reading: the two layers have different time constants.",
+    "founding_problem": "Twentieth-century urban disasters exposed that response was ad hoc, locally fragmented, and dependent on whoever happened to be on duty: no shared command, no stockpile, no cross-jurisdiction obligation, and no durable political reason to keep paying for readiness between events.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Emergency management agencies attest the problem is still live, citing recurring failures. Independent after-action commissions, the professional audit community, academic disaster researchers, and survivor organizations attest that the command-and-coordination problem has been substantially solved in form while the competence-maintenance problem has not. No one attests from the seat of future victims; their interests are represented only indirectly."
+  },
+  "interval": {
+    "start": 0,
+    "end": 60
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.34
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.43
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.47
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 50,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 60,
+      "value": 0.52
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.15
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.27
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.32
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 50,
+      "value": 0.35
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 60,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.1
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.14
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.19
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.25
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 50,
+      "value": 0.33
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 60,
+      "value": 0.35
+    }
+  ],
+  "commentary": {
+    "narrative_context": "Preparedness is a standing institutional arrangement that maintains a capability nobody wants to use: warning systems, stockpiles, trained staff, mutual-aid compacts, and the plans that tie them together. It has two distinguishable layers. The memorial layer carries the record of past disasters and the moral commitment that keeps legislatures and publics paying between events; the competence layer carries the exercised logistics, training, and maintained equipment that determine whether anyone can act when an event arrives. This story is ONE READING of the preparedness_commitment kernel: the hybrid reading, which holds that both layers perform real and different functions, that memorial elements stabilize commitment across generations while competence elements maintain operation, and that the tension between them is an intrinsic maintenance cost. Sibling readings are the husk reading (memorial performance without operational retention) and the competence reading (preparedness as live exercised knowledge). Per the epsilon-invariance discipline, this file authors one reading's epsilon over the standing arrangement under contest, not the ideal the reading recommends; the sibling readings are separate constraints linked through the network section. Interval units are years over a sixty-year institutional arc: T=0 marks consolidation of the agency-centered arrangement, T=60 the contemporary audit-driven regime.",
+    "key_agents": [
+      "emergency_management_agencies: agenda setter (institutional/constrained) - administers doctrine, grants, and certification; collects budget authority and mandate power",
+      "legislative_budget_committees: agenda setter (institutional/mobile) - funds by attention; can reprioritize without leaving office",
+      "preparedness_contractors: beneficiary (organized/mobile) - sells exercise, planning, logistics, and reconstruction services into the readiness budget",
+      "frontline_responders: payer (moderate/constrained) - staffs drills and activations; absorbs uncompensated hours",
+      "at_risk_residents: payer (powerless/trapped) - bears residual risk with almost no voice",
+      "unfunded_local_jurisdictions: payer (moderate/trapped) - carries statutory responsibility with conditional funding",
+      "survivor_and_memorial_communities: beneficiary/payer (organized/constrained) - keeps the record and performs unpaid memory work",
+      "oversight_and_audit_bodies: analytical observer (institutional/analytical) - measures the gap between documented and demonstrated capability",
+      "evacuation_incapable_residents: excluded (powerless/trapped) - appears in annexes, not in drill design"
+    ],
+    "logic_rationale": "Extractiveness is authored as moderate and rising (0.30 to 0.52): the arrangement delivers a real public good, but its costs are unevenly placed. Appropriations and grant conditions transfer labor and responsibility to responders and local jurisdictions, and residual risk stays with residents in exposed places while the political credit for visible readiness accrues to agencies and vendors. Suppression is authored lower (0.10 to 0.35) because compliance is mostly administrative rather than coercive, though evacuation orders and grant conditions are genuine coercion at the point of application. Theater ratio rises (0.15 to 0.38) as commemorative and compliance-documentation activity grows faster than exercised capability; in this reading some of that activity is the commitment mechanism itself, and the metric tracks the share that substitutes for competence rather than the share that sustains it. Accessibility collapse (0.30) and resistance (0.40) record that alternatives (mutual aid, insurance, decentralized response) remain available and that the arrangement is actively contested. Claim and metrics are authored independently: the claim is that a genuine coordination function and asymmetric extraction coexist and require enforcement, and the metrics are what I believe to be descriptively true, not a profile tuned to certify the claim. All three tracked metrics share one time grid (0, 10, 20, 30, 40, 50, 60) so that no story-level scalar is substituted at an unauthored time point.",
+    "perspectival_gap": "From the agency seat the arrangement is a statutory duty discharged under scrutiny, and memorial activity is the legitimate way the public is kept interested in a capability it will rarely need. From the contractor seat it is a market with ordinary revenue expectations. From the responder seat it is a professional obligation with real meaning and unpaid overhead. From the resident seat it is a promise made in the second person by institutions that will not be the ones trapped on the road when it fails. The same exercise is simultaneously a compliance event, a revenue event, a shift of unpaid labor, and an assurance that may exceed actual capability. The hybrid reading predicts all four descriptions are partially correct at once; the husk reading predicts the assurance is empty; the competence reading predicts only the operational residue matters. The engine computes per-seat classification from the authored role, power, and exit data rather than from these prose descriptions.",
+    "directionality_logic": "Beneficiaries sit near the subsidized end: agencies collect budget authority and mandate power with no exit from the role, and contractors collect revenue with mobile exit. Victims sit near the targeted end: residents are powerless and trapped by sunk home and work while bearing residual risk; local jurisdictions are trapped by statutory responsibility they cannot decline; responders are constrained by pension and professional identity. The memorial communities sit mid-range because they both receive recognition and perform unpaid memory labor. The excluded seat (people who cannot evacuate themselves) has no beneficiary component and would sit at the target end if admitted. No directionality overrides are authored: the beneficiary/victim declarations plus exit options already distinguish the seats, and the difference between the two moderate-power seats (responders versus local jurisdictions) comes from their different exit structures rather than from a hand-set value.",
+    "mandatrophy_analysis": "The classification question is whether this remains a tangled rope or has become a piton. The piton signature is an atrophied function maintained by inertia, with no concentrated beneficiary and no party hurt enough to fix it. The evidence points away from piton on the beneficiary side: there is a concentrated flow into agency budgets and procurement, and political actors actively maintain the memorial layer because it produces visible credit. It points toward tangled rope on the coordination side: the competence layer still produces measurable operational capacity, so the function is not atrophied. What the hybrid reading adds is that the memorial layer's function is real but has a different time constant from competence, so drift between them is invisible within any single budget cycle. If the husk reading were correct, the same arrangement would be better classified as a snare (extraction under a memorial cover story) or a piton (inertia without benefit) depending on whether the flow is captured or diffuse. The omegas on layer separability and memorial-versus-substitution are the discriminators; the authored gain_flow names the agency because the durable receipt is budget authority, with procurement revenue derived from it.",
+    "kernel_context": "Kernel: preparedness_commitment (what preparedness commitment IS when a community keeps readiness routines across generations). This file instantiates the hybrid reading: preparedness as a layered system in which memorial elements stabilize commitment while competence elements maintain function, with the tension between layers creating maintenance cost. Sibling readings: preparedness_commitment__husk_reading (memorial performance that feels like retention without operational competence) and preparedness_commitment__competence_reading (preparedness as live exercised knowledge). The hybrid reading treats the siblings as limit cases rather than errors: the husk is what remains when the competence layer decays under a functioning memorial layer, and the competence reading describes what the system does when the memorial layer is silent. The disagreement is located at layer separability, not at whether preparedness matters."
+  },
+  "omegas": [
+    {
+      "id": "kernel_disagreement_locus",
+      "question": "Where exactly do the three readings of this kernel disagree: whether the memorial layer has any function, or whether its function is distinct from competence?",
+      "resolution_mechanism": "Separately measure memorial-layer effects on budget persistence, attention, and cross-generational staffing, and competence-layer effects on response outcomes; the competence reading predicts all effect resides in competence and the husk reading predicts none resides in memorial function, while this reading predicts two separable effects.",
+      "impact": "If the layers are not separable, this reading collapses toward a sibling and the claimed tension cost is a doctrinal artifact rather than a maintenance cost.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "The locus of the disagreement between the hybrid reading and its siblings."
+    },
+    {
+      "id": "memorial_layer_function_versus_substitution",
+      "question": "Does the memorial layer stabilize commitment that would otherwise decay, or does it substitute for competence while feeling like retention?",
+      "resolution_mechanism": "Compare jurisdictions with high memorial investment against matched jurisdictions with low memorial investment, and examine post-incident audits where memorial activity stayed high while operational performance fell.",
+      "impact": "Substitution would support the husk reading and shift the arrangement toward extraction under a memorial cover story; stabilization would support this reading and the claimed hybrid structure.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether memorial elements stabilize or substitute for competence."
+    },
+    {
+      "id": "memorial_salience_in_appropriations",
+      "question": "How much of the readiness budget is allocated by anniversary salience and political attention rather than by measured risk?",
+      "resolution_mechanism": "Regress appropriations and grant allocations on risk-weighted exposure against a salience index built from anniversary years, recent media events, and memorial activity.",
+      "impact": "High salience-weighting means extraction concentrates in the attention cycle and residents of low-salience exposed places bear uncompensated risk; low weighting means the memorial layer is mostly expressive and the budget is risk-driven.",
+      "confidence": "high",
+      "type_class": "empirical",
+      "description": "Whether money follows memory or risk."
+    },
+    {
+      "id": "responder_labor_incidence",
+      "question": "Is the drill, recall, and reporting burden on responders and local staff compensated or absorbed?",
+      "resolution_mechanism": "Time-use and payroll data across jurisdictions compared against grant funding for the same activities.",
+      "impact": "If absorbed, the extraction is a labor transfer from responders and local governments to the institution, strengthening the case that the arrangement is not a pure coordination mechanism.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Who pays the labor cost of preparedness maintenance."
+    },
+    {
+      "id": "layer_boundary_under_single_activity",
+      "question": "When one activity serves both commemoration and exercise, how should its output be attributed between layers?",
+      "resolution_mechanism": "Vary memorial framing while holding operational content constant and measure response outcomes; then vary operational content while holding memorial framing constant.",
+      "impact": "If outcomes do not depend on memorial framing, the memorial layer is separate from competence and the tension is only budget competition; if they do, the layers are causally entangled and the maintenance cost is intrinsic to the arrangement.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Attribution of dual-purpose activities between the layers."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "preparedness_commitment__husk_reading",
+      "preparedness_commitment__competence_reading"
+    ],
+    "dual_formulation_note": "Constraint family: the preparedness_commitment kernel is decomposed into three readings that share one standing arrangement but differ structurally. The husk reading measures the arrangement when memorial routines persist without operational retention (high theater, low competence). The competence reading measures live exercised knowledge (low theater, high competence). This hybrid reading measures the layered system in which both functions operate on different time constants. The family links are declared in both directions so contamination analysis can propagate between readings; the epsilon values differ because each reading's beneficiary/victim structure and theater assessment differ, not because the arrangement differs."
+  },
+  "gain_flow": "emergency_management_agencies",
+  "fixing_cost": "prohibitive",
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "expertise",
+    "interpretation_layer_present": true,
+    "reference_frame": "layered_memorial_competence_system",
+    "drift_state": {
+      "moment": "contemporary_post_incident_audit_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "husk_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "competence_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "layered_functions_are_separable_and_both_required",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "memorial_carriers_sustain_cross_generational_commitment",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

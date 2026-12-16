@@ -1,0 +1,330 @@
+{
+  "header": {
+    "constraint_id": "software_control_legitimacy__commons_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "fd50ae95-75dd-4efb-9496-9db4e8a9a545"
+  },
+  "base_properties": {
+    "extractiveness": 0.6,
+    "suppression": 0.54,
+    "theater_ratio": 0.45,
+    "accessibility_collapse": 0.4,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Commons Governance of Software Control",
+    "topic_domain": "software engineering / political economy of technology / intellectual property",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "stakeholder_communities",
+      "large_platform_vendors"
+    ],
+    "victims": [
+      "project_maintainers",
+      "users_without_governance_voice",
+      "free_software_maximalists",
+      "proprietary_rights_holders"
+    ]
+  },
+  "interval": {
+    "start": 0,
+    "end": 40
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 8,
+      "value": 0.44
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 16,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 32,
+      "value": 0.58
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.6
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 8,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 16,
+      "value": 0.33
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 32,
+      "value": 0.42
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 8,
+      "value": 0.36
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 16,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.47
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 32,
+      "value": 0.51
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.54
+    }
+  ],
+  "stakeholders": [
+    {
+      "name": "commons_governance_council",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Administers the license, trademark, contribution, and security-disclosure rules for a shared software commons. It can revise terms, but its decisions depend on the participation of large corporate contributors and on the continued goodwill of the developer community; leaving would mean abandoning the infrastructure it stewards."
+    },
+    {
+      "name": "project_maintainers",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "identity_locked",
+      "spatial_scope": "global",
+      "situation": "Review contributions, answer security reports, cut releases, and sit on governance calls, often without proportional compensation. Their professional identity and reputation are tied to the projects they maintain, so stepping away feels like abandoning both the code and the community that depends on it."
+    },
+    {
+      "name": "stakeholder_communities",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Contribute code, documentation, and standards work, and receive shared infrastructure they could not build alone. They can move between projects and licenses, and they influence governance through mailing lists, votes, and forks, though participation is uneven and skews toward those with time and technical standing."
+    },
+    {
+      "name": "large_platform_vendors",
+      "role": "beneficiary",
+      "secondary_role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Package and commercialize commons software, employ many contributors, and shape foundation priorities through funding and board participation. They can shift between licenses, jurisdictions, and upstream projects, and they capture much of the commercial value generated downstream of shared maintenance."
+    },
+    {
+      "name": "users_without_governance_voice",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Use software governed by licenses and policies they did not negotiate, often without the technical or legal standing to participate in the bodies that set terms. They bear changes in privacy, interoperability, and support policy, and their practical exit is limited to switching products within an ecosystem they do not control."
+    },
+    {
+      "name": "free_software_maximalists",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Argue that all software should grant users freedom to run, study, change, and share it. They participate in commons projects but bear the cost of compromises that permit proprietary reuse, and they are treated as one faction among many rather than as holders of a decisive veto."
+    },
+    {
+      "name": "proprietary_rights_holders",
+      "role": "payer",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Hold exclusive rights in software and depend on the commons for standards, interoperability, and talent. Commons rules obligate them to disclose or contribute certain code, respect license conditions, and negotiate trademark and patent terms; they can relocate to friendlier jurisdictions or dual-license, but cannot fully escape commons requirements."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Pools code, documentation, standards, and maintenance labor across many institutions so that shared digital infrastructure can be developed, reviewed, and kept secure without every party negotiating rights bilaterally.",
+    "transfer_function": "Moves labor and licensing authority from individual contributors and communities into steward institutions, and moves commercial value from downstream products toward platform vendors and foundations; obligations flow back to maintainers and users as compliance, disclosure, and support burdens.",
+    "absent_voices": "Users without technical standing, non-English-speaking contributors, and the absolutist camps are often absent or outvoted in governance bodies. They would object that negotiated management entrenches incumbent terms, that participation requires resources they lack, and that principled positions are treated as inputs rather than alternatives.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If commons governance vanished overnight, licenses, contribution rules, and security processes would have to be renegotiated bilaterally or revert to unilateral control. Foundations, downstream projects, and vendors depend on the shared rights infrastructure; the software economy would fragment into proprietary islands or unmanaged free-for-alls.",
+    "founding_problem": "Software development needed shared infrastructure across institutions, but both proprietary control and unlicensed free distribution created coordination failures: incompatible rights, free-riding on maintenance, and lock-in.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Maintainers, foundation staff, and independent researchers attest that shared-infrastructure coordination remains necessary; proprietary vendors and free-software advocates attest the same problem from opposed seats. Corroboration that the current governance solves it fairly comes disproportionately from its beneficiaries, while excluded users and overburdened maintainers dispute that."
+  },
+  "gain_flow": "large_platform_vendors",
+  "fixing_cost": "prohibitive",
+  "commentary": {
+    "narrative_context": "Software control is treated as a commons governance question: the legitimacy of licenses, contribution rules, trademarks, and security procedures rests on whether affected communities can negotiate and revise the terms under which shared digital infrastructure is maintained and used. Neither unilateral freedom nor unilateral property is accepted as a sufficient ground. The arrangement is a professionalized commons in which steward institutions administer formal rules, maintainers carry much of the labor, platform vendors capture much of the commercial value, and many users never enter the governance conversation. The reading treats the commons as a real coordination achievement and as a site where authority and cost are unevenly distributed.",
+    "key_agents": [
+      "commons_governance_council: administers license, trademark, and contribution policy and depends on corporate and community participation",
+      "project_maintainers: bear maintenance, review, and security labor and are tied to their projects by identity",
+      "stakeholder_communities: contribute to and receive shared infrastructure while participating unevenly in governance",
+      "large_platform_vendors: commercialize commons software, employ contributors, and shape foundation priorities",
+      "users_without_governance_voice: bear terms set elsewhere with little technical or legal standing",
+      "free_software_maximalists: press for absolute user freedom and experience commons compromise as a cost",
+      "proprietary_rights_holders: hold exclusive rights yet remain subject to commons license, trademark, and disclosure obligations"
+    ],
+    "logic_rationale": "The claimed type is tangled_rope because the arrangement simultaneously solves a genuine coordination problem (pooled code, standardized interfaces, shared security review, collective license stewardship) and concentrates costs and authority asymmetrically: maintainers carry the maintenance and disclosure burden, users without standing bear terms set elsewhere, and platform vendors capture much of the downstream value. Extractiveness is 0.6 at the end of the interval because compliance, governance labor, and value capture are substantial but not total; the value describes the standing professionalized-commons arrangement, not the reading's ideal of participatory governance. Suppression is 0.54 because license enforcement and standards requirements are real yet alternatives such as forks, other licenses, and proprietary routes remain available. Theater is 0.45: consultation, codes of conduct, and open-governance branding are partly performative while key decisions move through foundation and corporate channels. Accessibility collapse is 0.4 and resistance 0.55 because exit is costly but not impossible and the terms are actively contested. The measurements share one six-point grid so every tracked metric is authored at each point; the series show steady professionalization rather than a cycle.",
+    "perspectival_gap": "From the council seat, the arrangement is accountable stewardship that requires compromise; from the maintainer seat, it is an obligation-generating machine that consumes biographical time while offering little exit; from the platform-vendor seat, it is a productive commons with favorable arbitrage; from the unvoiced-user seat, it is an externally administered regime whose terms arrive without consent. The same structure thus produces beneficiary-side and target-side experiences; the engine computes the per-seat divergence from power, exit, and role.",
+    "directionality_logic": "Beneficiary declarations for stakeholder communities and large platform vendors pull directionality toward the beneficiary end for those agents, especially where exit is mobile or arbitrage-grade. Victim declarations for maintainers, unvoiced users, and both absolutist camps pull toward the target end; maintainers are identity-locked, so their target directionality is near the strong end despite moderate power; unvoiced users are powerless and constrained, also near the target end; proprietary holders are victims in the governance sense but mobile and powerful, so their derived directionality is lower than a trapped agent's; free-software maximalists are organized but constrained, giving a mid-to-high value. The council administers rather than collects, with constrained exit, so it sits near the middle.",
+    "mandatrophy_analysis": "The commons mandate has not fully outlived its function: the coordination problem of shared infrastructure is live, so this is not a zombie arrangement. But parts of the governance apparatus have become self-maintaining: meetings, policy processes, and brand management persist partly to sustain institutional positions. The tangled_rope claim keeps both facts visible and prevents the story from collapsing into either pure coordination or pure extraction.",
+    "kernel_context": "Kernel software_control_legitimacy. This constraint instantiates the commons_reading: legitimacy is located in negotiated collective management of shared digital infrastructure. Sibling readings are freedom_imperative_reading (legitimacy as user freedom), pragmatic_openness_reading (legitimacy as methodological efficacy), and property_rights_reading (legitimacy as creator authority). The readings share a referent but differ in their axioms, beneficiary and victim structure, and drift state."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_locus",
+      "question": "How does this commons reading relate structurally to the other readings of the software-control kernel?",
+      "resolution_mechanism": "Compare axioms, beneficiary and victim declarations, and drift states across the sibling readings; engine foreclosure analysis then decides which pairs can be held together.",
+      "impact": "A freedom reading would shift legitimacy toward individual users and expand the proprietary-holder cost; a property reading would shift legitimacy toward creators and shrink commons obligations; a pragmatic reading would lower the normative stakes and treat governance as a tool choice. If these shifts are incompatible with commons axioms, some reading pairs are foreclosed rather than coexisting.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer-axis structure: this story instantiates the commons reading of kernel software_control_legitimacy."
+    },
+    {
+      "id": "commons_enclosure_boundary",
+      "question": "Is negotiated commons governance a genuine alternative to enclosure, or a transitional stage that legitimates it?",
+      "resolution_mechanism": "Track license outcomes, governance membership, and downstream value capture over time; compare jurisdictions and projects with different commons rules.",
+      "impact": "If commons governance widens participation and constrains capture, effective extraction is lower; if it mainly legitimates capture, effective extraction is higher.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether commons governance is real counter-power or enclosure's softer face."
+    },
+    {
+      "id": "epsilon_rule_dependence",
+      "question": "Which specific commons rules drive extractiveness: license terms, contribution agreements, trademark policy, security disclosure, or foundation membership?",
+      "resolution_mechanism": "Disaggregate the arrangement by rule type and compare extraction across projects with different rule bundles.",
+      "impact": "If membership and trademark rules dominate, reform should target governance access; if license terms dominate, reform should target licensing.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "The expected variability of extractiveness with commons rule design."
+    },
+    {
+      "id": "absolutist_participation_denial",
+      "question": "Are the absolutist positions genuinely denied governance participation, or do forking and license choice give them effective voice?",
+      "resolution_mechanism": "Measure whether forks and license campaigns alter governance decisions or remain exit-only; interview participants in both camps.",
+      "impact": "If exit is the only channel, their cost is real and they belong in the victim set; if voice exists, they are closer to beneficiaries of plural governance.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the two absolutist camps are excluded from governance or represented through exit."
+    },
+    {
+      "id": "maintainer_burden_capture",
+      "question": "Who captures the surplus from shared infrastructure relative to who bears its maintenance?",
+      "resolution_mechanism": "Compare contribution hours, funding flows, and commercial revenue across maintainers, foundations, and platform vendors.",
+      "impact": "If platform vendors capture surplus while maintainers bear costs, the arrangement is substantially extractive; if maintenance is well compensated, extractiveness falls.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "The distribution of surplus and burden between maintainers and downstream beneficiaries."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "software_control_legitimacy__freedom_imperative_reading",
+      "software_control_legitimacy__pragmatic_openness_reading",
+      "software_control_legitimacy__property_rights_reading"
+    ],
+    "dual_formulation_note": "This constraint is the commons reading of the software_control_legitimacy kernel. Sibling readings treat the same kernel as user freedom, methodological pragmatism, or creator property; the family shares a referent but differs in extractiveness, beneficiary and victim structure, and axioms."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "distributed",
+    "reading_relations": [
+      {
+        "sibling_id": "freedom_imperative_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "pragmatic_openness_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "property_rights_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "affected_communities_hold_governance_standing",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "license_terms_are_revisable_social_compacts",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      }
+    ],
+    "reference_frame": "commons_self_governance",
+    "drift_state": {
+      "moment": "platformized_software_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

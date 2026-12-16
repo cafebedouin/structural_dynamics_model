@@ -1,0 +1,347 @@
+{
+  "header": {
+    "constraint_id": "rogers_commission_findings__engineering_absolute_threshold",
+    "version": "1.0",
+    "generated_date": "2026-08-04",
+    "status": "ACTIVE",
+    "story_uid": "05fb79f3-cc34-48e0-804a-5500a396800a"
+  },
+  "base_properties": {
+    "extractiveness": 0.62,
+    "suppression": 0.85,
+    "theater_ratio": 0.22,
+    "accessibility_collapse": 0.55,
+    "resistance": 0.6,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Booster Joint Certification Gate: Flight Operations Suspended Until O-Ring Redesign Certified",
+    "topic_domain": "organizational_safety/technology_governance/regulatory_compliance",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "flight_crew_members",
+      "flight_readiness_review_engineers"
+    ],
+    "victims": [
+      "nasa_launch_operations_workforce",
+      "solid_rocket_booster_contractor",
+      "payload_launch_customers"
+    ]
+  },
+  "interval": {
+    "start": 0,
+    "end": 32
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.58
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.6
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 32,
+      "value": 0.62
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.1
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.15
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.21
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 32,
+      "value": 0.22
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.94
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.93
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.92
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.9
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.88
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 32,
+      "value": 0.85
+    }
+  ],
+  "stakeholders": [
+    {
+      "name": "flight_readiness_review_engineers",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Sit on the readiness review board and sign, or refuse to sign, the certification that a critical failure mode has been closed. Under this reading their refusal alone stops a launch: the board's technical judgment is the gate rather than advice to a program manager. Their authority is procedural rather than positional, it depends on the board's findings being treated as binding, and it costs them career capital every time they exercise it against a launch date."
+    },
+    {
+      "name": "flight_crew_members",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Are the people who ride the vehicle. They receive the safety margin the boundary creates and have essentially no exit: declining a mission ends a flight career, and the decision to fly is made by others. Their representatives can speak at reviews but cannot certify or de-certify hardware."
+    },
+    {
+      "name": "solid_rocket_booster_contractor",
+      "role": "payer",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Builds the booster whose field joint is the object of the certification. It bears redesign engineering cost and loses production revenue while the fleet is grounded, and its engineering staff must demonstrate to the board that the joint holds across the launch envelope. It keeps the production relationship throughout, so the grounding costs it revenue and reputation rather than market position."
+    },
+    {
+      "name": "nasa_launch_operations_workforce",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Runs the launch processing, mission planning, and range work that stops when the fleet is grounded. Their schedules, budgets, and in some cases their jobs depend on cadence, and their only route out is leaving the program. They are the seat that most consistently argues for a date."
+    },
+    {
+      "name": "payload_launch_customers",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Own the spacecraft waiting to fly: commercial satellites, science missions, and defense payloads with launch windows, orbital constraints, and contract deadlines. In this interval the alternative launch vehicles are themselves grounded or fully booked, so waiting is the only option. They bear the schedule cost and hold none of the certification authority."
+    },
+    {
+      "name": "nasa_senior_management",
+      "role": "payer",
+      "secondary_role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Administers the program and the certification process, answers to oversight and appropriators, and carries the political cost of a grounded fleet. They cannot lift the boundary without the board's certification and cannot leave the institution without abandoning the program, so they sit between the technical gate and the schedule pressure."
+    },
+    {
+      "name": "independent_materials_engineers",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Study the joint design basis outside the certification chain. They can read the test data and publish objections, but they hold no seat at the readiness review and no authority to certify. Their findings enter the process only if the board or the contractor chooses to take them up."
+    },
+    {
+      "name": "rogers_commission_panelists",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Wrote the findings that constitute the kernel. They take testimony, commission independent analysis, and produce a document whose language different readings then operationalize. They do not administer the resulting gate and do not bear its cost."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Establishes a shared technical criterion for booster joint integrity and a decision rule under which no flight proceeds while a known critical failure mode remains uncertified, solving the problem of how a launch program commits to flight when the technical evidence is incomplete and the schedule is pressing.",
+    "transfer_function": "Moves schedule, budget, and mission opportunity away from the launch program, the booster contractor, and payload customers, and transfers the safety margin to the flight crews; simultaneously transfers decision authority from program management to the technical review board.",
+    "absent_voices": "The crews, whose lives the boundary protects, are not in the room where certification is decided and speak only through representatives. Independent materials engineers outside the chain can see the joint design basis but have no vote. The schedule-bearing seats do have a voice but no certification authority. All three absences are structural to the arrangement rather than accidental.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the absolute threshold vanished overnight, launch processing would restart on schedule pressure within weeks, the readiness review would revert to an advisory body whose dissent could be waived, and the joint certification would stop being a gate. The crews would fly on the pre-accident decision rule, the contractor's redesign obligations would lose their forcing function, and the program would reorganize around cadence.",
+    "founding_problem": "A launch program had to decide whether to fly with a booster joint that had never been demonstrated to hold at the coldest conditions in its envelope, with no validated model of joint erosion, and with a management chain that treated engineering objection as advice rather than as a barrier.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "The commission's independent investigators and the materials specialists outside the program attest that the joint behavior under cold conditions was incompletely characterized, and the crews' own safety representatives attest the consequence. The booster contractor attests the problem is resolved by redesign certification, which is a self-interested attestation and is not counted as outside corroboration. No party outside the benefiting set attests that the founding problem is dead."
+  },
+  "commentary": {
+    "narrative_context": "After the loss of a flight vehicle and its crew, the Rogers Commission findings are read here as an absolute technical boundary: no flight operations until the booster joint redesign is certified. This story instantiates one reading of that kernel (engineering_absolute_threshold); sibling readings take the same document as a compliance-process mandate and as a risk-quantification requirement. Under this reading the Flight Readiness Review becomes a veto body, the fleet is grounded for the interval, and the cost of the boundary is carried by launch cadence, the booster contractor, and the payload customers whose missions slip. The claimed type is authored independently of the metrics: the constraint is claimed as hybrid coordination, while the metrics describe a heavily suppressive, substantially extractive arrangement whose benefits are diffuse and whose costs are concentrated.",
+    "key_agents": [
+      "flight_readiness_review_engineers: agenda setter and beneficiary (organized power / constrained exit) â hold the certification veto",
+      "flight_crew_members: primary beneficiary (moderate power / trapped exit) â the parties whose survival the boundary protects, with no exit from the vehicle",
+      "solid_rocket_booster_contractor: payer (powerful / constrained) â bears redesign cost and revenue loss while retaining the production relationship",
+      "nasa_launch_operations_workforce: payer (organized / constrained) â the program whose cadence is suppressed",
+      "payload_launch_customers: payer (organized / constrained) â missions delayed with no equivalent alternative in the interval",
+      "nasa_senior_management: payer and secondary agenda setter (institutional / constrained) â administers the gate while bearing its political cost",
+      "independent_materials_engineers: excluded (moderate / analytical) â see the joint design basis but hold no seat at the readiness review",
+      "rogers_commission_panelists: observer (analytical / analytical) â authored the findings that constitute the kernel"
+    ],
+    "logic_rationale": "Extractiveness is 0.62 because the boundary's cost is real and concentrated: a thirty-two month grounding, redesign engineering charged to the contractor, and slipped missions for payload customers. Suppression is 0.85 because the boundary operates by prohibition rather than preference: the fleet does not fly, and the only route past it is the board's certification. Theater is 0.22: the certification work is substantive, but a rising share of review activity is documentation and process maintenance rather than new test evidence, and the ratio climbs across the interval. Accessibility collapse 0.55 and resistance 0.60 describe a boundary that leaves real alternatives partly open (waivers, alternate boosters, mission rebooking) and meets sustained schedule pressure. All three tracked metrics share one time grid so every value is authored at every examined point.",
+    "perspectival_gap": "The board's seat and the program's seat compute differently from the same structure. From the board, the boundary is a coordination achievement: a shared technical standard plus a decision rule that survives schedule pressure. From the launch operations and payload seats, the same boundary is a cost they cannot decline, with no vote and no exit. From the contractor, it is simultaneously a revenue loss and a shield against liability. The crews sit closest to pure benefit and have the least exit of anyone. The engine computes these divergences from the declared roles, powers, and exits; the authored claim does not adjudicate them.",
+    "directionality_logic": "Flight crew members are declared beneficiaries: the boundary's purpose and effect is to hold flight until the hardware is certified, which subsidizes their survival. Readiness review engineers are beneficiaries in that their judgment is constituted as binding authority, but they are also the agenda setters, so they are not pure recipients. The booster contractor, the launch operations workforce, and payload customers are declared victims: each bears a cost through the same structure that coordinates the crews. The single override moves the powerful atom (the contractor) from a derived full-target position toward 0.6: the contractor loses revenue during the grounding but keeps the production relationship and gains liability protection from certification, so it is not a pure target.",
+    "mandatrophy_analysis": "The mandate is not atrophied: the technical problem the boundary addresses, an uncertified critical failure mode in a pressure vessel joint, remains live and is why the boundary holds for the whole interval. The classification risk here runs the other way, toward reading a genuine coordination constraint as pure extraction because its costs are visible and its benefits diffuse. High suppression plus concentrated payers would support a pure-extraction reading from the cadence seat; the crew-seat position and the substantive certification work pull the story-level claim toward hybrid coordination. The theater measurement is the discriminator for the opposite failure, a boundary that persists as ritual after the technical work stops.",
+    "kernel_context": "Kernel rogers_commission_findings. This story instantiates the engineering_absolute_threshold reading: the findings establish that flight operations must cease until the O-ring redesign is certified. Sibling readings are management_compliance_narrative (the findings as a documented-risk-awareness and mitigation process) and actuarial_risk_acceptance (the findings as a risk-quantification and informed-acceptance requirement). The readings share the kernel text and diverge on where its operative content lies: in a technical necessary condition (this reading), in a process obligation, or in a decision-analytic threshold. Stakeholder names are authored per story and are not standardized across readings."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "This constraint is the engineering_absolute_threshold reading of the Rogers Commission findings kernel. Where exactly does it diverge from the management_compliance_narrative and actuarial_risk_acceptance readings: in the decision rule, in the seat holding the veto, or in the evidentiary standard?",
+      "resolution_mechanism": "Author all three readings against the same kernel and compare their per-seat classifications. The readings share the kernel text but assign certification authority to different seats and admit different evidence as sufficient to fly.",
+      "impact": "If the divergence is in the decision rule alone, the three readings are one constraint with different parameter values and should be merged under epsilon-invariance. If it lies in the authority seat and the evidentiary standard, they are genuinely distinct constraints and stay separate.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Where the three Rogers readings structurally diverge."
+    },
+    {
+      "id": "veto_bindingness",
+      "question": "Is the engineering veto binding in practice, that is, can a readiness review refusal actually hold the fleet, or is it a recorded dissent that management can waive?",
+      "resolution_mechanism": "Trace launch decisions across the interval: count refusals and whether any launch proceeded over one. Post-interval waiver practice is the decisive test.",
+      "impact": "If the veto is waivable, the constraint's effective suppression is lower than the grounding narrative implies and the authority sits with management rather than the board; the seat classifications invert.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the engineering veto binds or merely records."
+    },
+    {
+      "id": "certification_completeness",
+      "question": "Does the O-ring redesign certification actually establish a cold-temperature margin, or does it certify a joint that remains untested across the observed launch envelope?",
+      "resolution_mechanism": "Independent review of the certification test matrix against the observed ambient temperature range; the post-interval flight record is the natural experiment.",
+      "impact": "If certification is incomplete, part of the interval's suppression is theater and the constraint drifts toward a degraded form. If complete, the boundary performs the work it claims.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the certification establishes the margin it asserts."
+    },
+    {
+      "id": "extraction_attribution",
+      "question": "Are the program delays a cost of the safety boundary, or a cost of the program's earlier failure to redesign that is mis-attributed to the boundary?",
+      "resolution_mechanism": "Counterfactual cost accounting: the cost of a redesign begun before the accident compared with the grounded-fleet cost actually incurred.",
+      "impact": "If the delays are mostly inherited rather than caused by the boundary, base extractiveness is over-attributed and the constraint reads as more extractive than it is.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether delay costs belong to the boundary or to prior neglect."
+    },
+    {
+      "id": "memory_dependence",
+      "question": "Does the boundary's suppression depend on the memory of the accident, and how does it decay as institutional memory fades and personnel turn over?",
+      "resolution_mechanism": "Compare enforcement intensity across crew generations and after leadership turnover; look for waiver frequency as a function of time since the accident.",
+      "impact": "If suppression is memory-dependent, the constraint's long-run type trends toward a weaker form regardless of the certification text.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the boundary's force is memory-dependent."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "rogers_commission_findings__management_compliance_narrative",
+      "rogers_commission_findings__actuarial_risk_acceptance"
+    ],
+    "dual_formulation_note": "Constraint family decomposition of the Rogers Commission findings kernel. This reading (engineering_absolute_threshold) treats the findings as establishing a technical necessary condition; the sibling readings treat the same text as a process obligation and as a risk-quantification requirement. The readings differ in epsilon because they govern different decision rules over the same institution, and they are linked rather than merged so each keeps a stable referent."
+  },
+  "directionality_overrides": [
+    {
+      "power_atom": "powerful",
+      "d_value": 0.6
+    }
+  ],
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "expertise",
+    "interpretation_layer_present": true,
+    "reference_frame": "flight_grounded_until_certified",
+    "drift_state": {
+      "moment": "post_return_to_flight",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "management_compliance_narrative",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "actuarial_risk_acceptance",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "flight_prohibited_absent_certified_redesign",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "engineering_veto_binds_over_schedule_documentation",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "contractor_self_certification_sufficient",
+        "role": "secondary",
+        "status": "overridden",
+        "grounding_type": "conventional"
+      }
+    ]
+  },
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

@@ -1,0 +1,393 @@
+{
+  "header": {
+    "constraint_id": "valuation_legitimacy__real_options_technologist",
+    "version": "1.0",
+    "generated_date": "2026-06-11",
+    "status": "ACTIVE",
+    "story_uid": "30e281ff-16f8-42c1-adb2-2d8a3dfd9640"
+  },
+  "base_properties": {
+    "extractiveness": 0.6,
+    "suppression": 0.45,
+    "theater_ratio": 0.4,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "SpaceX Option-Portfolio Valuation Legitimacy (Real-Options Reading)",
+    "topic_domain": "corporate_finance/technology_governance/space_economics",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "spacex_equity_holders",
+      "growth_stage_investors",
+      "musk_control_bloc",
+      "terrestrial_civilization"
+    ],
+    "victims": [
+      "secondary_market_buyers",
+      "employee_equity_holders"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "musk_control_bloc",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Holds roughly 42% of equity but 82.4% of voting power, decides which segments receive capital, and sets the public narrative that values the portfolio as a set of options. Can shift resources among Starlink, Starship, orbital compute, lunar, and Mars programs without external approval, and can sell or pledge shares in secondary transactions at prices the bloc materially influences. The exercise decision is not shared with the holders who bear the mark."
+    },
+    {
+      "name": "spacex_equity_holders",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Own claims on the whole portfolio, including the exercised broadband cash flow and every unexercised option. Value is marked by periodic tender offers and secondary sales rather than a public price, so exit happens only at windows the company permits and at prices lead investors and the control bloc effectively set. They collect if the joint probability resolves favorably and have no public market on which to act if it does not."
+    },
+    {
+      "name": "growth_stage_investors",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Lead and follow-on funds that price each round, mark holdings up as the valuation rises, and collect fees on those marks. They may decline the next round or sell in secondary markets. Their marks are the reference price that makes the compounding-optionality account legible to other allocators, so their participation is doing narrative work as well as capital work."
+    },
+    {
+      "name": "employee_equity_holders",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "identity_locked",
+      "spatial_scope": "regional",
+      "situation": "Compensated partly in illiquid equity under transfer restrictions, with specialized skills that are worth most inside this portfolio. Their work converts option space into exercised capability, and their equity is settled at prices struck after they have absorbed the schedule pressure. Leaving means forfeiting unvested equity and a mission identity that many describe as central to why they stay."
+    },
+    {
+      "name": "secondary_market_buyers",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Accredited and employee-adjacent buyers who purchase shares at the prevailing tender price. They cannot audit segment economics, hold no vote, and bear the full downside of a joint probability they cannot independently estimate. Not buying is a genuine alternative, but the price they face is set elsewhere."
+    },
+    {
+      "name": "nasa_and_defense_procurement",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Buys launch, crew, and satellite services, and has awarded fixed-price development contracts that moved development risk to the company while supplying anchor demand. Gets capability earlier and cheaper than under cost-plus procurement, pays with public funds, and has few assured-access alternatives, though competing providers now exist for some missions."
+    },
+    {
+      "name": "spectrum_and_launch_range_authorities",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Allocate spectrum, orbital slots, and launch ranges, and grant the licenses that convert the satellite segment from an option into a cash-generating asset. Their approval is a precondition for every downstream option, which puts them inside the portfolio's dependency structure; their leverage is bounded because denial is a visible industrial-policy decision."
+    },
+    {
+      "name": "short_sellers_and_skeptical_analysts",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "immediate",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Would argue that the option premium is unverifiable and that the mark reflects narrative momentum rather than a priced distribution; they have no public market to short and no access to segment-level data. Their view reaches the price only indirectly, through press and the small number of allocators who will listen, and they carry reputational cost for stating it."
+    },
+    {
+      "name": "astronomy_and_orbital_debris_communities",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Document light pollution, radio interference, and collision risk from the satellite layer that the broadband cash flow depends on. Their objection concerns the orbital footprint rather than the valuation, and they have leverage over neither the pricing nor the launch cadence. Their evidence enters the record through filings and scientific publication, not through the valuation conversation."
+    },
+    {
+      "name": "terrestrial_civilization",
+      "role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "civilizational",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Would receive the multiplanetary hedge if the portfolio resolves favorably, and cannot consent, pay, or refuse. Its members are also exposed to the concentration of capital and capability in a single organization. It has no seat at the pricing table and no mechanism to express which options should be exercised."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Pools capital and engineering capacity for long-horizon, high-variance technology that private discount rates would otherwise underfund: launch, satellite manufacturing, spectrum, and orbital operations are internalized into one learning curve so that progress in one segment lowers the cost of exercising the rest.",
+    "transfer_function": "Moves capital, risk, and political cover: from secondary buyers and employees' illiquid equity toward early holders and the control bloc; from public procurement budgets into anchor demand that de-risks option exercise; and from the present into future generations, who receive either the hedge or nothing.",
+    "absent_voices": "Short sellers cannot express a negative view in a private market; employees hold illiquid equity under transfer restrictions; future generations cannot consent to the capital allocation or to the orbital footprint it produces; radio astronomers and debris watchers object to the satellite layer but are outside the valuation conversation. Each would contest a different premise: price, control, consent, or footprint.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the option-portfolio valuation regime vanished overnight, capital for the unexercised high-variance segments would have to be justified by discounted broadband cash flow alone, which would re-scope the company to a telecom balance sheet. Starship cadence, orbital compute trials, and lunar programs would shrink to near-term revenue, and the employee equity and secondary markets would reprice immediately. The engineering capability would persist; the capital structure that directs it would not.",
+    "founding_problem": "Space launch and satellite economics were organized around cost-plus government procurement, in which each capability was funded as a discrete program with no compounding learning curve, and long-horizon space technology had no private capital channel at all.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Corroborated from outside the beneficiary set by NASA's commercial cargo and crew procurement record, which documents that reusable commercial launch lowered cost to orbit, and by independent launch-market price data showing reusability-driven declines. Contested: the control bloc attests the problem is still live because no other channel funds Mars; skeptical analysts and governance critics attest that reusable launch is now a mature commercial market and that the option frame has become a vehicle for concentrating control."
+  },
+  "gain_flow": "musk_control_bloc",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 12
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2,
+      "value": 0.36
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 4,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 8,
+      "value": 0.53
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.57
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.6
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 4,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.29
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 8,
+      "value": 0.33
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.37
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.2
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2,
+      "value": 0.24
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 4,
+      "value": 0.28
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.33
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 8,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.45
+    }
+  ],
+  "commentary": {
+    "narrative_context": "A valuation-legitimacy regime around a privately held, vertically integrated space company marked at $1.75T against roughly $7.2B of EBITDA from its satellite-broadband segment. Under this reading the mark is legitimate as a present-value claim on a portfolio of technological options: broadband (exercised, cash-generating), heavy lift (high variance, and the enabling option for every downstream segment), orbital compute (unproven, but aimed at a real 62 GW U.S. power constraint), lunar operations (speculative, first-mover), and Mars (a civilizational hedge). Vertical integration is the mechanism that makes the portfolio compound rather than merely diversify: success in launch lowers the cost of satellites, satellites lower the cost of compute, compute funds launch. The mark implies roughly a 6% joint probability of realizing a $28.5T addressable market across the portfolio. This is one reading of the valuation_legitimacy kernel; the sibling readings take the same facts and locate legitimacy elsewhere. The claim/metric gap is deliberate: the reading's own framing is coordination (investors understand risk and reward), while the authored metrics describe a hybrid in which the exercise decision sits with a control bloc and the price is struck without segment disclosure.",
+    "key_agents": [
+      "musk_control_bloc: agenda setter and principal beneficiary (institutional power / arbitrage exit) â directs option exercise and influences the reference price",
+      "spacex_equity_holders: beneficiary (organized / constrained) â own the option portfolio but can exit only at permitted windows",
+      "growth_stage_investors: beneficiary (powerful / mobile) â set the marks that make the option narrative legible",
+      "employee_equity_holders: primary target (moderate / identity-locked) â convert option space into capability, settled afterward in illiquid equity",
+      "secondary_market_buyers: primary target (powerless / mobile) â pay the mark without segment data or a vote",
+      "nasa_and_defense_procurement: institutional counterpart (institutional / constrained) â anchor demand and transferred development risk",
+      "spectrum_and_launch_range_authorities: gatekeeper (institutional / constrained) â licenses are the precondition for exercise",
+      "short_sellers_and_skeptical_analysts: excluded critic (moderate / constrained) â no short channel and no data",
+      "astronomy_and_orbital_debris_communities: excluded affected party (moderate / trapped) â bear orbital footprint costs outside the pricing conversation",
+      "terrestrial_civilization: conditional beneficiary (powerless / trapped) â receives the hedge or nothing, and cannot consent"
+    ],
+    "logic_rationale": "Extractiveness is authored at 0.60 rather than near zero because the mark is a claim on unexercised options priced by parties without segment data, the exercise decisions are made by a bloc whose voting power is roughly double its equity share, and realization runs through markets where the seller sets the window and the reference price. It is not higher because the portfolio contains a genuinely exercised option with disclosed cash generation and because buyers are sophisticated and voluntary. Suppression is 0.45: nothing compels purchase, but employees face transfer restrictions and identity lock, critics have no short channel, and orbital-footprint objectors have no leverage at all. Theater is 0.40: option pricing is a real technique applied to real assets, but the TAM-to-probability arithmetic is not falsifiable inside the interval and performs narrative maintenance as much as measurement. Accessibility collapse is 0.45 and resistance 0.55, reflecting a live and vocal dispute rather than a settled frame. The measurement series runs on one shared grid (0, 2, 4, 6, 8, 10, 12) so every metric is authored at every examined point; the trajectory shows extraction and performative share rising together as the mark multiplies.",
+    "perspectival_gap": "From the control bloc's seat the arrangement is coordination: capital goes to the highest-variance public-good technology available and the bloc absorbs the reputational risk of failure. From the secondary buyer's seat the same structure is a price without a model: no segment data, no vote, no audit, and a joint probability only the seller can compute. From the employee's seat it is a compensation arrangement whose value is realized after the work and at a window someone else opens. From the excluded critic's seat it is unfalsifiable. The engine computes these divergences from power and exit; this commentary only names them.",
+    "directionality_logic": "Beneficiaries by declaration are the equity holders, the growth-stage investors, the control bloc, and conditionally terrestrial civilization; the first three sit near the beneficiary end because the structure subsidizes their claims, while the fourth is a declared beneficiary with a trapped exit, whose derived directionality will be pulled toward the target end by that exit. That tension is real, and an omega questions whether a non-collecting beneficiary is a seat at all. Victims by declaration are the secondary-market buyers and employee equity holders; they sit near the target end because they pay the mark and bear the illiquidity. NASA and the range authorities hold institutional power but sit on opposite sides of the arrangement (anchor demand versus gatekeeping), which is why no institutional-level directionality override is authored: an override keyed to a power atom would apply to all three institutional seats at once and would be less accurate than the structural derivation. The excluded seats are declared for the record, not for directionality; per the role semantics, an authored absence never drives classification.",
+    "mandatrophy_analysis": "The founding problem is the absence of a private capital channel for long-horizon space technology under cost-plus procurement. That problem is now partly dead: reusable launch is a commercial market and broadband is cash-generating, so a portion of the portfolio no longer needs option-space legitimacy to attract capital. The open question is whether the option frame is still doing coordination work (funding genuinely uncommercial high-variance segments such as Mars) or whether it now keeps the exercise decision concentrated while the mark persists. That is why the constraint is authored as a hybrid rather than as pure coordination: there is a real coordination function and a real asymmetric concentration running through the same structure. If heavy-lift exercise stalls while the mark holds, the same structural data would compute toward extraction or inertia; the R5 mismatch consumer (founding_problem_status contested crossed with disappearance world_rearranges) keeps that question open rather than decided.",
+    "kernel_context": "This constraint is one reading of the valuation_legitimacy kernel. Reading: real_options_technologist, which holds that legitimacy derives from the present value of technological option space and that vertical integration compounds the joint probability of exercise. Siblings: dcf_fundamentalist (legitimacy from discounted proven cash flows; unproven technologies are options, not assets), governance_skeptic (legitimacy requires governance that protects minority shareholders; 82.4% voting control at 42% equity is extraction), musk_cult_believer (legitimacy from the founder's track record; financial metrics are lagging indicators). All four share one fact set and disagree about the referent that makes the valuation legitimate; each is compiled as its own constraint with its own base extractiveness."
+  },
+  "omegas": [
+    {
+      "id": "option_space_probability_estimability",
+      "question": "Can the joint probability of the option portfolio be estimated independently of the addressable-market denominator that makes it look small?",
+      "resolution_mechanism": "Decompose the $28.5T TAM into segment-level addressable markets with independent evidence, then compare the implied ~6% joint probability against base rates for comparable hardware portfolios.",
+      "impact": "If the implied probability is an artifact of an inflated denominator, the $1.75T mark reflects narrative rather than option pricing and the extraction reading strengthens; if it survives decomposition, this reading's own framework vindicates the mark.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the implied joint probability is a measurement or a denominator artifact."
+    },
+    {
+      "id": "vertical_integration_correlation_sign",
+      "question": "Does vertical integration make segment outcomes positively correlated (compounding optionality) or negatively correlated (shared failure modes)?",
+      "resolution_mechanism": "Failure-mode analysis: does a heavy-lift stand-down or a launch failure propagate simultaneously to satellite replenishment, orbital compute deployment, and lunar cadence?",
+      "impact": "If success and failure are both correlated, the compounding claim is a variance claim rather than an expected-value claim, and the portfolio should carry a correlation discount rather than a premium.",
+      "confidence": "high",
+      "type_class": "empirical",
+      "description": "Sign of the correlation that vertical integration induces across segment outcomes."
+    },
+    {
+      "id": "civilizational_hedge_beneficiary_standing",
+      "question": "Does a conditional, non-collecting benefit to future generations constitute a beneficiary seat, or is 'humanity benefits' a legitimacy device that transfers standing to present equity holders?",
+      "resolution_mechanism": "Test whether the hedge's beneficiaries could ever withhold consent or payment; if they cannot, the seat is a rhetorical warrant rather than an agent.",
+      "impact": "If rhetorical, the beneficiary set narrows to present holders and the coordination case weakens relative to extraction.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether the civilizational hedge is an agent seat or a legitimacy warrant."
+    },
+    {
+      "id": "control_bloc_value_capture_share",
+      "question": "What share of the portfolio's realized value accrues to the control bloc relative to outside holders and employees?",
+      "resolution_mechanism": "Post-IPO ownership disclosure plus exercise-decision records showing who chooses which options are exercised and when.",
+      "impact": "High capture would move the classification toward extraction; broad distribution would support the coordination account.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Distribution of realized option value across seats."
+    },
+    {
+      "id": "orbital_compute_power_gap_realization",
+      "question": "Does orbital compute actually address the 62 GW U.S. power gap given launch mass, thermal rejection, and downlink constraints?",
+      "resolution_mechanism": "Engineering mass-and-thermal budget for a representative orbital datacenter, plus segmentation of latency-sensitive workloads.",
+      "impact": "If unaddressable, the highest-variance option in the portfolio is a narrative rather than a real option and the joint probability falls sharply.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the orbital compute option is exercisable against the stated power constraint."
+    },
+    {
+      "id": "kernel_reading_framing_dependence",
+      "question": "Is the same fact set (82.4% voting control at 42% equity; a mark hundreds of times EBITDA) best framed as an option portfolio, a control-extraction structure, or a founder-track-record claim?",
+      "resolution_mechanism": "No empirical resolution: the framings differ in what they take as the valuation referent, and each reading's axioms decide which facts are load-bearing.",
+      "impact": "Under this reading the control structure is what makes vertical integration executable; under the governance reading the same structure is the extraction. The classification of the valuation regime is framing-dependent at the level of the kernel.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Kernel-level framing under-determination across the four readings."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "valuation_legitimacy__dcf_fundamentalist",
+      "valuation_legitimacy__governance_skeptic",
+      "valuation_legitimacy__musk_cult_believer"
+    ],
+    "dual_formulation_note": "One constraint family: the valuation_legitimacy kernel decomposes into four readings that share a fact set (a $1.75T mark on a company with roughly $7.2B EBITDA, 82.4% voting control at 42% equity, and a portfolio of unexercised technology options) and differ in what they take as the legitimacy referent. This reading takes the present value of option space plus the compounding effect of vertical integration; dcf_fundamentalist takes discounted proven cash flows; governance_skeptic takes minority-protective governance; musk_cult_believer takes the founder's track record. They are separate constraints rather than one constraint viewed four ways because their base extractiveness differs: a valuation that is legitimate coordination under this reading is extraction under the governance reading."
+  },
+  "cs_structure": {
+    "kernel_codification": "distributed",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "option_exercise_as_valuation_anchor",
+    "drift_state": {
+      "moment": "contemporary_pre_ipo_markup",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "dcf_fundamentalist",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "governance_skeptic",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "musk_cult_believer",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "option_space_is_primary_valuation_referent",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "vertical_integration_compounds_joint_exercise_probability",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "unexercised_options_bear_full_valuation_weight",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

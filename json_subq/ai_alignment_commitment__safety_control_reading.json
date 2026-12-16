@@ -1,0 +1,329 @@
+{
+  "header": {
+    "constraint_id": "ai_alignment_commitment__safety_control_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-14",
+    "status": "ACTIVE",
+    "story_uid": "b1d76e3e-c0ef-40cc-b740-9787406ed26b"
+  },
+  "base_properties": {
+    "extractiveness": 0.62,
+    "suppression": 0.55,
+    "theater_ratio": 0.52,
+    "accessibility_collapse": 0.42,
+    "resistance": 0.48,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Frontier AI Safety-Control Alignment Commitment (one reading of the alignment kernel)",
+    "topic_domain": "technology/ai-governance",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "frontier_labs",
+      "safety_control_research_community"
+    ],
+    "victims": [
+      "present_harm_communities",
+      "humanity_including_future_generations",
+      "data_annotation_workers"
+    ]
+  },
+  "interval": {
+    "start": 0,
+    "end": 24
+  },
+  "stakeholders": [
+    {
+      "name": "frontier_labs",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Develops and deploys frontier models, drafts the safety cases, and sets the risk thresholds that define when a model is judged too dangerous to release. Publishes voluntary commitments that regulators then treat as the state of the art and administers the evaluations that determine what counts as evidence of safety. Receives the legitimacy of operating under a safety warrant and captures the deployment revenue that warrant permits; can shift development across jurisdictions, so its exposure to any single regulator is limited."
+    },
+    {
+      "name": "safety_control_research_community",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Works on control evaluations, interpretability, scalable oversight, and red-teaming inside labs, universities, and nonprofits. Its funding, headcount, and professional prestige depend on the control framing remaining the central statement of the alignment problem; leaving that framing means leaving the center of the field. Its working horizon is biographical while the risk horizon it studies is civilizational."
+    },
+    {
+      "name": "ai_safety_institutes",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Government and intergovernmental bodies that evaluate frontier models, run standards processes, and convert lab commitments into regulatory expectations. Their access to models and to evidence is granted by the labs, which bounds what they can independently verify. They neither collect the deployment gains nor bear the harms directly, and they cannot compel disclosure beyond what the legal framework grants."
+    },
+    {
+      "name": "present_harm_communities",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "People already affected by automated decision systems in hiring, credit, benefits, policing, and content moderation. Their harms are typically classified under the control framing as out of scope, or as separate ethics work, so the resources that might mitigate them flow elsewhere. Legal recourse exists in some jurisdictions, but exposure to the systems does not end with it."
+    },
+    {
+      "name": "humanity_including_future_generations",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "civilizational",
+      "exit_options": "trapped",
+      "spatial_scope": "universal",
+      "situation": "The nominal object of protection: catastrophic risk reduction is claimed on its behalf. It has no seat where thresholds are set and bears the residual risk if the control work fails or is overstated. There is no exit from a shared planetary risk, and future generations are represented by no one who can be held accountable to them."
+    },
+    {
+      "name": "data_annotation_workers",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Produces the human-labeled safety data behind red-teaming and preference training, frequently on short-term contracts at low pay. Absorbs the psychological burden of screening violent and abusive content so that safety training can be reported as an engineering result. Leaving the job is formally possible; economic alternatives are thin and the work is dispersed across many jurisdictions."
+    },
+    {
+      "name": "ethics_justice_alignment_researchers",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Argue that alignment includes present-day harm, bias, and distributive justice, and that a control-only framing defines those problems out of the field. They remain in the conversation but are routed to ethics panels and side budgets rather than to the threshold-setting process. Exit into adjacent fields is available but costs them the alignment label and the funding attached to it."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Provides a shared technical vocabulary and evaluation practice for what counts as a dangerously capable model, plus a common oversight architecture (control evaluations, interpretability, red-teaming, safety cases), so that labs, researchers, and regulators can coordinate on deployment thresholds instead of each improvising a private account of risk.",
+    "transfer_function": "Moves money, talent, attention, and legitimacy: public, philanthropic, and industry funding, researcher labor, and regulatory trust flow into control-oriented safety work and to the labs that perform it; deferred present-day harms and residual catastrophic risk flow back onto populations, workers, and future generations who have no seat at the threshold-setting table.",
+    "absent_voices": "Communities already harmed by AI systems, the data workers who produce safety training material, and future generations have no seat where risk thresholds are set. Ethics-and-justice alignment researchers are present in the discourse but structurally classified as outside the alignment problem's scope, so any apparent consensus on the control framing is partly an artifact of who was not in the room.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the safety-control alignment commitment vanished overnight, the labs' safety warrants, the third-party evaluation industry, the national safety institutes built on top of them, and the funding flows would all reorganize within months. Deployment would proceed without even the present evaluation apparatus, and the public argument over what counts as a safe AI system would have to be rebuilt from a much thinner base.",
+    "founding_problem": "Advanced AI systems may acquire capabilities that defeat human oversight, and there was no shared technical account of how to keep such systems under meaningful human control.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Independent technical work from outside the labs (academic control evaluations, third-party evaluators, interpretability groups) attests that oversight-subversion remains an unsolved problem, corroborating live status. Critics from the ethics-justice reading, together with present-harm researchers, attest that the catastrophic framing has displaced the present-day harms the same commitment also named, and that no beneficiary-independent source attests the control framing alone discharges the commitment. The labs' own safety cases are not independent corroboration: they are the beneficiary's attestation of its own warrant."
+  },
+  "gain_flow": "frontier_labs",
+  "fixing_cost": "prohibitive",
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "This constraint is one reading (safety_control_reading) of kernel ai_alignment_commitment. Where exactly do the sibling readings differ structurally from it, and does the difference sit in the object of the commitment or in the facts about it?",
+      "resolution_mechanism": "Generate the sibling readings (ethics_justice_reading, integrated_reading) as separate constraints over the same referent and compare their victim sets, beneficiary sets, and epsilon values against this one. A sibling reading would change the victim set (present-harm populations and affected groups rather than humanity-as-whole) and the beneficiary structure (affected communities and justice practitioners rather than labs and the control research community). The disagreement is located in what the commitment is about: the distribution of control over future systems versus the distribution of harm from present ones.",
+      "impact": "If the readings differ only in emphasis, they share a referent and an integrated constraint could carry both. If they differ in who the victims and beneficiaries are, the kernel is genuinely contested and the corpus should carry each reading as its own constraint linked by network edges rather than as one story with a scope parameter.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Location of the structural disagreement between this reading and its sibling readings of the same kernel."
+    },
+    {
+      "id": "control_risk_vs_present_harm_tradeoff",
+      "question": "Does the resource shift toward catastrophic-control work actually reduce expected loss more than equivalent spending on present-day harm mitigation would?",
+      "resolution_mechanism": "Comparative risk accounting: quantified catastrophic-risk estimates with their wide error bars, set against measured present-day harm burdens, plus evidence on whether control techniques transfer into deployment-time safety practice rather than staying in the evaluation suite.",
+      "impact": "If control work dominates on expected loss, much of the measured extraction is coordination cost and the case moves toward rope. If it does not, the arrangement is extraction justified by a speculative harm claim, and the omission of present harms becomes the central finding rather than a scoping choice.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether control-oriented spending buys more expected risk reduction than present-harm mitigation."
+    },
+    {
+      "id": "framing_versus_institutionalization",
+      "question": "Is the measured extraction a property of the safety-control reading itself, or of the lab-dominated institutions that currently carry it?",
+      "resolution_mechanism": "Compare a lab-funded safety apparatus against an independent one (publicly funded safety institutes, academic control research without deployment authority) on the same structural metrics. If an independent apparatus shows substantially lower extraction, the reading is separable from its carrier.",
+      "impact": "If separable, the extraction belongs to the labs and not to the control framing, and the recommended decomposition is a family of stories rather than one. If not separable, the control framing itself does the extracting and the tangled-rope classification is intrinsic to the reading.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether the extraction belongs to the reading or to its institutional carrier."
+    }
+  ],
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.28
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 4,
+      "value": 0.36
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 8,
+      "value": 0.43
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.49
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 16,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.59
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.62
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 4,
+      "value": 0.25
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 8,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.36
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 16,
+      "value": 0.42
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.47
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.15
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 4,
+      "value": 0.22
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 8,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 16,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.55
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The alignment commitment is a stabilized public commitment that advanced AI systems should be built and deployed so that they remain answerable to human intent. This story instantiates ONE reading of that kernel: the safety-control reading, which identifies alignment with the prevention of catastrophic loss of control. Under this reading the moral patient is humanity as a whole, including future generations, and the operative question is whether oversight can scale with capability. The reading is carried by an institutional apparatus: frontier labs that set risk thresholds and publish safety cases, a research community whose expertise is defined by the control problem, third-party evaluators, and safety institutes that consume lab-provided evidence. People already exposed to AI harms, the workers who produce safety data, and future generations bear costs without a seat. The base metrics describe the arrangement's actual operation, not the reading's self-description; the claimed type and the metric profile are authored independently, and any divergence between them is the measurement the corpus exists to take.",
+    "key_agents": [
+      "frontier_labs: Primary beneficiary and agenda setter (institutional/arbitrage) â sets thresholds, drafts safety cases, captures the legitimacy warrant and deployment revenue",
+      "safety_control_research_community: Beneficiary (organized/constrained) â collects funding and prestige from the control framing; career-bound to it",
+      "ai_safety_institutes: Observer (institutional/constrained) â evaluates and standardizes but depends on lab-granted access to models and evidence",
+      "present_harm_communities: Payer (powerless/constrained) â bear present-day harms classified as out of scope by the control framing",
+      "humanity_including_future_generations: Nominal beneficiary and actual payer (powerless/trapped) â the object of protection claimed on its behalf, with no seat and no exit",
+      "data_annotation_workers: Payer (powerless/constrained) â supply the human labor behind safety training and red-teaming at low pay and psychological cost",
+      "ethics_justice_alignment_researchers: Excluded (moderate/constrained) â hold the rival reading, routed away from threshold-setting"
+    ],
+    "logic_rationale": "Extractiveness is authored at 0.62: the arrangement converts a real technical problem into a warrant that permits deployment, and the resources committed to speculative future harm mitigation are drawn from the pool that would otherwise address present harms. Suppression is 0.55 rather than higher because the enforcement is soft and administrative (funding gatekeeping, evaluation access, standards embedding) rather than coercive; it rises over the interval as voluntary commitments harden into regulatory expectation. Theater is 0.52: control evaluations, safety cases, and red-team reports are genuine work, but a substantial share of them do not bind the deployment decision, because thresholds are written by the party that must clear them. Accessibility collapse is 0.42: the justice framing remains live and publicly argued, so alternatives have not closed, but the alignment label and its funding have largely been captured. Resistance is 0.48: active pushback comes from justice-oriented researchers, open-source and transparency advocates, and civil society, and is weaker than the arrangement's institutional weight. Claim and metrics are independent: tangled_rope is claimed because I judge a genuine coordination function to coexist with asymmetric extraction, while the metrics record how much extraction is actually present. All three tracked series share one time grid (0, 4, 8, 12, 16, 20, 24) so no metric is sampled on a private grid; the trajectory is a smoothed institutionalization curve, not a year-by-year series.",
+    "directionality_logic": "Frontier labs sit near the beneficiary end: they administer the constraint, collect the legitimacy and revenue, and hold arbitrage-grade exit across jurisdictions, so effective extraction is damped for them even though they are inside the apparatus. The safety-control research community is also beneficiary-side but with constrained exit, since its human capital is specific to the framing, which puts it nearer the symmetric point than the labs. Present-harm communities, data annotation workers, and humanity-including-future-generations are target-side: they bear costs with little or no exit, and the identity-locked/trapped modulation pushes them toward the full-target end. Ethics-justice researchers are target-side in a weaker sense: they are excluded from agenda setting but retain some professional mobility. The safety institutes are structurally symmetric: they neither collect the gains nor bear the harms, and their dependence on lab-granted evidence keeps them from being a genuine counterweight.",
+    "perspectival_gap": "From the lab seat this is genuine coordination: a real and unresolved technical problem, addressed with engineering, and the safety case is the honest record of what is known. From the research community's seat it is a productive field with a hard problem at its center. From the present-harm seat it is a classification machinery that defines their harms out of scope and redirects the resources that would address them. From humanity's seat it is a promise of protection made without a representative, backed by a threshold set by the party that profits from clearing it. The engine computes these divergences from the structural data; the authored claim does not adjudicate between them.",
+    "mandatrophy_analysis": "No mandatrophy declaration is made and base_properties.mandatrophy_resolved is left unset. The founding problem (oversight that fails to scale with capability) is judged live, and the disappearance verdict is world_rearranges, so the R5 mismatch consumer does not fire a capture or zombie flag. That is deliberate rather than charitable: the technical problem is real and independently corroborated. What the theater ratio records is a different failure mode: partial ritualization of the enforcement, where the evaluation apparatus is real but non-binding. If the founding problem were later judged dead while the apparatus continued to rearrange the world around deployment warrants, the mismatch check would be the right place for the capture flag to appear.",
+    "kernel_context": "This constraint is one reading of the contested kernel ai_alignment_commitment: the safety_control_reading, which locates alignment in preventing catastrophic loss of control. Sibling readings are ethics_justice_reading (alignment as preventing reproduction of social bias and present harm) and integrated_reading (both problems, non-exclusively). The reading is instantiated cleanly here: Îµ is authored for the standing arrangement under contest as this reading sees it, not for the arrangement the reading would prefer, and no sibling reading is folded into the classification. What a sibling would change structurally is recorded in the kernel_reading_location omega rather than in the standard fields."
+  },
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "ai_alignment_commitment__ethics_justice_reading",
+      "ai_alignment_commitment__integrated_reading"
+    ],
+    "dual_formulation_note": "The alignment commitment decomposes into readings that share a referent but not a victim set or beneficiary set. This reading (safety_control_reading) is upstream of the ethics_justice_reading in resource terms: it captures the alignment label, the funding, and the threshold-setting process, which changes the operating environment of the justice reading without refuting it. The integrated_reading is downstream of both, arising as a response to their competition, and coexists with this one as a live position rather than being foreclosed by it. Each reading carries its own epsilon and its own stakeholder set; the family should be read together, never averaged."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "expertise",
+    "interpretation_layer_present": true,
+    "reference_frame": "meaningful_human_control_frame",
+    "drift_state": {
+      "moment": "contemporary_frontier_scaling_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "ethics_justice_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "integrated_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "catastrophic_control_is_the_primary_alignment_problem",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "future_generations_hold_moral_standing",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "human_oversight_must_scale_with_capability",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

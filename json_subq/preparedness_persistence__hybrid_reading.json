@@ -1,0 +1,336 @@
+{
+  "header": {
+    "constraint_id": "preparedness_persistence__hybrid_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "957e244c-8367-4da1-a863-08b4dfa38713"
+  },
+  "base_properties": {
+    "extractiveness": 0.42,
+    "suppression": 0.35,
+    "theater_ratio": 0.46,
+    "accessibility_collapse": 0.38,
+    "resistance": 0.32,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Stratified Emergency Preparedness Regime (Engineering Inspection and Evacuation Drills)",
+    "topic_domain": "institutional/safety/commitment_systems",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "facility_operators",
+      "emergency_management_agencies",
+      "compliance_consultancies"
+    ],
+    "victims": [
+      "building_occupants_and_staff",
+      "residents_of_deferred_maintenance_housing"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "emergency_management_agencies",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Write and administer the drill mandates, inspection schedules, and documentation standards that define compliance for schools, hospitals, workplaces, and public buildings. Their budget, mandate, and professional standing are tied to the regime's continued operation; what they receive from the field is completed drill records and inspection reports, and what they are audited on is whether those records exist."
+    },
+    {
+      "name": "engineering_inspection_authority",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Licensed engineers and inspectors who evaluate structural load paths, fire resistance, egress capacity, and suppression systems against physical criteria. Their findings can close a building or compel a retrofit, and their professional liability runs to what they sign. Their work is the part of the regime where a documented finding corresponds to a condition that can be independently re-measured."
+    },
+    {
+      "name": "facility_operators",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Own or run the buildings and institutions subject to the regime. Completed drill logs and inspection certificates give them legal and insurance standing after an incident; they pay for the drills, the documentation staff, and whatever maintenance is or is not done. Compliance is a condition of operating, so the paperwork is not optional even where the physical improvements are deferred."
+    },
+    {
+      "name": "compliance_consultancies",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Sell drill design, documentation tooling, training packages, and audit preparation to operators. They are paid whether or not the resulting exercises change occupant behavior, and their products are judged by whether they satisfy the record requirements the agencies audit."
+    },
+    {
+      "name": "safety_officers",
+      "role": "agenda_setter",
+      "secondary_role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Run the drills, keep the logs, and coordinate the evacuation exercises inside a single building or campus. They are answerable when records are missing and have limited authority over the physical deficiencies the drills rehearse around; their standing depends on the exercises being completed on schedule and documented."
+    },
+    {
+      "name": "building_occupants_and_staff",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Take time out of the workday to walk down stairs in scheduled exercises, and live with the building's actual exits, alarms, and smoke conditions. They receive the awareness the drills are meant to give, and they absorb the disruption, the reassurance they did not ask for, and the residual risk the drills do not remove. They can complain, but they do not set the exercise design."
+    },
+    {
+      "name": "residents_of_deferred_maintenance_housing",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Live in buildings whose alarms, exits, and suppression systems are the ones the drills rehearse around rather than the ones the standards assume. They are drilled on procedures they did not design, cannot easily relocate, and have the weakest channel to the operators and agencies that decide what gets fixed."
+    },
+    {
+      "name": "frontline_responders",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "local",
+      "situation": "Fire and rescue crews who enter the buildings after the alarm sounds. Their after-action knowledge about what actually failed is captured in incident reports but enters drill design weakly; they would argue that egress and structure dominate survival, but they are consulted after incidents rather than in the standard-setting that shapes the exercises."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Maintains one enforceable minimum standard of building safety across jurisdictions, verifies physical capacity through inspection, rehearses occupant egress behavior, and produces a record that lets failures be attributed and standards revised.",
+    "transfer_function": "Moves occupant and staff time, operator money, and risk information: occupant hours become drill logs, operator spending becomes inspection certificates and consultancy contracts, and engineering findings become retrofit orders or accepted conditions. The documented assurance accrues to operators and agencies; the residual physical risk stays with the people inside the buildings.",
+    "absent_voices": "Residents of deferred-maintenance housing and their tenant organizations would say that the drills rehearse exits their buildings cannot deliver; they are subjects of the exercises rather than parties to their design. Frontline responders hold the after-action knowledge about what actually fails, but they are consulted after incidents rather than in the standard-setting that shapes the exercises.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Overnight removal would take the inspection stratum's risk reduction with it: no one certifies load paths, egress capacity, or suppression systems, insurers and courts lose their reference standard, and retrofit obligations lapse, so the world would visibly rearrange. The drill stratum's removal would be felt mainly as the loss of documentation and of a periodic interruption; occupant behavior would adapt through alarm design, wayfinding, and staff training with no clearly measured loss. The asymmetry is the stratification: the composite is more than a husk but less than a working system.",
+    "founding_problem": "Urban fire, earthquake, and industrial disasters killed people in buildings with no enforceable structural standard and with occupants who had never practiced egress; the regime was built to create a common minimum standard, make physical capacity inspectable, and make evacuation behavior trainable.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Emergency-management agencies and operators attest that the problem is live and that drills are the operative method. Outside the beneficiary set, disaster-sociology research reports weak measurable effects of scheduled drill frequency on casualty outcomes; engineering and fire-investigation findings (for example the Grenfell Tower inquiry and post-earthquake performance studies) locate the dominant casualty mechanisms in structure, egress capacity, and dependent populations rather than in practiced routes; and frontline responders' incident reports corroborate that what occupants needed was exits that worked. No source outside the beneficiary set attests that scheduled drills are the operative method."
+  },
+  "gain_flow": "facility_operators",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.26
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 5,
+      "value": 0.3
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.33
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.36
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 25,
+      "value": 0.4
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.42
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 5,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.33
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.41
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 25,
+      "value": 0.44
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.46
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 5,
+      "value": 0.33
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 15,
+      "value": 0.37
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.43
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 25,
+      "value": 0.39
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.35
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where in the preparedness apparatus is the disagreement between readings of this kernel located?",
+      "resolution_mechanism": "Component-level measurement: compare drill-stratum outcomes (evacuation timing in unannounced exercises, post-incident behavior) against inspection-stratum outcomes (defects found and corrected per inspection). If the drill stratum shows no measurable behavioral transfer while inspection keeps finding and fixing real conditions, the stratification claim is corroborated and the husk reading is confined to the drill stratum; if inspection certificates also decouple from physical condition, the husk reading extends to the whole apparatus.",
+      "impact": "If the drill stratum is shown functional, this constraint converges on the competence reading; if inspection is also ritualized, it converges on the husk reading. The hybrid classification depends on the strata remaining distinguishable.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Component-level location of the kernel dispute; this story is the hybrid reading."
+    },
+    {
+      "id": "stratification_stability",
+      "question": "Is the boundary between the competent and ritualized strata stable, or does ritualization propagate from drills into inspection over time?",
+      "resolution_mechanism": "Longitudinal audit of inspection-finding rates, retrofit completion rates, and closed-without-action rates, compared against drill documentation quality over the same period.",
+      "impact": "If ritualization propagates upward, this reading is a snapshot of a transition and the constraint's long-run classification migrates toward the husk position; if the strata are stable, the hybrid classification is the steady state.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the stratification is stable or a stage in degradation."
+    },
+    {
+      "id": "drill_transfer_effect",
+      "question": "Do scheduled evacuation drills measurably change occupant behavior in real incidents, beyond producing documentation?",
+      "resolution_mechanism": "Comparison of evacuation timing and survival outcomes between buildings with different drill frequencies, controlling for structure, alarms, and staff training; unannounced exercise data rather than scheduled-drill logs.",
+      "impact": "A null or negative measured effect would raise the drill stratum's theater ratio toward 1 and push the composite toward the husk position; a real transfer effect would lower it toward the competence position.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether drills transfer to real evacuation behavior."
+    },
+    {
+      "id": "inspection_stratum_grounding",
+      "question": "Is the inspection stratum's competence grounded in physical fact (a limit no party can revise) or in a professional consensus that could drift?",
+      "resolution_mechanism": "Track whether inspection findings are contested by independent engineering review, and whether code revisions follow evidence or industry preference.",
+      "impact": "If inspection answers to physical fact, its half of the composite is unextractive by construction; if it is professional consensus, it is exposed to the same capture dynamics as the drill stratum and the stratification is contingent rather than structural.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Grounding of the competent stratum: physical constraint versus professional consensus."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The preparedness regime that governs buildings and institutions is a stack of mechanisms, not one. Engineering inspection evaluates structural capacity, egress, and suppression against physical criteria, can compel a retrofit, and closes buildings that fail. Evacuation drills rehearse occupant behavior on a schedule and are audited by their documentation. This story models the stratification directly: the inspection stratum still converts evidence into findings, while the drill stratum converts occupant time into records that stand in for evidence of readiness. The two are administered by overlapping institutions, funded by the same operators, and experienced by the same occupants, which is why the composite is treated as one arrangement: it delivers a real safety function and a compliance-labor transfer through the same structure. Extraction is localized to the drill and documentation subsystems, and that localization is what keeps the composite's theater ratio below the level at which the whole apparatus would be performance.",
+    "key_agents": [
+      "emergency_management_agencies: mandate administrator (institutional/constrained) â sets drill and inspection standards, depends on the apparatus for budget and legitimacy",
+      "engineering_inspection_authority: competent stratum (organized/mobile) â converts physical evidence into findings and retrofit orders",
+      "facility_operators: primary beneficiary (organized/constrained) â receives liability standing, pays for compliance",
+      "compliance_consultancies: secondary beneficiary (moderate/mobile) â revenue from documentation and drill products",
+      "safety_officers: administrator and bearer (moderate/constrained) â runs drills, owns records, limited authority over physical conditions",
+      "building_occupants_and_staff: primary target (powerless/constrained) â supplies drill time, absorbs residual risk",
+      "residents_of_deferred_maintenance_housing: hardest-hit target (powerless/trapped) â drilled around deficiencies they cannot exit",
+      "frontline_responders: excluded seat (organized/mobile) â after-action knowledge weakly coupled to drill design"
+    ],
+    "logic_rationale": "Extractiveness is authored at 0.42: the drill and documentation subsystems convert staff and occupant time into records, and operator funding flowing through consultancies is real, but the inspection subsystem does not extract in the same way because its findings correspond to conditions that can be independently re-measured. Suppression is 0.35: participation is legally mandated and leaving the building mid-drill is not realistically available, but the coercion is regulatory rather than violent and occupants can voice complaints. Theater ratio is 0.46: a large share of drill-stratum activity is documentation rather than behavioral rehearsal, while the inspection stratum keeps the composite below the dominance threshold. Accessibility collapse is 0.38: alternative preparedness practices (unannounced exercises, community response, staff training, alarm and wayfinding design) remain available and are used in some jurisdictions. Resistance is 0.32: staff and tenants push back on drill design and on deferred maintenance, but the resistance is diffuse and weakly organized. Claim and metrics are authored independently: the claimed type states what the stratification structure amounts to, while the metrics state how much of each component is present. The temporal series share one seven-point grid. The suppression series is a ratchet-and-decay sawtooth: enforcement capacity rises after each major incident review and erodes afterwards; base_properties were measured at the end of the interval, in an attrition phase. The moderate degradation risk in this reading is concentrated in the possibility that drill-stratum ritualization propagates into inspection.",
+    "perspectival_gap": "From the agency seat the regime is a working standard: records are complete, inspections find conditions, and the mandate is legitimate because it is technical. From the operator seat it is a cost of doing business that purchases legal standing. From the safety-officer seat it is a liability treadmill where exercises must be documented regardless of whether they can change anything. From the occupant and tenant seats it is a periodic interruption plus reassurance nobody asked for, with the tenant seat experiencing the same drills inside a building whose exits may not match the procedure. The engine computes this divergence from the declared power, exit, role, and beneficiary/victim data; the story does not adjudicate it.",
+    "directionality_logic": "The beneficiary declarations (facility_operators, emergency_management_agencies, compliance_consultancies) derive toward the beneficiary end: they collect standing, mandate, or revenue from the arrangement's operation. The victim declarations (building_occupants_and_staff, residents_of_deferred_maintenance_housing) derive toward the target end: they supply the labor and hold the residual risk. Exit options separate the seats within each group. Tenants are trapped, so they sit nearest the full-target end; occupants are constrained but mobile across jobs and buildings, so they sit a little further from it. Consultancies are mobile and collect revenue, so they sit nearest the beneficiary end; agencies are constrained by their own mandate and budget, so they sit less far. Safety officers are dual-positioned (agenda_setter and payer) with constrained exit, which should land them near the symmetric point rather than at either extreme. No directionality overrides are declared: the beneficiary/victim declarations plus exit options already differentiate the seats, and an override keyed to a power atom applies to every agent at that level, which would blur distinctions the structural data already carries.",
+    "mandatrophy_analysis": "The regime's mandate is partly live and partly outlived. The founding problem (buildings kill people because nobody enforces structural and egress minimums) is still live, and the inspection stratum still answers it. The drill stratum answers a narrower problem (occupants do not know the route) that the evidence places downstream of the dominant casualty mechanisms, so its continuation is sustained more by documentation requirements than by demonstrated function. The classification does not collapse this into pure extraction: the coordination function is real in one stratum and the extraction is real in the other. Calling the whole apparatus a husk would overstate the atrophy; calling it competent would understate the ritualization. The hybrid account keeps both errors visible. Fixing cost is prohibitive because whoever could fix it would have to fund retrogrades and accept liability exposure, while the benefit accrues diffusely to occupants.",
+    "kernel_context": "Kernel preparedness_persistence. This story instantiates the hybrid_reading: preparedness is stratified, with engineering inspection remaining competent while evacuation drills are largely ritualized. Sibling readings are competence_reading (drills and inspections are live exercised knowledge) and husk_reading (both are memorial performance). The readings agree that the apparatus persists and is administered by the same institutions; they disagree about the drill stratum's functional status and about whether ritualization in one stratum propagates into the other."
+  },
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "expertise",
+    "interpretation_layer_present": true,
+    "reference_frame": "integrated_preparedness_standard",
+    "drift_state": {
+      "moment": "contemporary_post_disaster_review_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "husk_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "competence_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "preparedness_components_degrade_independently",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "drill_records_do_not_evidence_readiness",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

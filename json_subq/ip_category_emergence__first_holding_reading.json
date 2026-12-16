@@ -1,0 +1,329 @@
+{
+  "header": {
+    "constraint_id": "ip_category_emergence__first_holding_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-12",
+    "status": "ACTIVE",
+    "story_uid": "83a88531-25c4-46bc-a249-86fb5729e0bf"
+  },
+  "base_properties": {
+    "extractiveness": 0.55,
+    "suppression": 0.45,
+    "theater_ratio": 0.35,
+    "accessibility_collapse": 0.4,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Statutory Author-Right Claimant Set (Statute of Anne, 1710)",
+    "topic_domain": "legal_philosophy/intellectual_property/historical_jurisprudence",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "authors_writers",
+      "stationers_company_booksellers",
+      "reading_public"
+    ],
+    "victims": [
+      "hack_writers",
+      "provincial_reprinters"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "authors_writers",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Hold the exclusive right to print their own books at law after 1710 and may sue infringers while they retain it. Most sell the copy outright to a bookseller before publication for a lump sum, so the rent the statute creates passes to the buyer while the author carries the risk of an unsold edition; the successful few (Pope's subscription of the Iliad is the extreme case) capture a share, the rest do not. Exit from the arrangement means not publishing through the London trade, which for a professional writer means not being read."
+    },
+    {
+      "name": "hack_writers",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Write for booksellers' syndicates by the sheet for a few guineas, without estate or patron; the statutory right they hold for a moment is assigned before the ink dries and they are paid for the manuscript, not the sale. Debt and Grub Street dependence mean the claimant status the Act gives them is never realized, and the visible exit is the Fleet prison."
+    },
+    {
+      "name": "stationers_company_booksellers",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Administer the Register at Stationers' Hall, which the statute makes a condition of suit, and buy copies from authors. They hold the capital sunk in editions and the guild's old seigneurial claim to print; 1710 strips the guild of perpetual copy in form while leaving them the practical market in assignments. They litigate in Chancery for injunctions beyond the term and lobby Parliament for extension, and their estates in copies are what exit would cost them."
+    },
+    {
+      "name": "provincial_reprinters",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "arbitrage",
+      "spatial_scope": "regional",
+      "situation": "Print cheap editions in Edinburgh, Dublin and the colonies where English injunctions do not run, and sell into England where they can. Their business exists because the statutory term keeps London prices high. They are the target of seizure, forfeiture and Chancery bills; jurisdictional distance is their protection and is exactly what the booksellers are trying to close."
+    },
+    {
+      "name": "reading_public",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Get more printed matter, prices nominally controlled (the Act allows a complaint to the House of Commons over unreasonable prices), and the works permanently once the term expires. Until expiry they pay what the monopoly allows, and they are the constituency for the 'Encouragement of Learning' rationale the trade invokes; their only levers are the price complaint and buying reprints."
+    },
+    {
+      "name": "journeymen_printers",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Set the type and pull the sheets for the masters, with no standing in the question of who owns the copy. Their labor is the physical production of the thing whose property is being settled, and their wages are set in the trade; they petition Parliament in the Act's first years and are answered with prosecutions of their combinations, not with rights."
+    },
+    {
+      "name": "parliament",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Enacts 8 Anne c. 19, fixing the term at fourteen years renewable once, adding price control and deposit copies for libraries. It is lobbied by the London booksellers for extension, by Scottish booksellers against enforcement, and by the universities for the deposits. Its members can rewrite the claimant rule at will, which makes it the seat where the occupancy settlement is revisable."
+    },
+    {
+      "name": "chancery_courts",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Hear the booksellers' bills and treat the author's right as a common-law property protectable beyond the statutory term, granting injunctions against reprinters through the middle of the century. Their practice, more than the statute, determines what the claimant set can actually enforce, and their business and reputation depend on that jurisdiction."
+    },
+    {
+      "name": "house_of_lords",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "As final appellate seat, decides in Donaldson v. Becket (1774) whether a common-law right survives the Statute of Anne, voting 22-11 against the perpetual claim while affirming the statutory term. The decision fixes the claimant set for a century: the author's right is the statute's creature and the public domain after expiry is real."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Establishes a single public register of who may print a given title, so that an edition can be financed, authorized and identified without every printer duplicating every book. It also converts a perpetual guild privilege into a term-limited right with a price-control mechanism and an eventual public domain, paying a time-limited rent for the production of learning.",
+    "transfer_function": "Moves the exclusive printing right, and the rent it yields, from authors (in whom the statute vests it) to booksellers (who acquire it by assignment), and moves reading copies from the trade to the public at monopoly prices moderated by a statutory complaint procedure. After expiry it moves the work itself into the public domain.",
+    "absent_voices": "Journeymen printers, who produce the copies and petitioned Parliament in the Act's first years without standing in the question of who owns them; hack writers, who hold the right for a few guineas a sheet; and Irish and Scottish readers, who depended on the cheap reprints the English trade was trying to suppress. They are outside the room because the claimant question was framed as who holds the copy, never as who makes it or who reads it.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Remove the statutory claimant rule overnight, as in a world where the Licensing Act had simply been revived, and the Stationers' register continues as a perpetual guild monopoly: no public domain after a term, no price complaint, no authorial claimant to assign. The geography of the trade, the Scottish and Irish reprint economy, the price of books, and the existence of a commons in letters all rearrange; that is what makes this a constraint with parties rather than a natural fact.",
+    "founding_problem": "The 1695 lapse of the Licensing Act ended the Stationers' control of printing without settling who owned a copy, while printers in England, Scotland and Ireland competed freely; booksellers claimed a perpetual common-law right, the public interest claimed cheap printing and learning, and authors claimed a right to their own manuscripts.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The booksellers attest that the founding problem was piracy and insecurity of authorial property; Scottish booksellers, the House of Commons price-control clause, and the Lords' 1774 judgment attest that it was perpetual monopoly. Outside the beneficiary set, secondary historiography (Deazley, Rose, Bently) corroborates the contest rather than either side of it, and no party outside the trade was consulted at the time."
+  },
+  "gain_flow": "stationers_company_booksellers",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 64
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 13,
+      "value": 0.44
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 26,
+      "value": 0.49
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 38,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 51,
+      "value": 0.54
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 64,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 13,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 26,
+      "value": 0.34
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 38,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 51,
+      "value": 0.37
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 64,
+      "value": 0.35
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 13,
+      "value": 0.44
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 26,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 38,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 51,
+      "value": 0.49
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 64,
+      "value": 0.45
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_occupancy_vs_category",
+      "question": "Is the 1710 event a membership change in an already-occupied claimant set, or the emergence of a new category of ownable expression?",
+      "resolution_mechanism": "Compare the incidents of the pre-1710 Stationers' copy (assignment, bequest, Chancery enforcement) with post-1710 practice: if the copy already functioned as transferable property, the change is occupancy; if new incidents appear only after the statute, it is category emergence.",
+      "impact": "If occupancy, the thinkability reading's 1710 discontinuity fails and this reading carries the classification; if category, the reverse. It decides which sibling reading describes the same referent.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Kernel contest: occupancy shift versus category emergence at 1710."
+    },
+    {
+      "id": "assignment_capture_of_authorial_right",
+      "question": "How completely did the assignment market transfer the statutory author-right to booksellers, leaving the named claimant with no rent?",
+      "resolution_mechanism": "Stationers' Hall assignment entries and Chancery bill books: count suits brought by assignees versus authors, and compare assignment prices with the sale value of editions.",
+      "impact": "Near-total capture moves the author seat from beneficiary toward payer and concentrates extraction at the booksellers' seat; partial capture leaves a real authorial benefit and supports the coordination side.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the author-right reached authors in substance or only in form."
+    },
+    {
+      "id": "enforcement_beneficiary_shift",
+      "question": "After the Licensing Act's 1695 lapse, did the enforcement apparatus serve the learning rationale or the perpetual-copyright claim?",
+      "resolution_mechanism": "Trace who brought and paid for suits (Stationers' Company versus individual booksellers) and the relief sought (statutory penalties versus common-law perpetual injunctions) across 1710-1774.",
+      "impact": "If enforcement served the perpetual claim, suppression is higher and the coordination story thinner; if it served registration and price control, the coordination function is genuine.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whose interest the enforcement machinery actually served."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "One reading of the contested kernel ip_category_emergence. Before 1710 the exclusive right to print a book in England was a Stationers' Company copy: entered in the Hall register, assigned and inherited among booksellers, enforced by the guild and by the licensing regime. The Statute of Anne (8 Anne c. 19, 1710) vested 'the Copies of Printed Books in the Authors or Purchasers of such Copies' for fourteen years, renewable once, with price control and deposit of nine copies for libraries. This reading takes the 1710 event to be an OCCUPANCY CHANGE: the set of legitimate claimants was re-populated (author-as-rights-holder entered; the guild's perpetual copy left in form), and the enforcement beneficiary moved with it. It is not the thinkability reading (that ownable expression first became legally coherent) and not the seam reading (that the two accounts are independent or a temporal artifact); those are separate constraints in the same family. Metrics describe the standing arrangement 1710-1774 as it actually operated: extraction rising as booksellers capitalized the statutory right through assignment, suppression peaking in the Chancery perpetual-injunction era, and theater declining once Donaldson v. Becket (1774) forced doctrine back toward the statute.",
+    "key_agents": [
+      "authors_writers: nominal claimant and beneficiary (moderate/constrained) - the statute vests the right in them, the market takes it from them",
+      "stationers_company_booksellers: agenda setter and effective beneficiary (organized/constrained) - administer the Register, buy the copies, litigate for perpetuity",
+      "provincial_reprinters: target (moderate/arbitrage) - reprint from jurisdictions English injunctions cannot reach",
+      "hack_writers: target (powerless/trapped) - hold the right for a moment, realize none of it",
+      "journeymen_printers: excluded (powerless/trapped) - produce the copies, have no standing in who owns them",
+      "reading_public: beneficiary and payer (moderate/constrained) - the learning rationale's constituency, the monopoly price's bearer",
+      "parliament: enacting authority (institutional/constrained) - the seat that can rewrite the claimant rule",
+      "chancery_courts: adjudicative authority (institutional/constrained) - enforce beyond the term",
+      "house_of_lords: final appellate authority (institutional/constrained) - settles the claimant set in 1774"
+    ],
+    "logic_rationale": "Claim and metrics are authored independently. The claim is tangled_rope: the statute solves a real coordination problem (one register, one claimant per title, price control, release into the public domain after a term) while the same structure moves value from readers, reprinters and authors to the booksellers who buy the copies; it requires active enforcement and names both beneficiaries and victims. Extractiveness is 0.55 rather than higher because the term limit, the price complaint to the Commons and the deposit copies are real counterweights to monopoly rent; it is not lower because assignment, not authorship, captured the returns. Suppression is 0.45: the Licensing Act lapsed in 1695 and the Act's penalties are civil, so this is not the coercion regime of the Star Chamber, but registration as a condition of suit, forfeiture of unsold sheets and Chancery injunctions are positive enforcement. Theater 0.35 reflects the widening gap between the 'Encouragement of Learning' preamble and the litigation for perpetual copyright, which peaked in the injunction era and fell after 1774. Accessibility collapse 0.40: alternatives (common-law perpetuity, Scottish reprinting, assignment) stayed live until 1774. Resistance 0.55 from reprinters, readers and finally the appellate judges. All three tracked metrics share one time grid (0, 13, 26, 38, 51, 64), so no row is back-filled from the story-level scalar. The drift state is marked unacknowledged because the Chancery presented its injunctions as common law, not as a departure from the statute.",
+    "perspectival_gap": "The agenda-setter seat (Stationers' Company booksellers) and the payer seats (hack writers, provincial reprinters) are structurally asymmetric: the same register that gives the setters a clean title and a litigation forum gives the reprinters a seizure risk and the hacks a wage with no residual. Authors sit in a genuinely dual position - the statute names them claimant while the market passes their claim to the bookseller - so their seat computes between the beneficiary and target poles rather than at either. The 1774 Lords decision resolves the gap in the statute's favor, which lowers the setters' practical power after the interval ends.",
+    "directionality_logic": "Declared beneficiaries are authors_writers (the statute's named claimant), stationers_company_booksellers (receivers of assigned copies) and reading_public (the learning rationale's constituency and the price-control beneficiary); declared victims are hack_writers and provincial_reprinters. Beneficiaries with usable exits sit nearest the beneficiary end; authors with constrained exit sit closer to symmetric because their nominal benefit is transferred before it is realized. Reprinters are targets with arbitrage-grade jurisdictional exits, which dampens their effective extraction relative to trapped hacks. Journeymen printers are excluded rather than targeted: they are kept out of the claimant question entirely.",
+    "mandatrophy_analysis": "The original mandate of the Stationers' copy was to police the press for the Crown, and it died with the Licensing Act in 1695. The booksellers' post-1710 drive for perpetual copyright is the mandatrophic residue: a licensing apparatus maintained after its function ended, dressed as authorial protection. Treating the arrangement as pure extraction (snare) would mislabel the genuine public-goods coordination the statute performs and the real public domain it created; treating it as pure coordination (rope) would mislabel the assignment capture. Tangled rope is the honest seat, and the R5 mismatch test does not fire a zombie flag because the founding problem is contested rather than dead while the disappearance verdict is world_rearranges. Fixing cost is authored prohibitive: the part that was fixed at all required overturning sixty years of Chancery practice by a 22-11 vote after decades of litigation by Scottish booksellers against concentrated London capital, and the assignment capture was never fixed.",
+    "kernel_context": "Kernel ip_category_emergence; this constraint is the first_holding_reading: IP marks occupancy change, and the author-as-rights-holder entered the legitimate claimant set in 1710. Siblings: thinkability_reading (IP marks category emergence; ownable expression became legally coherent in 1710) and synchronic_diachronic_seam (whether the thinkability and first-holding readings are formally independent or a temporal framing artifact). This reading takes no position on the seam question; its kernel omega records the occupancy-versus-category contest explicitly rather than folding it into epsilon."
+  },
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "ip_category_emergence__thinkability_reading",
+      "ip_category_emergence__synchronic_diachronic_seam"
+    ],
+    "dual_formulation_note": "Constraint family ip_category_emergence: three readings of one kernel, linked so that contamination or revision in one propagates to the others. first_holding (occupancy) is the rival account to thinkability at the same 1710 referent, and is upstream of the seam question, which asks whether the two are independent or a temporal artifact. They share the referent arrangement but not epsilon - the readings locate the change differently, which is why they are separate constraints rather than one story with a measurement parameter."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reference_frame": "statutory_claimant_occupancy",
+    "drift_state": {
+      "moment": "chancery_perpetual_injunction_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "thinkability_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "synchronic_diachronic_seam",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "claimant_set_membership_is_the_ip_unit",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "author_vesting_1710_shifted_the_enforcement_beneficiary",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

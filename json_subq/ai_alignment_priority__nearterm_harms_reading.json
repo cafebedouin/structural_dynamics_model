@@ -1,0 +1,333 @@
+{
+  "header": {
+    "constraint_id": "ai_alignment_priority__nearterm_harms_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "story_uid": "32b81e51-f67d-47d9-9378-20e06f1f800c"
+  },
+  "base_properties": {
+    "extractiveness": 0.72,
+    "suppression": 0.6,
+    "theater_ratio": 0.52,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "AI Alignment Priority Allocation (near-term harms reading)",
+    "topic_domain": "AI governance / technology ethics",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "frontier_ai_developers",
+      "long_horizon_alignment_researchers"
+    ],
+    "victims": [
+      "racially_marginalized_ai_subjects",
+      "disabled_ai_users",
+      "older_adults_automated_decisions",
+      "near_term_harms_researchers"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "frontier_ai_developers",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Train and deploy frontier models and fund the largest share of safety research. They supply the vocabulary in which 'alignment' is defined for regulators and the public, and their framing decides which failure modes get benchmarked and which get filed under policy or ethics. Their exit is real: they can relocate research, reframe the agenda, or shift investment across jurisdictions, while the people harmed by their deployed systems have no comparable option."
+    },
+    {
+      "name": "long_horizon_alignment_researchers",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Work on control, interpretability, and catastrophic-risk problems at labs and universities. They receive the field's prestige, tenure lines, and most of the safety funding, and their technical agenda becomes the reference definition of the discipline. Their skills travel across institutions and they bear little of the cost of the systems they study."
+    },
+    {
+      "name": "algorithmic_decision_deployers",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Buy and operate automated systems for hiring, benefits eligibility, credit, insurance, and clinical triage. They gain from an alignment vocabulary that locates risk in future model capability rather than in their procurement and use decisions, and they face vendor opacity and procurement lock-in that make switching costly even when they wanted to."
+    },
+    {
+      "name": "racially_marginalized_ai_subjects",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Are scored, screened, or flagged by deployed systems in benefits, credit, hiring, and policing. They bear the error costs directly and have no access to evaluation data, no standing to contest design, and no practical exit from the institutions that use the systems."
+    },
+    {
+      "name": "disabled_ai_users",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Depend on automated systems for benefits, accessibility services, and healthcare triage, and are disproportionately harmed by interfaces, speech recognition, and eligibility models that do not represent them. Contesting a denial requires time, documentation, and energy that the system already assumes they lack."
+    },
+    {
+      "name": "older_adults_automated_decisions",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Are subject to fraud detection, medical triage, and benefits automation that misclassify them, while also being the target population for generative-AI impersonation fraud. They are routinely cast as the intended beneficiaries of safety tooling whose costs they actually carry."
+    },
+    {
+      "name": "near_term_harms_researchers",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Study bias, accessibility, labor, and surveillance harms in deployed systems, often with affected communities. They receive a small fraction of safety funding, are frequently categorized as ethics rather than alignment, and work inside a credentialing structure that treats their research as adjacent to the field's core."
+    },
+    {
+      "name": "civil_rights_advocacy_organizations",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Bring discrimination claims and would take part in audit design and standard-setting if admitted, but hold no seats on the technical committees, benchmark boards, or funding panels that set alignment priorities. Their objections arrive as litigation after deployment rather than as design input."
+    },
+    {
+      "name": "ai_safety_institutes_and_regulators",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Assess frontier models and draft standards. They depend on the technical vocabulary the field supplies, so the alignment definition they receive shapes what they evaluate; they have no independent measurement of disparate harm in deployed systems unless the field builds the instruments."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Coordinates a shared technical agenda and common evaluation standards for making AI systems behave as intended, so that safety investment, benchmarking, and policy advice are produced once and shared across developers, researchers, and regulators instead of being re-derived by each party.",
+    "transfer_function": "Moves research funding, prestige, institutional authority, and regulatory deference toward long-horizon control work and the developers who host it, while shifting the residual risk of deployed systems onto the people subject to automated decisions in benefits, credit, hiring, healthcare, and policing, and onto the researchers who study those harms.",
+    "absent_voices": "People subject to automated decisions, and the organizations that would represent them, are largely absent from alignment agenda-setting. They would argue that a deployed model's disparate error rates are alignment failures, but they hold no seats on funding committees, benchmark design, or safety review. Civil rights organizations and disability advocates are excluded from most technical standard-setting bodies; deployers of discriminatory systems are absent from the accountability conversation in a different sense, since their procurement decisions are never named as the object of alignment work.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the alignment agenda's priority framing vanished overnight, safety funding would redistribute toward deployed-system audit and remediation, benchmark suites would be rebuilt around disaggregated harm metrics, the labs' safety narratives would lose their primary legitimating vocabulary, and standards bodies would have to source their definitions elsewhere. The technical workforce, the funding pipelines, and the regulatory deference all depend on the arrangement rather than on a natural fact about what AI safety is."
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.58
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.62
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.66
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.69
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.72
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.35
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.42
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.46
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.49
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.6
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This constraint is one reading of the ai_alignment_priority kernel: the allocation of the AI alignment field's attention, funding, and legitimacy across risk models, together with the definitional gate that decides what counts as alignment work. The near-term harms reading assesses the standing arrangement as one in which alignment is defined around long-horizon control of advanced systems, so that present discriminatory and extractive harms from deployed models are filed as ethics or policy rather than alignment, and the populations bearing those harms by race, disability, and age are structurally absent from agenda-setting. The reading holds that sociotechnical audit methodology, not capability evaluation alone, is the correct instrument, and that resource should flow to bias mitigation and participation by affected communities. The endorsed alternative is not the referent of the extractiveness value: extractiveness is authored for the standing arrangement as the reading sees it, which is why it is high even though a reallocated arrangement would be nearly non-extractive.",
+    "key_agents": [
+      "frontier_ai_developers: agenda setter (institutional/arbitrage) - define the vocabulary and fund the agenda",
+      "long_horizon_alignment_researchers: primary beneficiary (powerful/mobile) - receive funding and definitional authority",
+      "algorithmic_decision_deployers: agenda setter (institutional/constrained) - operate the systems that allocate harm",
+      "racially_marginalized_ai_subjects: payer (powerless/constrained) - bear direct error costs",
+      "disabled_ai_users: payer (powerless/constrained) - depend on automated eligibility and accessibility systems",
+      "older_adults_automated_decisions: payer (powerless/constrained) - misclassified by fraud and triage automation",
+      "near_term_harms_researchers: payer (moderate/constrained) - credentialing and funding penalty inside the field",
+      "civil_rights_advocacy_organizations: excluded (organized/constrained) - no seat at standard-setting",
+      "ai_safety_institutes_and_regulators: analytical observer (institutional/analytical) - consume the field's definitions"
+    ],
+    "logic_rationale": "Metrics were authored independently of the claim, and the claim (tangled_rope) was authored from structural analysis rather than from the metric profile. Extractiveness 0.72 at the interval end: the arrangement routes most safety resources to long-horizon control work while populations subject to deployed systems absorb those systems' error costs, and it classifies their harms as adjacent to the field. Suppression 0.60: not primarily state coercion but access control - procurement opacity, vendor trade secrecy, absent audit standing for affected parties, and an internal credentialing gate that treats harm research as ethics. Theater 0.52: voluntary responsible-AI commitments, ethics boards without budget authority, and self-assessed safety pledges coexist with real technical work, so the ratio rises across the interval without dominating it. Accessibility collapse 0.45: alternatives genuinely persist - civil rights litigation, community auditing, disability advocacy, adversarial and open-weight evaluation - which is why the arrangement is not claimed as pure extraction. Resistance 0.55: the priority framing is actively contested by sociotechnical researchers, civil rights organizations, and disability advocates. All tracked metrics sit on one shared grid (t = 0, 6, 12, 18, 24, 30; interval units are quarters spanning early 2018 to mid-2025) so that every metric is authored at every examined time point; the drift is monotone rather than cyclical, so no oscillation is documented.",
+    "perspectival_gap": "The agenda-setter and beneficiary seats experience the arrangement as coordination: a shared technical problem, common benchmarks, and a safety culture that did not exist a decade ago. The payer seats experience the same structure as a priority system that names their harms out of scope - they are governed by systems whose evaluation data they cannot see and whose designers they cannot reach. Same-level asymmetry appears among the payers: near_term_harms_researchers hold moderate power and a credentialed voice, yet their exit is constrained by the same funding structure that leaves the three marginalized groups with no exit at all. The engine computes these per-seat divergences from the authored power and exit data; this commentary does not adjudicate them.",
+    "directionality_logic": "frontier_ai_developers and long_horizon_alignment_researchers are declared beneficiaries: the first collects regulatory deference and deployment legitimacy, the second collects funding, prestige, and the definitional authority that comes with being the field's core. Both sit near the beneficiary end. The four payer groups are declared victims: the three marginalized populations bear direct error costs with constrained or absent exit, and near_term_harms_researchers bear career and funding costs inside the field - high on the target side as well, though lower than the marginalized groups because their power and mobility are greater. algorithmic_decision_deployers are agenda setters whose benefit is derivative of the developers' definitional power rather than an independent seat at the receipt, and ai_safety_institutes_and_regulators sit analytically, dependent on the vocabulary the field supplies. civil_rights_advocacy_organizations are excluded rather than coordinated: their exclusion from standard-setting is part of what the enforcement machinery maintains.",
+    "mandatrophy_analysis": "The live classification question is whether the arrangement has atrophied into theatrical maintenance or whether a genuine coordination function is being run for asymmetric extraction. The atrophy reading fails on both sides: the priority framing is actively maintained by concentrated beneficiaries with real resources, and the payers are hurt enough to mount documented resistance - the arrangement is defended, not merely inertial. The opposite error is collapsing coordination into extraction: capability evaluation, interpretability, and control research address a genuine problem, and the tangled_rope characterization preserves that function while recording the asymmetric extraction riding on it. The reading's own preferred outcome - resource flow to bias mitigation - is not the referent of the extractiveness value, so a high extractiveness here is consistent with a reading whose implemented alternative would score near zero.",
+    "kernel_context": "Kernel ai_alignment_priority. This story instantiates the nearterm_harms_reading: alignment means preventing present discriminatory and extractive harms from deployed AI, with justice for marginalized populations as the priority. Sibling readings: existential_risk_reading (alignment as preventing catastrophic loss of control; priority is existential safety) and integrated_reading (catastrophic and present harms treated as complementary). The readings differ on the referent of 'alignment' and on the priority ordering, not on whether the underlying problems exist. Per the kernel rules this file describes only this reading; the contest itself is routed to omega variables rather than folded into the constraint."
+  },
+  "omegas": [
+    {
+      "id": "alignment_referent_underdetermination",
+      "question": "Is the referent of 'alignment' the deployed system's present behavior toward affected populations, or the advanced system's future behavior toward its operators?",
+      "resolution_mechanism": "Track how funding, benchmark design, and regulatory standards partition across the two referents over time; a coding study of what is counted as alignment work in grant databases, conference tracks, and corporate safety disclosures.",
+      "impact": "If the referent is genuinely shared rather than contested, the measured extraction is coordination cost rather than priority capture. If the referents are distinct, this constraint and its siblings are separate constraints with separate extractiveness and must remain separate stories linked by network edges.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Kernel ai_alignment_priority: this constraint is one reading; the readings disagree on what 'alignment' refers to."
+    },
+    {
+      "id": "victim_set_temporal_scope",
+      "question": "Does the victim set include future persons and all of humanity, present marginalized populations only, or both?",
+      "resolution_mechanism": "Normative analysis of the moral status of future persons combined with empirical estimates of present harm magnitude; the question is partly a matter of values and cannot be settled by data alone.",
+      "impact": "A wider victim set dilutes present-population priority; a narrower one concentrates it. The answer changes which agents are payers and changes the directionality of present populations relative to future ones.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Kernel ai_alignment_priority: the scope of the victim set differs across readings."
+    },
+    {
+      "id": "resource_share_attribution",
+      "question": "What share of AI safety and alignment funding actually goes to deployed-system harm work rather than long-horizon control work, and how should alignment versus ethics funding be classified?",
+      "resolution_mechanism": "Grant and corporate budget disclosure, or systematic coding of published funding announcements and paper topics by risk model.",
+      "impact": "If the near-term share is larger than the reading's narrative suggests, extractiveness should fall and the constraint may be closer to pure coordination. If smaller, the priority capture is confirmed.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Measures the priority allocation that the reading alleges."
+    },
+    {
+      "id": "counterfactual_harm_without_alignment_work",
+      "question": "Would deployed-system harms to marginalized populations be materially worse if the alignment field did not exist at all?",
+      "resolution_mechanism": "Comparative study of jurisdictions and vendors with and without formal safety evaluation, and of specific systems before and after evaluation regimes.",
+      "impact": "If harms would be substantially worse, part of the measured extraction is the price of real coordination and the constraint moves toward pure coordination. If not, the coordination story functions as cover.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Counterfactual value of the field's coordination function."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "ai_alignment_priority__existential_risk_reading",
+      "ai_alignment_priority__integrated_reading"
+    ],
+    "dual_formulation_note": "The ai_alignment_priority kernel decomposes into three readings of what 'alignment' names and how priority is ordered: existential_risk_reading (catastrophic loss of control first), nearterm_harms_reading (present discriminatory and extractive harms first), and integrated_reading (both as complementary). Each reading is a separate constraint with its own extractiveness, beneficiary and victim structure, and stakeholder set; they are not one constraint viewed from three angles. This story is the nearterm_harms_reading."
+  },
+  "gain_flow": "frontier_ai_developers",
+  "fixing_cost": "prohibitive",
+  "cs_structure": {
+    "kernel_codification": "distributed",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reference_frame": "alignment_as_deployed_harm_accountability",
+    "drift_state": {
+      "moment": "contemporary_frontier_scaling",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "existential_risk_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "integrated_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "deployed_system_harms_are_alignment_failures",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "affected_population_justice_is_the_alignment_priority",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

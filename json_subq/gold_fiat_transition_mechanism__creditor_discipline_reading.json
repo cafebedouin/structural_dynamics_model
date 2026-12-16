@@ -1,0 +1,324 @@
+{
+  "header": {
+    "constraint_id": "gold_fiat_transition_mechanism__creditor_discipline_reading",
+    "version": "1.0",
+    "generated_date": "2026-07-25",
+    "status": "ACTIVE",
+    "story_uid": "baeca6e5-7807-4c94-b0f7-9f30f0c33cdd"
+  },
+  "base_properties": {
+    "extractiveness": 0.78,
+    "suppression": 0.62,
+    "theater_ratio": 0.35,
+    "accessibility_collapse": 0.5,
+    "resistance": 0.45,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Elimination of Creditor Redemption Discipline in the Gold-to-Fiat Transition (Creditor-Discipline Reading)",
+    "topic_domain": "economic/political/monetary",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "debtor_nations",
+      "reserve_currency_issuer",
+      "dollar_invoiced_trade_participants"
+    ],
+    "victims": [
+      "creditor_nations",
+      "non_reserve_currency_debtors"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "reserve_currency_issuer",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "The US Treasury and Federal Reserve issue the dollar balances the rest of the world holds as reserves, set the interest paid on them, and supply dollar liquidity in crises. Since convertibility was suspended they are not obliged to deliver gold on demand, so budget and rate decisions are not bounded by a redemption threat, and their liabilities are payable in a currency they produce. They also operate the clearing system through which dollar payments pass, which gives them a chokepoint over other states' access to trade finance and settlement."
+    },
+    {
+      "name": "debtor_nations",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Sovereigns carrying large external or domestic debts, including the reserve issuer itself. With no redemption threat, creditors cannot force a devaluation by demanding metal, so these governments can refinance, inflate, or run deficits with less fear of a balance-of-payments run. Many of them still borrow in dollars, which limits how much of that flexibility they actually get."
+    },
+    {
+      "name": "creditor_nations",
+      "role": "payer",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Sovereign creditors and their central banks that accumulated dollar claims under Bretton Woods and still hold them as reserves. Before 1971 they could threaten to redeem in gold, which constrained the issuer's policy. Their claims are now non-redeemable balances: they can diversify into gold or other currencies, or keep holding the reserve asset, but they cannot force a settlement. Their claims erode with the issuer's inflation while their exports remain invoiced in the issuer's currency."
+    },
+    {
+      "name": "non_reserve_currency_debtors",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Emerging-market and developing sovereigns that must borrow externally in dollars or euro because their own currencies are not accepted for external debt. They face the balance-of-payments discipline the issuer escaped: exchange-rate crises, IMF programs, and conditions on fiscal and monetary policy. Their policy space is bounded by creditors in a way the issuer's is not."
+    },
+    {
+      "name": "dollar_invoiced_trade_participants",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Banks, importers, exporters and shippers that price and settle goods in dollars. They get one deep market, cheap hedging and a uniform unit of account, which lowers transaction costs relative to a fragmented multi-currency system. Their benefit comes from the same network that gives the issuer its privilege; they can switch currency for many transactions but not for all."
+    },
+    {
+      "name": "multilateral_conditionality_lenders",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "The IMF and associated official lenders administer the discipline that reappears for non-reserve borrowers. They write program conditions on deficits, exchange rates and structural policy in exchange for dollar liquidity, and their lending capacity depends on quota contributions from the reserve issuer and creditor states."
+    },
+    {
+      "name": "gold_redemption_claimants",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Foreign central banks and governments that held the redemption right before 1971. They were notified rather than consulted: convertibility was suspended by executive action and the right was later eliminated by treaty amendment. They may still hold gold, but they have no claim on the issuer."
+    },
+    {
+      "name": "monetary_regime_historians",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Economic historians and monetary economists who reconstruct the transition from archives, central-bank records and price data. They dispute causality, sequence and magnitude, and their competing readings are what the constraint family records."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Solves the international settlement and liquidity problem: a single unit of account and a deep, liquid safe asset let traders, banks and sovereign borrowers settle without matching every currency pair, and let a lender of last resort supply dollar funding in a crisis. The reserve issuer also supplies the safe asset that reserve portfolios need.",
+    "transfer_function": "Moves real resources and policy space: seigniorage and inflation erosion of reserve balances from creditor nations to the issuer; cheap external financing to the issuer and to dollar debtors; and dollar-denominated borrowing conditions plus conditionality onto non-reserve debtors. Creditors lose the redemption option; the periphery gets the dollar option at the price of IMF programs.",
+    "absent_voices": "Gold claimants and creditor central banks, whose redemption right was suspended by executive action and later abolished by treaty amendment without their consent; the non-reserve periphery, which has almost no voice in IMF quota decisions relative to the reserve issuer and creditor states; domestic savers in creditor nations, who bear the inflation tax silently. The excluded claimant seat is represented in this story but not in the decision.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Overnight disappearance would mean a credible replacement reserve asset or a loss of the issuer's capacity to borrow in its own currency. Dollar-denominated debt across the periphery would be repriced, reserve portfolios rebalanced, trade invoicing fragmented, the issuer's financing cost would jump, and conditionality would lose its anchor currency. The seats in this story are organized around the arrangement; it is not a natural fact whose removal leaves the world unchanged.",
+    "founding_problem": "Under the gold-exchange standard the reserve issuer's domestic policy was bounded by foreign creditors' gold redemption option: war finance, full-employment deficits and Vietnam-era inflation could be disciplined at any moment by a run. The transition aimed at removing that veto and preserving policy autonomy while continuing to supply global liquidity.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Reserve-issuer officials, in Treasury and Federal Reserve records around the 1971 suspension, attest the autonomy motive. Outside the beneficiary set, creditor-nation central banks (Bundesbank, Swiss National Bank, Banque de France) attest that the discipline was not solved but shifted onto holders, and IMF staff documents record the conditionality that returned for non-reserve borrowers. Economic historians working from the same archives dispute the causal weight of each account."
+  },
+  "interval": {
+    "start": 0,
+    "end": 50
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.62
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.68
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.72
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.75
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 50,
+      "value": 0.78
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.32
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 50,
+      "value": 0.35
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.47
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.54
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 50,
+      "value": 0.62
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The gold-to-fiat transition of 1971-76 is read here through the creditor-discipline lens: the operative change was the elimination of the creditor's redemption veto. Under the gold-exchange standard, foreign holders of dollar claims could present them for gold, and that threat functioned as balance-of-payments discipline over the issuer's fiscal and monetary policy. Suspending convertibility in August 1971 and legalizing floating in the 1976 Jamaica amendment removed that veto for the reserve issuer while leaving non-reserve borrowers exposed to a dollar-denominated discipline administered through conditionality. The reading locates the transition's significance in a redistribution of monetary power from creditor nations to debtor nations and, above all, to the reserve-currency issuer. The constraint is claimed as tangled rope: the dollar system performs a genuine settlement coordination function while transferring real resources and policy space, and it is held in place by active enforcement rather than by participant preference alone.",
+    "key_agents": [
+      "reserve_currency_issuer: agenda setter and beneficiary (institutional/arbitrage) - administers the reserve asset and captures seigniorage and cheap financing",
+      "debtor_nations: beneficiary (moderate/constrained) - gain fiscal room once the redemption threat is gone",
+      "creditor_nations: payer (powerful/constrained) - held redeemable claims, now hold non-redeemable reserves and bear inflation erosion",
+      "non_reserve_currency_debtors: payer (powerless/trapped) - face the discipline the issuer escaped, through dollar debt and conditionality",
+      "dollar_invoiced_trade_participants: beneficiary (moderate/mobile) - gain from a single deep settlement asset",
+      "multilateral_conditionality_lenders: agenda setter (institutional/mobile) - administer the discipline that returns for non-reserve borrowers",
+      "gold_redemption_claimants: excluded (organized/trapped) - held the redemption right that was suspended without their consent",
+      "monetary_regime_historians: observer (analytical/analytical) - reconstruct and dispute the causal account"
+    ],
+    "logic_rationale": "The claim and the metrics are authored independently. The claim is tangled rope because the structure has all three components: a real coordination function (a deep settlement and safe asset), asymmetric transfer (seigniorage, inflation erosion and cheap financing for the issuer against lost redemption leverage for creditors and dollar debt service for the periphery), and active enforcement (legal tender, clearing access, conditionality, sanctions capacity). Extractiveness = 0.78: in this reading the extraction is high because removing the creditor veto is itself the extraction mechanism - the issuer's liabilities are no longer convertible into an asset it cannot produce, so part of the adjustment burden moves to holders and to dollar borrowers. Suppression = 0.62: not physical coercion of creditors but a narrow alternative set - no substitute safe asset of comparable depth exists, diversification is partial, and non-reserve borrowers face conditionality if dollar access is lost. Theater = 0.35: the legitimating discourse (sound money, central-bank independence, the 'temporary' framing of the 1971 suspension that became permanent, debt-ceiling ritual) is substantial, but the function is real, so theater is moderate rather than dominant. Accessibility collapse = 0.5: once the arrangement is understood, alternatives (gold, euro, SDR, swap lines, local-currency borrowing) are visible and partly usable, but none reproduces the network. Resistance = 0.45: creditor reserve diversification, de-dollarization initiatives and heterodox critique are real but uncoordinated, and none proposes a workable successor. The measurement series sit on one shared grid (0, 10, 20, 30, 40, 50) so every tracked metric is authored at every time point; they record monotone drift as the enforcement apparatus matured after 1971, and the final values equal the base properties.",
+    "directionality_logic": "Beneficiary declarations push debtor nations, the reserve issuer and dollar-invoiced traders toward the beneficiary end (low d): the arrangement subsidizes their financing and settlement. Victim declarations push creditor nations and non-reserve debtors toward the target end (high d). One override is authored: the powerful atom (creditor nations) gets d = 0.6 rather than a near-full-target derivation. They are declared victims with constrained exit, but they hold the reserve asset voluntarily, earn liquidity and safety services from it, and can diversify part of their portfolio, so their net position is close to symmetric and clearly below the periphery's. The powerless atom (non-reserve debtors) keeps the near-full-target derivation: their external debt must be serviced in a currency they cannot issue, and conditionality is the price of liquidity.",
+    "perspectival_gap": "Seat divergence is structural rather than a matter of opinion. From the issuer's seat the arrangement looks like the supply of a global public good (safe assets, last-resort liquidity) with modest compensation. From creditor nations' seat it is a transfer plus a lost veto, softened by the liquidity they still consume. From the periphery's seat it is a tightened discipline administered in a currency they cannot print. From traders' seat it is a cheap, deep standard. The engine computes each seat's classification from the declared structural data; this story does not decide which experience is authoritative.",
+    "mandatrophy_analysis": "The founding mandate was creditor discipline over the issuer. It is dead as a constraint on the reserve issuer and alive as a constraint on non-reserve borrowers: the redemption mechanism was retired for the issuer in 1971-76, while conditionality and dollar-denominated debt re-instantiated an equivalent discipline for the periphery. That asymmetry is why this story is not a piton: the issuer actively maintains the arrangement and captures its rents, and the periphery cannot fix it. The mandatrophy is local to the creditor seat: creditor nations still hold the reserves and still speak the language of discipline, but the mechanism they relied on no longer operates. That is real institutional inertia, but it is a seat-level effect, not a system-level one.",
+    "kernel_context": "This constraint is the creditor-discipline reading of the kernel gold_fiat_transition_mechanism. It holds that the operative change in 1971-76 was the elimination of creditor veto power: the gold redemption threat was balance-of-payments discipline over the issuer, and its removal shifted monetary power from creditor nations to debtor nations and the reserve-currency issuer. Sibling readings: automatic_constraint_reading (a material constraint replaced by discretionary authority) and composite_overdetermination_reading (multiple independent structural changes converging; the Nixon Shock as marker). The readings differ on what the binding constraint was, and therefore on epsilon."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_commitment",
+      "question": "This constraint is one reading (creditor_discipline_reading) of the kernel gold_fiat_transition_mechanism; what would the sibling readings (automatic_constraint_reading, composite_overdetermination_reading) change structurally, and where is the disagreement located?",
+      "resolution_mechanism": "Compare the three readings against the same archival record: Treasury and Federal Reserve decision documents around 1971, the IMF amendment negotiations, and gold convertibility data. If the swap of constraint type (material to institutional) explains more variance than the redistribution of veto power, the automatic reading should carry the kernel; if no single mechanism dominates, the composite reading should.",
+      "impact": "If the automatic reading is correct, epsilon should be low (a technical constraint was relaxed) and creditor nations would not appear as victims; if this creditor reading is correct, epsilon is high and the victim set is creditor nations plus the non-reserve periphery. Reading selection changes the beneficiary/victim structure, not merely the narrative.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Kernel-reading under-determination among three accounts of the gold-to-fiat transition."
+    },
+    {
+      "id": "creditor_veto_versus_material_reserve_constraint",
+      "question": "Was the binding constraint on the issuer in 1960-71 the physical gold reserve (a material limit) or the creditor's willingness to hold versus redeem (a political veto)?",
+      "resolution_mechanism": "Examine whether the issuer could have continued running deficits had foreign creditors simply held dollars (as several did until 1971), and compare with reserve-adequacy data: if reserve levels were never binding but redemption expectations were, the veto was political.",
+      "impact": "If material, the transition relaxed a physical limit (low epsilon, mountain-like); if political, it redistributed power (high epsilon, with creditor nations as victims).",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the pre-1971 constraint was a reserve limit or a creditor veto."
+    },
+    {
+      "id": "inflation_tax_on_reserve_holders",
+      "question": "How large is the real transfer from reserve-holding creditors to the issuer after 1971 (seigniorage plus inflation erosion minus the liquidity services they receive)?",
+      "resolution_mechanism": "Estimate the holder's real return on reserves relative to the issuer's borrowing cost; published estimates of the exorbitant privilege range from tens to hundreds of basis points, and the liquidity premium offsets part of it.",
+      "impact": "If the net transfer is small, the creditor-victim designation rests on lost leverage rather than material extraction and epsilon should be lower; if large, creditor nations are materially as well as politically targeted.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Magnitude of the post-1971 transfer from reserve holders to the issuer."
+    },
+    {
+      "id": "tightened_discipline_for_non_reserve_borrowers",
+      "question": "Did the transition tighten balance-of-payments discipline for non-reserve-currency borrowers, as this reading claims?",
+      "resolution_mechanism": "Compare crisis frequency, conditionality incidence and borrowing spreads for countries issuing in their own currency versus those borrowing in dollars, 1960-2000.",
+      "impact": "If discipline tightened for the periphery, the arrangement transfers coordination gains to the issuer while concentrating extraction on the periphery; if not, this reading overstates the redistribution.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the eliminated discipline reappeared for non-reserve borrowers."
+    }
+  ],
+  "network": {
+    "affects_constraints": [
+      "gold_fiat_transition_mechanism__automatic_constraint_reading",
+      "gold_fiat_transition_mechanism__composite_overdetermination_reading"
+    ],
+    "dual_formulation_note": "One kernel (the gold-to-fiat transition) is decomposed into three readings that share a referent but not an epsilon. This creditor-discipline reading authors high epsilon with creditor nations and non-reserve debtors as victims; the automatic-constraint reading authors low epsilon (a material limit relaxed into discretion); the composite-overdetermination reading authors moderate epsilon (several independent changes converging). Because changing the reading changes epsilon, these are separate constraint stories linked by this edge set rather than one story with a framing parameter."
+  },
+  "directionality_overrides": [
+    {
+      "power_atom": "powerful",
+      "d_value": 0.6
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "distributed",
+    "reading_relations": [
+      {
+        "sibling_id": "automatic_constraint_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "composite_overdetermination_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "gold_redemption_operated_as_creditor_veto",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "monetary_sovereignty_rests_with_the_issuing_polity",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      }
+    ]
+  },
+  "gain_flow": "reserve_currency_issuer",
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

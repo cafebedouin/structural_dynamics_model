@@ -1,0 +1,334 @@
+{
+  "header": {
+    "constraint_id": "gpl_derivative_work_trigger__interface_boundary_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-04",
+    "status": "ACTIVE",
+    "measurement_id_prefix": "gpl_interface_boundary",
+    "story_uid": "60ecc751-565d-48a8-a109-1ddbfdec91c0"
+  },
+  "base_properties": {
+    "extractiveness": 0.45,
+    "suppression": 0.42,
+    "theater_ratio": 0.45,
+    "claimed_type": "scaffold",
+    "human_readable": "GPL Derivative-Work Trigger: Interface-Boundary Reading",
+    "topic_domain": "legal/software-licensing",
+    "requires_active_enforcement": true,
+    "has_sunset_clause": true,
+    "accessibility_collapse": 0.35,
+    "resistance": 0.55,
+    "beneficiaries": [
+      "ecosystem_integrators",
+      "copyleft_project_maintainers"
+    ],
+    "victims": [
+      "users_expecting_full_source",
+      "copyleft_committed_contributors"
+    ],
+    "vindicated_propositions": [
+      "interface_boundary_separation_doctrine",
+      "modular_interoperability_norm"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "ecosystem_integrators",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Commercial vendors that ship proprietary components alongside GPL code behind documented interfaces: appliance and device makers, database and platform vendors, plugin ecosystems. They receive the use of community-written code without disclosing their own corresponding source. Exit is real for them: they can re-architect, choose permissive substitutes, dual-license, or buy out copyright. They litigate and lobby for this reading but do not administer the license."
+    },
+    {
+      "name": "copyleft_project_maintainers",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Stewards of the GPL libraries and applications that gain ubiquitous adoption when integration is permitted. They receive relevance, contributions, and users; they lose leverage over how their work appears downstream, since the boundary lets proprietary layers ride on top. Their exit is constrained: new code can be relicensed, but the existing commons is irrevocably under the old terms."
+    },
+    {
+      "name": "users_expecting_full_source",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "People who run mixed-license products believing that what they received corresponds to source they can inspect, rebuild, and modify. Under this reading they get the GPL half's source and a binary for the rest. Exit is constrained: a fully free alternative often does not exist in the category (firmware, drivers, appliances), and switching costs are personal."
+    },
+    {
+      "name": "copyleft_committed_contributors",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "identity_locked",
+      "spatial_scope": "global",
+      "situation": "Developers who contributed under the reciprocal expectation that distributed derivatives stay free. Under this reading their code can appear inside proprietary products whenever the interface is clean, so the reciprocity they contributed for is not returned. Their commitment is constitutive of their professional identity; walking away from copyleft is not a live option, so they argue, litigate, and push new license versions instead."
+    },
+    {
+      "name": "free_software_foundation",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Publishes and defends the license text, holds copyright in much GNU code, and issues the interpretive guidance that defines what counts as a separate program. It cannot revoke the installed base of already-released code; it can only steer new versions and enforcement. It is a party to the boundary debate, not a neutral arbiter."
+    },
+    {
+      "name": "gpl_compliance_officers",
+      "role": "agenda_setter",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Lawyers, engineers, and tooling vendors who decide boundaries in practice: scanning dependencies, generating SBOMs, reviewing linking configurations, and writing the checklists that product teams follow. They administer the arrangement operationally without owning it, and their professional horizon is a product cycle, not a license generation."
+    },
+    {
+      "name": "courts_and_copyright_regulators",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Hear derivative-work disputes when they are not settled. They take technical testimony, apply copyright doctrine, and can impose remedies. They see the whole structure only in the cases that reach them, and their time horizon is the docket."
+    },
+    {
+      "name": "linker_toolchain_developers",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Maintain the linkers, loaders, and symbol-visibility machinery that determine what a boundary technically is. They are not consulted when the legal test is formulated and have no formal voice in license interpretation, though their design choices (interposition, symbol export, static versus dynamic resolution) decide the facts the test is applied to."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Provides a predictable boundary at which independently developed programs may compose: a documented, stable interface lets a proprietary component and a GPL component interact without either side's licensing obligations being determined by the other's internals. This lowers the transaction cost of mixing licenses and keeps a shared commons reusable by commercial adopters.",
+    "transfer_function": "Moves the value of the GPL commons into proprietary products: integrators receive the use of community-written code without disclosing their own corresponding source, maintainers receive adoption but lose reciprocal leverage over downstream works, and users receive a working binary in which only part of the stack is inspectable.",
+    "absent_voices": "End users of mixed-license products, who cannot audit or modify the proprietary half and are not represented in license-interpretation disputes; future downstream users; contributors without legal counsel. The toolchain maintainers who actually implement the boundary are also absent from the legal conversation.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If this reading vanished overnight and the broad reading governed, every vendor embedding a GPL component behind an interface would face full corresponding-source obligations: appliance firmware, database extensions, plugin ecosystems, and mixed-license stacks would need re-architecture or relicensing within a release cycle. If the narrow reading governed instead, the boundary analysis that compliance programs are built around would lose its object. Either way the software economy rearranges; the reading is load-bearing for modular mixed licensing.",
+    "founding_problem": "Prevent enclosure of the software commons: ensure that works distributed to users which incorporate free code carry source and the same freedoms forward, so a vendor cannot take community code proprietary and deny users the ability to inspect and modify what they run.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The FSF and many copyleft contributors attest the problem is live, pointing to modular integration as a route to enclosure. Ecosystem integrators and their counsel attest the problem is solved for the interface case and that a broad reading would suppress the adoption the commons depends on. Independent legal scholarship and the courts that have heard linking disputes attest the boundary remains unresolved. No beneficiary attests that this reading leaves users with full corresponding source; the anti-enclosure corroboration comes from outside the beneficiary set."
+  },
+  "gain_flow": "ecosystem_integrators",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 35
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.22
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 7,
+      "value": 0.28
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 14,
+      "value": 0.34
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 21,
+      "value": 0.39
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 28,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 35,
+      "value": 0.45
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 7,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 14,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 21,
+      "value": 0.36
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 28,
+      "value": 0.41
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 35,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.26
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 7,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 14,
+      "value": 0.34
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 21,
+      "value": 0.36
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 28,
+      "value": 0.39
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 35,
+      "value": 0.42
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This story is one reading of the contested kernel gpl_derivative_work_trigger. The GPL says a 'work based on the Program' must be licensed as a whole to anyone who receives it, but does not say where one work ends and another begins; the readings instantiate structurally different constraints from the same text. THIS reading (interface_boundary_reading) holds that a documented, stable, semantic API boundary separates works even when the two sides are tightly coupled at runtime, so aggregation across that boundary is not derivation. The sibling readings are broad_copyleft_reading (linking, even dynamic, creates a derivative work, so the whole linked product must be source-disclosed) and narrow_linking_permissive_reading (linking is aggregation, not derivation; only modifications to GPL code trigger obligations). Their epsilon values differ by design: the broad reading's disclosure obligation reaches the entire linked product (high extraction), the narrow reading reaches almost nothing beyond direct modification (low extraction), and this reading sits between them with a boundary test that must be administered case by case. The structure authored here is a scaffold: modular mixing is licensed under conditions meant to preserve the user's ability to replace the free half (relinking, reverse engineering for debugging, license-version upgrade), i.e., under a sunset whose enforcement is the open question recorded in the omegas. Per the epsilon-invariance principle, the kernel contest is documented in omegas and in commentary.kernel_context, not folded into the metrics.",
+    "key_agents": [
+      "ecosystem_integrators: primary beneficiary (organized/mobile) â commercial vendors whose proprietary components compose with GPL code behind public interfaces",
+      "copyleft_project_maintainers: beneficiary (moderate/constrained) â stewards of the GPL components whose adoption depends on integrability",
+      "users_expecting_full_source: target (powerless/constrained) â end users who receive a binary in which only the GPL half is inspectable",
+      "copyleft_committed_contributors: target (powerless/identity_locked) â authors whose reciprocal expectation is not returned across the boundary",
+      "free_software_foundation: agenda setter (institutional/constrained) â publishes and defends the license text and its interpretive guidance",
+      "gpl_compliance_officers: agenda setter (moderate/constrained) â operationalize the boundary through scanning, SBOMs, and counsel",
+      "courts_and_copyright_regulators: analytical observer (institutional/analytical) â adjudicate the work boundary when disputes reach them",
+      "linker_toolchain_developers: excluded (moderate/constrained) â implement the technical boundary but have no seat in its legal interpretation"
+    ],
+    "logic_rationale": "Extraction is moderate (0.45 at t=35): the reading does transfer real value from the commons to integrators, but it also keeps the commons embedded in more products than a strict reading would, so it is not pure extraction. Suppression is slightly below extraction (0.42) because the mechanism is legal-technical rather than coercive: nobody is jailed; the cost is the practical unavailability of complete source and the burden of architecture. Theater is high for its type (0.45) because a large share of boundary work is ritual: license scanners, SBOM attestations, and compliance checklists do not decide whether a work is derivative; they document that someone looked. Accessibility collapse is low (0.35): permissive alternatives, clean-room reimplementation, dual licensing, and re-architecture are all real alternatives, so the constraint does not foreclose exit. Resistance is real (0.55): the FSF and copyleft contributors actively dispute this reading. The scaffold claim rests on the sunset: the arrangement is justified as transitional modular mixing that preserves the user's ability to replace the free half, and has_sunset_clause is true because the relinking conditions and the 'or any later version' upgrade path are exactly sunset machinery. Whether that machinery is enforced is the open question. Temporal measurements run on one shared grid: extraction and theater rise monotonically as modular architectures spread and compliance becomes an industry; the suppression requirement rises more slowly because enforcement capacity grows but normalization grows with it.",
+    "perspectival_gap": "From the integrator's seat the constraint looks like coordination: an interface is a public technical fact, reusing a library through it is not copying expression, and the arrangement lets commercial and free software compose. From the user's seat the same arrangement looks like a source-withholding device: the product they run is one behaving artifact, half of which they cannot inspect, and the boundary that legally separates the halves is invisible to them. From the contributor's seat it looks like a broken reciprocal promise. The engine computes per-seat classifications from power, exit, and role; the authored claim does not adjudicate between these seats.",
+    "directionality_logic": "ecosystem_integrators are the structural beneficiaries of this reading: they collect use of the commons without reciprocal disclosure, and their exit is mobile (they can re-architect, dual-license, or choose permissive substitutes), so d sits near the beneficiary end. copyleft_project_maintainers also benefit through adoption but have constrained exit, so their d is nearer the middle. users_expecting_full_source and copyleft_committed_contributors are the targets: they bear the cost of the boundary and cannot move to a fully free alternative in most product categories; the contributors are identity-locked, which pushes their effective d toward the full-target end. The FSF and compliance officers administer the boundary without collecting rents in the same sense; courts are analytical. No directionality overrides are authored: the beneficiary/victim declarations plus exit options already distinguish the seats, and an override keyed to a shared power atom would smear across agents that are structurally different.",
+    "mandatrophy_analysis": "The classification question is whether this reading is genuine coordination with low extraction, extraction dressed as technical neutrality, transitional support with an unenforced sunset, or an atrophied boundary test maintained theatrically. It is not clean coordination: the interoperability function is real, but the extraction is asymmetric and lands on users and contributors who get no share of the benefit. It is not pure extraction: integrators do add value and the interface is a genuine technical fact, not a fiction. The scaffold claim is the honest middle: the arrangement is justified as transitional (mixed licensing while free replacements mature) and carries sunset machinery (relinkability, version upgrade, termination-and-cure), but the sunset is not enforced. The cost-asymmetry test: the administrators (courts, FSF, compliance programs) could clarify the test at moderate cost, but each has reasons to leave it ambiguous, and the theater ratio of 0.45 reflects how much boundary work is documentation rather than adjudication. If the sunset is formal only, the correct type is tangled_rope, not scaffold; omega scaffold_sunset_termination holds that open. The classification prevents mislabeling in both directions: without the scaffold reading, genuine interoperability benefit would be dismissed as extraction; without the extraction reading, a proprietary capture would be naturalized as technical necessity.",
+    "kernel_context": "Kernel gpl_derivative_work_trigger; this story instantiates interface_boundary_reading: a clean, documented, semantic API boundary separates works even under tight runtime coupling. Siblings: broad_copyleft_reading (linking itself makes a derivative work) and narrow_linking_permissive_reading (linking is aggregation; only modifications trigger). This reading locates the disagreement in the criterion of work-separation: not the technical mode of connection, but the expressive quality of the boundary."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where exactly does this reading locate the disagreement with its siblings, and what would a sibling reading change structurally?",
+      "resolution_mechanism": "Compare against the sibling stories in the gpl_derivative_work_trigger family: broad_copyleft_reading and narrow_linking_permissive_reading. Each differs on the criterion of work-separation (technical mode of connection vs expressive boundary vs modification-only).",
+      "impact": "If the boundary criterion is not legally cognizable, this reading collapses into the broad reading (boundary irrelevant) or the narrow reading (boundary irrelevant because all linking is aggregation), changing the victim set from mixed-product users to all downstream users (broad) or nearly none (narrow).",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "This constraint is one reading of the kernel gpl_derivative_work_trigger, instantiating interface_boundary_reading; siblings differ on the work-separation criterion."
+    },
+    {
+      "id": "boundary_determinacy",
+      "question": "What makes an API boundary 'clean' for the purpose of separating works: documentation, semantic independence, stability, or the replaceability of either side?",
+      "resolution_mechanism": "Case-by-case adjudication plus technical testimony: examine whether either side can be substituted without altering the other's expression, and whether the interface is expressive or merely functional.",
+      "impact": "If no principled criterion can be stated, the reading is a scaffold without a load-bearing test, the theater ratio is understated, and courts will resolve cases by settlement rather than doctrine.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether 'clean boundary' can be specified as an operational legal test."
+    },
+    {
+      "id": "suppression_mechanism_ambiguity",
+      "question": "Is the suppression felt by copyleft contributors structural or internalized?",
+      "resolution_mechanism": "Post-exit suppression trajectory: if contributors who move to permissive or proprietary work still experience the reciprocity breach as a constraint on their work, the suppression is partially internalized (identity fusion), not merely structural.",
+      "impact": "If internalized, effective suppression and the identity lock are higher than the structural license terms suggest, and the contributor seat should be read as fully identity-locked rather than merely constrained.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Structural vs internalized suppression for copyleft-committed contributors."
+    },
+    {
+      "id": "scaffold_sunset_termination",
+      "question": "Does the interface exception's sunset condition ever terminate the arrangement, or is modular mixed licensing permanent?",
+      "resolution_mechanism": "Track enforcement of replaceability and relinking conditions in mixed-license distributions across license versions and jurisdictions; observe whether any regime requires the free half to remain user-replaceable in distributed products.",
+      "impact": "If the sunset never arrives, the scaffold is really a durable mixed-licensing regime (rope or tangled rope), and the has_sunset_clause declaration is formal rather than functional.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether the transitional justification of the interface exception is ever consummated."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "gpl_derivative_work_trigger__broad_copyleft_reading",
+      "gpl_derivative_work_trigger__narrow_linking_permissive_reading"
+    ],
+    "dual_formulation_note": "The GPL derivative-work trigger is one kernel, not one constraint. Its readings have different epsilon: broad_copyleft_reading (high, reaches the whole linked product), interface_boundary_reading (intermediate, reaches across the boundary only when the boundary is not clean), narrow_linking_permissive_reading (low, reaches only modifications). They are linked as a family; their metrics must not be averaged."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "interface_boundary_separates_works",
+    "drift_state": {
+      "moment": "contemporary_modular_stack_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "broad_copyleft_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "narrow_linking_permissive_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "interface_boundary_defines_work_identity",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "reciprocity_follows_distributed_expression",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      }
+    ]
+  },
+  "uke_scope": {
+    "epsilon_bin": "moderate",
+    "hypothesis": "scaffold"
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

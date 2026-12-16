@@ -1,0 +1,332 @@
+{
+  "header": {
+    "constraint_id": "acceptable_risk_energy__option_value_preserving",
+    "version": "1.0",
+    "generated_date": "2026-08-04",
+    "status": "ACTIVE",
+    "story_uid": "3d53114e-5c81-49be-9290-4cf72d9728f4"
+  },
+  "base_properties": {
+    "extractiveness": 0.52,
+    "suppression": 0.45,
+    "theater_ratio": 0.38,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.5,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Option-Preserving Acceptable-Risk Portfolio Standard for Energy Pathways",
+    "topic_domain": "risk_assessment/energy_policy/decision_theory",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "nuclear_generators",
+      "fossil_generators",
+      "energy_planning_authority"
+    ],
+    "victims": [
+      "climate_exposed_populations",
+      "nuclear_host_communities",
+      "renewable_scaleup_workforce",
+      "electricity_ratepayers"
+    ],
+    "vindicated_propositions": [
+      "irreversibility_matters_under_uncertainty"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "energy_planning_authority",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Runs the acceptable-risk review: sets pathway-specific thresholds, funds parallel licensing and feasibility work, and decides each cycle whether a pathway remains viable. It collects mandate and budget from the arrangement and is exposed to blame in both directions, if a pathway is closed and later needed, and if a pathway is kept and later proves worthless. Its room to maneuver is set by statute and by whichever coalition controls oversight."
+    },
+    {
+      "name": "nuclear_generators",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Operate long-lived, site-specific plants and hold licenses, waste liabilities, and capital that cannot be redeployed elsewhere. The framework keeps their pathway viable without requiring them to beat the alternative on cost, which preserves operating revenue, cost recovery, and license value. Exit for them means a write-off, which is why they defend option preservation as a principle rather than as a preference."
+    },
+    {
+      "name": "fossil_generators",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Operate assets across many jurisdictions and benefit when retirement obligations are deferred and cost recovery continues. Their capital is not tied to one site or one country, so they can reallocate if a jurisdiction commits against them; option preservation is valuable to them but not existential. They support the uncertainty framing that keeps their pathway in the portfolio while hedging their own exposure elsewhere."
+    },
+    {
+      "name": "electricity_ratepayers",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Pay for the hedge through rates: parallel licensing, feasibility studies, cost recovery for assets kept in limbo, and the price of maintained standby capacity. They also receive reliability and price stability when a pathway turns out to be needed, and their advocates have standing in the review. They cannot choose a different grid, so their only channel is the proceeding itself."
+    },
+    {
+      "name": "climate_exposed_populations",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Carry the emissions exposure that continued fossil viability permits. They are not participants in the review; their harm enters the record as a scenario among several, and deferral is recorded as prudent rather than as an allocation against them. They cannot leave the exposure, and they have no lever except political pressure on the authority's overseers."
+    },
+    {
+      "name": "nuclear_host_communities",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Live beside facilities that stay viable and unresolved: waste storage, accident exposure, and often local economic dependence on the plant. They bear cost whichever way the option resolves, and they have the least ability to force a resolution. Their position is genuinely double-sided, since closure removes both the hazard and the payroll."
+    },
+    {
+      "name": "renewable_scaleup_workforce",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Would gain from a decisive commitment to fast-deployable pathways; instead capital and analytical attention are absorbed by maintaining the incumbents' viability. Every cycle in which the option stays open is a cycle of deployment that does not happen, and they bear that opportunity cost. They can move to other sectors or countries, which limits how much they can press their case."
+    },
+    {
+      "name": "future_generations",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Inherit whichever option set survives, along with the exposure and the stranded capital that go with it. They cannot appear in the review, though the framework's own justification names them as the reason to keep options open. Their interests are represented only by proxies who disagree sharply about what that representation requires."
+    },
+    {
+      "name": "decision_theory_analysts",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "biographical",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Model option value, compute regret across pathways, and testify in the review. They neither collect from the arrangement nor bear its costs; they supply the technical legitimacy that lets a deferral be described as analysis. They disagree among themselves about whether the uncertainty is irreducible or sustained by the framework's refusal to commit."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Maintains a hedge against irreversible error: under deep uncertainty about costs, tail risks, and system integration, committing to one pathway risks regret that cannot be undone. The portfolio shares that risk across ratepayers and preserves the supply chains, workforces, and regulatory competencies needed for whichever pathway proves necessary; it also dampens the political oscillation that would otherwise reverse energy policy with each election.",
+    "transfer_function": "Moves money, attention, and option value: ratepayers fund parallel licensing, feasibility work, and continued cost recovery for both incumbents; incumbents receive avoided stranding and deferred obligations; the planning authority receives mandate and budget. In the other direction, host communities carry continuing exposure, climate-exposed populations carry the emissions that the fossil option's continued viability permits, and the renewable workforce carries the deployment that does not happen.",
+    "absent_voices": "Future generations and the climate-exposed bear the largest share of the cost and cannot appear in the review. Host communities appear only as commenters, and the renewable workforce's opportunity cost has no party with standing. If present, they would argue that option value is a benefit to the present decision-maker and a liability to those who inherit the deferred decision.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the portfolio rule vanished, the planning authority would have to commit to pathway-specific outcomes within one investment cycle: capital would reallocate toward whichever pathway the political equilibrium favored, incumbent stranded-asset positions would resolve sharply, rates would move, and the political oscillation the hedge exists to dampen would return. Nothing about the underlying uncertainty would vanish; only the arrangement that absorbs it would.",
+    "founding_problem": "Long-lived energy capital under irreducible uncertainty combined with a zero-sum political choice: whichever pathway is chosen, the loser's costs are immediate and the winner's risks are deferred. The framework was built so that no single irreversible decision had to be made before the information to make it existed.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The planning authority attests that uncertainty remains irreducible, citing tail risk and system-integration modeling, and independent decision-theory analysts corroborate that option value is real though disputed in magnitude. The renewable workforce and climate-exposed advocates attest that relative cost uncertainty has narrowed substantially and the founding problem is largely solved, making the framework a vehicle for deferral. No party outside the beneficiary set attests that deep uncertainty still warrants keeping both incumbents viable."
+  },
+  "gain_flow": "diffuse",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.32
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.44
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.49
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.52
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.15
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.32
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.36
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.6
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.57
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.46
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.45
+    }
+  ],
+  "commentary": {
+    "narrative_context": "A national energy planning authority administers an acceptable-risk framework that keeps both the nuclear and the fossil pathway formally viable while uncertainty about costs, tail risks, and system integration remains unresolved. Risk thresholds are set per pathway rather than in one ranking; parallel licensing, feasibility work, and cost recovery continue for each; and the review cycle is structured so that no pathway is closed merely for being currently dominated. The framework's own justification is option value: under irreversibility and deep uncertainty, the value of being able to choose later is said to exceed the cost of carrying both options now. The metrics describe the arrangement as substantially extractive despite a real coordination function: the hedge is genuine, and the cost of carrying it falls on parties who are not in the room where the option is priced. The claim/metric gap is deliberate: the constraint is claimed as a tangled rope (coordination plus asymmetric extraction requiring active enforcement) and the metrics are authored independently of that claim.",
+    "key_agents": [
+      "energy_planning_authority: agenda setter (institutional/constrained) â administers the portfolio and the review cycle",
+      "nuclear_generators: beneficiary (powerful/constrained) â site-locked assets preserved by the framework",
+      "fossil_generators: beneficiary (powerful/mobile) â retirement obligations deferred; capital can relocate",
+      "electricity_ratepayers: payer and partial beneficiary (organized/constrained) â fund the hedge, receive reliability",
+      "climate_exposed_populations: payer (powerless/trapped) â bear continued emissions exposure",
+      "nuclear_host_communities: payer (powerless/constrained) â bear waste, accident exposure, and economic dependence",
+      "renewable_scaleup_workforce: payer (organized/constrained) â bear the opportunity cost of deferred commitment",
+      "future_generations: excluded (powerless/trapped) â inherit the option set and the deferred risk",
+      "decision_theory_analysts: observer (analytical/analytical) â supply the technical legitimacy for deferral"
+    ],
+    "logic_rationale": "Extractiveness is 0.52: the hedge is real, so not all of the transfer is rent, but cost recovery, deferred obligations, and the option premium fall on parties who do not set the agenda. Suppression is 0.45: nobody is coerced, yet the portfolio rule ensures that neither decisive coalition can close a pathway; both the nuclear-phaseout and fossil-phaseout positions are procedurally accommodated and substantively prevented, which is suppression by procedure rather than force. Theater is 0.38: a substantial share of the scenario work, stakeholder process, and option studies documents the option set without changing it, but the framework does make real decisions on thresholds and licenses, so it is not mostly performance. Accessibility collapse is 0.45 because a legislature can still close a pathway, but the review structure makes decisive action expensive; resistance is 0.5 because both extremes push back and each has something to lose from a decisive outcome. The three temporal series share one grid (t = 0, 6, 12, 18, 24, 30) so every metric is authored at every examined point: extraction rises as incumbents learn to use the framework, theater rises as the analytical apparatus outgrows the decisions it supports, and suppression requirement falls as the portfolio norm is internalized and overt coercion is replaced by procedure.",
+    "perspectival_gap": "From the planning authority's seat the framework is a regret-minimizing hedge that keeps blame symmetric. From the ratepayer seat it is a bill for optionality they do not control, partly offset by reliability. From the climate-exposed seat it is a deferred decision that spends their safety margin. From the nuclear host community it is limbo with a payroll attached. From the fossil generator it is a shield with a timer; from the nuclear generator it is a lifeline. The engine computes these divergences from power, exit, and role rather than from any authored perception.",
+    "directionality_logic": "Beneficiaries sit toward the low end: nuclear generators are beneficiary with constrained exit, so they are the most subsidized seat; fossil generators are beneficiary with mobile exit, so their d is low but less extreme, since they can leave. The planning authority is the agenda setter and appears in neither list, so its d comes from the middle of the derivation. Victims sit toward the high end: climate-exposed populations are trapped, so they sit nearest full target; host communities and the renewable workforce are constrained, so they sit high but not at the extreme; ratepayers are payers with a secondary beneficiary position, so their d lands nearer symmetric. Same nominal power level does not produce the same d, because exit options differ: organized ratepayers and the organized renewable workforce share a power atom but not an exit profile.",
+    "mandatrophy_analysis": "The founding problem is contested rather than dead: uncertainty about tail risk and system integration is not resolved, so the coordination function is not purely inertial, and the constraint does not qualify as an atrophied arrangement. But the drift series is on the atrophying trajectory: theater rises, extraction rises, and the suppressive force needed to hold the portfolio falls as the norm becomes self-sustaining. If the uncertainty premise were shown to be maintained by the framework's own refusal to commit, the same structural data would read as a deferral mechanism whose beneficiaries keep it funded, and the classification would move toward the extraction side; this is recorded as an omega rather than settled here.",
+    "kernel_context": "This constraint is one reading of the acceptable_risk_energy kernel. The reading instantiated here, option_value_preserving, holds that acceptable risk is the risk that leaves the decision set open under deep uncertainty. Sibling readings are catastrophic_tail_dominant (acceptable risk is tail risk, whatever the expected cost) and expected_value_dominant (acceptable risk is expected harm using mortality-per-TWh metrics). The disagreement is located in the risk metric itself, not in the hazard data: all three readings can share the same accident-frequency and cost estimates and still disagree, because they disagree about what to do with irreversibility and tail structure. This reading coexists with the expected-value reading (option value can be priced into an expected-value calculus) and influences the tail-dominant reading by absorbing its arguments into a portfolio rule that never forces closure."
+  },
+  "omegas": [
+    {
+      "id": "risk_metric_underdetermination",
+      "question": "Which decision rule does 'acceptable risk' name for this kernel: expected harm, catastrophic tail avoidance, or option preservation?",
+      "resolution_mechanism": "Compare regulatory decisions across jurisdictions that adopted each rule and observe which pathways were closed when the models disagreed.",
+      "impact": "This constraint is one reading (option_value_preserving) of kernel acceptable_risk_energy. If the governing metric is expected harm, the victim set collapses toward aggregate mortality and this reading's extraction is largely rent; the expected_value_dominant sibling would re-score the portfolio by mortality per TWh. If the metric is tail avoidance, this reading is a hedge nested inside the catastrophic_tail_dominant sibling, and host communities move to the center of the victim set. If the metric is option preservation, the reading is a genuine coordination constraint with a distributional problem.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Kernel-level disagreement about what 'acceptable risk' measures; this constraint is the option-preserving reading."
+    },
+    {
+      "id": "endogenous_uncertainty",
+      "question": "Is the deep uncertainty that justifies option preservation irreducible, or is it partly maintained by the framework's own refusal to commit?",
+      "resolution_mechanism": "Test whether the uncertainty range narrows once a pathway is actually committed: if costs and risks become well characterized after commitment, the uncertainty was partly endogenous; if regret remains large and unresolvable, it was exogenous.",
+      "impact": "If endogenous, the arrangement manufactures the condition it cites as justification and should be re-read toward the extraction side with high confidence; if exogenous, the coordination function is genuine and the measured extraction is mostly distributional.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the uncertainty premise is exogenous or sustained by the arrangement."
+    },
+    {
+      "id": "victim_set_boundary",
+      "question": "Should future generations and the climate-exposed be counted as victims of option preservation, or as beneficiaries of it?",
+      "resolution_mechanism": "Ex ante regret analysis comparing the distribution of outcomes across pathways under each decision rule, with and without discounting.",
+      "impact": "With a near-zero discount rate, option preservation is heavily victimizing for future generations and extraction is high; with conventional discounting, it reads as a hedging benefit and extraction is low. The classification changes with the discount rate rather than with new data, so the victim boundary is a preference question, not an empirical one.",
+      "confidence": "medium",
+      "type_class": "preference",
+      "description": "The victim set depends on the discount rate applied to deferred risk."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "acceptable_risk_energy__catastrophic_tail_dominant",
+      "acceptable_risk_energy__expected_value_dominant"
+    ],
+    "dual_formulation_note": "Constraint family for the acceptable_risk_energy kernel: the same hazard data and cost estimates support three readings distinguished by decision rule (tail avoidance, expected value, option preservation). This story is the option-preserving reading; it influences the tail-dominant reading and coexists with the expected-value reading."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "expertise",
+    "interpretation_layer_present": true,
+    "reference_frame": "deep_uncertainty_portfolio_standard",
+    "drift_state": {
+      "moment": "contemporary_decarbonization_pressure",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "expected_value_dominant",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "catastrophic_tail_dominant",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "irreversibility_requires_option_preservation",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      },
+      {
+        "atom": "future_choice_sets_have_standalone_standing",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "header": {
+    "constraint_id": "press_reformation_causation__strategic_deployment",
+    "version": "1.0",
+    "generated_date": "2026-08-05",
+    "status": "ACTIVE",
+    "story_uid": "f2fa744a-1403-4908-80d6-eb9205d5e44c"
+  },
+  "base_properties": {
+    "extractiveness": 0.58,
+    "suppression": 0.62,
+    "theater_ratio": 0.22,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Print-Mediated Reformation Deployment Regime (1517-1562)",
+    "topic_domain": "history/technology/religion/media",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "magisterial_reformers",
+      "reformist_printers",
+      "territorial_princes",
+      "vernacular_readership"
+    ],
+    "victims": [
+      "catholic_ecclesiastical_establishment",
+      "radical_reformers",
+      "peasant_households"
+    ],
+    "vindicated_propositions": [
+      "sola_scriptura_principle",
+      "lay_interpretive_authority"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "reformist_printers",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Operate the presses of Wittenberg, Basel, Strasbourg, and Augsburg that produce Luther's tracts, the September Testament, hymnals, and catechisms. They hold municipal or imperial privileges, carry the capital risk of editions running to thousands of copies, and profit when a controversy sells. Their trade depends on a magistrate who will shield them from censorship; their alternatives are to move to another city, print safe devotional or humanist works, or go bankrupt on unsold stock. They own the machinery and the distribution network, but not the doctrine."
+    },
+    {
+      "name": "magisterial_reformers",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Write, preach, translate, and organize: Luther, Melanchthon, Bugenhagen, and their urban allies. They set the doctrinal agenda and supply copy to the printers, and they collect offices, stipends, and authority as new church ordinances are installed. They depend on a prince's protection, which limits how far they can press against that prince's interests, and they can move between sympathetic cities but not safely into Catholic jurisdictions."
+    },
+    {
+      "name": "territorial_princes",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "regional",
+      "situation": "Grant printing privileges, protect or expel printers, issue church ordinances, and sequester or confiscate monastic and ecclesiastical property. They weigh confessions against jurisdiction and revenue, and they enforce the chosen settlement inside their territories. Their options are wide because they hold the coercive apparatus, and their horizon is dynastic."
+    },
+    {
+      "name": "imperial_censorship_authorities",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Administer imperial printing privileges and the censorship machinery behind the Edict of Worms: they ban heretical books, prosecute printers and booksellers, and exhort princes to enforce. They can issue mandates but cannot enforce them over unwilling territories, and their authority erodes as the network they police grows. They bear the cost of failed enforcement and of the Empire's religious division."
+    },
+    {
+      "name": "catholic_ecclesiastical_establishment",
+      "role": "payer",
+      "power": "institutional",
+      "time_horizon": "civilizational",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Holds the benefices, the Latin textual monopoly, the universities, and the preaching office that the deployment attacks. It loses revenue, jurisdiction, and personnel wherever a territory turns, and it answers with its own presses, controversy, and censorship. Conceding the vernacular principle would undercut the institutional order it embodies, so it fights, and it remains bound to that order even as the order erodes."
+    },
+    {
+      "name": "radical_reformers",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "regional",
+      "situation": "Take the deployment's logic further than its sponsors: Muntzer, Karlstadt, the Zwickau prophets, Anabaptists, spiritualists. They print at the margins, are expelled, executed, or driven underground, and after 1525 are suppressed by Protestant and Catholic authorities alike. They have little power, no safe exit, and short horizons; the market for their pamphlets is closed by the same settlement that protects the magisterial presses."
+    },
+    {
+      "name": "peasant_households",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Bear tithes, dues, and war. They hear the vernacular preaching, join the 1524-25 risings with their own grievances, and are crushed; Luther's own tract endorses their killing. Their options are to submit, flee, or revolt, and the deployment's costs land on them while its gains pass upward."
+    },
+    {
+      "name": "vernacular_readership",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Urban literate artisans, merchants, and some women buy cheap quarto pamphlets and vernacular scripture. They gain direct access to the text and a new public identity, but they pay for the books, live under whatever confession the territory enforces, and can read only what printers and magistrates allow to be printed. Their exit is to read what is available or to move."
+    },
+    {
+      "name": "irenic_humanists",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Erasmus and the moderates who welcomed reform of abuses but deplored the pamphlet war. They benefit from print and from the humanist textual program, yet they are squeezed out as both confessions harden and are not among the options recognized in the 1555 settlement. They can keep writing for a shrinking audience or relocate."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Standardizing and distributing contested texts across dozens of jurisdictions, so that a movement without a central hierarchy could coordinate doctrine, identity, and collective action; matching capital-intensive print production to reliable demand; and giving literate laypeople direct access to vernacular argument and scripture.",
+    "transfer_function": "Moves money (book and Bible sales, and the devotional giving they displaced), jurisdiction (ecclesiastical property, appointments, tithe authority, and court authority to territorial princes), and interpretive authority (from a Latin clerical monopoly to lay readers, printers, and preachers). The net flow runs from benefice-holders and tithe payers toward printers, princes, and urban elites.",
+    "absent_voices": "The illiterate rural majority, women barred from press and pulpit, and Catholic theologians silenced inside Protestant territories would object that a movement claiming scripture alone handed interpretive power to those who owned presses and to the princes who licensed them. After 1525 the radical voices were physically absent from the conversation, executed, exiled, or driven underground.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the print-mediated deployment vanished overnight in 1520, preaching would continue, but the shared German text, the hymnal, the cross-territorial pamphlet public, and the printers' capital would be gone; the movement would likely have remained an academic dispute or fragmented into local heresies. The princes' confiscation program relied on printed justifications for its legitimacy, and the Catholic establishment would not have had to build a censorship apparatus. The confessionally partitioned Empire of 1555 exists in its particular form because of this arrangement.",
+    "founding_problem": "Latin Christendom had a genuine access and coordination problem: a clerical monopoly over scripture and an expensive penitential economy made lay religious knowledge costly and made dispute resolution hierarchical. At the same moment cheap standardized reproduction became available, a contested theological claim needed distribution.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Printers and reformers attest that the problem was live and that the deployment was necessary, citing the market for vernacular texts and pastoral need. The Catholic establishment and the imperial authorities attest that the problem was a pretext and that the deployment manufactured division. The radical reformers attest that the magisterial settlement abandoned the founding problem once property and jurisdiction were secured. Outside the benefiting parties, printers' account books, municipal records, and the records of the confiscations corroborate that commercial demand and princely revenue, not only doctrine, drove production."
+  },
+  "gain_flow": "territorial_princes",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 1517,
+    "end": 1562
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1517,
+      "value": 0.28
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1520,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1522,
+      "value": 0.45
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1525,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1530,
+      "value": 0.51
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1546,
+      "value": 0.56
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1555,
+      "value": 0.57
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1562,
+      "value": 0.58
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1517,
+      "value": 0.08
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1520,
+      "value": 0.1
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1522,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1525,
+      "value": 0.15
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1530,
+      "value": 0.17
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1546,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1555,
+      "value": 0.21
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1562,
+      "value": 0.22
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1517,
+      "value": 0.15
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1520,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1522,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1525,
+      "value": 0.66
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1530,
+      "value": 0.56
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1546,
+      "value": 0.62
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1555,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1562,
+      "value": 0.62
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_reading_commitment",
+      "question": "Which causal structure does the press-Reformation relation actually have: strategic deployment, technological determinism, or mutual shaping?",
+      "resolution_mechanism": "Comparative case analysis: printing without a Reformation movement (Catholic and humanist print centres producing devotional literature in the same decades) and reform movements without printing (Waldensians, pre-print Hussites), plus counterfactual dating of the vernacular movement against press diffusion.",
+      "impact": "If agency is not upstream, the directionality of the whole family inverts: the press becomes the agenda setter and the reformers its agents, and the beneficiary structure shifts from printers and princes toward the medium's own expansion.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Kernel commit: this story is the strategic_deployment reading of press_reformation_causation; siblings are technological_determinism and mutual_shaping."
+    },
+    {
+      "id": "neutral_capacity_assumption",
+      "question": "Is the press neutral capacity awaiting purposeful use, or does the medium itself shape what can be said and who can say it?",
+      "resolution_mechanism": "Book-historical comparison of what printers actually produced under identical technology across confessions (Wittenberg, Cologne, Basel) and attention to format effects (quarto pamphlet versus folio) on who could use the text.",
+      "impact": "If the medium carries its own affordances, this reading's foundational axiom is undermined and the constraint moves toward the mutual_shaping sibling; the printer seat would then be a co-constitutor rather than a deployer.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "The reading's neutrality premise; its failure routes the story to mutual_shaping."
+    },
+    {
+      "id": "gain_incidence",
+      "question": "Did the Reformation's material gains land with the printers who produced the texts, the princes who confiscated the property, or the reformers who took the offices?",
+      "resolution_mechanism": "Printing-house ledgers and inventories, records of monastic and ecclesiastical confiscation, and the income records of the new church ordinances.",
+      "impact": "If printers captured most of the surplus, the receipt surface names a commercial seat and the deployment reads as market-driven; if princes captured it, the deployment is best read as confessional state-building using print, and the receipt surface names an institutional seat.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Where the deployment's gains actually accrued."
+    },
+    {
+      "id": "intentionality_of_deployment",
+      "question": "Was the deployment a coordinated strategy or a market response in which printers pulled the reformers along?",
+      "resolution_mechanism": "Correspondence between reformers and printers, contracts, privilege petitions, and print-run data: who commissioned editions, who bore unsold stock, and whether pamphlets followed or preceded doctrinal initiatives.",
+      "impact": "If printers drove production, the agenda_setter seat shifts from the reformers to the printers and the reading's agency claim becomes a commercial one.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether agency ran from doctrine to press or from press to doctrine."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "information_standard"
+  },
+  "network": {
+    "affects_constraints": [
+      "press_reformation_causation__mutual_shaping",
+      "press_reformation_causation__technological_determinism"
+    ],
+    "dual_formulation_note": "Constraint family decomposition of the kernel press_reformation_causation: the three readings share the referent (the press-Reformation arrangement) but differ in where they locate causation, and therefore in their extractiveness and beneficiary structure. This reading (strategic_deployment) is linked to its siblings because evidence for one is routinely cited as evidence for another: press-diffusion correlation supports determinism, printer-commercial records support deployment, and format effects support mutual shaping."
+  },
+  "commentary": {
+    "narrative_context": "This story is one reading of the kernel press_reformation_causation: the strategic_deployment reading holds that movable type was neutral capacity and that purposeful agents (reformers, printers, princes) deployed it. The referent is the standing arrangement under contest between 1517 and the confessional settlement of the 1560s: a print-mediated diffusion regime in which a movement without a central hierarchy coordinated doctrine, identity, and action through cheap standardized texts, under the protection of magistrates who captured the institutional gains. Sibling readings are technological_determinism and mutual_shaping. Extractiveness differs across the family because each reading locates causal force differently: the determinist reading attributes it to the medium itself, the mutual-shaping reading distributes it across the co-constitution of medium and agent, and this reading attributes it to the deployers, whose coordination succeeded and whose gains were captured unevenly. Within this story the arrangement is claimed as tangled rope: a real coordination function (shared vernacular text, distribution, translation standards) fused with asymmetric extraction (printer margins, princely confiscation, and the suppression of the radicals and peasants who took the deployment's logic further than its sponsors). The claim is the reading's own; the metrics describe what the arrangement did.",
+    "key_agents": [
+      "magisterial_reformers: Agenda setter and beneficiary (organized/constrained) - set doctrine, supply copy, gain office and authority",
+      "reformist_printers: Commercial beneficiary (moderate/constrained) - own presses and distribution, profit from controversy, depend on privilege",
+      "territorial_princes: Agenda setter and beneficiary (institutional/mobile) - grant privileges, enforce confession, capture ecclesiastical property and jurisdiction",
+      "imperial_censorship_authorities: Co-administrator and loser (institutional/constrained) - issue privileges and bans they cannot enforce",
+      "catholic_ecclesiastical_establishment: Primary target (institutional/constrained) - loses textual monopoly, revenue, and jurisdiction",
+      "radical_reformers: Target (powerless/trapped) - extend the deployment's logic, are suppressed by both confessions",
+      "peasant_households: Target (powerless/trapped) - bear tithes and war, are crushed after 1525",
+      "vernacular_readership: Beneficiary (moderate/constrained) - gain direct textual access, pay for it, live under enforced confession",
+      "irenic_humanists: Excluded voice (moderate/constrained) - benefit from print, are squeezed out of the settlement"
+    ],
+    "logic_rationale": "Extractiveness is authored at 0.58 at the interval's end: the arrangement produced real coordination (a common German text, a distribution network, a movement coordinating across jurisdictions), but the surplus from that coordination accrued unevenly and the enforcement that held it was paid for by people who did not choose it. Suppression is 0.62 because persistence rested on active coercion throughout: imperial bans, municipal prosecutions, executions of printers and radicals, the crushing of the 1525 risings, and after 1555 the enforcement of confessional uniformity by both confessions. Theater is low (0.22) because press activity was functional rather than ceremonial: pamphlets moved doctrine and mobilization; the ratio rises slowly as the confessional states harden and more print goes to boundary maintenance than to coordination. Accessibility collapse is 0.45: oral preaching, manuscript circulation, and Catholic print remained available, so alternatives never fully closed. Resistance is 0.55: the ecclesiastical establishment, the imperial authorities, and the radicals all resisted, and the resistance was defeated rather than absorbed. Coordination type is declared as information_standard because the press's primary coordination function is textual standardization, with identity and resource coordination riding on top of it. The measurement grid is shared across all three tracked metrics, so every examined time point carries a value for each metric.",
+    "perspectival_gap": "From the reformers' and printers' seats the arrangement is coordination they built and maintain: they solve the problem of distributing a contested argument and are rewarded for it. From the Catholic establishment's seat the same structure is an assault on a functioning order that financed learning, charity, and worship. From the peasant and radical seats the vernacular promise is extended and then withdrawn: the same presses that sold them tracts sold the tracts that justified their suppression. From the princes' seat it is an opportunity to convert a religious dispute into jurisdiction and revenue. The engine computes these per-seat classifications from the declared roles, powers, and exits; the authored claim does not adjudicate them.",
+    "directionality_logic": "The declared beneficiaries (magisterial reformers, printers, princes, and the vernacular readership) sit toward the beneficiary end: the constraint subsidizes them with authority, profit, jurisdiction, or textual access. The declared victims (the Catholic establishment, radicals, peasants) sit toward the target end: they pay in property, revenue, liberty, and life. Exit options modulate within each power level: among institutional seats, the princes are mobile (they choose confession and can time their moves) while the Catholic establishment and the imperial authorities are constrained, which is why the same power atom yields different directionality without an override. Among the powerless, radicals and peasants are both trapped, but the radicals' horizon is immediate because exit from the deployment's logic meant execution. No overrides are declared: the structural data already distinguishes the seats sharing a power atom.",
+    "mandatrophy_analysis": "The classification matters because the arrangement genuinely coordinated something: a movement without a hierarchy could not have standardized a vernacular text or distributed it across dozens of jurisdictions without the press network. Reading it as pure extraction would erase that function and make the founding problem invisible. Reading it as pure coordination would accept the reformers' own account and miss that after 1525 the deployment served princely confession-building and property transfer more than lay access. The tangled rope classification keeps both: the coordination function is real, and the extraction rides on it. The founding problem is contested rather than dead because lay access to scripture in Protestant territories is a real achievement and the confessional coercion that came with it is a real betrayal of the same promise; the parties dispute which one the arrangement is.",
+    "kernel_context": "Kernel: press_reformation_causation. This story is the strategic_deployment reading: the press is neutral capacity and purposeful agents deploy it. Sibling readings: technological_determinism (the press as cause, making censorship impossible and vernacular scripture inevitable) and mutual_shaping (technology and agency co-evolve). The readings disagree about where causation enters, and hence about which seat is the agenda setter: the medium, the deployers, or the interaction."
+  },
+  "cs_structure": {
+    "kernel_codification": "distributed",
+    "authority_grounding": "distributed",
+    "reference_frame": "press_as_instrumental_capacity",
+    "drift_state": {
+      "moment": "contemporary_media_history",
+      "direction": "axiom_overriding",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "technological_determinism",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "mutual_shaping",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "press_is_neutral_capacity",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "agency_is_causally_upstream",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

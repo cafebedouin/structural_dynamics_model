@@ -1,0 +1,366 @@
+{
+  "header": {
+    "constraint_id": "competence_exercise_validity__continuous_refresh_hybrid",
+    "version": "1.0",
+    "generated_date": "2026-07-25",
+    "status": "ACTIVE",
+    "story_uid": "2ab4c2dd-ccf3-4ac2-acf0-2c6866a8221a"
+  },
+  "base_properties": {
+    "extractiveness": 0.42,
+    "suppression": 0.46,
+    "theater_ratio": 0.3,
+    "accessibility_collapse": 0.5,
+    "resistance": 0.35,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Mandatory Recurrent Simulator Training and Checking Regime (continuous-refresh reading)",
+    "topic_domain": "safety_engineering/organizational_learning",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "airline_operators",
+      "simulator_training_centers",
+      "aviation_insurers",
+      "flying_public"
+    ],
+    "victims": [
+      "line_pilots",
+      "junior_first_officers"
+    ],
+    "vindicated_propositions": [
+      "skill_decay_absent_practice",
+      "procedure_standardization_value"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "aviation_regulator",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Writes and enforces the recurrent training and checking requirements, approves syllabi and devices, and audits the records that airlines and insurers rely on. Its authority rests on operational and engineering evidence, and it can revise the standard at will, which is why it is the one seat with genuine option to change the arrangement. It answers to accident investigators and legislative oversight, not to the crews it checks."
+    },
+    {
+      "name": "airline_operators",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Receive a crew force whose currency is continuously attested by an external check system, and whose training labor is substantially funded or scheduled by the crews themselves in many jurisdictions. Their liability exposure and insurance terms improve with the documented record. They can outsource training, relocate, or lobby the standard, so they carry little of what they benefit from."
+    },
+    {
+      "name": "simulator_training_centers",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "regional",
+      "situation": "Sell simulator hours, instructor time, and approved-syllabus courses that exist because the check is mandatory. Demand is set by regulation rather than by customer preference, and the customer (the pilot or the airline) cannot substitute a cheaper equivalent. They hold concentrated commercial interest in the frequency and specificity of the requirement."
+    },
+    {
+      "name": "aviation_insurers",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Price hull and liability risk off the training record the regime produces. They do not pay for the training but they consume its output as an underwriting input, and they would reprice quickly if the mandate disappeared. Their interest is in the record's existence and auditability more than in its pedagogical content."
+    },
+    {
+      "name": "flying_public",
+      "role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Ride behind crews whose competence they cannot observe, inspect, or select on. They receive the safety product and have no seat where its validity is defined, no way to distinguish a genuine exercise from a documented one, and no exit from the aggregate risk except not flying. Their benefit is real and their influence is nil."
+    },
+    {
+      "name": "line_pilots",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Attend recurrent training and checks on a fixed calendar, often on days off, sometimes at personal cost for travel or for types not funded by the employer. A failed check is an employment event, not a neutral measurement. They also genuinely benefit: the exercise keeps their own skills alive. Leaving the arrangement means abandoning a seniority-based career, so exit is constrained rather than absent."
+    },
+    {
+      "name": "junior_first_officers",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Carry type-rating and recurrent-training debt, hold no seniority, and are most exposed to a check failure ending a probationary career. They exercise the same competence as the captain next to them but bear a disproportionate share of the cost and virtually none of the discretion over the standard. Their alternatives are exit the industry or accept the terms."
+    },
+    {
+      "name": "check_airmen_instructors",
+      "role": "agenda_setter",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Administer the checks and sign the record. They are the working-level interpreters of the standard, deciding in practice what counts as demonstrated competence. Their livelihood depends on the standard remaining credible, and they are accountable both to the regulator who delegates the authority and to the crews who contest their judgment."
+    },
+    {
+      "name": "flight_crew_associations",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Negotiate pay, duty time, and who bears training cost, and would have a great deal to say about whether check failures should function as discipline. They are not seated where exercise validity is defined: the technical standard is set by the regulator with manufacturer and operator input. They are in the conversation about the bill and out of it on the question of what counts as competence."
+    },
+    {
+      "name": "accident_investigation_boards",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Read wreckage, recorders, and crew histories, and produce the only independent evidence that tests whether simulated exercise transfers to real events. They are seated after the fact, with no power to set the standard in advance, but their findings are the one input the benefiting seats cannot author themselves."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Keeps a large, distributed workforce's procedural and decision competence alive across long intervals in which the events it exists for almost never occur, and standardizes procedures and crew coordination so that crews assembled from different backgrounds can operate as a team under stress. Without some such mechanism, currency is measured by hours flown rather than by competence demonstrated.",
+    "transfer_function": "Moves training labor, simulator fees, and career risk from pilots toward airlines, insurers, and training providers, in exchange for a documented currency record that satisfies regulators, courts, and underwriters. What flows back to the pilot is exercised skill and a license; what flows out is time, money, and the residual jeopardy of the check.",
+    "absent_voices": "The flying public has no seat where validity is defined and no way to inspect the competence it relies on. Junior first officers bear the highest cost with the least standing. Crews at low-resource operators, flying older equipment with thinner training budgets, are represented by no one at the table. And the catastrophic event that would actually test the competence is by construction absent from every room where the standard is written.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the recurrent checking mandate vanished overnight, insurers would reprice within a quarter, airlines would restructure training as a discretionary cost center, simulator centers would lose their approved-syllabus revenue, check airmen's delegated authority would dissolve, and pilots would keep only whatever competence they last exercised, decaying on the known curve. The institutional rearrangement would be immediate; the safety consequence would be slow and statistical, which is exactly why the arrangement is hard to remove.",
+    "founding_problem": "Through the mid-twentieth century, accident investigations repeatedly found crews meeting rare emergencies with atrophied procedures and uncoordinated responses. There was no mechanism to keep rarely-used competence alive between events, and currency was measured by hours flown rather than by competence demonstrated.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Independent accident investigation boards attest the problem is live from outside the benefiting parties, and the crews' own associations negotiate over it. Airlines and training providers attest it as well, but they are beneficiaries and their attestation is discounted accordingly. No one corroborates the stronger claim that simulation is equivalent to catastrophe; the corroborating evidence supports only that continuous exercise is better than its absence."
+  },
+  "interval": {
+    "start": 0,
+    "end": 40
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 8,
+      "value": 0.33
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 16,
+      "value": 0.36
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 32,
+      "value": 0.4
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.42
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.14
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 8,
+      "value": 0.17
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 16,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.23
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 32,
+      "value": 0.27
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 8,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 16,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.44
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 32,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.46
+    }
+  ],
+  "commentary": {
+    "narrative_context": "A civil aviation authority requires every crew member flying for hire to demonstrate recurrent competence in approved simulation devices at fixed intervals, with the result recorded against a licensing record. The requirement is presented as a safety measure and it is one: procedures and crew coordination do decay without practice, and the evidence supports continuity of exercise rather than one-time validation. Yet the same structure moves real value. It decides who pays for the sharpening, who leaves the profession when a check goes badly, and whose revenue depends on the syllabus staying mandatory. This story is one reading of the contested kernel competence_exercise_validity: the continuous_refresh_hybrid reading, holding that simulation is necessary but not sufficient, that retention is process-dependent rather than state-validated, and that the safety record evidences the value of continuous exercise without establishing that simulation equals catastrophe. The reading does not deny that the arrangement coordinates; it locates the coordination and the extraction in one mechanism.",
+    "key_agents": [
+      "aviation_regulator: agenda setter (institutional/mobile) â specifies and enforces recurrent checking; the only seat with real option to change the standard",
+      "airline_operators: beneficiary (institutional/mobile) â receive a continuously validated crew force and reduced liability exposure",
+      "simulator_training_centers: beneficiary (organized/mobile) â capture approved-syllabus revenue set by mandate rather than preference",
+      "aviation_insurers: beneficiary (organized/mobile) â price risk off a documented currency record they do not pay for",
+      "flying_public: beneficiary (powerless/trapped) â receive the safety product with no ability to inspect or select on it",
+      "line_pilots: payer with secondary beneficiary role (moderate/constrained) â bear training labor, fees, and career jeopardy, and also genuinely benefit from the exercise",
+      "junior_first_officers: payer (powerless/trapped) â bear the highest cost with the least seniority and no discretion over the standard",
+      "check_airmen_instructors: agenda setter (moderate/constrained) â administer the checks at working level; their authority depends on the standard staying credible",
+      "flight_crew_associations: excluded (organized/constrained) â negotiate cost and duty time but are not seated where validity is defined",
+      "accident_investigation_boards: analytical observer (institutional/analytical) â produce the only evidence that independently tests transfer"
+    ],
+    "logic_rationale": "Extractiveness (0.42) is authored for the standing arrangement, not for the reading's preferred alternative: mandated recurrent training transfers real cost onto the people being checked, and the expansion of checked material has outrun any demonstrated marginal safety return. Suppression (0.46) is below what a licensing regime's legal force might imply because the requirement is largely internalized by the profession and other jurisdictions exist; it is well above zero because a failed check is an employment event. Theater (0.30) is moderate: the training is functional, but a meaningful share of check activity is documentation and syllabus recitation that survives because the record, not the skill, is what insurers and courts consume. Accessibility collapse (0.50) reflects that 'do nothing' is not credibly available to an individual pilot even though it is available to the regulator. Resistance (0.35) reflects that crews contest cost, scheduling, and the disciplinary use of check failures far more than they contest the premise that competence decays. All three temporal series share one time grid (0, 8, 16, 24, 32, 40) so each metric is authored at every examined point; the rising suppression series tracks the shift from paper currency records to continuous flight-data monitoring, which is an enforcement-capacity change and not merely an extraction change.",
+    "perspectival_gap": "From the regulator's and the operator's seat the arrangement is coordination: a shared standard makes a dispersed workforce interchangeable and makes rare events survivable. From the junior first officer's seat the same structure is a gate that prices entry; from the check airman's seat it is a standard whose credibility is his own authority; from the insurer's seat it is an underwriting input. The engine computes these per-seat divergences from power and exit alone, and this commentary does not adjudicate them. The flying public sits at the widest gap: the largest beneficiary with the least ability to see, let alone exit, the arrangement.",
+    "directionality_logic": "Beneficiaries: operators, training centers, insurers, and the public collect competence, revenue, risk pricing, and safety respectively without bearing the training cost. Victims: line pilots and junior first officers bear the labor, fees, and career jeopardy; in stakeholders[] they carry role payer. Exit modulates the picture. A line pilot is constrained, since leaving means abandoning a seniority-based career; a junior first officer is trapped by training debt and absent seniority; the operator and the simulator center are mobile and can outsource, relocate, or lobby the standard. That asymmetry, not the formal voluntariness of the check, is what drives the target seats toward the high-d end of the derivation and the beneficiary seats toward the low-d end.",
+    "mandatrophy_analysis": "The mandate is not obviously mandatrophic. The founding problem is live, independently attested by accident investigation boards and by the crews themselves, and the safety record is genuinely better than before continuous checking existed. What is mandatrophic is a narrower layer: hours-based currency counts and the disciplinary use of check failures persist because the paperwork is what insurers and courts consume, not because they exercise anything. Classifying the arrangement as tangled_rope rather than rope keeps that layer visible as extraction; classifying it as snare would overstate the case, since the coordination function is real and the people being checked do benefit from being checked. The R5 mismatch test is passed (founding_problem_status live with disappearance_verdict world_rearranges), so the genealogy consumer raises no capture flag even though the beneficiary structure is concentrated.",
+    "kernel_context": "Kernel: competence_exercise_validity. This constraint is the continuous_refresh_hybrid reading: competence retention is process-dependent, not state-validated; the safety record proves continuous exercise works, not that simulation equals catastrophe. Sibling readings are separate constraints (simulation_as_proxy and real_catastrophe_only) and are not described here. The disagreement is located at two separable points: the temporal structure of validation (one-time versus continuous) and the fidelity claim (proxy versus real). This reading accepts a fidelity gap and denies that the gap makes continuous exercise worthless."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where does the disagreement among the readings of this kernel actually sit: on whether simulation exercises the same competence as catastrophe, or on whether exercise must be continuous?",
+      "resolution_mechanism": "Compare the structural element each reading changes. This reading holds the disagreement is temporal (continuous cycles versus one-time validation) and treats fidelity as a separate, conceded gap. Resolution requires a shared measure of transfer rather than more debate.",
+      "impact": "If the disagreement is primarily about fidelity, this reading's continuous-refresh claim is a partial answer to a different question; if it is about temporal structure, the siblings are answering a question this reading already resolves.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer-frame omega: this story is one reading (continuous_refresh_hybrid) of the kernel competence_exercise_validity, recording where the reading disagreement is located."
+    },
+    {
+      "id": "simulation_transfer_ceiling",
+      "question": "Does competence demonstrated in a simulator transfer to the first real high-consequence event, or only to events structurally similar to the trained scenario?",
+      "resolution_mechanism": "Line-oriented flight training data, incident reports where crews met un-trained emergencies, and comparison of scenario libraries against the actual accident distribution.",
+      "impact": "If transfer is scenario-bound rather than general, continuous refresh at any fidelity is less protective than the safety record implies, and the extraction buys less than claimed.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether simulated exercise generalizes to real catastrophe."
+    },
+    {
+      "id": "suppression_mechanism_ambiguity",
+      "question": "Is the pressure that keeps pilots cycling through checks structural (regulatory mandate, employment condition, insurance) or internalized (professional identity fused with currency, shame around lapse)?",
+      "resolution_mechanism": "Post-exit suppression trajectory: follow pilots who leave the profession or lose medical certification. If the drill compulsion persists without the structural requirement, part of the suppression is internalized.",
+      "impact": "If internalized, the constraint's effective suppression is higher than the structural measure suggests and the payer carries it after exit; if structural, the mandate is the whole story and reform is purely regulatory.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Structural versus internalized suppression in a professional-identity constraint."
+    },
+    {
+      "id": "cost_incidence_ambiguity",
+      "question": "Who ultimately bears the cost of recurrent training: pilots as unpaid labor and out-of-pocket fees, or the flying public through fares?",
+      "resolution_mechanism": "Collective bargaining agreements, training-pay audits, and fare-cost decomposition across carriers that fund recurrent training versus those that do not.",
+      "impact": "If the cost lands on pilots, extraction is concentrated on a powerless seat and gain_flow to operators is direct; if it passes into fares, extraction is diffuse and the payer framing weakens.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether training cost is absorbed by pilots or passed to users."
+    },
+    {
+      "id": "sufficiency_threshold_of_continuous_refresh",
+      "question": "Is there a defensible threshold at which drill frequency is sufficient, or is the claim irreducibly open because proof would require the event the drills exist to prevent?",
+      "resolution_mechanism": "Skill-decay curves per task type combined with exposure data. The decisive test is inherently unobservable, so this may resolve as a preference about risk tolerance rather than as an empirical question.",
+      "impact": "If no threshold is empirically defensible, the specific frequency is a policy choice dressed as engineering, and the extraction is set by negotiation rather than evidence.",
+      "confidence": "low",
+      "type_class": "preference",
+      "description": "Whether a sufficient drill frequency is an empirical quantity or a risk-tolerance choice."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "competence_exercise_validity__simulation_as_proxy",
+      "competence_exercise_validity__real_catastrophe_only"
+    ],
+    "dual_formulation_note": "The kernel competence_exercise_validity is decomposed into three constraints by the epsilon-invariance principle: this reading (continuous_refresh_hybrid), simulation_as_proxy, and real_catastrophe_only. They are linked because each is cited as evidence for the others: the safety record of continuous checking is claimed both by those who treat simulation as a sufficient proxy and by those who insist only catastrophe truly tests competence, with opposite conclusions drawn from the same record."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "expertise",
+    "interpretation_layer_present": true,
+    "reference_frame": "competence_as_maintained_process",
+    "drift_state": {
+      "moment": "contemporary_evidence_based_training_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "simulation_as_proxy",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "real_catastrophe_only",
+        "relation": "forecloses"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "retention_is_process_not_state",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "simulation_necessary_but_not_sufficient",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "safety_record_evidences_exercise_value_not_equivalence",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "gain_flow": "airline_operators",
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

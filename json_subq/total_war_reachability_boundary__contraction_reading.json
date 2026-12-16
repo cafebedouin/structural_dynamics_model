@@ -1,0 +1,297 @@
+{
+  "header": {
+    "constraint_id": "total_war_reachability_boundary__contraction_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-04",
+    "status": "ACTIVE",
+    "story_uid": "b9f56abc-8895-4fca-99d5-001361949e76"
+  },
+  "base_properties": {
+    "extractiveness": 0.22,
+    "suppression": 0.18,
+    "theater_ratio": 0.35,
+    "accessibility_collapse": 0.9,
+    "resistance": 0.22,
+    "claimed_type": "mountain",
+    "human_readable": "Total-War Reachability Boundary (Contraction Reading)",
+    "topic_domain": "international_relations/strategic_studies/nuclear_deterrence",
+    "emerges_naturally": true,
+    "requires_active_enforcement": false,
+    "victims": [
+      "civilian_populations",
+      "future_generations"
+    ]
+  },
+  "interval": {
+    "start": 1945,
+    "end": 2025
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1945,
+      "value": 0.06,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1962,
+      "value": 0.18,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1977,
+      "value": 0.25,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1986,
+      "value": 0.28,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2000,
+      "value": 0.25,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2025,
+      "value": 0.22,
+      "basis": "projected"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1945,
+      "value": 0.04,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1962,
+      "value": 0.18,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1977,
+      "value": 0.26,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1986,
+      "value": 0.3,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2000,
+      "value": 0.32,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2025,
+      "value": 0.35,
+      "basis": "projected"
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_reading_contest",
+      "question": "Is the reachability boundary a structural impossibility, an improbable-but-reachable hazard, or a technology-contingent capability gap?",
+      "resolution_mechanism": "Comparative evaluation of the sibling readings (dropping_reading, contingent_reachability_reading) against the historical record of near-misses and against the technical literature on offense-defense balance.",
+      "impact": "If reachability is restored under some technological path, this reading's boundary claim is downgraded from structural impossibility to a temporary capability gap, and the claimed type moves away from the natural-fact end of the scale.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Which reading of the total-war reachability kernel is correct."
+    },
+    {
+      "id": "physical_impossibility_versus_political_prohibition",
+      "question": "Is the boundary a physical fact about nuclear weapons, or a political prohibition sustained by institutions, doctrine, and habit that could erode?",
+      "resolution_mechanism": "Compare great-power behavior across the nuclear era against counterfactual estimates of war probability in a non-nuclear world; examine whether limited wars (India-Pakistan, Russia-Ukraine) show the boundary operating as a threshold or as a negotiated ceiling.",
+      "impact": "If the boundary is political rather than physical, the constraint is a construct requiring maintenance, and the natural-law claim fails while the extractive metrics rise in relative importance.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the unreachability is physics or policy."
+    },
+    {
+      "id": "arsenal_scale_functionality",
+      "question": "Is the scale of the arsenals functionally required to maintain the boundary, or is most of the enterprise performative relative to that function?",
+      "resolution_mechanism": "Compare the maintenance requirement (a small survivable retaliatory force) against actual delivery-system counts, warhead inventories, and modernization budgets.",
+      "impact": "If the boundary requires only a minimal force, most of the measured extraction belongs to institutional residue rather than to the price of the coordination, which changes where the extraction is attributed and supports a separate story about the enterprise.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether arsenal size tracks boundary maintenance or institutional rent."
+    },
+    {
+      "id": "extinction_risk_attribution",
+      "question": "Does the arrangement that holds the boundary also create the extinction risk it is credited with preventing?",
+      "resolution_mechanism": "Probabilistic risk analysis of accidental launch and command-system failure (incident records, human-factors studies) compared with the counterfactual risk of great-power war in a non-nuclear world.",
+      "impact": "If the risk created is comparable to the risk prevented, the arrangement's net coordination value is near zero, and the victim declaration is not compensated by the protection the same arrangement provides.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the arrangement's risk and its protection are of comparable magnitude."
+    },
+    {
+      "id": "nuclear_state_status_capture",
+      "question": "Do the nuclear-armed states capture status and coercive leverage from the arrangement, even though no actor can win the war it prevents?",
+      "resolution_mechanism": "Examine whether possession changes diplomatic outcomes, alliance leadership, and Security Council privilege beyond what maintaining the boundary requires; compare with non-nuclear states of comparable size.",
+      "impact": "If capture is established, a beneficiary structure exists that this reading's no-beneficiary claim would miss, and the gain_flow would name a seat rather than being diffuse.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether nuclear possession confers capturable positional benefits."
+    }
+  ],
+  "stakeholders": [
+    {
+      "name": "nuclear_armed_states",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Hold and administer the arsenals that stand behind the boundary: they write doctrine, keep command systems in readiness, and decide whether arms-control limits exist at all. Their own cities are hostage to the same weapons, so unilateral disarmament would leave them exposed to whoever kept an arsenal. They set the terms of a situation every other party must live inside, and they are inside it too."
+    },
+    {
+      "name": "nuclear_command_operators",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "immediate",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Keep watch, run the procedures, and exercise custody over warheads. Their working horizon is minutes, and the procedures they follow are the difference between a boundary that holds and one that fails by accident. They administer but do not decide, and they cannot opt out of the consequences: they live in the same blast radius as everyone else."
+    },
+    {
+      "name": "civilian_populations",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Live inside the boundary without any seat in the decisions that maintain it. They are shielded from great-power war and exposed to annihilation by the same arrangement; there is nowhere to move and no way to withdraw consent. Their exposure is the same whether or not their own state holds weapons."
+    },
+    {
+      "name": "future_generations",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Inherit the arsenals, the doctrine, and the accumulated risk without having consented to any of it. They cannot negotiate, exit, or be compensated; whatever residue of risk remains when they arrive is theirs to carry."
+    },
+    {
+      "name": "non_nuclear_states",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Are shielded by a boundary they do not maintain and cannot renegotiate, and are the designated setting for any war between the states that do. They petition, join treaties, host bases or refuse to, but the decision about the arrangement is not theirs. Some pursue their own weapons and are sanctioned for it."
+    },
+    {
+      "name": "arms_control_analysts",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Model reachability, verify treaty compliance, and argue about whether the boundary is structural or contingent. They have no operational role and no seat at the table, but they keep the public account of arsenal size, incident history, and counterfactual risk. Their assessments feed governments that may or may not read them."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Prevents great-power war: it removes the expectation of gain from a first strike, so that no party can improve its position by opening a general war. Whatever else the arrangement does, the problem it addresses is the war-prone equilibrium that existed before 1945.",
+    "transfer_function": "Moves risk and cost. The fiscal and institutional cost of the arsenals is borne by the states that hold them; the consequence of their use is distributed across all populations, present and future, who receive nothing and decide nothing. No transfer of value in the opposite direction is established here: the boundary's product is a public good.",
+    "absent_voices": "Populations of states without weapons, future generations, and abolitionist constituencies inside the armed states would all object, and none has a seat. The exclusion is not accidental: the decision structure is part of what the arrangement is.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If winnable war returned to the feasible set overnight, the alliance system, deterrence posture, defense budgets, arms-control architecture, and the political order built on the presumption of the boundary would reorganize within a generation. The arrangement is not a fact nobody leans on: everyone leans on it.",
+    "founding_problem": "Industrialized total war killed tens of millions twice within thirty years. Once offense had decisively outrun defense and industry could arm millions, the problem was how to keep a great-power war from being fought at all.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Military historians attest the problem from outside the nuclear establishment, citing the casualty records of 1914-45 and the war plans drawn for a third round. Non-nuclear states and abolitionist analysts attest that it is still live, citing near-misses (1962, 1983, Able Archer) and continued proliferation. The armed states' own doctrine documents attest a shifted framing: they describe the problem as deterrence maintenance rather than as prevention. That divergence among outside and inside accounts is why the status is contested rather than settled."
+  },
+  "gain_flow": "diffuse",
+  "fixing_cost": "prohibitive",
+  "directionality_overrides": [
+    {
+      "power_atom": "powerless",
+      "d_value": 0.55
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This is the contraction reading of the total-war reachability kernel. The standing arrangement under contest is the nuclear-backed strategic order that has governed great-power relations since 1945. On this reading, the destructive capacity of the arsenals and the irreversibility of the knowledge behind them removed winnable total war from the feasible set: the boundary is not a policy that could be abandoned but a structural feature of the strategic landscape. Extractiveness is assessed for that standing arrangement by this reading's own lights, not for the disarmed world the reading might prefer. Sibling readings are separate constraints: dropping_reading holds reachability merely improbable and deterrence a coordination equilibrium; contingent_reachability_reading holds the contraction to be a technology-contingent capability gap that could reverse. They are linked in network.affects_constraints and differentiated in cs_structure.reading_relations.",
+    "key_agents": [
+      "nuclear_armed_states: agenda setter (institutional/constrained) - administer the boundary and set its terms",
+      "nuclear_command_operators: agenda setter on a minutes-long horizon (organized/constrained) - custody, readiness, procedure",
+      "civilian_populations: primary bearer (powerless/trapped) - protected and exposed at once, with no seat",
+      "future_generations: bearer without consent (powerless/trapped) - inherit the risk",
+      "non_nuclear_states: excluded (moderate/constrained) - shielded but not consulted",
+      "arms_control_analysts: analytical observer (analytical/analytical) - the public account of arsenal size and incident history"
+    ],
+    "logic_rationale": "Extractiveness is low (0.22) because the boundary's product is non-excludable: there is no rent to collect from the impossibility of winning, and what extraction exists comes from the institutional apparatus that maintains the boundary and from the residual risk it imposes. Suppression is low (0.18) because the closure does not require coercion against the governed: no one is compelled to believe the boundary, and a state that tests it does so at its own peril. Theater is moderate (0.35): the boundary requires far less arsenal than exists, and a substantial share of declaratory policy, modernization, and civil-defense activity is performative relative to the maintenance function. Accessibility collapse is high (0.90): once mutual vulnerability is understood, war-fighting alternatives stop looking like alternatives. Resistance is low (0.22): the boundary itself attracts little opposition, though the arrangement around it attracts a great deal. Both tracked metrics run on one shared time grid (1945, 1962, 1977, 1986, 2000, 2025): extractiveness rises with the build-up and declines slowly from the Cold War peak, while theater rises steadily as the marginal arsenal buys less.",
+    "perspectival_gap": "The seats should compute differently. From the civilian seat, the same structure that prevents great-power war holds a gun to the species: the experience is of a protection and a threat that cannot be separated. From the armed-state seat, it is an administered order in which they carry custody and exposure together. From the operator seat, it is a procedural system whose failure modes are immediate. From the analyst seat, it is an object of measurement. The engine computes each seat from power and exit; nothing in this story's claim settles that.",
+    "directionality_logic": "No beneficiary group is declared. The boundary's product is non-excludable: everyone protected is also exposed, and no actor can win the war it prevents. Civilian populations and future generations are declared victims because they bear the risk and have no exit, which would ordinarily place them near the full-target end of the scale. The powerless override pulls them to symmetric (d = 0.55) because the same arrangement that exposes them also shields them: a pure target value would capture only the risk side. Nuclear-armed states are not declared beneficiaries: they administer the arrangement and are exposed by it, which is why no override is authored for the institutional atom.",
+    "mandatrophy_analysis": "The classification this reading must resist is the conflation of the boundary with the apparatus around it. The apparatus has the profile of an extractive institution: budgets, secrecy, modernization, and a permanent bureaucracy that would be very hard to dislodge. The boundary has the profile of a natural fact. Mandatrophy analysis separates them: the question is not whether the nuclear enterprise's mandate has outlived its usefulness (a serious question, answered elsewhere) but whether the impossibility of winnable war would survive the enterprise's disappearance. This reading says it would, because the knowledge is irreversible, which is why the claimed type is the structural one and the extractive metrics are attributed to the apparatus rather than to the boundary. If the apparatus's mandate is genuinely dead while everyone acts as if it is live, that is a finding about a different constraint, and it should be authored as one.",
+    "kernel_context": "Kernel total_war_reachability_boundary; this story instantiates the contraction reading. Sibling readings: dropping_reading (total war improbable but reachable; deterrence as a coordination equilibrium) and contingent_reachability_reading (the contraction is a technology-contingent capability gap, currently an atrophied capability that could reverse). The readings differ on where the boundary's stability comes from: irreversibility of knowledge (this reading), maintained coordination (dropping), or a reversible capability gap (contingent)."
+  },
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "total_war_reachability_boundary__dropping_reading",
+      "total_war_reachability_boundary__contingent_reachability_reading"
+    ],
+    "dual_formulation_note": "Kernel family total_war_reachability_boundary: three readings of one commitment, each authored as its own invariant constraint. contraction_reading holds the boundary structural and irreversible; dropping_reading holds it probabilistic and maintained by coordination; contingent_reachability_reading holds it technology-contingent. They share the kernel but not the classification, so they are linked rather than merged."
+  },
+  "cs_structure": {
+    "kernel_codification": "distributed",
+    "authority_grounding": "distributed",
+    "reading_relations": [
+      {
+        "sibling_id": "dropping_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "contingent_reachability_reading",
+        "relation": "forecloses"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "unwinnability_collapses_reachability",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "nuclear_knowledge_is_irreversible",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ],
+    "reference_frame": "closed_strategic_space_under_mutual_vulnerability",
+    "drift_state": {
+      "moment": "contemporary_multipolar_rearmament",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "header": {
+    "constraint_id": "feudal_oath_reciprocity__ecclesiastical_mediation_reading",
+    "version": "1.0",
+    "generated_date": "2026-07-30",
+    "status": "ACTIVE",
+    "story_uid": "a69c6d48-2170-4529-bc83-ec512ac4235e"
+  },
+  "base_properties": {
+    "extractiveness": 0.52,
+    "suppression": 0.6,
+    "theater_ratio": 0.35,
+    "accessibility_collapse": 0.5,
+    "resistance": 0.45,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Sacramental Feudal Oath under Ecclesiastical Mediation",
+    "topic_domain": "legal/historical/religious-institutional",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "episcopal_ordinaries",
+      "territorial_lords",
+      "vassal_knights"
+    ],
+    "victims": [
+      "peasant_tenants",
+      "heretical_communities"
+    ],
+    "vindicated_propositions": [
+      "episcopal_jurisdiction_over_oaths",
+      "charitable_limitation_of_dominium"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "episcopal_ordinaries",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Bishops and abbots administer the sacrament of homage, sit as judges in the courts Christian where oath-breaking is pleaded, and preach charity to lords as a duty. They also hold fiefs from kings and lay lords, collect tithes, procurations and court fees, and are themselves bound by homage. Their jurisdiction lasts only while lords accept it, so they cannot press the moral limit further than the lords will bear."
+    },
+    {
+      "name": "territorial_lords",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Receive sworn service from their knights and labor from their tenants, and their tenure is blessed by the church, which strengthens their claim against rivals. They also carry the constraints: a broken oath is a sin, an excommunication can release their men from homage, and a disputed tithe can bring an interdict on their lands. Defying the church courts is possible and some lords do it, but it costs legitimacy and allies."
+    },
+    {
+      "name": "vassal_knights",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "identity_locked",
+      "spatial_scope": "local",
+      "situation": "Swear homage and owe military service, counsel and attendance, receiving in return protection of their tenure and a court where they can complain against a lord. Their honor and their name are the oath itself; to renounce it is to become faithless. The church's teaching on charity is the only language in which they can ask a lord to be merciful, and they risk being judged perjured if they resist."
+    },
+    {
+      "name": "peasant_tenants",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Work the demesne and tenant lands, owing labor dues, rents, tithes and the fees of the manorial and ecclesiastical courts. They are not parties to the oath and have no voice in its interpretation. The charity preached from the pulpit is their only claim on their lords, and it is heard by the same judge who collects from them. Flight is punished and the land they hold is their only livelihood."
+    },
+    {
+      "name": "heretical_communities",
+      "role": "payer",
+      "secondary_role": "excluded",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "regional",
+      "situation": "Preach that the church's wealth and jurisdiction betray the charity it invokes, and meet inquisition, confiscation and the stake. They live inside the sacramental culture that condemns them but outside its protection, so they bear the interpretive monopoly's cost most directly. Recantation is the only exit, and it requires naming others."
+    },
+    {
+      "name": "papal_curia",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "civilizational",
+      "exit_options": "constrained",
+      "spatial_scope": "universal",
+      "situation": "Claims plenitude of jurisdiction over oaths, vows and the deposition of rulers, and issues the decretals that local courts apply. It receives appeals, fees and provisions from the whole Latin church, and its own wars and fiscal demands lean on the same sanctified obligations it interprets. Its reach is bounded by the willingness of bishops and kings to receive it."
+    },
+    {
+      "name": "canon_lawyers",
+      "role": "beneficiary",
+      "secondary_role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "continental",
+      "situation": "Gloss and teach the texts that say when an oath binds, when a lord's exaction is unjust, and when a vassal may be released. Their careers move between the schools, the episcopal chanceries and Rome, so they are the least bound of anyone in the story. They earn benefices and fees from the jurisdiction they build, and they supply both the limit on lords and the technical defense of church revenue."
+    },
+    {
+      "name": "royal_monarch",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Claims to be the fount of secular justice while swearing to defend the church, and can steer a dispute over homage into the king's court or the court Christian. He taxes vacant bishoprics, resists Roman appeals when convenient, and draws legitimacy from the same anointing that subjects his lords to a moral limit. He has more room to change forums than anyone else in the story."
+    },
+    {
+      "name": "heiresses_and_widows",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Inherit fiefs but cannot perform the military service the oath requires, so homage is done for them by guardians, husbands or the king's officers. The church courts hear their pleas of dower, and the charity preached to lords is their only argument against a guardian's exaction, pressed in the same courts that collect from their lands."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Establishes a sworn, publicly witnessed relationship that secures land tenure, obliges military service and counsel, and gives both parties a forum for judgment. It also supplies the only moral vocabulary available for limiting a lord's demands in a society with no state monopoly on force.",
+    "transfer_function": "Moves labor and produce from tenants to lords and clergy (rents, dues, tithes, court fees); moves military service and counsel from vassals to lords; moves legitimacy and jurisdiction between church and lords. The church's share is tithe, benefice, probate and court fees, and the authority to define when an oath binds.",
+    "absent_voices": "The tenants who work the land and the heretics being prosecuted would ask why charity binds lords but not lords' obligations to the poor. Neither is admitted to the interpretation of the oath: tenants are not parties to it, and heretics are outside the church's protection. The women who transmit fiefs but cannot swear homage are also absent; their claims pass through guardians and husbands.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the sacramental oath and its ecclesiastical enforcement vanished in 1200, tenure would lose its sworn basis along with the church courts' jurisdiction over oath, marriage and testament, and lords would extract at capacity until some other sanctified or violent mechanism replaced it. The tenants' obligations would not lighten; the vocabulary in which they could be limited would disappear with the institution.",
+    "founding_problem": "How to bind a landholding warrior class with private armies to its word, and how to give the weak any claim at all on the strong, in a society with no state monopoly on force. The oath made sacred was the answer: a lord's promise and a vassal's faith were placed under the judgment of the church, and charity was preached to the same lords as a limit on what they could exact.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "No one in the benefiting hierarchy attests it disinterestedly. Outside that set: the conciliar canons of the Peace and Truce of God record the violence the oath was meant to restrain; royal prohibition writs show lay courts experiencing the church's jurisdiction as a competing extraction rather than charity; inquisition registers preserve the heretics' testimony that the church's wealth contradicts its charity; and manorial court rolls show tenants paying the same courts that preach charity to their lords."
+  },
+  "interval": {
+    "start": 0,
+    "end": 200
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.4
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.43
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 80,
+      "value": 0.46
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 120,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 160,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 200,
+      "value": 0.52
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.25
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 80,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 120,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 160,
+      "value": 0.33
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 200,
+      "value": 0.35
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.43
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 80,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 120,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 160,
+      "value": 0.56
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 200,
+      "value": 0.6
+    }
+  ],
+  "commentary": {
+    "narrative_context": "One reading of the feudal oath as a contested kernel: the oath understood as a sacramental act whose binding force is charity, interpreted by the church and enforced in the courts Christian. The reading's structural claim is that ecclesiastical mediation does limit secular extraction (a lord who breaks faith is a sinner, can be excommunicated, and can have his men released from homage) while the same mediation gives the church its own share of the extraction (tithes, fiefs, court fees, and the power to define sin). It is authored as a single invariant constraint: the sibling readings are other constraints with their own extractiveness, not other angles on this one. The claim/metric gap is deliberate: the reading's self-description is coordination under charity, while the authored metrics describe a substantially extractive, actively enforced arrangement that the engine may classify below that self-description.",
+    "key_agents": [
+      "episcopal_ordinaries: interpretive agenda-setter and beneficiary (institutional/constrained) - administers the sacrament, holds the courts, collects tithes and fees",
+      "territorial_lords: beneficiary and constrained target (powerful/constrained) - receives sworn service, bound by theological limits",
+      "vassal_knights: beneficiary and payer (moderate/identity_locked) - bound in honor, protected in tenure",
+      "peasant_tenants: primary target (powerless/trapped) - bears labor dues, tithe and court fees, not a party to the oath",
+      "heretical_communities: target and excluded (powerless/trapped) - bears inquisition and confiscation for disputing the mediation",
+      "papal_curia: higher-level agenda-setter (institutional/constrained) - claims jurisdiction over oaths and vows",
+      "canon_lawyers: interpretive specialist and beneficiary (organized/mobile) - the movable workforce of the interpretive monopoly",
+      "royal_monarch: competing agenda-setter (institutional/arbitrage) - chooses between forums",
+      "heiresses_and_widows: excluded (moderate/constrained) - inherit tenure without voice in the oath"
+    ],
+    "logic_rationale": "Extractiveness is moderate (0.52) rather than low because the mediation's beneficiaries include the mediating institution: tithes, probate and court fees, and episcopal fiefs flow to the clergy, and the tenants who produce them have no standing in the oath. Suppression is higher (0.60) because the arrangement's persistence depends on active enforcement (canon courts, excommunication, interdict, and after 1184 inquisition), not on the voluntary compliance of those it governs. Theater is moderate (0.35): the liturgy and moral teaching do real work, but a growing share of the activity defends jurisdiction and revenue. Accessibility collapse is middling (0.5) because real alternatives existed (royal courts, communal charters, heresy) though each carried heavy costs. Resistance is 0.45: heretical movements, lay rulers in the Investiture Contest, and tenants all push back. The temporal series is authored on one shared time grid so every metric is present at every examined point, and the drifts are read as the mediation consolidating its jurisdiction across the interval.",
+    "perspectival_gap": "From the episcopal seat the arrangement reads as a ministry that restrains violence and secures the poor's claims; from the tenants' seat the same courts collect their dues; from the knights' seat charity is the only tool they have against their own lords while the oath is also what binds them. The engine computes these per-seat classifications from power and exit; the authored claim does not adjudicate between them.",
+    "directionality_logic": "The church hierarchy sits near the beneficiary end (it defines the terms and collects from them), the lords sit between beneficiary and target (their tenure is sanctified, their conduct censured), the knights near the target end despite their protection (identity-locked, service-bound), the tenants and heretics at the target end (trapped, no voice). The powerful override raises the lord seat's directionality from the value the beneficiary declaration alone would produce, because excommunication and interdict make lords real targets of the constraint even as they benefit from it.",
+    "mandatrophy_analysis": "Classifying this as pure extraction would misread a working court system that gave vassals and widows a forum against their lords; classifying it as pure coordination would misread who pays for it. The tangled reading keeps both. It is not a degraded vestige: the courts are functioning across this interval and the theater ratio is moderate rather than dominant, so the mandate has not clearly outlived its function. The omega on charity-as-limit-or-cover is where the remaining doubt sits.",
+    "kernel_context": "Kernel feudal_oath_reciprocity; this story is the ecclesiastical_mediation_reading. Siblings: lord_extraction_reading (bindingness located in lordly capacity, extraction bounded only by service capacity) and vassal_coordination_reading (bindingness located in fixed charter reciprocity). This reading locates bindingness in sacramental obligation and the virtue of charity, with the church as authoritative interpreter. The disagreement is located in the beneficiary declaration and in the enforcement mechanism, which is why sibling comparison is routed to omega variables rather than folded into the constraint fields."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "This story is the ecclesiastical_mediation_reading of the feudal_oath_reciprocity kernel. Where exactly do the sibling readings disagree: in who is declared beneficiary, in the binding mechanism, or in the measured extraction?",
+      "resolution_mechanism": "Compare the three readings side by side on beneficiary/victim declarations and extractiveness. The lord_extraction_reading would move the primary beneficiary seat toward territorial_lords and raise extractiveness toward capacity-limited exaction; the vassal_coordination_reading would drop the church from the beneficiary set and lower suppression by grounding enforcement in charter text rather than censure.",
+      "impact": "If the readings differ only in framing while sharing extractiveness and beneficiaries, the kernel is under-determined and they should be merged; if they differ in beneficiaries and enforcement, each is a distinct constraint and the family links are correct.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Where the sibling readings of feudal_oath_reciprocity structurally diverge."
+    },
+    {
+      "id": "charity_limit_or_ideological_cover",
+      "question": "Is the church's teaching that charity limits a lord's exaction a real constraint on extraction, or the moral cover for the church's own share of it?",
+      "resolution_mechanism": "Trace where revenues actually go: tithe, probate and court fees to the clergy versus rents and labor to the lords; compare lordly behavior when censure was strong (interdict, crusade) with behavior when it was weak (papal schism, vacant sees).",
+      "impact": "If the mediation mainly legitimizes an extraction it shares, this reading's extractiveness should be raised toward the lord_extraction_reading's; if excommunication demonstrably forced restitution, the limiting reading holds.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether charity is a limit on extraction or the legitimation of shared extraction."
+    },
+    {
+      "id": "sacramental_or_customary_kernel",
+      "question": "Is the kernel of the feudal oath the sacramental form under canonical interpretation, or the customary reciprocal relationship as the parties themselves practiced it?",
+      "resolution_mechanism": "Read the surviving sources against each other: liturgical ordines and canon-law decretals (sacramental framing) versus charter language, court rolls and dispute settlements (customary framing).",
+      "impact": "Under the sacramental framing this constraint is a church-governed commitment system with lineage authority; under the customary framing it is a practice-based system with distributed authority, which changes the commitment-system classification and lowers the church's weight in directionality.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Which kernel this reading takes the oath to be."
+    },
+    {
+      "id": "suppression_mechanism_external_or_internalized",
+      "question": "Is the oath's suppressive force mainly external (courts, interdict, excommunication) or internalized (honor, shame, fear of damnation)?",
+      "resolution_mechanism": "Post-censure trajectory: if oath-keeping held in confessionally based societies after the church courts were abolished, the suppression was internalized; if it collapsed with the courts, it was external.",
+      "impact": "If internalized, effective suppression is higher than the structural measure and the knights' and tenants' exits are narrower than the courts alone would make them.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Structural versus internalized suppression in the oath relationship."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "lord_extraction_reading",
+      "vassal_coordination_reading"
+    ],
+    "dual_formulation_note": "The three readings share one kernel (the oath) and differ in where bindingness is located: sacramental charity under church interpretation (this reading), lordly capacity (lord_extraction_reading), charter reciprocity (vassal_coordination_reading). They are not one constraint viewed from three angles: their extractiveness differs because each reading attributes the extraction to a different seat."
+  },
+  "directionality_overrides": [
+    {
+      "power_atom": "powerful",
+      "d_value": 0.35
+    }
+  ],
+  "gain_flow": "episcopal_ordinaries",
+  "fixing_cost": "prohibitive",
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reference_frame": "sacramental_fides_under_canonical_jurisdiction",
+    "drift_state": {
+      "moment": "high_medieval_canonical_consolidation",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "lord_extraction_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "vassal_coordination_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "sacramental_oath_binds_conscience",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "theological"
+      },
+      {
+        "atom": "charitable_dominium_limits_exaction",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

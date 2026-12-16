@@ -1,0 +1,335 @@
+{
+  "header": {
+    "constraint_id": "digital_money_emergence_boundary__consumer_holdings_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "measurement_id_prefix": "dm_consumer_holdings",
+    "story_uid": "22567482-c641-4568-bbea-b9768239af91"
+  },
+  "base_properties": {
+    "extractiveness": 0.52,
+    "suppression": 0.6,
+    "theater_ratio": 0.4,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.4,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Consumer-Holdings Boundary for Digital Money (E-Money Category and Separate Monetary Aggregate)",
+    "topic_domain": "economic/financial/monetary",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "ecb_monetary_statisticians",
+      "eu_emoney_regulators",
+      "incumbent_deposit_banks",
+      "licensed_emoney_institutions"
+    ],
+    "victims": [
+      "emoney_holders",
+      "stored_value_pioneers"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "ecb_monetary_statisticians",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "continental",
+      "situation": "Compiles the euro-area monetary aggregates and decides which liabilities count as money. Bank deposits sit inside the broad aggregates; e-money balances are measured on a separate line so that a euro held in a purse or wallet is not the same statistical object as a euro in a deposit account. Has definitional discretion - it could consolidate non-bank e-money into the aggregates, and it has restated its treatment repeatedly - and gains authority over the money-concept itself from the fact that someone has to decide where the line falls. It bears almost none of the cost of where it draws the line."
+    },
+    {
+      "name": "eu_emoney_regulators",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "continental",
+      "situation": "Drafts the e-money directive and, through national competent authorities, licenses and supervises the institutions allowed to issue it. Defines e-money as stored value representing a claim on the issuer, issued on receipt of funds, accepted by third parties; sets initial capital, safeguarding of the float, and redemption rules; and can widen or narrow the category by amendment, as it did in 2009 and again in the payment-services revision. Its authority rests on being the body that decides what legally counts as electronic money rather than a deposit or a mere payment service, and its reach is increased by every new instrument that has to be classified."
+    },
+    {
+      "name": "incumbent_deposit_banks",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "continental",
+      "situation": "Hold the existing monetary franchise: their sight deposits are money, they create money by lending, and they were among the first issuers of 1990s e-purses. The new category leaves their balance sheets inside the aggregates while confining non-bank issuers to fully backed, non-lending value, so the bank-centred monetary order is preserved even as digital issuance grows. They can participate in the new category, ignore it, or lobby over its perimeter, and the boundary costs them little either way."
+    },
+    {
+      "name": "licensed_emoney_institutions",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Obtain the legal category of e-money institution, which lets them issue electronic value across the EU under a passport without becoming banks. What flows to them is the right to exist as issuers, to hold customer funds, and to earn income on the safeguarded float; what flows from them is initial and ongoing own funds, restrictions on the assets backing the value, a prohibition on lending the float, and redemption at par on demand. The licence is simultaneously their benefit and their cost, and leaving the category means becoming a payment institution, a bank, or unlicensed."
+    },
+    {
+      "name": "emoney_holders",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Individuals who load value onto a card, purse, or wallet and spend it. They receive a convenient instrument and a claim against the issuer; they bear weaker protection than depositors, redemption conditions and early-period fees, acceptance gaps where merchants do not take the value, and the risk that safeguarded funds are imperfectly protected if the issuer fails. Their balances are defined out of the money stock even while they are holding them. Exit is to cash or a bank account, both of which remain available, so the boundary acts on them less as a cage than as a ceiling on what the instrument can become."
+    },
+    {
+      "name": "stored_value_pioneers",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "The 1990s operators of e-purses, stored-value cards, and digital cash: bank consortia, independent firms, and telecommunications companies wanting to put value on phones. They bore the development cost of consumer-held digital value and then found either that their product was not legally money, or that staying legal meant becoming a licensed institution or partnering with a bank. Several exited by failure or acquisition; the category that survived was the regulated one, not the one that innovated."
+    },
+    {
+      "name": "consumer_advocacy_groups",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Would press for deposit-equivalent protection for holders: redemption at par without fee, insurance of the float, clear liability rules, and inclusion of e-money balances in the deposit-guarantee conversation. They are heard in consultations but are not the body that defines the aggregates or licenses the issuers, and the early redemption-fee regime and the lighter prudential treatment were precisely what they objected to. Their absence from the definitional decision is structural: the boundary is negotiated between issuers and supervisors, and holders are represented only indirectly."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Creates a common legal and statistical object out of many incompatible stored-value schemes: one definition of electronic money, one passportable licence, and one aggregate line that lets a holder's balance be measured distinctly from a bank deposit. Without it, each issuer's value is a private coupon and no one - issuer, supervisor, or statistician - can say what is money.",
+    "transfer_function": "Moves value from holders to issuers as a safeguarded float; moves the monetary franchise away from non-bank issuers and back toward deposit institutions by keeping the money-creating perimeter with banks; and moves definitional authority to the regulators who decide which balances count as money.",
+    "absent_voices": "Merchants who must accept the value, holders who want deposit-equivalent protection, and issuers who wanted to pay interest on or lend the float would all object if seated. Merchants are outside the definition entirely - acceptance is assumed, not negotiated; holders are represented only through consultation; issuers wanting to lend are excluded by the prohibition itself.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the boundary vanished overnight, e-money issuers would be treated either as banks, with deposit insurance and credit creation, or as unregulated stored value; the aggregates would have to absorb non-bank float; and holders would carry digital value with no defined claim. The licensing, safeguarding, and measurement arrangements all depend on the distinction existing, and each would have to be rebuilt on a different basis.",
+    "founding_problem": "By the mid-1990s an individual could carry digital value on a card or purse issued by a bank, a consortium, or a technology firm, but nothing said whether that value was a deposit, a security, or money; issuers faced divergent national rules and statistical authorities could not measure the balances. The problem was to define the object so that it could be issued, supervised, and counted.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Regulators attest that the definition problem was real and remains open: the 2009 revision and the 2015 payment-services revision each rewrote the category, and the later crypto-asset frameworks reopened it again. Issuers and consumer advocates attest that it was solved in the banks' favour rather than the holders', pointing to the non-lending restriction, the separate aggregate line, and the early redemption-fee regime. No source outside the benefiting parties attests that the current boundary is the natural one."
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.28
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 5,
+      "value": 0.36
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.46
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 25,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.52
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.15
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 5,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.36
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 25,
+      "value": 0.39
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.2
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 5,
+      "value": 0.32
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 15,
+      "value": 0.6
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.56
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 25,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.6
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This is the consumer-holdings reading of the digital-money emergence boundary: digital money exists when an individual can hold and spend digital value outside a traditional bank account. On this reading the decisive events are the 1990s e-purses and stored-value cards and the 2000 E-Money Directive, which made non-bank issuance a legal category and forced the statistical question of whether a euro in a purse is the same object as a euro in a deposit. The reading requires the split between broad bank-deposit aggregates and a separate e-money line (the M4/M5-type distinction), because if e-money were simply folded into deposits the boundary would have no content. The seats that draw the boundary are regulators - the ECB's statisticians for the aggregates, the EU legislator and national supervisors for the licence - and the seats that bear it are holders and the 1990s pioneers. The interval 0-30 indexes 1990-2020 at one unit per year.",
+    "logic_rationale": "The claimed type is tangled_rope because the arrangement does two things at once and both are real. It coordinates: a single definition of e-money, a passportable licence, safeguarding rules, and an aggregate line turn hundreds of incompatible stored-value schemes into one measurable object. It extracts: the same definition - fully backed, non-lending, redeemable at par - confines non-bank issuers to a wrapper role while bank deposits stay inside the money-creating perimeter, and the licence that lets issuers exist is the licence that limits them. Extractiveness is authored at 0.52: the arrangement transfers real value (float income, franchise, definitional authority) but most of its cost is compliance rather than expropriation. Suppression is 0.60: a licence is compulsory to issue legally and the category excludes unlicensed stored value, though holders keep cash and deposit exits. Theater is 0.40: the stated rationale (consumer protection, market integration) is partly the actual function and partly cover for the bank-centred perimeter. Accessibility collapse is 0.45 and resistance 0.40: alternatives remained workable, and the 1990s e-purse market resisted adoption so effectively that most pioneers failed. Claim and metrics are authored independently - the claim is what I take the structure to be, the metrics what I take its operation to be - so any divergence the engine computes is the measurement, not an error. The measurement grid is shared: all three tracked metrics are authored at t = 0, 5, 10, 15, 20, 25, 30. The trajectory is not monotonic: extractiveness and suppression jump at 2000 when the directive creates the licence, peak around 2005 as the e-purses collapse and the category hardens, dip around 2010 as the 2009 revision relaxes capital and investment rules, and rise again toward 2020 as anti-money-laundering requirements and the payment-services revision reallocate the boundary. Theater rises slowly and monotonically, the expected signature of a category whose original justification (enabling innovation) has been progressively replaced by perimeter maintenance.",
+    "perspectival_gap": "From the regulators' seats the boundary is a definitional achievement: someone must say what counts as money, and the separation of e-money from deposits is what makes supervision and measurement possible at all. From the issuers' seat the same boundary is a ceiling: the licence is granted on condition that they do not do what banks do. From the holders' seat it is nearly invisible: the difference between a purse balance and a deposit appears only at redemption, at fees, or at insolvency. From the pioneers' seat it is exclusion: the design that made the product interesting - lending the float, interest-bearing value, non-bank issuance at scale - was precisely what the category forbade.",
+    "directionality_logic": "Beneficiaries: the ECB statisticians and the EU e-money regulators, who gain definitional authority from the boundary and whose framework is preserved by it; incumbent deposit banks, whose liabilities remain the canonical money while new issuers are confined to fully backed value; and licensed e-money institutions, which gain a legal existence and a passport they would not otherwise have. Payers: e-money holders, who carry the instrument's risk with weaker protection than depositors and whose balances are defined out of the money stock; and stored-value pioneers, who paid the development cost and then faced the choice between the regulated category and the market. The asymmetry is specific: the two seats that decide the boundary are also among its beneficiaries, while the seats that bear it have no role in defining it. gain_flow names incumbent_deposit_banks because the material receipt of the boundary is the preservation of the deposit-money franchise - the regulators' receipt is authority rather than gain, and the issuers' is a licence with conditions. fixing_cost is prohibitive: reopening the monetary perimeter would require legislation, bank consent, and a statistical rebuild, and twenty-five years of record show incremental rather than fundamental reform.",
+    "mandatrophy_analysis": "The classification problem here is distinguishing a genuine coordination function from a definitional rent. If the boundary were pure extraction, the e-money category would exist only to suppress non-bank issuance and its persistence would rest on coercion alone. If it were pure coordination, the category would be a neutral standard and the separate aggregate line a measurement convenience with no distributional content. The tangled_rope reading holds that both are true of the same instrument: the passport and safeguarding rules are real coordination, and the non-lending restriction plus the aggregate separation are real extraction. The mandatrophy question is whether the coordination function has since atrophied - e-money's float is now largely a wrapper around deposits, and the payment-services revision moved much of the interesting activity out of the category - which would push the arrangement toward piton. The evidence is mixed and is recorded in the omegas rather than resolved here.",
+    "kernel_context": "This constraint is one reading of the kernel digital_money_emergence_boundary: the consumer_holdings_reading, which places the emergence of digital money at the moment individuals could hold and transact with digital value outside a traditional bank account (1990s e-purses; the 2000 E-Money Directive). Sibling readings instantiate different constraints from the same kernel: conceptualization_reading (emergence at thinkability, 1960s telecommunications and the 1985 Chaum formalization) and infrastructure_reading (emergence at electronic transfer infrastructure, 1967 ATMs, 1972 ACH, 1977 SWIFT). What distinguishes this reading structurally is that its criterion requires a bearer instrument plus a legal category for non-bank issuance, which is why the aggregate separation and the e-money institution licence appear here and not in the sibling readings. The conceptualization reading is compatible with this one (thinkability is a precondition of holding, not a rival date claim), while the infrastructure reading is not: ATMs, ACH, and SWIFT moved value inside bank accounts, which is exactly what this criterion denies is money."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Is the emergence boundary located in what became thinkable, in what became transferable, or in what an individual could hold outside a bank account?",
+      "resolution_mechanism": "Compare the readings' structural deltas on the same kernel: the conceptualization reading turns on formalization (Chaum 1985), the infrastructure reading on settlement rails (ATM 1967, ACH 1972, SWIFT 1977), and this consumer-holdings reading on bearer holding plus a legal category for non-bank issuance (2000 EMD). The disagreement is in the criterion for money - a thinkable protocol, a transferable claim, or a held instrument - not in the dates.",
+      "impact": "If holding is the criterion, the legal category is constitutive and the extraction measured here is real; if transfer is the criterion, this reading's boundary is administrative and its extraction is regulatory overhead on a settlement system that already existed.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Kernel digital_money_emergence_boundary; this story instantiates consumer_holdings_reading. The readings disagree on the criterion for money, not on chronology."
+    },
+    {
+      "id": "aggregate_separation_contingency",
+      "question": "Is the separate aggregate line for e-money a measurement necessity or an institutional choice that protects the deposit franchise?",
+      "resolution_mechanism": "Compare jurisdictions and issuer types: where e-money is issued by banks and backed by deposits it is consolidated into the aggregates; where it is issued by non-banks it has been measured separately or excluded. Comparing the same instrument issued by a bank and by an e-money institution would isolate the status effect from the instrument effect.",
+      "impact": "If technical, the boundary is a measurement artifact with no extraction; if institutional, the separation is the mechanism by which banks retain the money-creating perimeter and the extraction measured here is real.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether the M4/M5-type split is measurement necessity or franchise protection."
+    },
+    {
+      "id": "redemption_backing_wrapper",
+      "question": "Does 1:1 backing plus redemption at par make e-money a wrapper for bank money rather than a distinct money form?",
+      "resolution_mechanism": "Trace the backing assets: if the float is held as bank deposits, every unit of e-money is a claim on a deposit and net money creation is nil; if it is held in other safe assets, the issuer substitutes for bank issuance. Aggregate data on the float's composition would settle it.",
+      "impact": "If a wrapper, the consumer-holding criterion identifies a payment convenience rather than a monetary innovation, and the extraction measured here is almost entirely regulatory.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether e-money is a wrapper around deposits or a distinct money form."
+    },
+    {
+      "id": "epurse_market_failure_cause",
+      "question": "Why did the 1990s e-purses fail commercially while the legal category persisted?",
+      "resolution_mechanism": "Case comparison across bank-led purses (Mondex, Visa Cash), independent digital cash (DigiCash), and successful national schemes (Octopus, GeldKarte), plus the later success of wallets built on cards and phones. If successful schemes share a regulatory status with failures, regulation is not the cause.",
+      "impact": "If failure was driven by merchant acceptance and network effects, the suppression authored here is too high; if it was driven by the category's conditions, suppression is too low.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Cause of e-purse commercial failure versus persistence of the category."
+    },
+    {
+      "id": "holder_protection_gap",
+      "question": "Is an e-money holder materially less protected than a depositor, and did the 2009 revision close or narrow the gap?",
+      "resolution_mechanism": "Compare safeguarding requirements, insolvency priority, and guarantee coverage for e-money against deposit insurance before and after 2009/110/EC, using a failed issuer's resolution as the test case.",
+      "impact": "If materially weaker, holders are victims in a stronger sense and the extraction from them is higher; if roughly equivalent, the victim set should narrow to issuers and pioneers.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Holder protection relative to depositors, before and after the 2009 revision."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "digital_money_emergence_boundary__conceptualization_reading",
+      "digital_money_emergence_boundary__infrastructure_reading"
+    ],
+    "dual_formulation_note": "The digital_money_emergence_boundary kernel decomposes into three readings with different referents: conceptualization (the protocol becomes thinkable), infrastructure (transfer becomes electronic), and consumer holdings (the individual can hold value outside a bank account). This story is the consumer-holdings reading; its extractiveness is assessed on the standing arrangement that defines digital money by consumer holding and separates e-money from bank deposits. The readings are not measurement variants of one constraint - each has its own stakeholders, its own extraction profile, and its own legal apparatus."
+  },
+  "gain_flow": "incumbent_deposit_banks",
+  "fixing_cost": "prohibitive",
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "expertise",
+    "interpretation_layer_present": true,
+    "reference_frame": "consumer_bearer_holding_criterion",
+    "drift_state": {
+      "moment": "post_psd2_digital_wallet_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "conceptualization_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "infrastructure_reading",
+        "relation": "forecloses"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "individual_holding_outside_bank_accounts_constitutes_money",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "emoney_requires_aggregate_separation_from_bank_deposits",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

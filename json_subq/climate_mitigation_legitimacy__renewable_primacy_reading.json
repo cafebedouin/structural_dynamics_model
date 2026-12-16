@@ -1,0 +1,407 @@
+{
+  "header": {
+    "constraint_id": "climate_mitigation_legitimacy__renewable_primacy_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-12",
+    "status": "ACTIVE",
+    "story_uid": "a605b782-8d2a-4fad-8574-4225d474960b"
+  },
+  "base_properties": {
+    "extractiveness": 0.47,
+    "suppression": 0.42,
+    "theater_ratio": 0.4,
+    "accessibility_collapse": 0.38,
+    "resistance": 0.52,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Renewable-Primacy Decarbonization Pathway Regime",
+    "topic_domain": "energy_policy/climate_mitigation",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "renewable_energy_developers",
+      "battery_storage_manufacturers",
+      "distributed_generation_owners",
+      "environmental_advocacy_coalitions"
+    ],
+    "victims": [
+      "nuclear_generating_utilities",
+      "nuclear_host_communities",
+      "residential_ratepayers"
+    ],
+    "vindicated_propositions": [
+      "storage_learning_curve_extrapolation",
+      "modular_deployment_speed_advantage"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "grid_regulatory_commissions",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Administers the rules that constitute the preference: capacity accreditation, interconnection queue order, credit eligibility, portfolio standards, and storage procurement mandates. Justifies the preference as correcting an unpriced carbon externality and as compensating for decades of baseload subsidies. Does not itself collect the transfers, but decides who is eligible for them and is bound by statutory mandates it cannot unilaterally rewrite."
+    },
+    {
+      "name": "renewable_energy_developers",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Develop, finance, and sell utility-scale wind and solar projects whose revenue depends on tax credits and on queue positions allocated by the rules. Can move capital between jurisdictions and between project classes, which gives them leverage over regulators that other seats lack. They argue their delivered energy is the cheapest new supply available and that the credits are a declining transitional transfer."
+    },
+    {
+      "name": "battery_storage_manufacturers",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Sell cells and integrated storage systems into markets where procurement mandates and capacity accreditation were written while storage was still expensive. They capture learning-curve subsidies, manufacturing incentives, and capacity payments, and they can shift production across continents. Their commercial case rests on the premise that duration costs keep falling."
+    },
+    {
+      "name": "distributed_generation_owners",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Households and small commercial sites with rooftop generation and batteries. They receive net-metering or net-billing credit and are privileged in planning language as the democratic, siting-cheap alternative to central plants. They bear interconnection costs, shifting compensation rates, and the risk that the export credit is reduced after their capital is already sunk."
+    },
+    {
+      "name": "environmental_advocacy_coalitions",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Shape the coalition, endorse the primacy claim, and gain organizational standing and donor support from the regime's success. They collect no transfers directly, but their agenda is validated by the rules and their endorsement is a resource that regulators and developers both need. They can shift alignment between jurisdictions and between readings."
+    },
+    {
+      "name": "nuclear_generating_utilities",
+      "role": "payer",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Operate existing reactors whose firm output is thinly compensated in energy-only markets, and which face credit ineligibility, accreditation rules written around other resources, and moratoria in some jurisdictions. Their capital is sunk and their obligations (decommissioning, spent fuel) outlast their revenue. In this reading they are also a capital sink whose expansion would delay cheaper deployment; from their own seat, they deliver carbon-free firm capacity that the rules decline to value."
+    },
+    {
+      "name": "nuclear_host_communities",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Towns whose tax base, employment, and school funding depend on the plant. If it closes they absorb the transition cost, and the spent fuel stays on their land regardless. They have no seat at the table where accreditation and credit rules decide the plant's fate, and their geography does not move with them."
+    },
+    {
+      "name": "residential_ratepayers",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Pay the surcharges, storage procurement costs, and transmission upgrades through their bills, and cannot switch provider or opt out of the system charge. They are supposed to receive the long-run benefit of cheaper energy if the reading's cost claim holds; the cost arrives on the bill first and the benefit later. Their aggregate position depends on which part of the claim is right."
+    },
+    {
+      "name": "critical_mineral_mining_communities",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Host the cobalt, lithium, nickel, and graphite extraction that the pathway's storage and generation require. Their water, land, and labor are the physical precondition of the claim, but they are not represented in the planning forums where primacy is asserted. They would raise reclamation, labor, and contamination questions that currently enter the debate only through supply-chain reporting."
+    },
+    {
+      "name": "energy_system_modelers",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Produce the levelized-cost and capacity-expansion studies that every seat cites. Their assumptions about discount rates, storage duration, capacity credit, and siting lead time determine which pathway appears cheaper and faster. They neither collect nor pay, but they set the terms on which the comparison is made, and different assumption sets support different readings of the same kernel."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Solves the sequencing problem of rapid electricity decarbonization with technologies that can be sited locally, financed in small increments, built in one to three years, and improved along a shared learning curve: it coordinates investment, interconnection, and dispatch around a generator class with zero fuel cost and no fuel-supply geography.",
+    "transfer_function": "Moves ratepayer and taxpayer money (credits, surcharges, capacity payments, transmission cost allocation) to renewable and storage developers, financiers, and equipment manufacturers; and moves planning attention and grid capital away from baseload construction toward modular generation and storage. It also transfers integration risk from developers, whose output is largely pre-sold, to ratepayers, who bear the system-level costs.",
+    "absent_voices": "Future ratepayers who will fund long-duration storage and transmission if the cheap-storage premise fails; critical-mineral mining communities whose water and land carry the material cost; nuclear host communities facing closure without a seat in market design; and system dispatchers who must manage multi-day wind droughts and who speak through reliability standards rather than through the market rules. None of them is in the room where primacy is asserted.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the credits, queue priority, and accreditation preferences vanished overnight, the storage and renewables pipeline would re-price within a quarter, tax-equity markets would unwind, utility resource plans would reopen nuclear and long-duration alternatives, and retail rates would shift in both directions. The physical generators would keep running, but the investment order of the electricity system would reorganize.",
+    "founding_problem": "Rapid decarbonization of electricity without the long capital cycles, cost overruns, and siting lead times that nuclear construction exhibited - a response to the oil shocks and to a demand for fuel-free domestic generation that can be financed in increments.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The cost-and-speed half is corroborated from outside the beneficiary set by independent levelized-cost analyses and by unsubsidized auction results in several markets. The firm-capacity half is corroborated only negatively: system operators' winter-storm and wind-drought assessments attest that the reliability problem is not yet solved at high penetration, and the baseload-necessity reading's advocates attest the same. Nuclear industry bodies attest the opposite of the founding claim. No party outside the beneficiary set attests that the founding problem is fully solved."
+  },
+  "gain_flow": "renewable_energy_developers",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 2000,
+    "end": 2030
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2000,
+      "value": 0.18,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2005,
+      "value": 0.24,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2010,
+      "value": 0.31,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2015,
+      "value": 0.37,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2020,
+      "value": 0.42,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2025,
+      "value": 0.45,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2030,
+      "value": 0.47,
+      "basis": "projected"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2000,
+      "value": 0.14,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2005,
+      "value": 0.19,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2010,
+      "value": 0.25,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2015,
+      "value": 0.3,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2020,
+      "value": 0.34,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2025,
+      "value": 0.38,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2030,
+      "value": 0.4,
+      "basis": "projected"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2000,
+      "value": 0.18,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2005,
+      "value": 0.23,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2010,
+      "value": 0.28,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2015,
+      "value": 0.32,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2020,
+      "value": 0.36,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2025,
+      "value": 0.4,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2030,
+      "value": 0.42,
+      "basis": "projected"
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This constraint is the renewable_primacy_reading of the climate_mitigation_legitimacy kernel. The arrangement under assessment is the pathway-selection regime that privileges utility-scale and distributed renewables plus storage as the primary route to full decarbonization and correspondingly de-prioritizes nuclear. The regime is not one statute: it is the coupled set of production and investment tax credits, portfolio standards, interconnection-queue priority, capacity accreditation rules, storage procurement mandates, and planning conventions that together decide where electricity-sector capital goes. In this reading the arrangement is a genuine coordination success - modular siting, short capital cycles, and a steep learning curve let a jurisdiction decarbonize without waiting on a fifteen-year, multi-billion-dollar construction project - and nuclear capital appears as a sink that delays cheaper deployment, which is why the nuclear fleet sits on the cost-bearing side of this reading's ledger. Decomposition note: the four readings share the same referent but not the same epsilon. This reading measures moderate extractiveness (0.47) because it counts the credit and capacity transfers as bounded rent capture riding on real delivered energy. The baseload_necessity reading assesses the same regime as substantially more extractive, because it counts unpaid firm capacity and the suppressed alternative as the dominant cost. The portfolio_pragmatism reading sits between them. The degrowth_sufficiency reading contests the frame itself and would locate the extraction in the supply-expansion logic regardless of mix. The four are linked as a constraint family; none is a measurement parameter of another.",
+    "key_agents": [
+      "renewable_energy_developers: Primary beneficiary and the seat the transfers accrue to (powerful/mobile) - receive credits, capacity payments, and queue positions",
+      "battery_storage_manufacturers: Beneficiary (powerful/arbitrage) - capture learning-curve subsidies and procurement mandates",
+      "grid_regulatory_commissions: Agenda setter (institutional/constrained) - administer the accreditation, queue, and eligibility rules that constitute the preference",
+      "nuclear_generating_utilities: Primary target (powerful/constrained) - firm output thinly compensated, credits and accreditation denied, sunk capital outlasted by obligations",
+      "nuclear_host_communities: Target (powerless/trapped) - host the plant and the spent fuel, no seat at the market-design table",
+      "residential_ratepayers: Dual seat (moderate/constrained) - pay the surcharges now, receive the cost benefit later only if the reading's claim holds",
+      "distributed_generation_owners: Beneficiary (moderate/constrained) - privileged in planning language, exposed to credit revisions after sunk investment",
+      "environmental_advocacy_coalitions: Beneficiary (organized/mobile) - organizational standing validated by the regime",
+      "critical_mineral_mining_communities: Excluded (powerless/trapped) - supply the material precondition without representation in the planning forums",
+      "energy_system_modelers: Analytical observer (analytical/analytical) - produce the cost comparisons every seat cites, with assumptions that decide the ranking"
+    ],
+    "logic_rationale": "Extractiveness is authored at 0.47: real cheap energy is delivered, and a substantial share of the transfer is rent captured through rules the regime itself writes rather than through marginal service cost. Suppression is 0.42 - lower than a coercive regime, higher than a pure standard - because nuclear's exclusion is partly structural (credit ineligibility, accreditation design, moratoria) and partly simply economic (lead time, cost overrun). Theater is 0.40: a growing fraction of compliance activity is certificate accounting and pledge language that does not track hourly physical delivery, even where the underlying deployment is real. Accessibility collapse is 0.38 because alternatives (nuclear, geothermal, hydro, long-duration storage, demand flexibility) remain technically available and only partly foreclosed; resistance is 0.52 from the nuclear fleet, some utilities, ratepayer advocates, and reliability engineers. The claim and the metrics are independent authored facts: the reading claims this is essentially coordination, and the metrics describe a hybrid with material rent capture. The measurement series share one time grid so every metric is authored at each examined point.",
+    "perspectival_gap": "From the developer's seat the regime is a functioning market that pays for delivered clean energy. From the nuclear operator's seat the same rules are an administrative exclusion that prices its firm output at zero. From the ratepayer's seat it is a bill that arrives before any benefit. From the host community's seat it is a decision made elsewhere about its tax base. The engine computes these per-seat divergences from power, exit options, and beneficiary/victim position; the authored claim does not adjudicate them.",
+    "directionality_logic": "The developer, storage, distributed-owner, and advocacy seats are declared beneficiaries: transfers flow to them and their exit options range from mobile to arbitrage, so they sit near the beneficiary end. The nuclear utilities, host communities, and ratepayers are declared victims: they bear the transfers, the stranded capital, or the uncompensated capacity, and their exit options (constrained, trapped) push them toward the target end. The regulators are the agenda setter - they set the rules but do not collect, so their position is nearer symmetric. Mining communities and modelers neither collect nor pay through the regime's accounts directly, which is why they appear as excluded and observer rather than beneficiary or payer.",
+    "mandatrophy_analysis": "The founding mandate - decarbonize fast without nuclear's capital risk - is not declared dead here, and the regime's persistence is not attributed to inertia alone: deployment is real and continuing. What is contested is whether the mandate has been partially outlived in the firm-capacity dimension, where the storage-duration premise is doing work the demonstrated cost curve does not yet cover, while the institutional coalition and the credit pipeline persist. The founding_problem_status is therefore 'contested' rather than 'dead', and paired with a 'world_rearranges' disappearance verdict it does not trip the mismatch consumer: nothing here asserts that the problem is gone while the machinery keeps turning. If the firm-capacity premise is later falsified and the regime persists unchanged, the correct reclassification would be toward an inertial, theatrically maintained arrangement rather than a coordination one.",
+    "kernel_context": "Kernel: climate_mitigation_legitimacy. This story is the renewable_primacy_reading - the claim that renewables plus storage can achieve full decarbonization faster and cheaper than nuclear. Sibling readings, not described inside this constraint: baseload_necessity_reading (dispatchable baseload is required and renewables cannot provide it at scale), portfolio_pragmatism_reading (technology-neutral portfolio of both), degrowth_sufficiency_reading (demand reduction makes large-scale expansion unnecessary). The readings differ on the firm-capacity valuation, the discount rate applied to long versus short capital cycles, and the weight given to siting veto cost."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "This constraint is one reading of the climate_mitigation_legitimacy kernel; where exactly do the four readings structurally disagree?",
+      "resolution_mechanism": "Compare the readings' firm-capacity valuations, discount rates, storage-duration assumptions, and siting lead times side by side; the disagreement is located in whichever parameter flips the ranking.",
+      "impact": "If the disagreement collapses to a single parameter such as storage cost, the kernel is resolvable empirically and the readings are measurement variants; if it is spread across reliability valuation, cost of capital, and veto cost, the readings are genuinely coexisting commitments.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer structure: which reading this is and where the disagreement sits."
+    },
+    {
+      "id": "firm_capacity_replacement_cost",
+      "question": "Can multi-day storage plus interconnection plus overbuild provide firm capacity at lower cost than baseload at very high renewable penetration?",
+      "resolution_mechanism": "Observed costs of hundred-hour-plus storage, interconnection expansion, and reliability-event outcomes during wind droughts and winter storms in high-penetration systems.",
+      "impact": "If firm capacity is cheaply replaceable, the arrangement is close to pure coordination and extractiveness should fall; if not, the arrangement's de-prioritization of baseload alternatives is costly and extractiveness should rise.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether storage portfolios actually replace firm capacity at acceptable cost."
+    },
+    {
+      "id": "cost_advantage_rule_generated",
+      "question": "Is the measured renewable-plus-storage cost advantage intrinsic to learning curves, or partly an artifact of the subsidy, capacity-credit, and queue-priority rules the regime itself sets?",
+      "resolution_mechanism": "Levelized comparison at symmetric cost of capital, with symmetric capacity valuation and symmetric siting burden across technologies.",
+      "impact": "If the advantage is substantially rule-generated, the arrangement is a rent-capture mechanism riding on a real coordination function, and extractiveness is higher than the reading claims.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the cost comparison is a property of the technologies or of the rules."
+    },
+    {
+      "id": "suppression_mechanism_structural_or_economic",
+      "question": "Is nuclear's exclusion from the pathway structural (moratoria, credit ineligibility, accreditation rules) or economic (cost overruns and lead times)?",
+      "resolution_mechanism": "Jurisdictional comparison: where nuclear is credit-eligible and capacity-accredited, does its cost disadvantage persist?",
+      "impact": "Structural exclusion raises suppression and pushes the arrangement toward extraction; purely economic disadvantage leaves suppression near zero and supports the reading's own account.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the alternative is suppressed by rules or out-competed on cost."
+    },
+    {
+      "id": "rec_accounting_theater",
+      "question": "How much of the regime's claimed decarbonization is physical (hourly delivered clean energy) versus accounting (unbundled certificates, annual matching, net-metering offsets)?",
+      "resolution_mechanism": "Compare credited renewable consumption against hourly physical matching and emissions outcomes in the same balancing authority.",
+      "impact": "A large accounting share raises the theater ratio and supports an inertial, compliance-performance reading of the machinery even where deployment is genuine.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Physical versus accounting share of claimed decarbonization."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "climate_mitigation_legitimacy__baseload_necessity_reading",
+      "climate_mitigation_legitimacy__portfolio_pragmatism_reading",
+      "climate_mitigation_legitimacy__degrowth_sufficiency_reading"
+    ],
+    "dual_formulation_note": "The climate_mitigation_legitimacy kernel decomposes into four readings of one referent (the decarbonization pathway-selection regime). Each reading emits its own constraint with its own extractiveness, beneficiary/victim structure, and claimed type; they are linked as a family rather than averaged into a single story. This file is the renewable-primacy member."
+  },
+  "cs_structure": {
+    "kernel_codification": "distributed",
+    "authority_grounding": "distributed",
+    "reference_frame": "modular_learning_curve_least_cost",
+    "drift_state": {
+      "moment": "high_penetration_reliability_era",
+      "direction": "axiom_overriding",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "baseload_necessity_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "portfolio_pragmatism_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "degrowth_sufficiency_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "storage_portfolio_displaces_baseload_requirement",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "shorter_capital_cycles_dominate_mitigation_timing",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      },
+      {
+        "atom": "distributed_siting_reduces_veto_and_lead_time",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

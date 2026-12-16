@@ -1,0 +1,321 @@
+{
+  "header": {
+    "constraint_id": "competence_occupation__real_incident_necessity",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "story_uid": "454b236b-e39c-4fba-a2ca-2c9c86943ebf"
+  },
+  "base_properties": {
+    "extractiveness": 0.6,
+    "suppression": 0.72,
+    "theater_ratio": 0.68,
+    "claimed_type": "piton",
+    "human_readable": "Real-Incident Necessity Standard for Competence Occupation",
+    "topic_domain": "safety/organizational",
+    "requires_active_enforcement": true,
+    "accessibility_collapse": 0.48,
+    "resistance": 0.42,
+    "victims": [
+      "line_operators",
+      "credential_candidates",
+      "incident_casualties",
+      "exposed_public"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "incident_investigation_board",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Convenes after each catastrophic event, reconstructs the sequence, and converts findings into competence requirements. It holds the authority to declare what an operator must have lived through to be certified. It could in principle revise the authenticity standard toward simulation, but the political cost of appearing to downgrade real experience constrains it: the same board is judged by whether it treats the event as irreplaceable."
+    },
+    {
+      "name": "incident_experience_holders",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Survivors, responders, and investigators whose authority rests on having been inside an actual event. Their testimony defines what a real condition feels like, and they convert that authority into board seats, consulting roles, and training mandates across organizations. What they hold is deference rather than a rent, it is tied to trauma, and it cannot be transferred to anyone who has not been in the event."
+    },
+    {
+      "name": "line_operators",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Work the hazard every day and hold competence claims that the standard discounts: drills, audits, and years of uneventful operation do not count as occupying competence. They can change employers, but the criterion follows them. Their competence stays officially provisional until something goes wrong."
+    },
+    {
+      "name": "credential_candidates",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Need the credential to work and are told the credential requires exposure. They cannot obtain authentic conditions on demand, cannot produce them without risking other people, and cannot leave the field without abandoning the career. Their position is the clearest evidence that the standard is unsatisfiable by acceptable means."
+    },
+    {
+      "name": "incident_casualties",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "The people killed or injured in the events whose conditions are called authentic. Their catastrophe is the raw material of competence that others acquire; they bear the terminal cost and cannot consent, refuse, or exit. Any account that leaves them out describes the learning and not the price."
+    },
+    {
+      "name": "exposed_public",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Bears the consequences of the events that produce the authentic conditions without a seat at the table that defines competence: communities near hazardous installations, passengers, patients. They are downstream of the learning process and cannot opt out of it, though some can move away from a specific site."
+    },
+    {
+      "name": "simulation_research_community",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Produces the evidence on whether high-fidelity simulation transfers to rare-event performance: scenario generators, human-in-the-loop studies, medical and aviation training trials. Their findings bear directly on the authenticity standard, but they do not sit on the boards that define competence, and their evidence is regularly set aside as not the real thing. They can publish; they cannot certify."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Provides a shared answer to a real coordination problem: how to allocate competence-credential when the relevant performance is rare, high-stakes, and unobservable in advance. It establishes a common evidentiary currency (having been inside an actual event) that organizations, regulators, and professions can all recognize, and it channels what is learned from rare events into a reviewable record.",
+    "transfer_function": "Moves authority and credential from the people who were exposed, and from those who died, to the people who survived and investigated; moves the cost of producing the evidence onto operators, candidates, and the public; and moves training resources into the investigation and lessons-learned apparatus.",
+    "absent_voices": "The casualties cannot speak in the review that converts their event into competence requirements. The simulation research community has evidence but no seat at the definitional table. Future operators inherit a standard they cannot meet. In the room, the loudest voice is the one with the most authentic experience.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the authenticity standard vanished overnight, certification would shift within a cycle to simulation performance, drill records, audits, and near-miss data. The investigation apparatus would lose its authority to convert events into requirements. Nothing physical would change: the hazards remain, but the epistemic gate would reorganize around measurable proxies.",
+    "founding_problem": "How to know whether a person will hold up in a rare, high-consequence event that cannot be rehearsed safely, and how to turn the lessons of such events into competence.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Investigators, regulators, and HRO researchers attest from outside the seats that hold incident authority that the problem is live. No party outside those seats attests that real incidents are the necessary solution: simulation researchers, medical and aviation training bodies, and HRO scholarship attest that the problem is live while disputing that lived catastrophe is the only route to occupying competence."
+  },
+  "gain_flow": "diffuse",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.44
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.51
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.54
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.57
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.6
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.42
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.5
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.56
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.61
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.65
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.68
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.78
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.8
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.81
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.79
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.76
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.72
+    }
+  ],
+  "commentary": {
+    "narrative_context": "High-reliability organizations in nuclear power, aviation, medicine, and chemical processing must decide who is competent for events that are rare, high-consequence, and unobservable in advance. This constraint is the real_incident_necessity reading of that competence_occupation kernel: the claim that only an actual catastrophic incident supplies the authentic conditions under which competence is occupied, because simulation can rehearse procedures but cannot manufacture the stakes, the ambiguity, and the physiological state of a genuine emergency. Under this reading rare incidents become the only valid observable, competence is deferred indefinitely for anyone who has not been in one, and the organization faces a maintenance problem it cannot resolve: the required input is unacceptable, so the standard can be neither met nor abandoned. This story is one reading only; simulation_sufficiency and hybrid_occupation are separate constraints, linked through the network, each with its own extractiveness, victim set, and type.",
+    "key_agents": [
+      "incident_investigation_board: Agenda setter (institutional/constrained) - administers the authenticity standard and is bound by it",
+      "incident_experience_holders: Agenda setter (organized/arbitrage) - their lived event defines what counts as authentic",
+      "line_operators: Payer (moderate/constrained) - competent in practice, officially provisional",
+      "credential_candidates: Payer (powerless/trapped) - must obtain exposure to obtain the credential",
+      "incident_casualties: Payer (powerless/trapped) - their catastrophe is the raw material of others' competence",
+      "exposed_public: Payer (powerless/constrained) - downstream of the events with no seat",
+      "simulation_research_community: Excluded (organized/constrained) - holds the counter-evidence, has no standing in the definition"
+    ],
+    "logic_rationale": "Claim and metrics are authored independently. I claim piton: the authenticity standard cannot be operationalized, since catastrophes cannot be scheduled, so what persists is the apparatus around it - the lessons-learned corpus, the review ritual, the deference hierarchy - and no seat can supply the input that would keep it functional. Extractiveness 0.60: the standard demands exposure as the price of a competence claim and converts others' harm into authority. Suppression 0.72: the standard is effectively unfalsifiable, since any simulation can be dismissed as not the real thing, and dissent from it is career-limiting. Theater 0.68: investigation and lessons-learned work is real, but the recurrence of the same recommendations across incidents shows how much of the output is ritual re-codification. Accessibility collapse 0.48: simulation and audit alternatives exist and are widely used, yet are delegitimized as competence evidence. Resistance 0.42: real but scattered, from the simulation research community, candidates, and HRO scholarship. The series run on one shared grid (0, 6, 12, 18, 24, 30): extractiveness rises as credentialing requirements accumulate, theater rises as the apparatus outlives its learning yield, and suppression_requirement peaks mid-interval after major events and erodes as simulation evidence accumulates.",
+    "perspectival_gap": "The seats should compute differently. From the investigation board's seat the standard is an evidentiary principle: you cannot certify what has never been tested. From a candidate's seat the same standard is an unsatisfiable gate, since the only way to satisfy it is harm the candidate cannot legitimately cause. From the casualties' seat it is a conversion: a catastrophe becomes a curriculum. From the simulation community's seat it is a closed epistemic shop that will not read its evidence. The board and the experience holders are also constrained by the doctrine rather than free of it: they would pay in legitimacy if they declared simulation sufficient after an incident.",
+    "directionality_logic": "The derivation should put the payers near the target end and the agenda setters nearer the middle. credential_candidates (powerless, trapped) sit closest to full target: they bear the demand and cannot exit. incident_casualties are the target pole itself: the authentic conditions are made of their harm. line_operators (moderate, constrained) are high but not maximal, since they have some mobility between employers while the criterion follows them. exposed_public is high: downstream risk with no seat. The investigation board (institutional, constrained) sits nearer the middle, administering the standard while also being judged by it and unable to revise it cheaply. incident_experience_holders (organized, arbitrage) sit lowest among the named seats, since deference accrues to them, but not at the beneficiary pole: what they hold is positional, tied to trauma, and non-transferable. simulation_research_community is excluded rather than coordinated: its evidence has no standing in the definition although it bears the cost of producing it. No overrides are authored; the victim declarations plus exit options carry the derivation.",
+    "mandatrophy_analysis": "The classification question is whether this is a rope with casualties (we genuinely learn from rare events and share the benefit), a snare (the coordination story is cover for an authority that extracts exposure), or a piton (the function has atrophied into ritual). Counting only coordination would give a rope: learning from rare events is real and not fully substitutable. Counting only extraction would give a snare: exposure is demanded of the powerless and authority accrues to survivors. The piton read is the one that survives the maintenance test: no seat can produce the input deliberately (catastrophes are unacceptable), no seat captures a rent that would keep the arrangement alive, and no seat bears enough concentrated cost to force revision. That is inertia with a theater component rather than a maintained extraction. If evidence later shows a concentrated capturer, the correct reclassification is snare; that is what beneficiary_structure_viability holds open.",
+    "kernel_context": "This is one reading of the competence_occupation kernel. The kernel question is what counts as exercising or occupying competence when performance is rare and unobservable. This reading, real_incident_necessity, answers that only actual catastrophic incidents supply the authentic conditions, so competence is occupied through lived consequence. The sibling simulation_sufficiency answers that high-fidelity simulation exercises the same competence mechanisms and prevents decay; hybrid_occupation answers that continuous multi-mechanism exercise (simulation, refresher, procedural reinforcement, line audits) occupies it without consensus on the optimal configuration. The readings disagree at one structural point: the authenticity criterion, that is, whether the state produced by simulation is the same state required in the event. This reading forecloses simulation_sufficiency, since both cannot serve as the definition of occupying competence, and it influences hybrid_occupation by forcing incident exposure into any acceptable configuration."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "This constraint is one reading (real_incident_necessity) of the contested kernel competence_occupation. Where exactly do the sibling readings (simulation_sufficiency, hybrid_occupation) diverge structurally from it?",
+      "resolution_mechanism": "Compare transfer-of-training evidence at matched fidelity. If simulation produces equivalent performance under rare-event conditions, the disagreement is empirical; if it cannot, the disagreement is about what counts as evidence of competence at all.",
+      "impact": "If the empirical question resolves for simulation, this reading's core claim collapses into its sibling; if it resolves for real incidents, the sibling readings are the ones under pressure. The classification of this constraint as an atrophied, theatrically maintained arrangement versus a genuine coordination structure rides on the answer.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Location of the reading disagreement within the competence_occupation kernel."
+    },
+    {
+      "id": "simulation_transfer_empirics",
+      "question": "Do high-fidelity simulations transfer to performance in genuine high-consequence events, or do they train components without producing the state?",
+      "resolution_mechanism": "Outcome studies comparing incident performance of simulation-trained and incident-exposed operators. Rare-event base rates make this statistically hard, so quasi-experimental and process-tracing designs are the realistic route.",
+      "impact": "If transfer is strong, the extractiveness attributed here is inflated and the theater_ratio should be read as even higher. If transfer is weak, part of the extraction is the price of a genuine coordination function.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether simulation transfers to real high-consequence performance."
+    },
+    {
+      "id": "beneficiary_structure_viability",
+      "question": "Is there a viable beneficiary structure here at all, given that catastrophes are unacceptable as a means?",
+      "resolution_mechanism": "Trace where the authority and budget from incident-driven competence actually land: investigation bodies, experience holders, training vendors, organizations that convert incidents into legitimacy. If any seat reliably captures rents, this is a snare; if not, it is an inertial arrangement.",
+      "impact": "Reclassifies toward snare if a concentrated capturer exists, or confirms the inertial read if the gain is diffuse and non-maintaining.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether incident-driven competence has a viable beneficiary or only diffuse positional gain."
+    },
+    {
+      "id": "suppression_internalized_or_structural",
+      "question": "Is the suppression structural (credential rules, career gates) or internalized (operators believe they are not competent without having been in an incident)?",
+      "resolution_mechanism": "Post-exit trajectory: do operators who leave the credential system still report themselves incompetent without incident experience?",
+      "impact": "If internalized, effective suppression is higher than the structural measure suggests, and the constraint persists through the targets' own self-assessment rather than through enforcement.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Structural versus internalized suppression mechanism."
+    },
+    {
+      "id": "acceptable_exposure_threshold",
+      "question": "How much deliberate exposure to hazard is acceptable as the price of competence?",
+      "resolution_mechanism": "Normative deliberation rather than data: compare against exposure standards in adjacent domains such as aviation line checks, medical residency, and firefighter live-burn training.",
+      "impact": "Determines whether the extraction here is a legitimate training cost or an unjustified transfer of risk onto those who did not choose it.",
+      "confidence": "low",
+      "type_class": "preference",
+      "description": "The normative threshold for exposure as a competence price."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "identity_coordination"
+  },
+  "network": {
+    "affects_constraints": [
+      "competence_occupation__simulation_sufficiency",
+      "competence_occupation__hybrid_occupation"
+    ],
+    "dual_formulation_note": "The competence_occupation kernel decomposes into three readings: real_incident_necessity (this story), simulation_sufficiency, and hybrid_occupation. They share the kernel question - what counts as exercising or occupying competence - but differ in the evidence standard, so each carries its own extractiveness, victim set, and type. real_incident_necessity has the highest extraction and the least viable beneficiary structure because its required input is catastrophe; it forecloses simulation_sufficiency and presses hybrid_occupation to include incident exposure."
+  },
+  "cs_structure": {
+    "kernel_codification": "distributed",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "lived_consequence_standard",
+    "drift_state": {
+      "moment": "contemporary_simulation_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "simulation_sufficiency",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "hybrid_occupation",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "authentic_conditions_require_real_consequence",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "exposure_is_warranted_by_learning_yield",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "header": {
+    "constraint_id": "unconditional_income_support__dependency_trap_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "story_uid": "58bad0a8-9c49-4237-b486-117d5ab6c136"
+  },
+  "base_properties": {
+    "extractiveness": 0.76,
+    "suppression": 0.58,
+    "theater_ratio": 0.35,
+    "accessibility_collapse": 0.5,
+    "resistance": 0.62,
+    "claimed_type": "snare",
+    "human_readable": "Unconditional Income Support as Dependency Trap",
+    "topic_domain": "political_economy/social_policy/welfare_state_theory",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "affluent_transfer_recipients",
+      "ubi_advocacy_coalition"
+    ],
+    "victims": [
+      "working_poor_households",
+      "net_taxpaying_households"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "affluent_transfer_recipients",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Receive the same unconditional payment as every other adult while their tax exposure is manageable through structuring, timing, and professional advice. The payment is a windfall they do not need, and their political support is cheap because the net cost falls on the broad tax base rather than on them. They can shift income across years and jurisdictions, so the arrangement is close to a pure receipt from where they stand."
+    },
+    {
+      "name": "ubi_advocacy_coalition",
+      "role": "beneficiary",
+      "secondary_role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Policy entrepreneurs, foundations, and advocacy organizations that accumulate agenda access, funding, and institutional standing from the universality of the benefit. They do not receive the cash as such; they receive political capital from the coalition that universality creates, and they shape which designs are considered. Their exit is mobile because they can pivot to another design or another issue if the coalition shifts."
+    },
+    {
+      "name": "working_poor_households",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Net losers under this reading: the targeted programs they rely on (housing, food, care-linked support) are consolidated into a flat payment worth less than the package it replaces, while their tax exposure is not zero. They can move, work more, or organize, but each exit is costly and the replacement of targeted aid reduces their outside options. The arrangement presents itself to them as a benefit while narrowing what they can actually fall back on."
+    },
+    {
+      "name": "net_taxpaying_households",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Finance the net transfer after offsets, on the order of the reading's estimate of one point four trillion dollars. They cannot individually opt out of the tax base; exit means leaving the jurisdiction. Their costs are diffuse and their leverage runs through elections rather than direct refusal, which is why the arrangement can persist against their interest."
+    },
+    {
+      "name": "welfare_state_policymakers",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Design and administer the transfer, set the benefit level, and decide which targeted programs are folded into it. They face the coalition's pressure and the fiscal constraint, and they are the seat that could change the arrangement, though the political cost of reversal is high. Their exit is mobile because they can alter the design or move to another institution."
+    },
+    {
+      "name": "disability_support_claimants",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Need-tiered claimants who would object that a flat payment cannot substitute for care-linked and disability-linked support. They are not seated in the design coalition, and their exit is effectively trapped because they cannot work their way into the universal payment's adequacy. Their objection reaches the record through advocates rather than through the negotiating table."
+    },
+    {
+      "name": "pilot_evaluation_researchers",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Study the pilots and estimate employment and distributional effects. They neither collect the transfer nor pay it; their authority is technical and contested, and their estimates feed both the coalition's case and the dependency-trap critique. They can analyze any design and leave any single policy dispute."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Delivers a simple, non-stigmatizing cash floor: one payment, no eligibility machinery, no cliff effects, and income continuity across job loss, caregiving, or self-employment. The coordination problem is income security with low administrative overhead and without paternalistic gatekeeping.",
+    "transfer_function": "Moves cash from the broad tax base to every adult, including affluent households, while consolidating or replacing targeted benefits that low-income households currently receive. The reading's claim is that the net movement runs upward rather than toward the poor, because the flat payment is smaller than the targeted package at the bottom and larger than the net tax at the top.",
+    "absent_voices": "Disability and care claimants, and working-poor recipients themselves, would object that a flat payment is not equivalent to need-tiered support. They are not seated at the design table; their objections reach the record through advocates and benefit administrators rather than through the coalition.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Overnight disappearance would force reinstatement of means-tested programs, sharply reduce household income at the bottom of the distribution, and collapse the advocacy coalition. The welfare state would reorganize around targeted administration rather than around the universal payment.",
+    "founding_problem": "The welfare patchwork produced gaps, stigma, administrative burden, and cliff effects, and left people without income when work disappeared.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The advocacy coalition attests the problem is live, and it collects political capital from that attestation. Outside the beneficiary set, labor economists and fiscal analysts document the employment and incidence effects, while working-poor households and disability claimants attest that the targeted programs being replaced addressed needs the flat payment does not. No independent source establishes that universality is required to solve the founding problem."
+  },
+  "gain_flow": "affluent_transfer_recipients",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 24
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 4,
+      "value": 0.6
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 8,
+      "value": 0.64
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.68
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 16,
+      "value": 0.71
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.74
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.76
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.14
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 4,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 8,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 16,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.33
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.35
+    }
+  ],
+  "commentary": {
+    "narrative_context": "Under this reading, unconditional income support is a financed transfer whose universality is a political device rather than a poverty instrument. Every adult receives the same payment, the payment is financed by broad taxation, and the programs that delivered more to the neediest are consolidated into it. The reading's claim is that the result rewards non-employment, crowds out targeted aid, and redistributes upward: households that need least receive the most in absolute terms, while the working poor lose benefits worth more than the flat amount. This file authors one reading of its kernel with its own extractiveness and its own beneficiary and victim structure, not an average across readings.",
+    "key_agents": [
+      "affluent_transfer_recipients: beneficiary (powerful/arbitrage) - receive the payment without needing it and can structure their tax side",
+      "ubi_advocacy_coalition: beneficiary and agenda setter (organized/mobile) - accumulate political capital from universality",
+      "working_poor_households: primary target (powerless/constrained) - lose targeted aid worth more than the flat payment",
+      "net_taxpaying_households: payer (moderate/constrained) - finance the net cost and cannot individually opt out",
+      "welfare_state_policymakers: agenda setter (institutional/mobile) - design and administer the transfer",
+      "disability_support_claimants: excluded (powerless/trapped) - would object but are not seated at the table",
+      "pilot_evaluation_researchers: analytical observer (analytical/analytical) - estimate the effects both sides cite"
+    ],
+    "logic_rationale": "Extractiveness is high at 0.76 because, on this reading, the transfer's net effect is a movement of resources away from the intended beneficiaries and toward households with low need and high political access. Suppression is moderate at 0.58: there is no physical coercion, but tax liability is compulsory and the replacement of targeted programs removes alternatives for the people who depended on them. Theater is substantial at 0.35 because the dignity-and-simplicity framing performs a justification function distinct from the distributional effect it accompanies. Accessibility collapse sits near the midpoint at 0.50 because alternative designs such as a negative income tax, child allowances, wage subsidies, and targeted cash remain live and are implemented elsewhere; the constraint is political lock-in, not logical impossibility. Resistance is high at 0.62 because the arrangement is actively contested from both directions. The measurement series run on a single shared time grid so every tracked metric is authored at every time point.",
+    "perspectival_gap": "From the affluent recipient's seat the payment is a dividend and the tax a manageable cost; from the working-poor seat the same arrangement is a net loss dressed as a benefit; from the advocacy coalition's seat it is a beachhead whose value is political; from the taxpayer's seat it is a diffuse compulsory charge. The engine computes these per-seat classifications from the declared power, exit, and role data, and the reading's claimed type does not adjudicate between them.",
+    "directionality_logic": "The beneficiary declarations put affluent recipients and the advocacy coalition near the beneficiary pole: the transfer is income to the first and political capital to the second. The victim declarations put working-poor households and net taxpayers near the target pole: the first lose targeted aid and the second finance the net cost. Exit options modulate the distances. The affluent seat is mobile and arbitrage-capable, so it sits nearest the beneficiary end. Working-poor households are constrained and disability claimants are excluded and trapped, so they sit near the full-target end. Taxpayers are moderate and constrained, sitting between. The agenda-setter seat is not a beneficiary declaration, but its institutional power and mobile exit keep its derived directionality well below the target pole.",
+    "mandatrophy_analysis": "The arrangement has a real coordination function in simple income delivery with no eligibility machinery, so the classification question is whether that function explains its persistence. On this reading it does not: the founding problem is contested, the coalition and the non-needy recipients are organized around the universal form, and the people the program was meant to serve are the ones who lose targeted support. If the labor-supply effect were near zero and the incidence progressive, the same structural data would read as a rope with transitional costs. If the effect is real and the incidence upward, the coordination story is cover for extraction. The omegas mark which of those the evidence still leaves open.",
+    "kernel_context": "This constraint is one reading of the kernel unconditional_income_support. It instantiates the dependency_trap_reading: unconditional cash as an incentive-distorting subsidy that crowds out targeted aid and redistributes upward. The sibling readings are freedom_floor_reading, which reads the same kernel as an autonomy-enabling floor, and universality_paradox_reading, which reads it as cross-ideological appeal masking incompatible implementation paths. The readings disagree on the beneficiary and victim structure and on extractiveness for the same standing arrangement, and each is authored separately."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where exactly does this reading locate its disagreement with the freedom-floor and universality-paradox readings of the same kernel?",
+      "resolution_mechanism": "Structured comparison of the three readings' beneficiary and victim declarations and extractiveness values on a shared referent, the standing unconditional-cash arrangement.",
+      "impact": "If the disagreement is located in empirical labor-supply and incidence estimates it is resolvable by evidence; if it is located in the normative weight assigned to unconditionality it is not.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer-axis note: this constraint is one reading of the unconditional_income_support kernel, and sibling readings instantiate different constraints."
+    },
+    {
+      "id": "labor_supply_effect_size",
+      "question": "How large is the employment reduction from unconditional cash, and does the meta-analytic estimate of roughly three percent generalize from large pilots to a national program?",
+      "resolution_mechanism": "Pre-registered synthesis of pilot estimates with heterogeneous subgroups, natural experiments from existing child allowances and dividend programs, and attention to financing offsets that pilots often omit.",
+      "impact": "A near-zero effect would move this reading toward rope; a sustained effect at national scale supports the snare claim and raises extractiveness.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the work-attachment effect is large and general."
+    },
+    {
+      "id": "net_incidence_after_replacement",
+      "question": "Who nets the transfer once it replaces targeted aid and is financed by taxes?",
+      "resolution_mechanism": "Microsimulation of combined tax and benefit changes by decile with behavioral responses, plus distributional tables from existing universal child benefit schemes.",
+      "impact": "If bottom deciles net lose and upper deciles net gain, the reading's beneficiary and victim structure is confirmed; if net incidence is progressive, its central distributional claim fails.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "The distributional incidence of the combined transfer-and-replacement package."
+    },
+    {
+      "id": "framing_under_determination",
+      "question": "Is the arrangement best framed as a universal social floor or as a financed transfer whose universality is a political device?",
+      "resolution_mechanism": "Compare classifications under both framings using the same structural data and examine whether the beneficiary set changes.",
+      "impact": "If the two framings produce different commitment-system classifications, the reading's snare claim is framing-dependent rather than structural.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether the universal-floor and financed-transfer framings pick out the same constraint."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "unconditional_income_support__freedom_floor_reading",
+      "unconditional_income_support__universality_paradox_reading"
+    ],
+    "dual_formulation_note": "The unconditional_income_support kernel is decomposed into three readings. This file authors the dependency-trap reading with high extractiveness, beneficiaries in the affluent and advocacy seats, and victims in the working-poor and taxpayer seats. The freedom-floor reading authors a different beneficiary and victim structure and lower extractiveness. The universality-paradox reading authors the political-ambiguity analysis. They share the kernel but not the constraint: extractiveness is reading-indexed and must not be averaged across the family."
+  },
+  "cs_structure": {
+    "kernel_codification": "distributed",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reference_frame": "conditional_targeted_safety_net",
+    "drift_state": {
+      "moment": "universal_cash_expansion_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "freedom_floor_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "universality_paradox_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "cash_without_condition_weakens_work_attachment",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "universal_payment_regressive_incidence",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

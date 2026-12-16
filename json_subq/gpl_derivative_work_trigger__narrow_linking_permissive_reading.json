@@ -1,0 +1,349 @@
+{
+  "header": {
+    "constraint_id": "gpl_derivative_work_trigger__narrow_linking_permissive_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-04",
+    "status": "ACTIVE",
+    "story_uid": "85fa8376-5c20-4f17-8278-6bc5d599456e"
+  },
+  "base_properties": {
+    "extractiveness": 0.55,
+    "suppression": 0.45,
+    "theater_ratio": 0.3,
+    "accessibility_collapse": 0.4,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "GPL Derivative-Work Trigger under the Narrow Linking Reading (linking as mere aggregation)",
+    "topic_domain": "legal/software-licensing",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "proprietary_module_vendors",
+      "embedded_device_manufacturers"
+    ],
+    "victims": [
+      "gpl_component_authors",
+      "proprietary_module_users"
+    ],
+    "vindicated_propositions": [
+      "mere_aggregation_doctrine",
+      "copyright_limited_to_derivative_works"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "fsf_copyleft_stewards",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Authors and publishes the license text, issues interpretive guidance, and pursues compliance against violators. Under this reading its propagation goal is structurally frustrated: the boundary it administers lets proprietary modules combine with GPL code without disclosure, so the source freedom it intends to spread stops at the link. It can reinterpret or revise the license (as GPLv3 did) but cannot unilaterally bind courts, vendors, or the installed base."
+    },
+    {
+      "name": "proprietary_module_vendors",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Ship products containing GPL components alongside closed modules. Under the aggregation boundary they obtain the use of commons labor without publishing their own source, and their compliance cost is confined to the GPL portions they distribute. They could relicense or reimplement, but the boundary is cheaper, and they fund compliance programs that keep it stable and predictable."
+    },
+    {
+      "name": "embedded_device_manufacturers",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Build firmware and device stacks from a GPL kernel plus proprietary drivers and applications. The wall lets them ship devices whose source obligations stop at the kernel boundary; they bear real compliance cost (publishing GPL source, notices, written offers) and depend on the boundary holding, since full disclosure of the proprietary stack would be commercially ruinous."
+    },
+    {
+      "name": "gpl_component_authors",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Write and maintain the GPL code that vendors aggregate. Under this reading their work enters proprietary products without reciprocal source, and their only leverage is the modification trigger, which does not reach an aggregating distributor. They can move to a permissive license (surrendering copyleft) or accept the boundary; enforcement is expensive and rarely puts them in the negotiation."
+    },
+    {
+      "name": "proprietary_module_users",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Own and depend on devices whose proprietary modules ship without source. Under the aggregation boundary they receive no source-availability guarantee for the parts most likely to be abandoned, insecure, or unrepairable; they cannot inspect or modify those modules, and their exit is to buy a different device, which usually has the same structure."
+    },
+    {
+      "name": "open_source_compliance_officers",
+      "role": "observer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Audit distributions, produce SBOMs and source offers, and negotiate with vendors. They treat the boundary as the operational rule and advise both sides; their work is where performative compliance shows up, since a program can be process-complete and functionally thin."
+    },
+    {
+      "name": "appellate_courts",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Adjudicate copyright claims that would fix the boundary. They have no license-administration role but can convert a reading into an enforceable rule; the record on derivative-work scope in software is thin, so the boundary remains largely unadjudicated and is settled in practice instead."
+    },
+    {
+      "name": "end_user_freedom_advocates",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Argue that users should receive source for the software running on their devices. They have no standing in license enforcement and are not part of vendor-steward negotiations; their objection that the wall turns a reciprocal commons into a free input and denies users repair and audit is structurally absent from the conversation that sets the boundary."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Provides a shared, predictable legal boundary for combining independently developed software: a common code commons with stated terms about what flows back, reducing per-transaction negotiation and enabling GPL components and proprietary modules to interoperate under known rules.",
+    "transfer_function": "Moves source-code labor from GPL component authors into proprietary products without reciprocal publication, and moves the source-availability guarantee away from users of those products; vendors convert unpaid commons labor into proprietary product value while publishing only the GPL portions.",
+    "absent_voices": "Users of the proprietary modules, who bear the loss of source availability, have no practical seat in license interpretation; copyleft advocates arguing for broad propagation are excluded from the enforcement decisions that define the boundary. They would object that the wall converts a reciprocal commons into a free input and leaves them unable to audit or repair what they own.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the boundary vanished, proprietary vendors' product strategies (embedded stacks, module distribution, closed firmware) would have to be rebuilt around relicensing or full disclosure; the compliance industry and the license's interpretive apparatus would lose their central function; device economics and the open-core business model would reorganize. The arrangements of many parties depend on the boundary existing in some form.",
+    "founding_problem": "Copyright law gave no clear answer for combined works: developers wanted to share code while keeping some downstream uses proprietary, and integrators needed to know when combining components created a derivative work and triggered disclosure.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The FSF attests the problem is live but reads it as propagation (source must flow to the combined work); proprietary vendors and many legal commentators attest it was solved by the aggregation boundary. Independent legal scholarship, settlement terms from enforcement actions, and vendor compliance filings corroborate that the boundary remains genuinely undecided. No single source outside the benefiting parties confirms either status."
+  },
+  "gain_flow": "proprietary_module_vendors",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.32
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 5,
+      "value": 0.4
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.46
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.53
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 25,
+      "value": 0.54
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.45
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 5,
+      "value": 0.4
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.35
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.32
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 25,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.2
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 5,
+      "value": 0.28
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.35
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 15,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.46
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 25,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.45
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This constraint is the narrow linking reading of the GPL derivative-work trigger: combining a GPL-licensed component with proprietary code by linking (static or dynamic) is mere aggregation, so copyleft obligations attach only when a party modifies the GPL code itself. In operation the arrangement is a wall around proprietary modules. Vendors can embed GPL components in products whose own source stays closed, publishing corresponding source for the GPL portions alone. Users of those modules get no source-availability guarantee for the parts they actually depend on, and the FSF's propagation goal is structurally frustrated. The claimed type is tangled_rope: the boundary performs a real coordination function (a predictable rule for combining independently developed software) and simultaneously moves commons labor into proprietary products without reciprocity, while requiring copyright enforcement to hold.",
+    "key_agents": [
+      "fsf_copyleft_stewards: agenda setter (institutional/constrained) â administers the license whose propagation goal the boundary frustrates",
+      "proprietary_module_vendors: primary beneficiary (powerful/mobile) â captures commons labor without reciprocal disclosure",
+      "embedded_device_manufacturers: beneficiary (institutional/constrained) â depends on the wall for closed firmware stacks",
+      "gpl_component_authors: payer (moderate/constrained) â commons labor enters proprietary products without reciprocity",
+      "proprietary_module_users: payer (powerless/trapped) â lose source availability for the modules they depend on",
+      "appellate_courts: analytical observer (institutional/analytical) â could convert this reading into an enforceable rule",
+      "open_source_compliance_officers: analytical observer (organized/analytical) â operate the boundary as an administrative rule",
+      "end_user_freedom_advocates: excluded (organized/constrained) â would object but has no standing"
+    ],
+    "logic_rationale": "Extractiveness is 0.55: the arrangement produces genuine coordination while transferring the value of GPL labor to vendors who do not reciprocate, and withdrawing source availability from the people who use the resulting modules. Suppression is 0.45 rather than higher because the boundary mostly runs by voluntary compliance and because alternatives (permissive components, reimplementation, commercial licensing) exist, though at real cost. Theater is 0.30: the legal work is substantive, but a visible share of compliance activity is process-complete and functionally thin (notices, source offers for unchanged kernel trees, programs whose output is never audited). Accessibility collapse is 0.40 and resistance 0.55, reflecting that copyleft advocates actively contest the boundary while practical alternatives remain. The temporal series share one time grid across all three metrics: extractiveness rises as embedded and mobile deployment matured, theater falls as compliance became real work rather than rhetoric, and enforcement capacity rose then plateaued as the compliance industry professionalized. Claim and metrics are authored independently; the engine's per-seat computation, not this claim, adjudicates the type.",
+    "directionality_logic": "Proprietary module vendors and embedded device manufacturers are the beneficiaries of the boundary: they take GPL code in and publish little back, and their exit is comparatively mobile (they could relicense or reimplement). GPL component authors are targets of the arrangement even though they are not its administrators: their work is aggregated away without reciprocity, and their exit is constrained by adoption economics. Proprietary module users are the most trapped targets: they bear the loss of source for the software on their devices and cannot practically exit the device ecosystem. The FSF sits as agenda setter with a mixed position: it sets the terms but its own goal is defeated by the boundary's operation, which is why the steward seat should not compute as a pure beneficiary.",
+    "perspectival_gap": "From the vendor seat the boundary is straightforward coordination: a clear rule that lets teams combine components without open-ending their product. From the commons-authors seat the same structure is extraction: their code is used, their license's reciprocity does not travel with it, and the only enforcement lever is modification they do not control. From the user seat the constraint is close to pure loss of source availability with no compensating participation. The engine computes these divergences from the structural data; the authored claim does not settle them.",
+    "mandatrophy_analysis": "The founding problem was uncertainty about when combining components creates a derivative work. This reading holds that the aggregation boundary resolves it, which would make the propagation machinery largely vestigial for linked deployments. The FSF's continuing enforcement and interpretive activity testifies that the mandate is not considered dead by its steward, while vendor practice treats the boundary as settled. The contested status is thus honest rather than a declaration of mandatrophy: the apparatus persists and is actively maintained, but its propagation function does not reach the deployments where most GPL code now runs.",
+    "kernel_context": "Kernel gpl_derivative_work_trigger; this story instantiates narrow_linking_permissive_reading. Sibling readings: broad_copyleft_reading (linking creates a derivative work, triggering source disclosure) and interface_boundary_reading (clean API boundaries are non-derivative aggregation even under tight coupling). This reading locates the trigger in modification of GPL code rather than in combination; it shares the kernel text with its siblings but not their derivative-work premise."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_divergence_location",
+      "question": "This constraint is one reading (narrow_linking_permissive_reading) of kernel gpl_derivative_work_trigger; where exactly do the readings diverge structurally?",
+      "resolution_mechanism": "Structured comparison against siblings broad_copyleft_reading and interface_boundary_reading: is the disagreement in the statutory scope of derivative work, in the normative goal of copyleft, or in the factual question of how tightly linked modules interact?",
+      "impact": "If the divergence is statutory scope, the kernel is legal-interpretive and resolvable by evidence about coupling and statutory meaning; if normative, the readings are preference positions that facts cannot settle and the classification should reflect a values split rather than an empirical one.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Where the three readings of the GPL derivative-work kernel actually diverge"
+    },
+    {
+      "id": "aggregation_boundary_stability",
+      "question": "Does the aggregation boundary survive plugin architectures, loadable kernel modules, containers, and service delivery?",
+      "resolution_mechanism": "Technical analysis of inter-module coupling at each boundary type, combined with the court record on derivative-work scope in software.",
+      "impact": "If the boundary is unstable under tight coupling, the wall is porous and the measured extractiveness of the arrangement should rise; if stable, the reading's coordination claim is stronger.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether mere aggregation remains a coherent boundary under modern coupling"
+    },
+    {
+      "id": "source_loss_quantification",
+      "question": "How much source availability do users actually lose under the narrow reading?",
+      "resolution_mechanism": "Audit of shipped devices: what fraction of running code has corresponding source available, and how much of the missing fraction is the proprietary modules users most depend on.",
+      "impact": "If the proprietary portion is small or peripheral, the user-facing harm is small and the arrangement is closer to rope at that seat; if large, the payer classification dominates.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Measuring the source-availability gap borne by users of proprietary modules"
+    },
+    {
+      "id": "enforcement_asymmetry",
+      "question": "Is the boundary enforced symmetrically across vendors, or mainly against small actors?",
+      "resolution_mechanism": "Survey of compliance actions, settlements, and termination notices by size of target, plus comparison with the resources of the license steward.",
+      "impact": "If enforcement concentrates on the powerless, the arrangement is snare-like at those seats regardless of the claimed coordination function; if symmetric, the tangled-rope reading holds across seats.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the boundary's enforcement falls evenly or on the weakest parties"
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "gpl_derivative_work_trigger__broad_copyleft_reading",
+      "gpl_derivative_work_trigger__interface_boundary_reading"
+    ],
+    "dual_formulation_note": "The kernel gpl_derivative_work_trigger decomposes into three readings: broad_copyleft (linking creates a derivative work), interface_boundary (clean API boundaries are non-derivative even under tight coupling), and narrow_linking_permissive (linking is aggregation; only modification triggers). Each is a separate constraint with its own epsilon, beneficiary/victim structure, and type; the family shares the kernel text but not the constraint."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "mere_aggregation_boundary",
+    "drift_state": {
+      "moment": "contemporary_embedded_and_service_era",
+      "direction": "repudiation_pressure",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "broad_copyleft_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "interface_boundary_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "linking_is_mere_aggregation",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "copyleft_trigger_requires_modification_of_gpl_code",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "source_availability_limited_to_gpl_components",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

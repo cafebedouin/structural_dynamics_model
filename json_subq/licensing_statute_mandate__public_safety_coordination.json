@@ -1,0 +1,321 @@
+{
+  "header": {
+    "constraint_id": "licensing_statute_mandate__public_safety_coordination",
+    "version": "1.0",
+    "generated_date": "2026-07-25",
+    "status": "ACTIVE",
+    "story_uid": "dc1621bc-51b9-48f8-a348-ea5ea9697021"
+  },
+  "base_properties": {
+    "extractiveness": 0.24,
+    "suppression": 0.38,
+    "theater_ratio": 0.25,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.3,
+    "claimed_type": "rope",
+    "human_readable": "Statutory Minimum-Competence Credential for Medical Practice",
+    "topic_domain": "labor_economics/regulatory_policy/public_administration",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "patients_and_consumers",
+      "licensed_physicians",
+      "credentialing_dependent_employers"
+    ],
+    "victims": [
+      "uncredentialed_practitioners"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "national_medical_licensing_authority",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "A statutory body of appointed practitioners and public members that sets the minimum competence standard, verifies training, administers examinations, investigates complaints, and can suspend or revoke the right to practice. It collects licensing fees and defends its standard as the mechanism by which a patient can trust an unknown clinician. Its room to maneuver is bounded by the statute that created it and by the profession it regulates."
+    },
+    {
+      "name": "patients_and_consumers",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "People seeking care who cannot directly observe a clinician's competence. The credential is the assurance they rely on, whether or not they can evaluate what it certifies. They may choose among licensed providers and complain to the board, but for covered services they have no lawful alternative to a licensed provider."
+    },
+    {
+      "name": "licensed_physicians",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Hold the credential and the legal right to practice. They receive the trust it confers and the market position that comes with it, and they pay fees, continuing-education costs, and the discipline of board oversight. Leaving the credential means leaving the profession as legally defined; few have a way to practice outside it."
+    },
+    {
+      "name": "uncredentialed_practitioners",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Would practice but cannot meet the statutory threshold, or practice without authorization. The class is heterogeneous: some are genuinely unsafe, which is the harm the statute prevents; others are competent but lack the credential, the training slot, or the examination pass, and bear the exclusion without the assurance being better for it. They face injunction, fines, and loss of livelihood if they continue."
+    },
+    {
+      "name": "credentialing_dependent_employers",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Hospitals, clinics, and payers that cannot themselves assess every clinician and rely on the license as a screening and liability standard. They benefit from a shared, state-backed threshold, and their own accreditation, insurance, and exposure keep them hiring within it."
+    },
+    {
+      "name": "consumer_advocacy_and_policy_researchers",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Economists, patient-safety researchers, and consumer advocates who study whether the credential improves outcomes, what the entry restriction costs, and who bears those costs. They take testimony and publish evidence; they neither set the standard nor bear its direct costs."
+    },
+    {
+      "name": "underserved_patients",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Live where licensed clinicians are scarce and the uniform threshold limits who may serve them. They have a stake in a calibrated scope of practice that permits more providers, but they hold no seat on the board and their interest is voiced only indirectly by advocates."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Provides a shared, verifiable minimum competence standard where patients cannot assess a practitioner's skill directly: training is verified, an examination is administered, and a complaint process exists, so that strangers can transact care on trust rather than on personal inspection.",
+    "transfer_function": "Moves the cost of assurance (training years, examination fees, continuing education, board supervision) onto practitioners, and moves the legal right to practice from anyone who can find customers to those who hold the credential. In exchange it transfers a competence guarantee to patients, employers, and courts, which can rely on the license as a screening standard.",
+    "absent_voices": "Uncredentialed practitioners, including competent people who could not obtain a training slot or pass the examination, have no seat on the board that sets the standard. So do patients in underserved areas, who bear the access cost of a uniform threshold. They would argue that the standard's costs are concentrated on them while its assurance is delivered to credential holders and their employers.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the statutory credential vanished overnight, hospitals, insurers, and courts would have to reconstruct assurance through privileging, certification, liability, and reputation, and patients would fall back on institutional brands rather than individual credentials. The competence problem would not disappear; the machinery addressing it would. Access for excluded practitioners would open immediately, and some of the harm the statute prevents would likely follow.",
+    "founding_problem": "Medical practice open to anyone in the nineteenth century, with no reliable way for a patient to distinguish a trained clinician from an untrained one, and substantial preventable harm from unskilled treatment.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Patient-safety research and adverse-event data, produced outside the licensed profession's boards, corroborate that practitioner competence varies and is hard for laypeople to observe. Economists studying licensing corroborate the founding problem's persistence but dispute whether the statutory credential is the remedy that addresses it rather than an entry restriction; no beneficiary-independent evidence establishes that the current threshold, rather than a less restrictive alternative, is what reduces harm."
+  },
+  "interval": {
+    "start": 1900,
+    "end": 2020
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1900,
+      "value": 0.14
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1920,
+      "value": 0.17
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1940,
+      "value": 0.19
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1960,
+      "value": 0.21
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1980,
+      "value": 0.22
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2000,
+      "value": 0.23
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2020,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1900,
+      "value": 0.08
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1920,
+      "value": 0.1
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1940,
+      "value": 0.13
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1960,
+      "value": 0.16
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1980,
+      "value": 0.19
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2000,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2020,
+      "value": 0.25
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1900,
+      "value": 0.12
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1920,
+      "value": 0.19
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1940,
+      "value": 0.26
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1960,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1980,
+      "value": 0.33
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2000,
+      "value": 0.36
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2020,
+      "value": 0.38
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_function_location",
+      "question": "Is the statutory credential's operative function the competence assurance it claims, or the supply restriction it also produces?",
+      "resolution_mechanism": "Cross-jurisdiction comparison of scope-of-practice stringency against measured outcomes; decomposition of the practitioner wage premium into competence signal versus entry restriction; natural experiments where a credential was removed or relaxed.",
+      "impact": "If the assurance effect dominates, this reading's rope classification holds and extractiveness is mostly coordination cost. If the restriction dominates, extractiveness rises materially for the excluded class and the constraint reads as tangled_rope or snare.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Where the kernel's function actually lies."
+    },
+    {
+      "id": "harm_reduction_attribution",
+      "question": "Does the statutory threshold reduce consumer harm relative to available alternatives such as institutional privileging, certification, and liability?",
+      "resolution_mechanism": "Difference-in-differences across jurisdictions that changed licensing stringency; comparison with professions relying on certification rather than licensure; adverse-event rates before and after scope changes.",
+      "impact": "If the credential adds no harm reduction over less restrictive alternatives, the coordination function is weaker than the reading claims and the suppression is harder to justify. If it does add harm reduction, the excluded class's cost is the price of a real good.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the credential, rather than alternatives, produces the safety gain."
+    },
+    {
+      "id": "competence_bar_validity",
+      "question": "Does the examination and training requirement measure competence, or preparation resources?",
+      "resolution_mechanism": "Analysis of examination pass rates against training expenditure; outcomes of practitioners from under-resourced programs; predictive validity of the examination for later adverse events.",
+      "impact": "If the bar mostly tracks resources, the excluded class is sorted by prior access rather than by competence, extractiveness rises for them, and the graduated-access structure appears inside this reading's own mechanism.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether the bar tracks competence or resources."
+    },
+    {
+      "id": "continuing_education_function",
+      "question": "How much of the continuing-education requirement maintains competence and how much is ritual?",
+      "resolution_mechanism": "Evaluation of continuing-education formats against measured practice change and patient outcomes; comparison with jurisdictions that removed mandatory hours.",
+      "impact": "If most continuing education is ritual, theater_ratio is understated and the arrangement's maintenance looks more inertial than assuring.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether continuing education is functional or ritual."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "A national statute reserves the practice of medicine to holders of a state-issued credential, administered by a licensing authority that verifies training, examines candidates, and disciplines holders. The arrangement's stated function is a minimum competence floor: because a patient cannot inspect a clinician's skill, the credential stands in for that inspection, and the state backs it with the force of law. This story instantiates the public-safety reading of the credential mandate. Patients are the beneficiaries of the assurance; the class excluded by the bar bears its cost; the licensing authority administers it; employers and courts rely on it. The claimed type is rope and the metrics are authored independently of that claim.",
+    "key_agents": [
+      "national_medical_licensing_authority: agenda setter (institutional/constrained) â administers the standard",
+      "patients_and_consumers: primary beneficiary (organized/constrained) â receives the assurance",
+      "licensed_physicians: beneficiary and payer (powerful/constrained) â collects the trust signal, pays compliance costs",
+      "uncredentialed_practitioners: primary target (moderate/constrained) â bears the exclusion",
+      "credentialing_dependent_employers: beneficiary (institutional/constrained) â relies on the shared screening standard",
+      "consumer_advocacy_and_policy_researchers: analytical observer (analytical/analytical)",
+      "underserved_patients: excluded (powerless/constrained) â would object but is not in the room"
+    ],
+    "logic_rationale": "Extractiveness (0.24) is moderate-low: the transfer is real (fees, examination costs, continuing education, and the entry restriction) but most of what practitioners spend is the cost of acquiring competence rather than a payment to a beneficiary. Suppression (0.38) is moderate: unlicensed practice is legally barred and consumers have no lawful alternative for covered services, yet compliance is largely voluntary because the credential is valuable. Theater (0.25) is low-moderate: continuing education and renewal are partly ritual and board discipline is slow and uneven, but the examination and complaint process do real work. Accessibility collapse (0.45) and resistance (0.30) reflect that alternatives exist at the margins (other providers, other jurisdictions, institutional privileging) but not within the licensed service. The temporal series run on one shared grid of seven points from 1900 to 2020 and end at the authored base values; the rising suppression series records the growth of enforcement capacity, not a change in the statute's purpose.",
+    "directionality_logic": "Patients, licensed physicians, and employers benefit from the assurance and sit near the beneficiary end (low d). The licensing authority administers the constraint and is neither a target nor a collector of its extraction; its d sits near the middle. Uncredentialed practitioners bear the exclusion and sit near the target end (high d): they lose the right to practice and face penalties, with constrained exit because the only lawful route back is the credential itself. Underserved patients are excluded from the standard-setting conversation but are not direct targets.",
+    "perspectival_gap": "From the board's seat the arrangement is coordination: a shared standard that lets strangers trust a clinician. From the excluded practitioner's seat the same arrangement is a state-backed entry barrier whose justification is evaluated on someone else's competence. From the patient's seat it is an assurance they cannot verify and must take on faith. The engine computes these seats separately from the structural data.",
+    "mandatrophy_analysis": "The founding problem is live: laypeople still cannot assess competence directly. The classification question is whether the standard answers that problem proportionally. Reading the arrangement as rope keeps a genuine assurance function from being mislabeled as pure extraction; the moderate suppression and the real excluded class keep it from being mislabeled as pure coordination. The mandate has not outlived its function, so no mandatrophy declaration is warranted.",
+    "kernel_context": "One reading of the licensing_statute_mandate kernel: public_safety_coordination. This reading locates the statute's function in a minimum competence standard that protects consumers. Sibling readings locate it elsewhere: rent_seeking_suppression reads the same statute as supply restriction generating incumbent rents, and graduated_access_filter reads it as tiered access sorted by class and prior resources. The readings share the kernel (the statutory credential requirement) and differ on its operative function."
+  },
+  "boltzmann": {
+    "coordination_type": "identity_coordination"
+  },
+  "network": {
+    "affects_constraints": [
+      "licensing_statute_mandate__rent_seeking_suppression",
+      "licensing_statute_mandate__graduated_access_filter"
+    ],
+    "dual_formulation_note": "Kernel family: licensing_statute_mandate. This story is the public_safety_coordination reading. It shares the kernel (the statutory credential requirement) with rent_seeking_suppression and graduated_access_filter; each reading instantiates a separate constraint with its own extractiveness, beneficiaries, and victims, and none is a measurement setting of another."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "expertise",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "rent_seeking_suppression",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "graduated_access_filter",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "minimum_competence_protects_consumers",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "credential_remedies_consumer_information_asymmetry",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

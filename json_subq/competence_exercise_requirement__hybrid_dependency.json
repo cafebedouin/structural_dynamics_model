@@ -1,0 +1,337 @@
+{
+  "header": {
+    "constraint_id": "competence_exercise_requirement__hybrid_dependency",
+    "version": "1.0",
+    "generated_date": "2026-07-25",
+    "status": "ACTIVE",
+    "story_uid": "4a2327f6-02ae-42d0-8eba-caf9cad7d7fa"
+  },
+  "base_properties": {
+    "extractiveness": 0.54,
+    "suppression": 0.55,
+    "theater_ratio": 0.41,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.38,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Competence Exercise Requirement (Hybrid Simulation and Real-World Anchoring)",
+    "topic_domain": "safety/organizational_learning",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "air_operators",
+      "simulator_training_providers",
+      "insurance_underwriters",
+      "flying_public"
+    ],
+    "victims": [
+      "line_pilots",
+      "cabin_crew"
+    ]
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.45
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.51
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.54
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.25
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.29
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.33
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.37
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.41
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.49
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.51
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.53
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.55
+    }
+  ],
+  "stakeholders": [
+    {
+      "name": "civil_aviation_regulator",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Writes and enforces the training, checking and recency rules that define what counts as an exercised crew member, approves each operator's training program, and can ground a certificate holder. It answers to investigations and political pressure after an accident, depends on operator data to know whether the rules work, and is not itself subject to the checks it mandates."
+    },
+    {
+      "name": "air_operators",
+      "role": "beneficiary",
+      "secondary_role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Build the training programs inside the regulator's envelope, pay for simulator sessions and instructor hours, and collect the resulting safety record, insurance terms and legal defensibility. They hold the certificate that crew competence underwrites, and they can shift work to cheaper providers or cheaper modalities within the approved envelope. Their exposure after a crew failure is reputational and financial; the crew's exposure is personal."
+    },
+    {
+      "name": "line_pilots",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Subject to recurrent training, checking events and proficiency standards for as long as they hold a certificate. Preparation is routinely off-duty; a failed check can remove them from the line, cost seniority, or end the career, and the same event is sometimes used as a disciplinary instrument. They also genuinely gain competence and employability from the system, and leaving it means giving up a career they spent years entering."
+    },
+    {
+      "name": "cabin_crew",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Recurrent emergency-procedure training, door drills and annual checks, with almost no real-world anchoring available: actual evacuations are rare and cannot be scheduled. They carry the same jeopardy as flight crew at a smaller economic scale, and the real exercise they get comes from routine flights that rarely test the skills being certified."
+    },
+    {
+      "name": "simulator_training_providers",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Sell simulator time, courseware and instructor labor to operators and to individual crew members. Revenue rises with every mandated recurrent event and with every increase in required fidelity, so they have an interest in the requirement being broad and simulation-heavy. They do not bear the consequences of a crew that was trained but not exercised."
+    },
+    {
+      "name": "insurance_underwriters",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Price hull and liability risk using the documented training record as evidence. They neither run the training nor sit in the checking event, but a verifiable exercise record lowers the risk they underwrite, and they can demand standards above the regulatory minimum."
+    },
+    {
+      "name": "accident_investigators",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Reconstruct what a crew could and could not do from the wreckage, the recorders and the training file. They establish after the fact whether the exercise regime had actually exercised anything, and their reports are the main channel by which the gap between certified and competent becomes visible to everyone else."
+    },
+    {
+      "name": "flying_public",
+      "role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Rides the outcome. They cannot see the training file, cannot distinguish a crew that was exercised from one that was merely certified, and must fly if they want to go anywhere. They carry the tail risk that the regime missed something, and they are not in the room when training budgets are set."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Establishes a shared, portable answer to the question of whether a person can still do the job, so that a certificate means the same thing across operators, routes and borders. Without it, every operator and every passenger would have to solve the trust problem from scratch, with no way to compare one crew's assurance against another's.",
+    "transfer_function": "Moves crew time, attention and career risk into a certified competence record; moves the assurance and legal defensibility of that record to operators and insurers; moves training spend to simulator and courseware providers. The anchored portion moves real operational exposure out of the line and into the training system as evidence.",
+    "absent_voices": "Cabin crew, the flying public, and pilots on probation have no seat where training budgets and checking policy are set. The public would ask whether the crew that flies them was exercised or merely certified; probationary crew cannot say that the check that evaluates them also selects and disciplines them without ending their careers. The voices with the most at stake are the least positioned to speak.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the exercise requirement vanished overnight, operators would keep some training because insurers and liability demand it, but the common standard that makes a certificate portable would dissolve within a few years. Each operator, insurer and regulator would rebuild its own assurance regime, and the next few accidents would drive a stricter and less negotiable one. The rearrangement is not benign: the hybrid regime is what keeps the real-world anchor attached to the simulation foundation.",
+    "founding_problem": "Once flight became routine, experience stopped being evidence: a pilot could hold thousands of hours and never have handled the failure modes that kill people. Early certification could not distinguish hours flown from competence retained, and multi-crew, high-altitude, highly automated aircraft made the gap between the two harder to see from the cockpit.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Accident investigators corroborate the problem from outside the benefiting parties, in the seat where the evidence is not controlled by the arrangement: the turboprop stall accident that exposed manual-handling and fatigue gaps, the oceanic high-altitude upset that exposed automation dependency and unreliable-air-data handling, and the recent flight-control failures that exposed training assumptions about what crews would recognize. Regulators and manufacturers also attest it, but they are parties to the arrangement's authority; the investigators are the corroboration that does not depend on the arrangement being right."
+  },
+  "gain_flow": "air_operators",
+  "fixing_cost": "prohibitive",
+  "commentary": {
+    "narrative_context": "A commercial crew's licence is valid only while it is periodically exercised: recurrent simulator sessions, checking events, line checks and audits, and, in shrinking quantity, actual aircraft time. This story is the hybrid_dependency reading of that kernel. It holds that simulation is necessary but insufficient, that a purely simulated regime produces a fragile equilibrium, that a purely real-world regime is ethically and practically impossible, and that line operations, non-jeopardy audits and aircraft time are what bridge the gap. The constraint is not one rule but an institutional arrangement binding crews, operators, regulators, training providers and insurers. The claim and the metrics are authored independently: the arrangement is presented by its administrators as a coordination standard, while the authored metrics describe a structure that both coordinates and extracts. The engine measures that divergence; neither number has been tuned to the other.",
+    "key_agents": [
+      "civil_aviation_regulator: agenda setter (institutional/mobile) - defines what counts as exercise and enforces it",
+      "air_operators: beneficiary and co-administrator (institutional/mobile) - collects the assurance, holds the training budget",
+      "line_pilots: primary target (moderate/constrained) - bears checking jeopardy and unpaid preparation, gains real competence",
+      "cabin_crew: target (moderate/constrained) - nearly no real-world anchor is available to them at all",
+      "simulator_training_providers: beneficiary (organized/mobile) - captures the training spend",
+      "insurance_underwriters: beneficiary (organized/mobile) - prices the documented record",
+      "accident_investigators: analytical observer (institutional/analytical) - establishes after the fact whether exercise occurred",
+      "flying_public: diffuse beneficiary (powerless/constrained) - carries the tail risk, not in the room"
+    ],
+    "logic_rationale": "Extraction is authored at 0.54 rather than higher because much of what the requirement takes from crews is converted into a good they also hold: actual competence. It is authored at 0.54 rather than lower because the conversion is asymmetric - the operator and the insurer capture the assurance, the crew bears the jeopardy, and preparation time is routinely unpaid. Suppression at 0.55 reflects that the checking event holds a career, not a preference, and that medical and proficiency certification extend the surveillance beyond the training event itself. Theater at 0.41 reflects a mixed picture: simulator fidelity is real, but a large share of recurrent activity is module completion and check-the-box compliance, and the anchored portion is thin and thinning. Accessibility collapse at 0.45 and resistance at 0.38 reflect a profession with real alternatives - other carriers, other countries, other careers - that are costly rather than blocked, and with organized but not existential dissent. The temporal series runs on one shared six-point grid across all three metrics, each unit one year, so no metric is sampled where another is not. The rising extractiveness with a flatter rise in suppression models a regime whose burden grows through data surveillance and unpaid preparation rather than through new coercion. Gain flow is attributed to the operators rather than to the training providers because the assurance, not the spend, is what the extraction ultimately produces; provider revenue is a secondary circulation of the same transfer. Fixing cost is prohibitive: renegotiating the standard means coordinating regulators, insurers, operators and unions across jurisdictions, and the parties who would gain from the cheaper simulation-dominant regime are not the parties who bear the cost of change.",
+    "perspectival_gap": "From the regulator's seat this is a coordination standard that makes certificates comparable and that it administers at arm's length. From the operator's seat it is a compliance and liability system whose costs are partly absorbed and whose assurance is wholly collected. From the pilot's seat the same event is an evaluation with career consequences, delivered by an instructor who may also be a colleague, on material the pilot may have studied unpaid. From the training provider's seat it is a revenue stream. From the public's seat it is invisible until it fails. The engine computes these per-seat differences from the declared power, exit options and roles; this commentary does not classify them.",
+    "directionality_logic": "Declared beneficiaries - air_operators, simulator_training_providers, insurance_underwriters, flying_public - sit toward the beneficiary end: the arrangement's assurance flows to them, and each can exit or reshape its relation to it. Declared victims - line_pilots, cabin_crew - sit toward the target end: they bear the checking jeopardy, the unpaid preparation, and a constrained exit in which leaving means abandoning a career. No directionality_override is authored. The override key is a power atom, and this story contains institutional agents with opposed relationships - an operator that collects and a regulator that administers - which one atom-keyed value could not distinguish; an override would fix one seat by breaking another. The regulator and the investigators are agenda setters and observers rather than beneficiaries or targets, and their directionality is left to the engine's structural derivation and fallback.",
+    "mandatrophy_analysis": "The pairing of a live founding problem with a world_rearranges verdict means no mandatrophy flag: the problem the arrangement was built for is still present, and the world would reorganize if the arrangement vanished. The risk in this domain is the inverse of mandatrophy - not a dead mandate maintained by inertia, but a live mandate whose real-world half is being quietly starved while the simulation half expands. That would surface as rising theater_ratio with flat or rising extractiveness, which is exactly what the temporal series records. The classification also prevents the opposite mislabel: reading the whole arrangement as pure extraction would erase the genuine coordination it performs, since a certificate that did not mean anything would have collapsed long ago.",
+    "kernel_context": "This constraint is the hybrid_dependency reading of the competence_exercise_requirement kernel. The kernel is the standing commitment that a professional's competence must be periodically exercised to remain valid. The sibling readings are simulation_as_adequate_exercise (high-fidelity simulation with debriefing constitutes adequate exercise) and catastrophe_as_necessary_anchor (only real catastrophic or near-miss events supply the irreducible exercise). This reading holds the middle position: simulation is necessary but insufficient; competence requires both the simulation foundation and periodic real-world anchoring through line operations, non-jeopardy audits and actual aircraft time."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where do the three readings of the competence exercise kernel actually diverge - in the arrangement's extraction profile, in its beneficiary and victim sets, or only in what each reading takes to be the necessary exercise mechanism?",
+      "resolution_mechanism": "Compare the sibling stories' authored structural data seat by seat. If the divergence is confined to a single metric, the readings are one constraint seen from different seats; if it appears in the beneficiary or victim sets, or in the grounding type of the axioms, they are structurally distinct constraints and the family decomposition is correct.",
+      "impact": "If simulation_as_adequate_exercise is the true reading, the real-world anchoring is ritual and the extraction it justifies is unsupported. If catastrophe_as_necessary_anchor is the true reading, planned anchoring is insufficient and the hybrid regime is a comfort rather than an exercise. In either case this story's claimed type would be wrong in a different direction.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer-axis ambiguity: this is one reading of a contested kernel and the location of the disagreement is not settled by the data."
+    },
+    {
+      "id": "real_world_anchor_dose",
+      "question": "What dose of real-world anchoring is required to maintain competence, and does the current regime reach it?",
+      "resolution_mechanism": "Correlate proficiency and flight-data exceedance rates with line-check and audit exposure across operators; then read the accident record for cases where a certified crew's competence did not survive contact with a real event.",
+      "impact": "If the required dose is very low, the hybrid regime is a fig leaf over a simulation-dominant regime and the theater ratio should be read higher than authored. If it is high, the squeeze on aircraft time is a direct competence risk rather than a cost story, and the extraction is more justified than authored.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the anchored half of the hybrid regime is at a sufficient dose."
+    },
+    {
+      "id": "jeopardy_versus_learning",
+      "question": "Is the checking event a learning exercise or a selection and disciplinary instrument?",
+      "resolution_mechanism": "Test whether check failures predict subsequent line performance, and whether the same event feeds termination decisions. Track post-failure trajectories of the crews involved.",
+      "impact": "If the event is primarily selection, the suppression is extraction rather than competence assurance, and the arrangement is closer to pure extraction at the crew seat than the authored claim allows.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Dual use of one event as both exercise and gate."
+    },
+    {
+      "id": "simulation_transfer",
+      "question": "Does high-fidelity simulation transfer to the unexpected events that actually cause accidents?",
+      "resolution_mechanism": "Transfer studies plus the accident record, sorting events by whether the crew had simulator exposure to the failure mode or none at all.",
+      "impact": "This is the question that separates the three readings. Strong transfer supports simulation_as_adequate_exercise; weak transfer for unexpected events supports this reading or the catastrophe reading, depending on whether planned anchoring catches what simulation misses.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "The transfer question that separates the readings."
+    },
+    {
+      "id": "anchor_atrophy",
+      "question": "Is real aircraft time for training being squeezed by economic pressure, and does that shift the constraint toward theater?",
+      "resolution_mechanism": "Track training hours flown in the aircraft against simulator hours over the interval, and the share of checking events conducted in the aircraft rather than in the box.",
+      "impact": "If the anchored portion is shrinking, this reading's own premise is being undermined by the arrangement it describes, and the constraint drifts toward the simulation-dominant reading without anyone having decided that it should.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the real-world anchor is eroding under cost pressure."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "identity_coordination"
+  },
+  "network": {
+    "affects_constraints": [
+      "simulation_as_adequate_exercise",
+      "catastrophe_as_necessary_anchor"
+    ],
+    "dual_formulation_note": "Constraint family: competence_exercise_requirement decomposes into three readings of one kernel. This story instantiates hybrid_dependency; the siblings are simulation_as_adequate_exercise and catastrophe_as_necessary_anchor. The readings share a referent - the standing competence-exercise regime - and differ in what they take to be its necessary exercise mechanism, so their epsilon values are reading-indexed over the same arrangement rather than each measuring a different arrangement."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "expertise",
+    "interpretation_layer_present": true,
+    "reference_frame": "layered_simulation_and_line_anchoring",
+    "drift_state": {
+      "moment": "contemporary_automation_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "simulation_as_adequate_exercise",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "catastrophe_as_necessary_anchor",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "simulation_necessary_but_insufficient",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "planned_real_world_anchoring_substitutes_for_catastrophe",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

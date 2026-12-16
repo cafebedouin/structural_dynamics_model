@@ -1,0 +1,373 @@
+{
+  "header": {
+    "constraint_id": "catastrophe_avoidance_retention__catastrophe_as_necessary_selector",
+    "version": "1.0",
+    "generated_date": "2026-08-05",
+    "status": "ACTIVE",
+    "story_uid": "8584ecd1-abd1-409a-bdf6-0138d056c5a6"
+  },
+  "base_properties": {
+    "extractiveness": 0.72,
+    "suppression": 0.62,
+    "theater_ratio": 0.64,
+    "accessibility_collapse": 0.55,
+    "resistance": 0.48,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Catastrophe-Driven Competence Retention in High-Hazard Industry",
+    "topic_domain": "safety engineering / organizational learning / high-reliability systems",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "incumbent_hazard_operators",
+      "post_accident_regulatory_authorities",
+      "simulation_and_drill_vendors"
+    ],
+    "victims": [
+      "frontline_hazard_workers",
+      "host_communities",
+      "exposed_public"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "incumbent_hazard_operators",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Runs the hazardous facilities and writes the safety case that regulators accept. Justifies the pace of investment by the absence of accidents and by the cost of unproven prevention, and keeps the savings of deferral until an event forces spending, at which point liability, investigation, and remediation land on the firm. Cannot exit the hazard: the assets are long-lived and the workforce is trained to them."
+    },
+    {
+      "name": "post_accident_regulatory_authorities",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Administers the rules governing the industry. Its authority, budget, and standing expand after a catastrophe and contract across long accident-free periods, so the events that harm others are the events that renew its mandate. Is bound to the industry it oversees, and bears public blame when the next event happens on its watch."
+    },
+    {
+      "name": "simulation_and_drill_vendors",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Sells simulators, drill programs, training curricula, and assurance software that demonstrate peacetime competence. Revenue rises with the industry's need to show that competence is being maintained without accidents. Can move to another regulated sector if this one stops buying."
+    },
+    {
+      "name": "frontline_hazard_workers",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Operates and maintains the equipment closest to the hazard. Holds the least authority to stop production, takes the largest mortality risk, and is the first to notice the weak signals that get discounted upstream. Can quit, but the skills are industry-specific and the next employer carries the same hazard."
+    },
+    {
+      "name": "host_communities",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Lives near the facility and absorbs the consequences of a release: displacement, contamination, bereavement, and a generation of compensation disputes. Has no exit from the geography or the exposure and little voice in operating decisions. The catastrophe is not an event they can hedge."
+    },
+    {
+      "name": "exposed_public",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "regional",
+      "situation": "Is downstream of the hazard by accident of location or travel. Gets no share of the production, carries the tail risk, and learns of it after the fact. Exit is possible in principle and meaningless in the short run."
+    },
+    {
+      "name": "accident_investigators",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Reconstructs what happened, assigns causes, and recommends changes. Reads the system from outside the cost flow: they neither operate the hazard nor absorb it. Their recommendations enter the standards process unevenly and are frequently narrowed before adoption."
+    },
+    {
+      "name": "near_miss_learning_researchers",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Study weak signals, precursor events, and resilience practices, and argue that competence can be maintained without a catastrophe to teach it. Funded below the level of drill and assurance programs and rarely seated where the safety case is accepted. Their alternative is live in the literature and absent from the agenda."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Converts rare, expensive failures into shared industry knowledge and enforces the result: investigation establishes cause, regulators encode it into standards, insurers price it, and operators across the sector adopt the practice. The same machinery allocates liability and the authority to demand changes.",
+    "transfer_function": "Moves catastrophic loss from the parties present when hazard materializes (frontline workers, host communities, the exposed public) into industry practice and into the mandates, budgets, and premiums of the institutions that process accidents. The deferral savings move the other way, to operators who do not invest until forced.",
+    "absent_voices": "Near-miss and resilience researchers, and the workers' representatives who press for pre-event controls, would say the selector is not the catastrophe but the interpretation of weak signals, and that reliance on catastrophe is a choice rather than a necessity. They are excluded from the table where the safety case is accepted, and funded below the drill and assurance programs that occupy it.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the selector vanished overnight, the institutional scaffolding built around it would immediately reorganize: mandatory investigation, liability allocation, insurance pricing, standards revision, and the assurance industry have no other agreed source of safety knowledge and no other agreed basis for regulation. That the world would reorganize does not mean it would become more dangerous; that is precisely what the readings dispute.",
+    "founding_problem": "Complex hazardous systems fail rarely but catastrophically; before the arrangement, a single failure's lessons died with the operator, and each industry paid the full price to rediscover the same hazard.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Operators and post-accident regulators attest the problem is still live and cite each catastrophe as proof. External corroboration is mixed and does not come from the beneficiary set: independent safety scientists document long accident-free periods in aviation and parts of process industry after reporting systems were built, which is evidence against necessity, while investigations repeatedly find that known precursors were not acted on, which is evidence for it. No party outside the beneficiary set attests that catastrophe is necessary."
+  },
+  "interval": {
+    "start": 0,
+    "end": 40
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.45
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 5,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.6
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.68
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.82
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 25,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.58
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 35,
+      "value": 0.66
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.72
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 5,
+      "value": 0.34
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.46
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.58
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 25,
+      "value": 0.36
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.48
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 35,
+      "value": 0.58
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.64
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 5,
+      "value": 0.46
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.53
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 15,
+      "value": 0.6
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 25,
+      "value": 0.44
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.51
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 35,
+      "value": 0.57
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.62
+    }
+  ],
+  "commentary": {
+    "narrative_context": "High-hazard industry maintains the competence to avoid catastrophe through the catastrophes it survives. Accidents are investigated, causes assigned, standards revised, liability allocated, insurers repriced, and the resulting practice diffuses across the sector. Between events the apparatus continues: drills, assurance audits, safety cases, training. This reading holds that the peacetime apparatus does not maintain competence but the appearance of it, and that the actual selection pressure keeping the industry competent is the chaos, mortality salience, and organizational trauma of real loss. On this account long accident-free periods are not evidence of competence but of accumulating decay, and the sector is structurally vulnerable to the re-emergence of a hazard class it has stopped remembering.",
+    "key_agents": [
+      "incumbent_hazard_operators: agenda-setter and deferral beneficiary (institutional/constrained) - runs the hazard and keeps the savings of running until forced",
+      "post_accident_regulatory_authorities: agenda-setter and mandate beneficiary (institutional/constrained) - authority renews on the events that harm others",
+      "simulation_and_drill_vendors: beneficiary (organized/mobile) - sells the demonstration that peacetime competence is intact",
+      "frontline_hazard_workers: primary target (moderate/constrained) - bears the mortality risk and the least authority to stop",
+      "host_communities: target (powerless/trapped) - absorbs the event and cannot leave",
+      "exposed_public: target (powerless/trapped) - downstream tail risk",
+      "accident_investigators: analytical observer (analytical/analytical) - reconstructs cause from outside the cost flow",
+      "near_miss_learning_researchers: excluded voice (moderate/mobile) - argues competence can be maintained without catastrophe and is not seated at the table"
+    ],
+    "logic_rationale": "Metrics are authored as descriptively true of the arrangement, independent of the claimed type. Extractiveness is high (0.72): the arrangement's costs are catastrophic and land on parties who do not set the operating pace, while the savings from deferral accrue to the operators until an event forces spending. Suppression is 0.62: persistence depends on active maintenance (liability regimes, acceptance of assurance-based safety cases, funding asymmetry against weak-signal research, production pace) rather than on participant preference. Theater is 0.64: under this reading most peacetime safety activity demonstrates that competence is intact rather than testing it. Accessibility collapse is moderate (0.55): alternatives such as near-miss programs and high-realism simulation exist and are not institutionally reachable at scale. Resistance is 0.48: safety science actively disputes the necessity claim and workers' representatives press for pre-event controls. The measurement series spans two accident cycles on one shared nine-point grid (0, 5, 10, 15, 20, 25, 30, 35, 40). At t=20 the catastrophe itself is measured: extractiveness spikes (0.82), theater collapses (0.28) as functional response displaces demonstration, and suppression collapses (0.38) as discounted signals surface. The post-event reform window (t=25) shows lower extractiveness and theater; peacetime then rebuilds all three toward the interval end (0.72 / 0.64 / 0.62, matching the base properties). The oscillation is not noise: it is the extraction mechanism itself, since reform is purchased with lives and decays with memory.",
+    "directionality_logic": "The operator seat runs the arrangement and keeps the deferral savings, so its directionality sits near the beneficiary end even though it sets the agenda. The post-accident regulator also collects: its authority, budget, and standing expand on the events that harm others, which puts it on the beneficiary side with a constrained exit it cannot use. The simulation and drill vendors collect revenue from the demonstration that peacetime competence is being maintained: full beneficiary. Workers, host communities, and the exposed public bear the mortality and the loss with the least say: full target. Investigators read the structure from outside the cost flow (analytical). Near-miss researchers would contest the necessity claim but are not seated where the safety case is accepted: excluded, not coordinated.",
+    "perspectival_gap": "From the operator's seat this is a working learning system with an expensive but real discipline: the industry does change after events, and no one has demonstrated a cheaper way to make it change. From the community's seat the same arrangement is a license to accumulate hazard until someone else pays for it. The regulator's seat sees necessity where the worker's seat sees neglect. The engine computes each seat's classification from the structural data above; the divergence is the measurement, not an error.",
+    "mandatrophy_analysis": "The founding problem was converting a rare, expensive event into durable shared competence. Whether that problem is dead is the contested point: modern reporting systems, near-miss programs, and simulation have produced long accident-free runs in aviation and parts of process industry, which suggests the problem is solved and the catastrophe-driven arrangement persists on inertia and rent. Under this reading it is not dead: peacetime competence is decay in disguise and the accident-free run is hazard accumulating. The classification prevents mislabeling in both directions: scoring the arrangement as pure coordination would hide that its cost is paid by parties who do not consent and cannot exit, while scoring it as pure extraction would hide the genuine knowledge-diffusion function that investigation and standards perform. The mandate question is left open in the omega set rather than settled by the metrics. The cost of fixing is authored prohibitive: what would have to be bought is a substitute for the selection pressure, and on this reading no expenditure buys it.",
+    "kernel_context": "Kernel catastrophe_avoidance_retention. This constraint instantiates the reading catastrophe_as_necessary_selector: real catastrophes are the only selection pressure that maintains competence. Sibling readings (other constraints, not this one): simulation_as_proxy_catastrophe, in which high-fidelity simulation is functionally equivalent to real events; hybrid_near_miss_learning, in which competence is maintained by distributed learning from near-misses, foreign incidents, and high-realism drills."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_commitment",
+      "question": "This constraint is one reading of the catastrophe_avoidance_retention kernel. Would a sibling reading change the constraint's structure?",
+      "resolution_mechanism": "Compare with the sibling constraints catastrophe_avoidance_retention__simulation_as_proxy_catastrophe and catastrophe_avoidance_retention__hybrid_near_miss_learning: the disagreement is located at the substitutability of the selection pressure, not at the existence of the learning machinery.",
+      "impact": "If simulation transfers the selector, the loss attributed to catastrophe-driven retention collapses toward the cost of the drills; if learning is distributed across near-misses and foreign incidents, the necessity claim fails and reliance on catastrophe is a choice sustained by the parties who collect the deferral savings.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "One reading of a contested kernel; the disputed element is whether catastrophe is substitutable as a selector."
+    },
+    {
+      "id": "selector_naturality",
+      "question": "Is catastrophe-driven selection an irreducible feature of learning under uncertainty, or a constructed arrangement maintained by the parties who collect the deferral savings?",
+      "resolution_mechanism": "Comparative case evidence: sectors that sustained competence across long accident-free periods after building independent reporting systems (commercial aviation, anesthesia) against sectors that changed mainly after disasters (offshore drilling after Macondo, chemical after Bhopal), with the confound that both kinds of sector also had disasters.",
+      "impact": "If irreducible, the arrangement is natural and the extraction is the price of knowledge; if constructed, its persistence is capture and the extraction is rent. The classification of the arrangement moves accordingly.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Natural selector versus constructed reliance on catastrophe."
+    },
+    {
+      "id": "simulation_transfer",
+      "question": "Do high-fidelity drills and simulators transfer the competence that this reading says only catastrophes can provide?",
+      "resolution_mechanism": "Transfer studies: simulator performance against performance in novel real events, skill-decay measurement across peacetime intervals, and comparison of industries with heavy simulation investment against their accident rates.",
+      "impact": "If transfer is real, this reading's core claim fails and the drill regime is the load-bearing one; if transfer is illusory, the peacetime decay claim is supported and the theater reading of the assurance industry is correct.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether simulation transfers the selector."
+    },
+    {
+      "id": "accident_record_selection_effects",
+      "question": "Does the accident record show that catastrophe is necessary, or only that catastrophes are what gets recorded?",
+      "resolution_mechanism": "Base-rate analysis of precursor and near-miss events preceding failures, process-safety indicator studies, and examination of industries whose weak-signal systems caught hazards before they materialized.",
+      "impact": "If the record is selected on the visible, the necessity claim is an artifact of memory and the arrangement's justification weakens; if precursors were genuinely unactionable without the event, the claim is supported.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Selection effects in the evidence for the selector."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "catastrophe_avoidance_retention__simulation_as_proxy_catastrophe",
+      "catastrophe_avoidance_retention__hybrid_near_miss_learning"
+    ],
+    "dual_formulation_note": "Constraint family for the catastrophe_avoidance_retention kernel: catastrophe_as_necessary_selector (this story), simulation_as_proxy_catastrophe, hybrid_near_miss_learning. The readings share a referent (the safety-learning arrangement) and differ in their loss because they locate competence in different sources: this reading assigns nearly all of it to real events, the simulation reading assigns it to drills, and the hybrid distributes it across near-misses, foreign incidents, and high-realism drills."
+  },
+  "cs_structure": {
+    "kernel_codification": "distributed",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "catastrophe_driven_selection_as_competence_source",
+    "drift_state": {
+      "moment": "contemporary_assurance_based_safety_regulation",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "simulation_as_proxy_catastrophe",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "hybrid_near_miss_learning",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "catastrophe_selection_is_non_substitutable",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "organizational_attention_requires_mortality_salience",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "gain_flow": "incumbent_hazard_operators",
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

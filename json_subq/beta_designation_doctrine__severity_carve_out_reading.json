@@ -1,0 +1,361 @@
+{
+  "header": {
+    "constraint_id": "beta_designation_doctrine__severity_carve_out_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "49212ec6-88c0-46b7-9a3b-9d4b420c050c"
+  },
+  "base_properties": {
+    "extractiveness": 0.55,
+    "suppression": 0.6,
+    "theater_ratio": 0.22,
+    "accessibility_collapse": 0.6,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Categorical Bar on Beta Designation in Critical Systems (Severity Carve-Out Reading)",
+    "topic_domain": "technology_law/software_liability/consumer_protection",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "patients_and_depositors",
+      "plaintiff_attorneys",
+      "product_liability_insurers"
+    ],
+    "victims": [
+      "software_vendors",
+      "critical_system_operators",
+      "open_source_maintainers"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "software_vendors",
+      "role": "payer",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Sell software into regulated domains. Once a system is classified as life-safety or financial, the beta label no longer reduces their exposure, so they must either invest in validation or carry the liability. They can leave a product line or a jurisdiction, but not the market, without losing revenue. They lobby for safe harbors, route disputes into arbitration clauses, and argue that liability without fault discourages innovation in exactly the domains where improvement matters most."
+    },
+    {
+      "name": "critical_system_operators",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Hospitals, banks, utilities, and transit agencies that run software on which other people's safety depends. They absorb slower deployment, vendor pass-through of validation costs, and are themselves named as defendants in the same suits. They cannot exit the function: a hospital cannot stop using its systems, so they take whatever assurance costs are passed to them and pass part of it onward to the people they serve."
+    },
+    {
+      "name": "open_source_maintainers",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Write and maintain code that ends up embedded in critical systems, usually without a legal department, indemnity, or insurance. The rule does not distinguish them from commercial vendors, and downstream users will not stop shipping their code. They have no practical way to obtain a warranty, and their only exit is to stop maintaining, which shifts the risk onto everyone still running the code."
+    },
+    {
+      "name": "patients_and_depositors",
+      "role": "beneficiary",
+      "secondary_role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Receive the safety premium and, if something fails, the compensation the rule promises. They cannot inspect the software, they do not draft the standards or the license terms, and they rarely appear in the proceedings that define what counts as a critical system. Their choice of provider is limited by need: a person does not shop for a different insulin pump ecosystem, and a depositor does not change banks over a terms-of-service clause."
+    },
+    {
+      "name": "plaintiff_attorneys",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Take cases on contingency and provide the only enforcement path most injured users can reach. They collect a share of recoveries and are the seat with both the resources and the incentive to litigate the meaning of the beta label into shape. They move between domains and cases freely, which makes them the most mobile party in the arrangement and the one whose priorities most directly shape which claims the rule actually delivers."
+    },
+    {
+      "name": "product_liability_insurers",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Underwrite the risk and pay the claims. A clear rule that critical-domain defects are not disclaimable makes exposure priceable, which is good for their business, and they set premiums accordingly. They sit between the vendors who pay in and the claimants who are paid out, and they can decline a line of business, reprice it, or impose contractual safety requirements on the vendor as a condition of coverage."
+    },
+    {
+      "name": "courts_and_regulators",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Decide whether a given system is critical and whether the beta label has any legal effect. They are bound by statute and precedent but hold real discretion over classification and over what evidence of validation counts as a defense. Their decisions expand or contract the rule's reach, and they are the seat that converts a principle about harm severity into the operational line between protected and unprotected software."
+    },
+    {
+      "name": "standards_bodies",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Write the technical standards for software lifecycle risk that define what counts as a critical system and what testing qualifies as adequate. Their membership is dominated by the larger vendors and by regulators who defer to them. They produce the documentation that courts and insurers rely on when they ask whether a vendor did enough, which makes them a quiet but decisive seat in how the rule is applied."
+    },
+    {
+      "name": "low_income_patients_without_legal_access",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Carry the same exposure as anyone else but cannot reach the compensation the rule promises: no counsel, no discovery budget, often no record of which software was involved. They are the people for whom the rule is most needed and least operative, and their absence from both the rulemaking and the litigation is what makes the protection uneven in practice rather than uniform on paper."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Establishes a single non-waivable assurance floor for software whose failure can kill people or destroy savings, so that a buyer in a critical domain does not have to parse a vendor's contractual language to know who bears the risk of a defect, and so that insurers, courts, and standards bodies can price and adjudicate against a stable baseline.",
+    "transfer_function": "Moves money and risk: liability exposure, insurance premiums, and validation cost flow from software vendors and critical-system operators toward injured users and their counsel; safety investment flows back to users as reduced hazard. Intermediaries (attorneys, insurers, compliance vendors) absorb a share of the monetary transfer.",
+    "absent_voices": "Open-source maintainers who supply the code but not the legal resources; patients and depositors who never sit at the rulemaking table; developers in low-resource health systems who will be priced out of shipping anything at all; and injured users without counsel, who are the reason the rule exists and the least likely to invoke it.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the carve-out vanished overnight, vendors could reattach beta labels and disclaimers to life-safety and financial products within a release cycle. Insurers would reprice, arbitration clauses would absorb the resulting claims, and injured users would find their recovery contracted away. The current distribution of risk between vendors, operators, and users is held in place by this rule, so removing it reorganizes the market rather than leaving it unchanged.",
+    "founding_problem": "Software in critical systems can injure people who cannot inspect it, and a contractual label let the party with the information and the control externalize the consequences onto the party with neither.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Attested from outside the beneficiary set: regulators' premarket review requirements, technical standards on software lifecycle risk, independent patient-safety and medical-device recall research, and the vendors' own safety claims all presuppose that the problem is live. Vendors contest that testing and disclosure solve it; no party attests that it is dead."
+  },
+  "gain_flow": "patients_and_depositors",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 5,
+      "value": 0.36
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.34
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.47
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 25,
+      "value": 0.51
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.34
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 5,
+      "value": 0.31
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.29
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.27
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.25
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 25,
+      "value": 0.23
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.22
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 5,
+      "value": 0.44
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.49
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 15,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 25,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.6
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This constraint is the rule that a beta designation cannot allocate liability away in life-safety, financial, or other critical systems, regardless of testing status or disclosure. It is administered by courts and regulators, operationalized through technical standards that decide what counts as critical, and enforced in practice largely through private litigation financed by contingency fees and paid by insurers. Vendors and the operators who procure from them lose the ability to shift defect risk onto users through contract language, while open-source maintainers inherit the same exposure without the legal infrastructure. The people who use the systems receive the safety premium and, when something fails, the compensation the rule promises, though access to that compensation is uneven. The constraint has a genuine coordination function (a common assurance floor and a priceable liability baseline) and it imposes asymmetric costs on identifiable seats; the metrics are authored independently of the claimed type.",
+    "key_agents": [
+      "software_vendors: Primary target (powerful/constrained) - lose the beta shield, carry liability exposure",
+      "critical_system_operators: Target (organized/constrained) - absorb validation cost and are co-defendants",
+      "open_source_maintainers: Target (moderate/trapped) - supply critical code without legal infrastructure",
+      "patients_and_depositors: Beneficiary (powerless/constrained) - receive safety and compensation, excluded from rulemaking",
+      "plaintiff_attorneys: Beneficiary (powerful/mobile) - the de facto enforcement engine, collects fees",
+      "product_liability_insurers: Dual beneficiary/payer (organized/constrained) - prices the risk, pays the claims",
+      "courts_and_regulators: Agenda setter (institutional/constrained) - classify systems and interpret the label's effect",
+      "standards_bodies: Agenda setter (organized/constrained) - define criticality and adequate testing",
+      "low_income_patients_without_legal_access: Excluded (powerless/trapped) - exposed but unable to reach the promised remedy"
+    ],
+    "logic_rationale": "Extractiveness is authored at 0.55: the rule moves real value from vendors and insurers to claimants and their counsel, but it only bites on a subset of products and much of the transfer is contingent on injury, so it is not maximal. Suppression is 0.60 because the mechanism is genuinely coercive rather than persuasive: contract terms purporting to disclaim are voided in critical domains, arbitration is contested, and a vendor cannot opt out while remaining in the market. Theater is 0.22 and declining across the interval, because the beta label itself has lost most of its performative force while the assurance machinery around it has become more real. Accessibility collapse is 0.60: once the rule is understood, contracting around it is not viable in critical domains, though exiting the domain or restructuring the supply chain remains possible. Resistance is 0.55, driven by vendor lobbying, arbitration strategy, and open-source protest. The time series runs on one shared grid at seven points so that every tracked metric is authored at every examined point; the dip at t=10 reflects the arbitral expansion of the middle period, and the later rise reflects the statutory and regulatory hardening of the last decade.",
+    "perspectival_gap": "From the vendor seat the same structure reads as a taking of contractual freedom and an insurance premium by other means. From the patient or depositor seat it reads as the only thing standing between them and untested code. From the attorney seat it is a claim-generating asset. From the insurer seat it is an underwriting input. From the regulator seat it is a floor that must be defended against classification games. The engine computes these divergences from the structural data; the authored claim does not adjudicate between them.",
+    "directionality_logic": "Vendors, operators, and maintainers are the targets: they pay, they cannot exit the function, and the maintainers are trapped outright, so their directionality sits near the full-target end. Patients and depositors are beneficiaries with constrained exit, which pulls them toward the beneficiary end but not to zero, since they bear residual risk when the remedy is unreachable. Plaintiff attorneys are beneficiaries with mobile exit, the most beneficiary-side seat in the arrangement. Insurers sit near symmetric because they both collect premiums and pay claims. Courts and standards bodies are agenda setters that neither collect nor pay, near the middle.",
+    "mandatrophy_analysis": "The rule's mandate - assurance of software whose failure harms people who cannot evaluate it - is live, and the arrangement is functional rather than theatrical, so this is not a degraded institution. The atrophy question belongs to the beta label itself, whose original mandate (a bounded testing disclosure) is largely dead in consumer software while the label persists as a marketing ritual; this reading is one way of refusing to let that dead mandate do legal work in critical domains. The classification as hybrid coordination-plus-extraction rather than pure extraction matters: reading the rule as nothing but a transfer to the trial bar would erase the assurance function, while reading it as pure coordination would erase the asymmetric cost borne by maintainers and small vendors and the intermediary capture documented in the omegas.",
+    "kernel_context": "This constraint is one reading of the kernel beta_designation_doctrine, namely the severity carve-out reading: beta is categorically unavailable in life-safety, financial, or other critical systems regardless of testing status or disclosure. The sibling readings are the expansive shield reading (beta as a comprehensive, indefinite, all-context liability waiver) and the narrow warning reading (beta as a time-bounded testing disclosure with base product liability preserved). The disagreement is located at the domain-scope element: whether severity of potential harm overrides contractual allocation. The reference frame taken here is a non-waivable duty of care in critical systems, against which contemporary practice - ubiquitous beta labels in financial apps, arbitration clauses, and contractual disclaimers - shows substantial unacknowledged drift."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location_beta_designation",
+      "question": "This constraint is one reading of the kernel beta_designation_doctrine; where do the sibling readings diverge structurally from it?",
+      "resolution_mechanism": "Compare the three readings' structural declarations: the expansive shield reading would place the vendor on the beneficiary side with users paying; the narrow warning reading keeps the vendor as payer but limits the transfer to a genuine testing window; this reading keeps the vendor as payer in critical domains regardless of duration or testing.",
+      "impact": "If the expansive shield reading governs, this constraint's extractiveness collapses toward zero for vendors and the directionality inverts; if the narrow warning reading governs, the transfer is time-bounded and the suppression machinery is weaker.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer structure: this story instantiates the severity carve-out reading; siblings are the expansive shield and narrow warning readings; the disagreement is located at the domain-scope element."
+    },
+    {
+      "id": "critical_system_boundary",
+      "question": "What counts as a critical system for the carve-out?",
+      "resolution_mechanism": "Compare regulatory classification lists (medical device classes, financial criticality designations, infrastructure sectors) against case-by-case adjudication of specific products.",
+      "impact": "A narrow definition leaves most software under contractual allocation; a broad definition extends the carve-out to ordinary fintech and removes the beta mechanism across the industry, sharply raising extractiveness on vendors.",
+      "confidence": "medium",
+      "type_class": "preference",
+      "description": "The boundary of 'critical' determines how much of the software economy the carve-out governs."
+    },
+    {
+      "id": "testing_sufficiency_in_critical_domains",
+      "question": "Can testing and disclosure ever discharge the duty in critical domains, or is the carve-out categorical?",
+      "resolution_mechanism": "Comparative defect-escape data for beta-tested versus formally validated critical software, plus judicial treatment of validation evidence as an affirmative defense.",
+      "impact": "If testing can be sufficient, this reading collapses toward a warning-based rule; if not, the beta mechanism is unavailable in principle and the cost borne by vendors is structural rather than contingent.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the categorical language is a principled bar or a rebuttable presumption."
+    },
+    {
+      "id": "intermediary_capture_of_liability_transfer",
+      "question": "What share of the liability transfer is captured by attorneys, insurers, and compliance vendors rather than reaching injured users or reducing harm?",
+      "resolution_mechanism": "Contingency-fee shares, insurer loss ratios, compliance-cost studies, and comparison of net recovery to actual damages.",
+      "impact": "High capture would move the constraint toward pure extraction with the coordination story as cover; low capture would support the coordination reading and lower the effective burden on the governed.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the transfer reaches the beneficiaries or is absorbed by intermediaries."
+    },
+    {
+      "id": "severity_as_natural_or_constructed_constraint",
+      "question": "Is the severity principle a natural constraint (harm is invariant to contract) or a constructed legal doctrine that distributes costs to identifiable beneficiaries?",
+      "resolution_mechanism": "Examine whether the carve-out's outcomes track harm severity independent of institutional context, or track the interests of the seats that litigate and underwrite it.",
+      "impact": "If natural, the constraint is mountain-like and its extractiveness is incidental; if constructed, the beneficiary structure is load-bearing and the extractiveness is real.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether the carve-out reflects physical necessity or institutional choice."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "beta_designation_doctrine__expansive_shield_reading",
+      "beta_designation_doctrine__narrow_warning_reading"
+    ],
+    "dual_formulation_note": "Constraint family decomposition of the beta designation doctrine. The three readings share a kernel but differ structurally: the expansive shield reading treats the label as a comprehensive waiver (vendor as beneficiary, users as payers, low suppression), the narrow warning reading treats it as bounded testing disclosure (vendor as payer during a genuine testing window, moderate extractiveness), and this reading removes the mechanism entirely in critical domains (vendor as payer regardless of duration or testing, higher suppression). Their extractiveness values differ by a wide margin, so they are separate stories rather than one story with a scope parameter."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "distributed",
+    "reading_relations": [
+      {
+        "sibling_id": "expansive_shield_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "narrow_warning_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "harm_severity_overrides_contractual_allocation",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "testing_status_does_not_discharge_critical_duty",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ],
+    "reference_frame": "non_waivable_duty_of_care_in_critical_systems",
+    "drift_state": {
+      "moment": "contemporary_beta_ubiquity",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

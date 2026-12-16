@@ -1,0 +1,329 @@
+{
+  "header": {
+    "constraint_id": "quran_hadith_substrate__traditionalist_taqlid",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "911f6ea4-7697-4b86-9265-3536b3573f42"
+  },
+  "base_properties": {
+    "extractiveness": 0.66,
+    "suppression": 0.72,
+    "theater_ratio": 0.28,
+    "accessibility_collapse": 0.62,
+    "resistance": 0.45,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Madhhab Taqlid Authority over Islamic Legal Interpretation",
+    "topic_domain": "religious/legal",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "madhhab_ulama",
+      "madhhab_institutions",
+      "mosque_hierarchies"
+    ],
+    "victims": [
+      "women_seeking_equal_legal_status",
+      "progressive_muslims",
+      "non_muslim_minorities",
+      "reform_minded_scholars"
+    ]
+  },
+  "interval": {
+    "start": 1900,
+    "end": 2025
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1900,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1925,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1950,
+      "value": 0.58
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1975,
+      "value": 0.6
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2000,
+      "value": 0.63
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2025,
+      "value": 0.66
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1900,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1925,
+      "value": 0.14
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1950,
+      "value": 0.17
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1975,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2000,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2025,
+      "value": 0.28
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1900,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1925,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1950,
+      "value": 0.62
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1975,
+      "value": 0.65
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2000,
+      "value": 0.69
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2025,
+      "value": 0.72
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_reading_commitment_quran_hadith_substrate",
+      "question": "This constraint is one reading (traditionalist_taqlid) of the quran_hadith_substrate kernel; what changes structurally if the sibling readings reformist_ijtihad or state_hybrid are the operative reading?",
+      "resolution_mechanism": "Cross-reading comparison: generate the sibling constraints from the same kernel and compare their extractiveness, beneficiary sets, and authority structures against this reading.",
+      "impact": "The reading determines where interpretive authority sits; the victim set, suppression level, and claimed type shift substantially across readings of the same textual substrate.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Kernel-reading under-determination: the authority locus differs across readings of one textual commitment."
+    },
+    {
+      "id": "ijma_epistemic_vs_institutional",
+      "question": "Is ijma a genuine epistemic convergence of qualified scholars, or the institutional authority of schools that have already excluded dissent?",
+      "resolution_mechanism": "Historical analysis of how minority opinions are treated: if dissenting scholars were excluded from the interpretive body rather than refuted in argument, consensus is institutional rather than epistemic.",
+      "impact": "If institutional, the coordination function is weaker and extraction higher; if epistemic, the taqlid arrangement sits closer to rope.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether madhhab consensus is epistemic convergence or institutional closure."
+    },
+    {
+      "id": "suppression_mechanism",
+      "question": "Is the measured suppression (0.72) structural or internalized?",
+      "resolution_mechanism": "Post-exit trajectory: observe whether Muslims who leave the community still experience guilt, fear, or self-censorship; if suppression persists after the external mechanism is removed, it is partly internalized.",
+      "impact": "If internalized, effective suppression is higher than the structural measure and the identity-locked character of exit is understated.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Structural versus internalized suppression in taqlid authority."
+    },
+    {
+      "id": "victim_inclusion_women_and_minorities",
+      "question": "Should women subject to madhhab family law and non-Muslim minorities under dhimmi-derived frameworks count as victims of this constraint, or of separate state-enforcement constraints?",
+      "resolution_mechanism": "Comparison with the state_hybrid reading: if the same costs persist across different state arrangements, they belong to the taqlid constraint; if they vary with state enforcement, they belong to the state constraint.",
+      "impact": "If separate, this constraint's victim set narrows to dissenters and its extraction falls; if shared, the high extraction is confirmed.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Attribution of family-law and minority costs between doctrinal and state constraints."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This is the traditionalist reading of the Quran-hadith authority kernel: the classical fiqh schools are treated as authoritative consensus (ijma), and ordinary Muslims are obligated to follow established madhhab rulings through taqlid. The arrangement is presented as the preservation of a chain of learning and legal order. Structurally it is a hybrid of genuine coordination (predictable law, transmitted expertise, communal continuity) and asymmetric extraction (women, minorities, and dissenters bear the costs of rulings they cannot revise, while madhhab institutions collect the authority and material support). Only this reading is generated here: reformist_ijtihad and state_hybrid are separate constraints, not part of this story.",
+    "key_agents": [
+      "madhhab_ulama: agenda setter and secondary beneficiary (institutional/constrained) â administers rulings and collects authority",
+      "madhhab_institutions: primary beneficiary (institutional/constrained) â holds endowments, courts, and seminaries",
+      "mosque_hierarchies: beneficiary (organized/constrained) â controls local platforms and recognition",
+      "women_seeking_equal_legal_status: primary target (powerless/constrained) â bears family-law rulings",
+      "progressive_muslims: target (moderate/constrained) â bears social sanction for egalitarian readings",
+      "non_muslim_minorities: target (moderate/constrained) â bears dhimmi-derived legal status",
+      "reform_minded_scholars: excluded target (moderate/constrained) â shut out of the interpretive body",
+      "human_rights_observers: analytical observer (analytical/analytical) â documents effects without collecting or paying"
+    ],
+    "logic_rationale": "Extraction is authored at 0.66 because the arrangement transfers interpretive authority, material support, and legal status toward the madhhab custodians while the costs of the rulings fall on women, minorities, and dissenters who have no seat at the interpretive table. Suppression is higher at 0.72 because the arrangement does not merely persuade: it licenses interpreters, controls mosques and courts, and marks dissent as deviance, so taqlid's persistence depends on closing the option of independent reasoning for most believers. Theater is moderate at 0.28: textual transmission and pastoral care are real, but a growing share of institutional activity is boundary maintenance against reformist readings rather than the coordination the system claims. Claim and metrics are authored independently: the reading's own participants would describe a rope, while the structural analysis supports tangled_rope. The measurement series runs on one shared time grid so every metric is authored at every examined point.",
+    "directionality_logic": "madhhab_ulama and madhhab_institutions are structural beneficiaries: rulings, endowments, and offices flow to them and they administer the rules. Mosque hierarchies collect recognition and donations. Women, progressive Muslims, non-Muslim minorities, and reformist scholars are targets: they carry the costs while their exits are constrained by family, legal, and community ties. The observer seat is analytical and neither collects nor pays.",
+    "perspectival_gap": "From the agenda-setter seat, taqlid is a rope: it prevents legal chaos and preserves a chain of learning across generations. From the payer seats, the same arrangement is an enforced hierarchy that determines marriage, inheritance, testimony, and standing without their voice. The engine computes this divergence from the structural data; the authored claim does not adjudicate it.",
+    "mandatrophy_analysis": "The framework must not let a genuine coordination function launder the extraction. The madhhab system really did stabilize law and teaching; that is why it is tangled_rope rather than snare. But the coordination story cannot explain why the interpretive body is closed to women, minorities, and unaffiliated scholars, or why dissent is sanctioned rather than argued. If coordination were the whole story, opening interpretation would be a reform, not an existential threat. The threat response is evidence of extraction.",
+    "kernel_context": "This story is one reading of the quran_hadith_substrate kernel: traditionalist_taqlid. The kernel is the shared commitment that Quran and hadith are authoritative; this reading locates authority in the transmitted consensus of the classical schools and makes taqlid binding. Sibling readings are reformist_ijtihad (contextual ijtihad over classical rulings when they conflict with ethics, human rights, or maslaha) and state_hybrid (selective state adoption of classical rulings in family law and criminal codes with reformist or secular frameworks elsewhere). The readings differ on where interpretive authority sits, not on the authority of the texts."
+  },
+  "boltzmann": {
+    "coordination_type": "identity_coordination"
+  },
+  "network": {
+    "affects_constraints": [
+      "quran_hadith_substrate__reformist_ijtihad",
+      "quran_hadith_substrate__state_hybrid"
+    ],
+    "dual_formulation_note": "Kernel family quran_hadith_substrate. This reading (traditionalist_taqlid) locates authority in transmitted madhhab consensus; reformist_ijtihad locates it in contextual re-reasoning; state_hybrid locates it in political sovereignty selectively applying classical rules. The readings share the textual substrate but differ in authority locus, extractiveness, and victim sets. The sibling reading identifiers used in cs_structure.reading_relations are the reading IDs reformist_ijtihad and state_hybrid; the network edges use their constraint IDs."
+  },
+  "stakeholders": [
+    {
+      "name": "madhhab_ulama",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Muftis, qadis, and seminary professors of the recognized schools who issue fatwas, staff sharia courts, and certify who may interpret. They decide which questions are settled and which are open, and the school system supplies their offices, endowments, and students. Their own exit is constrained: a scholar who publicly leaves his school loses standing and livelihood, so dissent usually migrates into intra-school commentary rather than open rejection."
+    },
+    {
+      "name": "madhhab_institutions",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Endowed seminaries, waqf properties, fatwa councils, and madhhab courts that hold material assets and legal jurisdiction on the warrant of custodianship of transmitted rulings. Endowments, fees, and state recognition flow to them. Their exit would mean dissolving the purpose of the endowment, so they are bound to continuity."
+    },
+    {
+      "name": "mosque_hierarchies",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Local imams and mosque boards that run worship according to the dominant school and grant or refuse platforms. They gain attendance, donations, and social standing by being the recognized orthodox voice. Switching to an unaffiliated or reformist stance risks the congregation's support and, in some states, licensing."
+    },
+    {
+      "name": "women_seeking_equal_legal_status",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Women whose marriage, divorce, custody, and inheritance are governed by personal-status rules derived from madhhab rulings rather than general civil law. They carry the practical costs of the rulings but have no seat in the body that sets them. Exit is constrained: leaving the community or the legal forum can mean losing family, status, or material protection."
+    },
+    {
+      "name": "progressive_muslims",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Muslims who argue for egalitarian or contextual readings and are treated as deviant or unqualified by the dominant authorities. They bear social sanction, exclusion from mosques, and in some places legal risk. They can move between communities, which limits but does not remove the cost."
+    },
+    {
+      "name": "non_muslim_minorities",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Religious minorities whose legal and civic status is shaped by classical dhimmi concepts where the traditionalist framework is enforced: differential citizenship, restrictions on testimony or family law, a protected but subordinate place. They are not represented in the interpretive body and cannot cheaply exit the political order."
+    },
+    {
+      "name": "reform_minded_scholars",
+      "role": "payer",
+      "secondary_role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Academically trained Muslims who practice ijtihad outside madhhab discipline and are excluded from fatwa councils, seminary posts, and court appointments. They pay in lost positions and platforms. Their exclusion is part of what makes the school consensus look unanimous."
+    },
+    {
+      "name": "human_rights_observers",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Researchers and treaty bodies documenting how madhhab-based family law and minority status affect women and non-Muslims. They neither collect nor pay in the ordinary sense; they produce analysis that the other seats cite or reject."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Preserves legal and interpretive continuity across generations: a lay Muslim can practice without reconstructing law from primary texts, courts can apply predictable rules, and a trained class maintains the chain of transmission. It also coordinates communal identity around shared ritual and legal forms.",
+    "transfer_function": "Moves interpretive authority and material support (waqf endowments, state salaries, donations, court fees) from lay Muslims and political authorities to madhhab institutions and ulama; and moves legal status and life-chances from women, non-Muslim minorities, and dissenting scholars to the custodians of the schools.",
+    "absent_voices": "Women subject to family-law rulings, non-Muslim minorities, progressive and reform-minded Muslims, and unaffiliated believers are not seated in the interpretive assembly that binds them. Some are physically present but excluded from fatwa councils and seminaries; others are pushed out of the community. Their objection would be that the rulings govern them without their consent.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If madhhab authority and the taqlid obligation vanished overnight, personal-status law, inheritance, ritual practice, seminary funding, and communal identity would all reorganize. Courts and families would have to seek new sources of authority, and the ulama's material base would dissolve. The world would not stay the same.",
+    "founding_problem": "After the early centuries of Islam, how to make legal interpretation consistent and authoritative when every qualified scholar could reason independently, producing conflicting opinions and unstable practice for ordinary Muslims.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The madhhab institutions and ulama attest that the problem is still live, arguing that unqualified interpretation leads to error and fragmentation. Historians of Islamic law outside the beneficiary set document the formation and consolidation of the schools. Reformist scholars and many lay Muslims attest that the problem is now dead or transformed, since the schools are historical constructions and the texts are widely accessible. No source outside the benefiting parties attests that the current arrangement is the only solution to the founding problem."
+  },
+  "gain_flow": "madhhab_ulama",
+  "fixing_cost": "prohibitive",
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reference_frame": "classical_madhhab_consensus",
+    "drift_state": {
+      "moment": "contemporary_pluralist_era",
+      "direction": "repudiation_pressure",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "reformist_ijtihad",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "state_hybrid",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "madhhab_consensus_binds_the_non_mujtahid",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "absolute_ijtihad_gate_is_closed",
+        "role": "secondary",
+        "status": "overridden",
+        "grounding_type": "conventional"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

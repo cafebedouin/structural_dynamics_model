@@ -1,0 +1,372 @@
+{
+  "header": {
+    "constraint_id": "liability_attribution__deployer_liability",
+    "version": "1.0",
+    "generated_date": "2026-07-25",
+    "status": "ACTIVE",
+    "measurement_id_prefix": "liability_attribution_deployer",
+    "story_uid": "b36a2091-3867-4d58-b6cd-dc56a1a3fc55"
+  },
+  "base_properties": {
+    "extractiveness": 0.62,
+    "suppression": 0.45,
+    "theater_ratio": 0.55,
+    "accessibility_collapse": 0.4,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Deployer-Primary Liability Attribution for AI Systems",
+    "topic_domain": "technology_governance/legal/regulatory",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "foundation_model_providers",
+      "injured_third_parties",
+      "ai_liability_insurers"
+    ],
+    "victims": [
+      "deployers",
+      "under_resourced_deployers"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "deployers",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Organizations that put AI systems into service in their own operations or products - hospitals, banks, employers, agencies. Under this attribution rule they answer first for harm the system causes: they carry the insurance, run the diligence, produce the documentation, and negotiate the indemnities, even though the model's behavior is set upstream. They can exit only by not deploying, and not deploying is increasingly not a competitive option."
+    },
+    {
+      "name": "under_resourced_deployers",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Small firms, public hospitals, and municipal agencies deploying off-the-shelf systems. They hold the same liability as large deployers with none of the leverage: no in-house model evaluation, no ability to negotiate indemnity caps, no self-insurance. For them the diligence obligation is mostly a documentation cost, and a single incident can end the organization."
+    },
+    {
+      "name": "foundation_model_providers",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Developers and licensors of the underlying models. They ship capability under terms that disclaim downstream use, satisfy their obligations through documentation and disclosure, and keep license revenue regardless of what happens at deployment. Harm that surfaces in a deployment is answered there, not here. They can move model releases, staff, and revenue across jurisdictions."
+    },
+    {
+      "name": "injured_third_parties",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "People harmed by automated decisions - denied care, mis-scored credit, wrongful termination, unsafe recommendations. The rule gives them a defendant that holds the deployment records and sits in their jurisdiction, which is more than they had before. They still carry the injury itself, the burden of proving what an opaque system did, and years of litigation. They cannot exit the system that decided about them."
+    },
+    {
+      "name": "ai_liability_insurers",
+      "role": "beneficiary",
+      "secondary_role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Underwriters who price deployment risk and, in doing so, set the de facto standard of care: audits, documentation, and exclusions a deployer must accept to be covered at all. They collect premiums from the liability-bearing seat, can withdraw from a line of business, and often move faster than the statutory rule. What diligence means in practice is frequently what underwriting says it means."
+    },
+    {
+      "name": "market_surveillance_authorities",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Regulators who administer the attribution rule: they request documentation, investigate incidents, and penalize the deployer. Their mandate is written around the deployer as the addressable party, and their capacity is small relative to the number of deployed systems. They take no share of the gains and cannot exit the regime they enforce."
+    },
+    {
+      "name": "future_harm_cohorts",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "People who will be harmed after the current round of contracts, insurance terms, and liability caps has settled. They have no standing in the negotiations that fix the standard of care, no seat at the audits, and no claim on parties whose exposure was already priced in. Their interests are represented only by argument, never by a party that bears their cost."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Allocates the cost of AI-related harm to the party that chose the deployment context, holds the operational records, and can change the use - so that injured parties have a reachable defendant and the decision to deploy is made by someone who bears its downside.",
+    "transfer_function": "Moves the cost of harm and of risk management (insurance premiums, audits, documentation, indemnities) from upstream model providers and from injured third parties onto deployers; deployers recover part of it through prices and part through contractual indemnity, which upstream caps in practice.",
+    "absent_voices": "Future harm cohorts, people in jurisdictions with no such regime, and the upstream engineering staff who know a model's failure modes but hold no liability seat: they would argue that the standard of care is being written by insurers and by the deployer's ability to pay rather than by what the system does. They are absent from the audits and from the contract table.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the deployer-primary rule vanished overnight, deployment contracts, insurance lines, audit markets, and regulator mandates would all reprice within a year: upstream providers would become the default defendant and would restructure licenses and indemnities in response, deployers would deploy more and document less, and injured parties would face a distant and far better lawyered counterparty. The arrangements built on this attribution - underwriting, diligence, market surveillance - exist because it is there.",
+    "founding_problem": "Automated systems caused harms that no legal seat clearly owned: the injured person could not prove a defect inside a black box, the developer was remote and contractually insulated, and the operator of the system was the only party with records and with presence in the victim's jurisdiction.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Attested outside the benefiting parties by deployer industry associations, market surveillance authorities' enforcement records, and academic liability scholars, who all agree the accountability gap for opaque systems persists. No upstream provider attests that the problem is solved - providers attest that it is solved downstream, which is the contested claim itself."
+  },
+  "interval": {
+    "start": 0,
+    "end": 12
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.34,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2,
+      "value": 0.41,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 4,
+      "value": 0.47,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.53,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 8,
+      "value": 0.57,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.6,
+      "basis": "projected"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.62,
+      "basis": "projected"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.14,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2,
+      "value": 0.2,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 4,
+      "value": 0.27,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.35,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 8,
+      "value": 0.43,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.5,
+      "basis": "projected"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.55,
+      "basis": "projected"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.1,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2,
+      "value": 0.14,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 4,
+      "value": 0.19,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.26,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 8,
+      "value": 0.32,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.39,
+      "basis": "projected"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.45,
+      "basis": "projected"
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This constraint is the attribution rule that assigns primary liability for AI-related harm to the deployer - the organization that chooses to put a system into service, controls the deployment context, and holds decision authority over whether and how it operates. It is administered through statutory duties, insurance underwriting, and ordinary tort adjudication, and it is grounded in the claim that liability should follow control because control is where the information and the power to prevent harm sit. The coordination function is real: injured parties get a reachable, insured, jurisdictionally present defendant, and the cost of the deployment decision lands on the party that makes it. The structural asymmetry is equally real: the party that builds the model is discharged by disclosure, so upstream opacity becomes downstream diligence burden, and the deployer answers for behavior it did not design and cannot inspect.",
+    "key_agents": [
+      "deployers: primary liability bearer (organized/constrained) - pays diligence, insurance, and damages",
+      "under_resourced_deployers: secondary liability bearer (moderate/trapped) - same exposure, no leverage",
+      "foundation_model_providers: upstream beneficiary (powerful/mobile) - collects license revenue, shielded from downstream harm",
+      "injured_third_parties: intended beneficiary and residual bearer (powerless/trapped) - gains a defendant, keeps the injury",
+      "ai_liability_insurers: beneficiary and de facto standard-setter (organized/mobile)",
+      "market_surveillance_authorities: administrator (institutional/analytical)",
+      "future_harm_cohorts: excluded (powerless/trapped) - represented by argument only"
+    ],
+    "logic_rationale": "Extractiveness is 0.62 because the liability seat is separated from the capability seat: the deployer answers for behavior it did not design while the provider's duty is discharged by documentation. Suppression is 0.45 - not the coercion of a classic snare, but real: a deployer cannot exit the regime while competing, since insurance and procurement require compliance, and the standard is set by authorities and underwriters it does not control. Theater is 0.55: most diligence output is documentation that cannot penetrate model opacity, produced because the regime asks for it rather than because it changes behavior. Accessibility collapse is 0.40 - the upstream seat is contested and several attributions remain live, so alternatives have not closed. Resistance is 0.55: deployer associations, insurers, and some regulators contest the allocation while the injured-party bar pushes the other way. The interval spans twelve years ending in the enforcement era; every metric is authored on the single shared grid (0, 2, 4, 6, 8, 10, 12), with post-eight points marked projected, and the terminal values equal the base_properties scalars. Claim and metrics are independent: the claim is tangled_rope because a genuine coordination function is present, and the metrics describe how much extraction rides on it - neither was tuned to the other.",
+    "perspectival_gap": "From the deployer seat the rule is an unfunded mandate: it must exercise diligence over an artifact whose behavior is set elsewhere, and is then first in line for the cost. From the provider seat the same rule is a correct allocation to the party that chose the use context and captures its commercial benefit. From the injured party seat it is an improvement in reachability and a disappointment in depth: the defendant holds the records but not the model. From the regulator seat it is the only administrable handle - a system has no address, a deployer does. From the insurer seat it is a priceable risk with a documentation trail. The engine computes these seats separately from declared power and exit options; the divergence is expected, not noise.",
+    "directionality_logic": "The beneficiary/victim declarations drive the derivation. deployers and under_resourced_deployers are declared victims: they bear the transfer with constrained or trapped exit, so they sit at the target end - the smaller deployers nearer full target because trapped. foundation_model_providers are declared beneficiaries: they collect license revenue, are shielded from downstream harm, and their mobile exit keeps them near the beneficiary end. injured_third_parties are declared beneficiaries of the rule, but trapped exit and residual injury push them toward symmetric. ai_liability_insurers are beneficiaries that also set standards, so they sit below the target line without reaching the beneficiary extreme. No explicit override is authored: the per-atom override surface cannot separate two agents that share a power atom, and the declarations plus exit options already distinguish these seats.",
+    "mandatrophy_analysis": "The mandate is 'liability follows control'. It was formed when the party deploying a system was also the party integrating and understanding it, so control implied oversight. With foundation models the remaining control is over use, not over behavior: the deployer can choose where and whether to deploy, and cannot inspect what it deploys. The oversight half of the mandate has atrophied; the administrative half - someone reachable must answer - has not. That is why the story is neither pure coordination nor pure extraction: the reachability function is genuine and would be missed, and the risk transfer to the deployer is genuine and is captured upstream. The receipt surface records that the gains accrue to foundation_model_providers and that fixing the attribution is prohibitive - it requires coordinated statutory change across jurisdictions against incumbents comfortable with the present allocation. The classification blocks two mislabels: reading the rule as a pure snare would ignore the real coordination it performs for injured parties; reading it as a pure rope would ignore that the upstream seat is shielded by contract rather than by structure.",
+    "kernel_context": "This story is one reading of the liability_attribution kernel: the deployer_liability reading, which places primary liability on the party with deployment context control and decision authority. Its sibling readings are developer_liability (primary liability on the creator of the capability) and shared_liability (apportionment along the value chain by causal contribution and control). This reading is instantiated cleanly - its epsilon is authored over the arrangement it describes, not averaged across readings. The sibling deltas are carried in the omegas (sibling_developer_liability_delta, sibling_shared_liability_delta), and the structural relations in cs_structure.reading_relations."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_locus",
+      "question": "Where is the disagreement among the liability_attribution readings located - in the seat that bears primary liability, or in which party holds the information needed to discharge it?",
+      "resolution_mechanism": "Structural comparison of the readings' declared beneficiary/victim sets and exit options: if the readings assign the same informational position to different seats they genuinely compete; if they assign different informational positions they answer different questions and the kernel decomposes.",
+      "impact": "If the disagreement is informational rather than about the liability seat, this story's epsilon is not comparable with the siblings' and the family should be read as separate constraints linked by network edges.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether the kernel readings contest the liability seat or the holding of information."
+    },
+    {
+      "id": "sibling_developer_liability_delta",
+      "question": "What would the developer_liability reading change structurally if it were adopted instead?",
+      "resolution_mechanism": "Re-author the stakeholder directions with the upstream provider as primary target: provider directionality rises toward the target end, deployer directionality falls toward beneficiary, and the injured party's defendant becomes remote but deep-pocketed.",
+      "impact": "Adoption would raise the upstream seat's effective extraction and lower the deployer's; the injured party's recovery shifts from a nearby insured party to a distant, well-resourced one.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Structural delta if primary liability moved to developers."
+    },
+    {
+      "id": "sibling_shared_liability_delta",
+      "question": "What would the shared_liability reading change structurally if it were adopted instead?",
+      "resolution_mechanism": "Apportionment by causal contribution and control would give every value-chain seat a non-zero directionality; compare the resulting per-seat classification with this story's concentrated one.",
+      "impact": "If the deployer's control is nominal, apportionment computes as the more accurate structure and this reading's concentration looks like risk transfer; if control is real, concentration is the correct incentive design.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Structural delta if liability were apportioned along the value chain."
+    },
+    {
+      "id": "control_comprehension_gap",
+      "question": "Does the deployer actually hold the comprehension needed to exercise the control that justifies its primary liability?",
+      "resolution_mechanism": "Audit data on whether deployer diligence changes system behavior - red-team findings acted on, deployment decisions reversed, incidents prevented - versus documentation produced and filed.",
+      "impact": "If comprehension is absent, the diligence obligation is theater, extractiveness rises toward the snare range, and the attribution is a risk transfer rather than an incentive alignment.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether deployment control includes understanding of the system."
+    },
+    {
+      "id": "provider_shield_justification",
+      "question": "Is the upstream shield a correct allocation (providers cannot foresee deployment contexts) or a contractual achievement (providers can price indemnities and dictate terms)?",
+      "resolution_mechanism": "Compare provider indemnity practice across jurisdictions and contract types: if shields vary with bargaining power rather than with foreseeability, they are contractual rather than structural.",
+      "impact": "If contractual, the beneficiary seat is a capture seat and the coordination function is smaller than the extraction; if structural, the shield is part of the coordination.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the provider shield reflects structure or contract power."
+    },
+    {
+      "id": "insurer_as_private_regulator",
+      "question": "Do insurer underwriting standards, rather than the statutory rule, become the operative standard of care?",
+      "resolution_mechanism": "Compare underwriting questionnaires and exclusions with statutory deployer duties over the interval; where insurance demands more than the statute, the private standard governs practice.",
+      "impact": "If insurers govern, the theater ratio is higher than it appears (the public rule is performed while the private rule operates) and authority is better read as practice-grounded than as statutory allocation.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the de facto liability standard is set by underwriters."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "liability_attribution__developer_liability",
+      "liability_attribution__shared_liability"
+    ],
+    "dual_formulation_note": "The liability_attribution kernel decomposes into three readings - deployer_liability (this file), developer_liability, and shared_liability - because the same label covers structurally distinct attribution rules with different epsilon values and different beneficiary/victim sets. Each story is authored independently over the arrangement it describes; cross-reading epsilon comparison requires re-reading each file, never averaging."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "deployment_control_attribution",
+    "drift_state": {
+      "moment": "contemporary_frontier_model_era",
+      "direction": "axiom_overriding",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "developer_liability",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "shared_liability",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "deployment_control_grounds_primary_liability",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      },
+      {
+        "atom": "provider_disclosure_discharges_upstream_duty",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      }
+    ]
+  },
+  "gain_flow": "foundation_model_providers",
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

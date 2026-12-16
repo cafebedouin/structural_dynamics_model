@@ -1,0 +1,271 @@
+{
+  "header": {
+    "constraint_id": "feudal_oath_reciprocity__lord_extraction_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "84bffeb1-2437-4339-ad0e-ded23736a70c"
+  },
+  "base_properties": {
+    "extractiveness": 0.82,
+    "suppression": 0.7,
+    "theater_ratio": 0.48,
+    "accessibility_collapse": 0.55,
+    "resistance": 0.6,
+    "claimed_type": "snare",
+    "human_readable": "Feudal Oath as Authorization for Lordly Extraction (Lord-Extraction Reading)",
+    "topic_domain": "medieval political economy / legal history / institutional analysis",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "territorial_lords"
+    ],
+    "victims": [
+      "knightly_vassals",
+      "manorial_peasantry"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "territorial_lords",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "regional",
+      "situation": "Hold the fief and the seigneurial court, convene the oath, and set the aids, tallage, reliefs, wardship and marriage claims that the ceremony ratifies. The manor's surplus and the vassals' mounted service flow to them, and they can distrain, amerce, or forfeit a tenant who refuses. Their own options are wide: they can shift demands between manors, jurisdictions, and heirs, and can seek confirmation from the royal court or the church when a demand is challenged."
+    },
+    {
+      "name": "knightly_vassals",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Owe mounted service, castle guard, aids for the lord's ransom or the knighting of his eldest son, relief on inheritance, and submission to wardship or marriage of heirs where the lord claims them. Refusal risks distraint, forfeiture, or an expensive plea in the lord's own court. They can subinfeudate, transfer allegiance, or join a baronial coalition, but each of these costs land, honor, or armed risk; many bear the obligation while their sub-tenants render the labor that funds it."
+    },
+    {
+      "name": "manorial_peasantry",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Render labor services, tallage, dues in kind, and manorial fees that fund the lord's household and the equipment of the vassals above them. They are not parties to the oath and are bound to the land; leaving means flight to a town or a religious house, with the risk of pursuit and legal recovery. Seigneurial courts, mills, and bakehouses make even the ordinary acts of subsistence depend on the lord's permissions."
+    },
+    {
+      "name": "ecclesiastical_ordinaries",
+      "role": "excluded",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Hold the sacramental authority that makes the oath binding, preach that it is a religious act, and possess their own courts, tithes, and manors inside the same seigneurial order. They condemn unjust exaction from the pulpit and can impose penance, but they have no coercive power over the lord's lay court and often draw rents from the same tenants. Vassals appeal to them for mediation; lords cite them as witnesses to their own legitimacy."
+    },
+    {
+      "name": "royal_courts",
+      "role": "observer",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Hear pleas over wardship, default of service, disseisin, and the limits of aids, while also collecting relief, scutage, and wardship profits from the same tenurial system. Their seat lets them see the whole structure, and their judgments can cap one lord's demands when those demands threaten the crown's military capacity or breach the king's peace. They have little incentive to abolish the underlying extraction, since the crown draws on it."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Bind armed men to land and service, and secure tenure and protection, in a society without a salaried army or a standing bureaucracy: the oath musters military force, settles disputes among the landholding class, and ties agricultural surplus to the upkeep of the mounted warrior.",
+    "transfer_function": "Moves labor, dues in kind, and money upward from the peasantry through knightly vassals to the territorial lord, and moves land tenure, court jurisdiction, and protection downward (nominally) in return; the incidents of wardship, relief, marriage, and escheat move land and money back up to the lord at every inheritance and succession.",
+    "absent_voices": "The peasantry who render the surplus are not parties to the oath and have no standing to object within it; non-combatant household members, townsmen under seigneurial jurisdiction, and canonist critics of arbitrary exaction would object if they were heard. The ecclesiastical ordinaries can speak but cannot enforce. The only voice the lord must actually answer is an armed coalition of vassals.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the oath and its court enforcement vanished overnight, tenure claims, military service, wardship, reliefs, and manorial dues would have no legal frame. The landholding and the surplus would not disappear, but the claims over them, the duty to serve, and the protection exchange would be renegotiated or seized by whoever holds local force.",
+    "founding_problem": "After the collapse of central pay and administration, how to keep a mounted warrior class equipped, loyal, and disciplined while securing agricultural production and settling disputes among armed men.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Lords' households and stewards attest that protection and military organization still require the surplus, and royal courts attest it by enforcing service. Outside the beneficiary set, vassal grievance records and baronial charter demands (the demands later fixed in Magna Carta's clauses on relief, wardship, and aids), canonist writing on unjust exaction, and chronicle accounts of rebellion attest that the service function had become a warrant for arbitrary demand. The peasantry leave no written attestation of their own; their flight and revolt are recorded by their lords."
+  },
+  "gain_flow": "territorial_lords",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 1000,
+    "end": 1300
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1000,
+      "value": 0.6
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1075,
+      "value": 0.67
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1150,
+      "value": 0.73
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1225,
+      "value": 0.78
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1300,
+      "value": 0.82
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1000,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1075,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1150,
+      "value": 0.33
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1225,
+      "value": 0.41
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1300,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1000,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1075,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1150,
+      "value": 0.6
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1225,
+      "value": 0.65
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1300,
+      "value": 0.7
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The feudal oath is a personal bond that is simultaneously a land conveyance, a military contract, and a jurisdictional grant. This story is the lord-extraction reading of that kernel: read from the lord's seat, the oath authorizes demand, and what actually caps demand is the vassal's capacity to render service and the risk that refusal becomes armed rebellion. The claimed type is snare, and the metrics are authored independently of that claim: the constraint does carry a real coordination function (muster, tenure, dispute settlement), but in this reading the coordination is the vehicle and the extraction is the operation. Vassals and the peasantry who fund them are the payer seats; the lord is the seat the gains accrue to.",
+    "key_agents": [
+      "territorial_lords: agenda setter (institutional/arbitrage) â holds the court and collects the surplus",
+      "knightly_vassals: primary payer (moderate/constrained) â owes service and the incidents of succession",
+      "manorial_peasantry: payer (powerless/trapped) â renders the dues that fund the whole structure",
+      "ecclesiastical_ordinaries: excluded mediator (institutional/constrained) â sacramental voice without coercive power",
+      "royal_courts: analytical observer (institutional/analytical) â adjudicates limits and takes a cut of the same system"
+    ],
+    "logic_rationale": "Extractiveness is high (0.82 at the interval's end) because the lord's claims on service, aids, wardship, relief, and marriage are set in the lord's own court and grow as the economy monetizes and as service commutes to money. Suppression (0.70) is the coercion behind those claims: distraint, forfeiture, armed household force, and the presumption of the lord's court. Theater (0.48) is the share of oath ceremony and court formality that legitimates rather than limits; the ritual is real, but it is the lord's instrument. Accessibility collapse (0.55) and resistance (0.60) are moderate: flight, appeal to crown or church, and armed coalition all remain available at a cost. The three measurement series share one time grid (1000, 1075, 1150, 1225, 1300), so each tracked metric is asserted at every point; the drift shows extraction and enforcement both rising as seigneurial courts hardened and service was converted into cash obligations.",
+    "perspectival_gap": "From the lord's seat the oath is lawful order: protection, judgment, and the maintenance of mounted force against disorder. From the vassal's seat it is a bill that arrives at every succession and every marriage of an heir. From the peasant's seat it is simply the manorial court and the dues that fund both. The same words produce these different experiences because the rights and duties the oath fixes are not symmetric: the lord holds the court that interprets them.",
+    "directionality_logic": "territorial_lords collect the surplus and set the demands: beneficiary, d near 0. knightly_vassals pay in service, money, and incidents with constrained exit: d toward 1. manorial_peasantry pay the dues that underwrite the whole structure and are attached to the land: trapped, d nearest 1. ecclesiastical_ordinaries neither collect from this constraint nor bear its coercion; their authority is invoked by both sides, so their seat is ambiguous. royal_courts are analytical observers who also take a beneficiary's cut from the same tenurial system.",
+    "mandatrophy_analysis": "The classification question is whether the oath is coordination with extraction layered on it (tangled rope) or extraction carried on the back of a coordination story (snare). In this reading, the reciprocal protection the oath claims to secure is largely nominal at the level of the vassal's obligations: the lord's duty is adjudicated in the lord's own court, while the vassal's duty is enforced by forfeiture. That asymmetry is what separates snare from tangled rope; if the charter-enforcement reading were operative, the same facts would read as coordination with extraction rather than extraction with coordination.",
+    "kernel_context": "This constraint is one reading of the feudal_oath_reciprocity kernel: the lord_extraction_reading. Sibling readings are vassal_coordination_reading (the oath as fixed, bounded, charter-enforced reciprocity) and ecclesiastical_mediation_reading (the oath as sacramental charity limiting secular demand). This reading holds that the oath's reciprocity is a legitimating form; the operative limits are service capacity and the risk of armed refusal."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_contest",
+      "question": "Which reading of the feudal oath is structurally operative: charter-bounded reciprocity, sacramental limit on demand, or authorization of extraction up to service capacity?",
+      "resolution_mechanism": "Compare charter concessions, vassal plea records, canonist treatises on the oath and on unjust exaction, and the enforcement record of seigneurial courts against lords; whichever limits were actually enforced is the operative reading.",
+      "impact": "If vassal coordination is operative, epsilon collapses toward the coordination end and the constraint is at worst a tangled rope; if ecclesiastical mediation is operative, effective suppression runs through conscience rather than arms. The snare claim here is conditional on the lord-extraction reading being the operative one.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Kernel-level contest over what the feudal oath authorizes."
+    },
+    {
+      "id": "capacity_vs_rebellion_threshold",
+      "question": "Is lordly demand actually capped by vassal service capacity, or by the calculated risk of armed refusal?",
+      "resolution_mechanism": "Read tallage rolls and household accounts against records of baronial coalitions and successful refusals to see where demand was resisted rather than merely exhausted.",
+      "impact": "If rebellion risk is the binding cap, suppression is doing more work than extractiveness suggests, and vassals hold more bargaining power than the reading claims.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "What actually bounds the lord's demand."
+    },
+    {
+      "id": "suppression_mechanism_ambiguity",
+      "question": "Is vassal compliance enforced by arms and forfeiture, or internalized through the sacramental oath and honor?",
+      "resolution_mechanism": "Track knights who broke their oath: whether they still sought absolution, submitted to penance, or returned to service after rebellion.",
+      "impact": "If internalized, the suppression metric understates the constraint: the vassal carries the binding after leaving the lord's reach.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Structural vs internalized suppression of vassal compliance."
+    },
+    {
+      "id": "incidence_of_extraction",
+      "question": "Is the extraction's true base the vassal layer, or the peasantry whose surplus funds both the vassal's service and the lord's household?",
+      "resolution_mechanism": "Trace manorial tallage and labor dues through to knights' equipment and the lord's consumption in estate accounts.",
+      "impact": "If the peasantry is the base, the vassals are partly intermediaries and the weight of the victim set shifts decisively downward.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Where the extraction actually lands."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "feudal_oath_reciprocity__vassal_coordination_reading",
+      "feudal_oath_reciprocity__ecclesiastical_mediation_reading"
+    ]
+  },
+  "cs_structure": {
+    "kernel_codification": "distributed",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "vassal_coordination_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "ecclesiastical_mediation_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "oath_authorizes_demand_to_capacity",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "sacramental_form_legitimates_rather_than_limits",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "theological"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

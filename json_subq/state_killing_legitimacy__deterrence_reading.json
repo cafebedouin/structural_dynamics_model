@@ -1,0 +1,315 @@
+{
+  "header": {
+    "constraint_id": "state_killing_legitimacy__deterrence_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-12",
+    "status": "ACTIVE",
+    "story_uid": "72041b0a-3ab3-4c63-8ab7-a0ef1f128409"
+  },
+  "base_properties": {
+    "extractiveness": 0.55,
+    "suppression": 0.85,
+    "theater_ratio": 0.5,
+    "accessibility_collapse": 0.5,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Capital Punishment Justified as Deterrent Signal",
+    "topic_domain": "criminal_justice/political_philosophy/legal_theory",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "potential_homicide_victims",
+      "state_execution_apparatus"
+    ],
+    "victims": [
+      "death_row_condemned",
+      "condemned_families"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "state_execution_apparatus",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Prosecutes capital cases, seeks death sentences, carries out executions, and defends the practice in court and in legislative findings. It invokes the deterrent signal as its public justification while collecting legitimacy and political capital from performing the ultimate sovereign act. It spends heavily on trial, appeals, and confinement, and it can reshape or end the practice at will."
+    },
+    {
+      "name": "death_row_condemned",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Waits years or decades under sentence of death, usually in restrictive confinement, while appeals and clemency petitions proceed. Life and liberty flow one way: the state takes them and delivers a claimed deterrent signal to others. Leaving the arrangement happens only by execution or by legal reversal; many condemned people are poor, and a documented number have been exonerated."
+    },
+    {
+      "name": "condemned_families",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Bear years of uncertainty, the costs and logistics of visits and legal support, and the execution itself. Nothing material flows to them from the arrangement; their exposure is bounded by the condemned person's legal fate. They can distance themselves, but the state's process binds them as next of kin."
+    },
+    {
+      "name": "potential_homicide_victims",
+      "role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "The diffuse class whose lives the deterrence reading claims to protect. They neither administer nor pay for the arrangement; they are said to receive safety from the credible threat of execution. They have no organized voice, cannot verify the benefit, and cannot opt out of being potential victims."
+    },
+    {
+      "name": "murder_victims_families",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Given a formal speaking role in the process and told that an execution delivers closure. They receive symbolic goods from the state's performance of the killing, while the decades-long process can prolong grief rather than end it. They are organized in victims' rights groups but do not set the agenda."
+    },
+    {
+      "name": "abolitionist_movement",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Human-rights and religious organizations, defense networks, and exonerees who argue the state should not kill. In retentionist jurisdictions they can litigate and protest but are shut out of the killing apparatus. Their structural objection is the exit argument the arrangement must keep suppressed."
+    },
+    {
+      "name": "deterrence_researchers",
+      "role": "observer",
+      "power": "moderate",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Criminologists and economists who estimate whether executions deter. They produce the contested evidence the reading rests on, without administering the killing or bearing it. They can study the arrangement at a distance, though funding and data access are shaped by the state."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Solves the assurance problem of lethal violence: a credible maximal sanction raises the expected cost of murder, incapacitates those who would kill again, and expresses the norm that life-taking is answered. This reading claims deterrence as the operative mechanism.",
+    "transfer_function": "Moves the offender's life and liberty, and the family's years of exposure, to the state; the state returns a claimed deterrent signal and symbolic assurance to the public, and legitimacy to itself.",
+    "absent_voices": "The condemned themselves, whose voice reaches the record only through counsel; the abolitionist movement in retentionist jurisdictions, which can litigate and protest but is excluded from the killing apparatus; and future homicide victims, who cannot speak for the protection the reading promises. Murder victims' families are given a speaking role in the ritual even though this reading's justification does not rest on them.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If capital punishment vanished overnight, prosecutors would drop a bargaining chip, death rows would convert to life without parole, prison and court budgets would shift, a political coalition would lose its symbolic cause, and the families who expected an execution would face a different grief process. The homicide problem would remain, but the institutional arrangement around it would reorganize.",
+    "founding_problem": "How a polity answers the gravest private wrong without private vengeance: a maximal, legally bounded sanction that deters would-be killers, incapacitates the dangerous, and expresses the community's judgment that murder is intolerable.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Retentionist legislators and prosecutors attest the problem is live and the sanction serves it. Deterrence researchers outside the benefiting parties attest the deterrent effect is unestablished; the National Research Council's 2012 review found no reliable evidence, and later econometric claims remain disputed. Abolitionist criminologists and exonerees attest that imprisonment addresses the problem and the sanction is obsolete. No party outside the benefiting set attests a demonstrated deterrent effect."
+  },
+  "gain_flow": "state_execution_apparatus",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 50
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.4
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.58
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.62
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.6
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 50,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.36
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.44
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.48
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 50,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.6
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.72
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.82
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.88
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.86
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 50,
+      "value": 0.85
+    }
+  ],
+  "commentary": {
+    "narrative_context": "Capital punishment justified as a rational signal: the state executes a convicted murderer so that prospective murderers will not kill, treating the offender's life as a means to the social end of fewer homicides. This story is one reading of the contested state_killing_legitimacy kernel. The retributive reading justifies the same practice by desert, and the abolition reading rejects it categorically on human-dignity grounds; the deterrence reading is distinguished by its forward-looking empirical premise and its instrumental structure. The extractiveness value is authored for the standing arrangement under contest, capital punishment as operated, assessed from this reading's own seat: moderate, because the extraction from the condemned is severe and years-long while the claimed deterrent benefit is contested and the practice's reach is narrow. The sibling readings do not share this value: an abolitionist reading authors the same referent much higher, a retributive reading assesses it through desert rather than utility. No reading's value is averaged into another's.",
+    "key_agents": [
+      "state_execution_apparatus: agenda setter and institutional beneficiary (institutional / arbitrage) - administers and enforces the killing, accrues legitimacy and political capital",
+      "death_row_condemned: primary cost-bearer (powerless / trapped) - waits under sentence, loses life and liberty",
+      "condemned_families: secondary cost-bearer (powerless / constrained) - bears years of process and the execution",
+      "potential_homicide_victims: intended beneficiary (powerless / constrained) - the claimed recipients of the deterrent signal",
+      "murder_victims_families: symbolic beneficiary and secondary bearer (organized / constrained) - given a speaking role and closure claims",
+      "abolitionist_movement: excluded (organized / constrained) - the suppressed exit argument",
+      "deterrence_researchers: analytical observer (moderate / analytical) - produces the contested evidence"
+    ],
+    "logic_rationale": "Extractiveness 0.55: the arrangement takes a life and decades of liberty from each condemned person, but executions are few, and the coordination functions (incapacitation, norm expression, possible marginal deterrence) are real, so the value is moderate rather than maximal. Suppression 0.85: carrying out an execution requires total physical control of the condemned and a legal machinery that exhausts appeals; the suppression is raw and structural, not scaled by anything. Theater 0.50: with the deterrent effect unestablished, a growing share of activity is legal ritual and symbolic performance around a rare killing. Accessibility collapse 0.50: abolition is a live and widely practiced alternative, yet for the condemned individual the alternatives are exhausted by appeals and clemency. Resistance 0.55: abolitionist litigation, moratoria, and international pressure are substantial, but retentionist coalitions hold. The receipt surface records where the gains land: the state apparatus, not the diffuse public, captures the extraction, and the political cost of abolition is high relative to what any single fixer would bear. All temporal series share one time grid, 0 through 50, with every metric authored at every point.",
+    "perspectival_gap": "From the state's seat the practice is coordination: a credible signal, a public good, and an institutional duty. From the condemned's seat it is the terminal taking: the state converts a person into a message. Potential victims see a promised benefit they cannot verify. Murder victims' families are given a speaking role and symbolic closure while the process prolongs their exposure. The engine computes these divergent seats from the same structural data; this commentary does not adjudicate them.",
+    "directionality_logic": "The state apparatus is a declared beneficiary and the agenda setter: it administers the killing, accrues legitimacy, and retains arbitrage-grade discretion to abolish or expand the practice, so it sits near the subsidized end. Potential homicide victims are beneficiaries with no power and no exit from being potential victims; their directionality is low even though the subsidy is counterfactual. The condemned are the clearest cost-bearers: powerless, trapped, national scope, so they sit near the full-cost end, and the families, constrained rather than trapped, sit high but below them. The excluded abolitionist movement is outside the beneficiary and victim declarations; its seat marks the suppressed exit argument rather than a position inside the arrangement.",
+    "mandatrophy_analysis": "The deterrence mandate is to prevent future murders. Whether that mandate is live or dead is exactly what the contested evidence leaves open. If marginal deterrence is nil, the coordination story is cover and the constraint's operation computes toward extraction, with retribution and state legitimacy as the operative motives; if a robust effect exists, the coordination half is genuine and a hybrid classification is honest. Classifying by structural data rather than by the announced justification prevents both errors: it neither accepts deterrence as a natural necessity nor dismisses the genuine incapacitation and norm functions as pure extraction.",
+    "kernel_context": "Kernel state_killing_legitimacy: one persisting commitment, that the state may lawfully take life, read differently by different parties. This is the deterrence_reading: execution as rational signal. Siblings: retributive_reading (desert and forfeiture) and abolition_reading (categorical dignity). The readings locate the disagreement differently: this reading in empirical effect and instrumental permissibility, retribution in desert, abolition in the dignity of the person regardless of effect."
+  },
+  "omegas": [
+    {
+      "id": "marginal_deterrence_effect",
+      "question": "Does capital punishment deter homicide more than long imprisonment?",
+      "resolution_mechanism": "Credible quasi-experimental designs comparing retentionist and moratorium jurisdictions while controlling for policing, demographics, and imprisonment rates; the National Research Council's 2012 review found existing estimates too fragile to support a deterrent conclusion, and later studies remain disputed.",
+      "impact": "If there is no marginal deterrent effect, the reading's foundational empirical premise fails, the coordination half collapses, and the constraint computes toward extraction with retribution and state legitimacy as the operative motives. If a robust effect exists, the coordination half is genuine and the moderate extractiveness is at least partly justified.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether execution deters more than imprisonment."
+    },
+    {
+      "id": "instrumentalization_permissibility",
+      "question": "May the state kill one person as a means to saving others, even if deterrence is established?",
+      "resolution_mechanism": "Normative argument rather than data: compare the abolition reading's dignity axiom and the retributive reading's desert axiom; the dispute is philosophical, not empirical.",
+      "impact": "If instrumental killing is impermissible regardless of effect, the deterrence reading fails even on proven deterrence and the kernel resolves toward abolition or retribution.",
+      "confidence": "medium",
+      "type_class": "preference",
+      "description": "Whether deterrence can justify using a person as a means."
+    },
+    {
+      "id": "kernel_reading_structure",
+      "question": "This story is the deterrence reading of the state_killing_legitimacy kernel; what would change structurally under the sibling readings?",
+      "resolution_mechanism": "Generate and compare the sibling constraints state_killing_legitimacy__retributive_reading and state_killing_legitimacy__abolition_reading.",
+      "impact": "The retributive reading replaces forward-looking utility with backward-looking desert and shifts the beneficiary structure toward the victim's community; the abolition reading denies any coordination function, authors extractiveness near maximum, and centers the condemned as victim. The readings locate the disagreement differently: empirical effect here, desert there, dignity in the third.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Kernel decomposition: deterrence versus retributive and abolition readings."
+    },
+    {
+      "id": "wrongful_execution_error",
+      "question": "How many executed people were innocent, and does the error rate change the deterrence calculus?",
+      "resolution_mechanism": "Exoneration and post-conviction DNA records; death-row exoneration counts from the National Registry of Exonerations.",
+      "impact": "A non-trivial error rate means the claimed deterrent signal is bought with the killing of innocent people, raising the effective extraction and strengthening the abolition reading.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Error rate of the capital machinery."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "state_killing_legitimacy__retributive_reading",
+      "state_killing_legitimacy__abolition_reading"
+    ],
+    "dual_formulation_note": "The state_killing_legitimacy kernel decomposes into three linked readings: deterrence (this story), retributive, and abolition. They share a referent, capital punishment as operated, but not an extractiveness value: the deterrence reading assesses it by utility, the retributive by desert, the abolition by dignity. The sibling stories are separate constraints, not perspectives on this one."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "credible_deterrent_sanction",
+    "drift_state": {
+      "moment": "contemporary_empirical_era",
+      "direction": "axiom_overriding",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "retributive_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "abolition_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "execution_deters_by_credible_signal",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "offender_instrumentalization_permissible_for_public_safety",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

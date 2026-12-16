@@ -1,0 +1,355 @@
+{
+  "header": {
+    "constraint_id": "gpl_copyleft_scope__strong_copyleft_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-05",
+    "status": "ACTIVE",
+    "story_uid": "3d37fbfb-22cf-47ef-8a21-28eefde0ba8a"
+  },
+  "base_properties": {
+    "extractiveness": 0.65,
+    "suppression": 0.5,
+    "theater_ratio": 0.46,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "GPL Section 2(b) Strong Copyleft Scope (all forms of code coupling)",
+    "topic_domain": "software_licensing/intellectual_property/open_source_governance",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "fsf_and_gpl_stewards",
+      "copyleft_project_maintainers",
+      "device_users"
+    ],
+    "victims": [
+      "proprietary_software_vendors",
+      "commercial_downstream_integrators",
+      "independent_developers_building_on_gpl"
+    ],
+    "vindicated_propositions": [
+      "software_freedom_user_rights_principle"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "fsf_and_gpl_stewards",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Holds copyright in core GPL works, publishes and interprets the license text, and decides when to pursue compliance. Donations and institutional standing flow to it as copyleft persists; it could relicense its own code permissively but would forfeit its mission and donor base by doing so, so its own exit is narrow."
+    },
+    {
+      "name": "copyleft_enforcement_orgs",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Brings compliance lawsuits on behalf of GPL developers and funds them from donated legal capacity. It must choose a few cases it can win cheaply, and a loss would weaken the interpretation for every project, so it proceeds conservatively and depends on volunteer copyright holders."
+    },
+    {
+      "name": "copyleft_project_maintainers",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Maintain projects whose terms require improvements to return to the project rather than disappear into proprietary forks. They receive contributions and cannot easily relicense, because copyright is spread across many contributors who would each have to consent."
+    },
+    {
+      "name": "proprietary_software_vendors",
+      "role": "payer",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Cannot incorporate GPL code into their products without licensing the entire combined work under the GPL. They can avoid GPL components, fund clean-room replacements, or relicense their own code, but each path costs engineering time and forfeits mature libraries."
+    },
+    {
+      "name": "commercial_downstream_integrators",
+      "role": "payer",
+      "power": "institutional",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Ship GPL components inside devices and must deliver source, notices, and written offers, and are the usual defendants in compliance actions. Engineers often discover GPL code late in a product cycle, and remediation means releasing source or replacing the component under deadline."
+    },
+    {
+      "name": "independent_developers_building_on_gpl",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Use GPL libraries for convenience and then find their own distributed code must carry the same license. They gain the library and the surrounding commons but lose the option to keep their work proprietary, and replacing the dependency late is costly."
+    },
+    {
+      "name": "device_users",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Hold a legal right to the source of software in devices they own, but many devices lock the hardware so the source cannot be reinstalled. Their practical choices are to buy different hardware or accept the locked device."
+    },
+    {
+      "name": "unaffiliated_individual_contributors",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Send patches to GPL projects without holding enforcement capacity or a seat in license interpretation. They would object that enforcement is selective and that the freedom promised is not delivered to them as users, but they are not party to the licensing decisions."
+    },
+    {
+      "name": "courts_and_legal_interpreters",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Hear infringement claims and have not adopted the strong reading for dynamic linking in any definitive appellate ruling. They weigh testimony from vendors and stewards case by case and decide on the record before them."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Maintains a reciprocal code commons: anyone who distributes a work built on GPL code must license the whole work under the same terms, so improvements to shared code stay available to everyone who depends on it. It addresses the public-good under-provision problem for software that can be copied at zero marginal cost.",
+    "transfer_function": "Moves source code and modification rights from distributors of combined works back into the commons; moves the cost of that disclosure onto vendors, integrators, and independent developers who link GPL code into their products.",
+    "absent_voices": "End users of locked devices, unaffiliated contributors without enforcement capacity, and developers in ecosystems already GPL-encumbered. They would object that source availability without the practical ability to run and reinstall is incomplete, and that enforcement is selective; the GPLv2 text does not reach hardware locks and none of them holds a seat in license interpretation.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the strong reading vanished overnight, Linux, GCC, Samba, and thousands of projects would become effectively permissive; proprietary forks would multiply; dual-licensing businesses such as MySQL and Qt would lose their model; and the norm that improvements return to the commons would lose its legal backstop, though permissive-licensed collaboration would continue.",
+    "founding_problem": "In the 1980s and early 1990s, shared code was easily privatized: a company could take community-developed source, improve it, and ship binaries without returning anything, so the maintainable commons was under-provided.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The FSF and copyleft maintainers attest the problem is live, citing proprietary forks and network services that never distribute. Outside the benefiting parties, corporate open-source leaders and permissive-license foundations attest it is substantially solved by market participation and that copyleft now mainly constrains integration; independent compliance audits (for example Black Duck/Synopsys scans) corroborate both widespread non-compliance and widespread voluntary contribution."
+  },
+  "gain_flow": "diffuse",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 5,
+      "value": 0.53
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.57
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.61
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.64
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 25,
+      "value": 0.66
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.65
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 5,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.33
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 25,
+      "value": 0.43
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.46
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 5,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 15,
+      "value": 0.6
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.57
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 25,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.5
+    }
+  ],
+  "commentary": {
+    "narrative_context": "GPL Section 2(b) conditions distribution of a 'work based on the Program' on the whole work being licensed under the GPL. This story is the strong copyleft reading of that clause: any combined or dynamically linked work counts as based on the Program, so the derivative-work boundary follows functional coupling rather than file boundaries or distribution mechanics. Under this reading a vendor that links a GPL library into a proprietary product must release the complete corresponding source of the combined work, and the free-software commons receives a structural guarantee that code built on shared foundations stays available. The reading is the FSF's own, contested by vendors and by traditional copyright doctrine, and it has never been definitively adopted by an appellate court for dynamic linking. Metrics are authored for the standing arrangement as this reading sees it: substantial extraction from integrators, moderate suppression through copyright remedies, and rising theater as compliance formalities replace substantive source review.",
+    "key_agents": [
+      "fsf_and_gpl_stewards: Main agenda setter (institutional/constrained) â holds and interprets the license, collects standing and donations",
+      "copyleft_enforcement_orgs: Secondary agenda setter (organized/constrained) â litigates compliance on a thin donated budget",
+      "copyleft_project_maintainers: Beneficiary (organized/constrained) â receive returned improvements, cannot easily relicense",
+      "proprietary_software_vendors: Payer (powerful/constrained) â excluded from GPL components unless they release source",
+      "commercial_downstream_integrators: Payer (institutional/constrained) â ship GPL in devices, carry the compliance burden and litigation risk",
+      "independent_developers_building_on_gpl: Payer and incidental beneficiary (moderate/constrained) â lose the option to keep linked work proprietary",
+      "device_users: Beneficiary (moderate/constrained) â gain source rights, often cannot reinstall what they receive",
+      "unaffiliated_individual_contributors: Excluded (powerless/constrained) â contribute without enforcement capacity or interpretive voice",
+      "courts_and_legal_interpreters: Analytical observer (institutional/analytical) â have not adopted the strong reading for dynamic linking"
+    ],
+    "logic_rationale": "Extractiveness (0.65 at interval end) is substantial because the strong reading reaches every functional coupling: a single linked dependency can force disclosure of an entire product's source. Suppression (0.50) is moderate rather than high because the constraint operates through copyright remedies, not police power, and because permissive alternatives (BSD, MIT, Apache) are widely available for new work; its force concentrates on codebases already dependent on GPL components, where exit means a rewrite. Theater ratio (0.46) rises across the interval: license notices, compliance audits, and written offers increasingly substitute for the substantive reciprocity the license promises, and many violations end in a source drop that few downstream users ever inspect. Accessibility collapse (0.45) reflects alternatives that exist but close late, once the dependency is embedded. Resistance (0.55) reflects active vendor pushback: clean-room reimplementation, litigation, and the long shift of new projects toward permissive licenses. All temporal series share one time grid (0, 5, 10, 15, 20, 25, 30) so every metric is authored at every examined point; the rising-then-falling suppression series records enforcement capacity peaking in the 2000s and thinning as permissive ecosystems and network services grew.",
+    "perspectival_gap": "From the steward's seat (FSF, enforcement organizations, maintainers) the arrangement is a reciprocal commons: whoever takes must give back, and the license is a voluntary commitment made by authors. From the integrator's seat the same structure arrives as an unbudgeted obligation discovered late in a product cycle, with damages exposure and no negotiated rate. From the end user's seat the promise is source without the practical ability to run it on locked hardware. The engine computes these divergences from the declared power and exit data; this story does not adjudicate them.",
+    "directionality_logic": "Copyleft stewards and maintainers are declared beneficiaries: the arrangement subsidizes them with returned improvements and institutional legitimacy, and their exits are constrained by their own mission and by distributed copyright. Proprietary vendors, device integrators, and independent developers are declared victims and payers: the arrangement extracts source disclosure or exclusion from them, with constrained exits because replacing an embedded GPL dependency is expensive. Device users are beneficiaries with constrained exits, sitting nearer the symmetric point: they gain legal source rights and lose practical control. Unaffiliated contributors are excluded rather than targeted: they bear the arrangement's costs as users but hold no interpretation or enforcement seat. No directionality overrides are declared: the override key is the power atom, and the two moderate-power seats (independent developers and device users) have opposite relationships to the constraint, so a per-atom override would corrupt one to fix the other.",
+    "mandatrophy_analysis": "The founding problem was the privatization of shared code. It is contested, not dead: stewards attest it is live (proprietary forks, network-service capture), while outside voices attest that market participation and permissive licensing now sustain the commons without copyleft. The classification as tangled_rope rather than snare depends on the coordination side being real: the commons demonstrably produces and shares code, and participants are net beneficiaries. It is not rope because persistence is enforced by copyright against parties who did not negotiate the terms and who dispute the boundary. The drift record (rising theater, thinning enforcement capacity) is the mandatrophy signal to watch: if enforcement capacity keeps decaying while the license's nominal reach is unchanged, the arrangement moves toward a piton in which reciprocity is mostly performed rather than delivered.",
+    "kernel_context": "Kernel: gpl_copyleft_scope. This story instantiates the strong_copyleft_reading: Section 2(b) reaches any combined or dynamically linked work, and the derivative-work boundary follows functional coupling. Siblings: narrow_scope_reading (the boundary follows traditional copyright doctrine, so dynamic linking and plugins may escape) and enforcement_vacuum_reading (no definitive precedent, so which reading governs depends on enforcement capacity in a given ecosystem). The readings differ on where the derivative-work boundary sits, not on whether copyleft is legitimate."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_scope_disagreement",
+      "question": "This constraint is one reading (strong_copyleft_reading) of the gpl_copyleft_scope kernel. What would the narrow_scope_reading change structurally, and where is the disagreement located?",
+      "resolution_mechanism": "A definitive appellate ruling on dynamic linking under GPL Section 2(b), or the FSF's technical guidance being superseded by an industry-standard test for derivative works.",
+      "impact": "Under the narrow reading, dynamic linking and plugin architectures would not trigger source-release obligations, shrinking the victim set to distributors of statically combined code and lowering extractiveness substantially; under the strong reading the victim set covers every linked work.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Kernel reading under-determination: strong copyleft versus narrow scope at the derivative-work boundary."
+    },
+    {
+      "id": "enforcement_vacuum_operativeness",
+      "question": "Does the strong reading describe the operative constraint, or is the enforcement_vacuum_reading correct that both readings coexist in practice because no precedent settles the question?",
+      "resolution_mechanism": "Audit of actual compliance outcomes (settlements, litigation, takedowns) across projects and jurisdictions, plus comparison of enforcement capacity between FSF-aligned projects and industry-dominated ecosystems.",
+      "impact": "If the vacuum reading is operative, effective suppression is lower than the license's nominal claim and measured extractiveness overstates what vendors actually pay; if the strong reading is operative in practice, the vacuum reading describes only the courts' silence, not the parties' behavior.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the strong reading is operative or the enforcement vacuum lets both readings coexist."
+    },
+    {
+      "id": "technical_coupling_boundary",
+      "question": "Which forms of code coupling (static linking, dynamic linking, plugins, containers, RPC, network service) constitute a derivative work under this reading?",
+      "resolution_mechanism": "Technical and legal analysis per coupling form; empirical study of how the FSF and courts have treated each form.",
+      "impact": "The scope of the victim set and measured extractiveness both scale with how much coupling is covered; a narrow technical boundary would collapse the reading into its sibling.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Where the technical derivative-work boundary sits across coupling forms."
+    },
+    {
+      "id": "steward_benefit_ambiguity",
+      "question": "Do the FSF and enforcement organizations collect from the constraint, or do they bear its costs as stewards?",
+      "resolution_mechanism": "Financial and capacity analysis of copyleft stewards: donation flows, legal spend, and the share of enforcement cost they carry relative to the commons they protect.",
+      "impact": "If stewards are net payers rather than beneficiaries, the coordination side is carried by the commons at large rather than its institutions, and the directionality for the institutional seat shifts toward the target end.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether copyleft institutions are beneficiaries or cost bearers."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "gpl_copyleft_scope__narrow_scope_reading",
+      "gpl_copyleft_scope__enforcement_vacuum_reading"
+    ],
+    "dual_formulation_note": "The gpl_copyleft_scope kernel decomposes into three readings of the same Section 2(b) text: strong copyleft (all code coupling), narrow scope (traditional derivative-work doctrine), and enforcement vacuum (no definitive precedent, so context decides). Each reading is a separate constraint with its own epsilon; this story is the strong reading, where the derivative-work boundary is maximal and the victim set includes every distributor of a linked work."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reference_frame": "full_reciprocity_combined_work_framework",
+    "drift_state": {
+      "moment": "contemporary_network_service_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "narrow_scope_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "enforcement_vacuum_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "copyleft_reaches_every_form_of_functional_coupling",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "licensee_entitled_to_complete_corresponding_source",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

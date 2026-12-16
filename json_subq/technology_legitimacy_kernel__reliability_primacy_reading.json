@@ -1,0 +1,356 @@
+{
+  "header": {
+    "constraint_id": "technology_legitimacy_kernel__reliability_primacy_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "630851ae-1ba8-4b52-841c-e39fe6ee75eb"
+  },
+  "base_properties": {
+    "extractiveness": 0.62,
+    "suppression": 0.68,
+    "theater_ratio": 0.4,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.6,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Dispatchable Baseload Legitimacy Criterion for Climate Mitigation Technologies (Reliability-Primacy Reading)",
+    "topic_domain": "energy_policy/climate_mitigation/technology_governance",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "nuclear_operators",
+      "gas_peaking_operators",
+      "incumbent_baseload_utilities"
+    ],
+    "victims": [
+      "ratepayers",
+      "intermittent_renewable_developers",
+      "environmental_justice_communities"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "grid_reliability_authorities",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Write and administer the capacity accreditation formulas, dispatch standards, and interconnection requirements that decide which resources count as firm. They hold a statutory adequacy duty: they carry outage risk if the mix fails in extreme weather and political cost if they over-procure. They own no generation themselves and cannot exit the balancing obligation, but their technical committees are populated by the companies their rules accredit."
+    },
+    {
+      "name": "nuclear_operators",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Run high-capacity-factor baseload units that can be dispatched at will. The baseload-capable language accredits their capacity near nameplate, supports zero-carbon baseload credits and capacity payments, and makes them the reference technology for what counts as legitimate mitigation. They carry large sunk capital costs and long licensing timelines, and they collect the reliability premium that the criterion defines."
+    },
+    {
+      "name": "gas_peaking_operators",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Operate fast-start combustion turbines that clear capacity auctions on accredited firm capacity and run few hours per year. They capture reliability-must-offer and capacity payments while their fuel cost and emissions are passed to ratepayers and their air-quality burden falls on nearby residents. Their assets are short-lived and their siting options are real, but their revenue depends on the accreditation rule."
+    },
+    {
+      "name": "incumbent_baseload_utilities",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Own large dispatchable fleets and hold working-group seats where firmness is defined. Regulated cost-of-service treatment lets reliability-driven capital investment enter the rate base with an assured return, so adequacy spending grows both their asset stock and their revenue. They cannot leave the obligation to serve but they shape the standard that prices it."
+    },
+    {
+      "name": "ratepayers",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Pay capacity charges, transmission upgrades, and firming costs through their monthly bills and receive reliable service in exchange. They cannot choose their supplier or the adequacy standard, and they hold no voting seat in the accreditation proceedings. The charge is regressive in incidence: a fixed per-kilowatt cost is a larger share of a small household budget."
+    },
+    {
+      "name": "intermittent_renewable_developers",
+      "role": "payer",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Build solar and wind plants whose output varies with weather. To qualify they must procure storage or firming contracts, fund network upgrades, and accept capacity accreditation discounted to their effective load-carrying capability. They have capital and legal resources and can invest in other jurisdictions, but they cannot route around the standard within the market they are selling into."
+    },
+    {
+      "name": "storage_developers",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Sell the firming that variable-output generators must buy in order to qualify. The requirement creates their market while the duration and availability rules determine whether their product is credited at all; four-hour assets were credited generously and then discounted as longer durations became standard. They bear technology, supply-chain, and financing risk."
+    },
+    {
+      "name": "environmental_justice_communities",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Live adjacent to peaking plants and legacy baseload sites that reliability payments keep profitable. They bear respiratory and health costs, hold no formal seat in the proceedings, and cannot relocate the burden from where it was sited. Their costs are local and bodily while the benefits they receive are the same reliability every customer receives."
+    },
+    {
+      "name": "distributed_flexibility_aggregators",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Bundle demand response, behind-the-meter batteries, and controllable loads that can supply the same dispatchable service as generators. The criterion credits generation capacity, so they are admitted only through limited and often capped products. They would argue for technology-neutral adequacy accounting but are not seated where firmness is defined."
+    },
+    {
+      "name": "energy_system_economists",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Model the marginal reliability value of alternative resource mixes and produce the loss-of-load estimates that feed accreditation formulas. They take no position in the auction and bear no cost from the outcome, but their estimates are the technical currency in which the criterion is defended or revised."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Keeping supply and demand balanced instantaneously on an alternating-current grid: frequency, inertia, voltage support, and operating reserves must be available in real time, and something must be dispatchable when weather-driven output falls or demand peaks in extreme cold or heat. The criterion encodes that physical coordination requirement into a test of which technologies count as climate mitigation.",
+    "transfer_function": "Moves money and standing from electricity ratepayers and variable-output developers to firm-capacity owners: capacity payments, zero-carbon baseload credits, and interconnection upgrade costs flow one direction, while the legitimacy label itself, which determines who may claim to be mitigating climate change at all, flows the same way.",
+    "absent_voices": "Distributed flexibility providers, whose dispatchable service is real but is not counted as generation, would argue that adequacy can be procured without baseload accreditation. Residents of peaker-adjacent communities would argue that the reliability cost is not evenly shared. Both are outside the proceedings: the technical committees that define firmness are populated by the accredited generators themselves.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the baseload-capable criterion vanished overnight, capacity accreditation would become technology-neutral, interconnection queues for solar-plus-storage would shorten, peaker retirements would accelerate, and adequacy would have to be procured through storage, demand response, reserves, or overbuilding. Reliability would not disappear; the question of who pays for it and who is paid for it would reorganize immediately, and the generator fleets whose revenue depends on firm-capacity credit would be repriced within a single auction cycle.",
+    "founding_problem": "A power system must match generation to load continuously. As variable renewables grew and large baseload plants retired, operators faced declining inertia, steeper evening ramps, and thin reserve margins at peak, and needed a rule for which resources could be counted on when the weather fails.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "System operators and reliability councils, which do not own the accredited generators, attest the adequacy problem from their own outage-risk data: declining inertia, tight winter reserve margins, and near-miss events in extreme weather. No independent body corroborates the stronger claim that baseload-capable generation specifically is required. Storage developers, demand-side aggregators, and energy economists outside the beneficiary set attest that dispatchability is being supplied without baseload, and the capacity-factor economics that favor nuclear are contested by flexibility advocates."
+  },
+  "gain_flow": "nuclear_operators",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.45
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.54
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.57
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.6
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.62
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.25
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.31
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.34
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.37
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.54
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.61
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.65
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.68
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The reliability-primacy reading holds that a technology counts as climate mitigation only if it delivers dispatchable, baseload-capable generation. The abstract biconditional is administered in practice through capacity accreditation formulas, interconnection standards, and dispatch rules, so it becomes a set of institutional gates deciding which resources count as firm. The reading has a real object: an alternating-current grid must balance supply and demand instantaneously, and adequacy matters most in extreme weather. It also distributes: high-capacity-factor baseload owners collect the reliability premium, variable-output developers must buy firming in order to qualify, ratepayers pay capacity charges, and residents near peaking plants bear the local air-quality burden. The interval spans the capacity-market era in which accreditation rules hardened after successive adequacy scares, so extraction and enforcement capacity both rise together.",
+    "key_agents": [
+      "- grid_reliability_authorities: agenda setter (institutional/constrained) â administers accreditation and dispatch rules under a statutory adequacy duty",
+      "- nuclear_operators: primary beneficiary (powerful/constrained) â high capacity factor, collects the baseload premium",
+      "- gas_peaking_operators: beneficiary (powerful/constrained) â cleared on firm capacity, runs few hours",
+      "- incumbent_baseload_utilities: beneficiary (institutional/constrained) â regulated return on adequacy capital",
+      "- ratepayers: primary target (powerless/constrained) â pay capacity and firming charges",
+      "- intermittent_renewable_developers: target (powerful/constrained) â must buy firming to qualify",
+      "- storage_developers: dual seat (moderate/constrained) â sells the firming, bears duration risk",
+      "- environmental_justice_communities: target (powerless/trapped) â local health burden from peaking plants",
+      "- distributed_flexibility_aggregators: excluded (organized/constrained) â provides dispatchable service that is not credited as generation",
+      "- energy_system_economists: analytical observer (analytical/analytical) â produces the loss-of-load estimates"
+    ],
+    "logic_rationale": "Claim and metrics are authored independently. The claim is tangled_rope because the criterion genuinely solves an adequacy coordination problem and simultaneously transfers value along the same structure: the accreditation rule that keeps the lights on is the rule that pays firm-capacity owners and charges everyone else. Extractiveness ends at 0.62: the reliability premium is real but is decoupled from the marginal cost of the firmness actually delivered. Suppression is 0.68 because persistence depends on actively controlling interconnection queues and credit formulas rather than on participant preference. Theater is 0.40: the adequacy work is genuine, but the baseload-specific clause defends more than adequacy requires, and an increasing share of committee activity maintains the accreditation distinction rather than the reliability outcome. Accessibility collapse is 0.45 because alternatives (storage, demand response, overbuilding, imports) exist and are partially admitted, and resistance is 0.60 because the excluded and charged parties are actively litigating and reforming the formulas. All three temporal series are authored on one shared six-point grid so no metric is sampled on a finer grid than another.",
+    "directionality_logic": "Nuclear operators, peaking operators, and baseload utilities are the structural beneficiaries: they collect capacity and baseload credit and they shape the definition that generates it, so d sits near the beneficiary end. Ratepayers and environmental justice communities are targets: they pay the charges and bear the local burden with constrained or trapped exit, so d sits near the target end. Intermittent developers are targets with real market power: they pay firming and upgrade costs but can redirect capital elsewhere, which pulls their d away from the extreme. Storage developers are genuinely dual: the rule creates their demand and discounts their product. Distributed flexibility aggregators are excluded rather than coordinated, so their exclusion is the enforcement object rather than a cost they pay.",
+    "perspectival_gap": "From the agenda-setter seat the criterion is an adequacy duty discharged with engineering judgment. From the baseload operator seat it is recognition of a physical service fairly compensated. From the ratepayer and peaker-adjacent seats the same structure is a charge with no negotiating position and a health burden sited by others. From the variable-output developer seat it is a qualification cost that transfers value to competitors. The engine computes these divergences from the structural data; the authored claim does not adjudicate among them.",
+    "mandatrophy_analysis": "The founding problem, adequacy, is live, so this is not a mandatrophy in the strict sense and the criterion should not be read as vestigial theater. What has drifted is the inference from adequacy to baseload: the original problem was firmness at peak, and the administered rule increasingly protects capacity-factor advantage rather than reserve margin. Claiming rope would launder that transfer by treating the coordination story as the whole story; claiming snare would erase the physical constraint that makes some firmness genuinely necessary. Tangled rope keeps both visible, and the omega on baseload versus dispatchable necessity marks exactly where the classification would move if the empirical question resolved.",
+    "kernel_context": "Kernel: technology_legitimacy_kernel. This story instantiates the reliability_primacy_reading: a technology is legitimate for climate mitigation if and only if it provides dispatchable, baseload-capable generation that ensures grid stability. Sibling readings are velocity_primacy_reading (legitimacy attaches to deployability at scale within the remaining carbon budget) and precautionary_reading (legitimacy attaches to bounded, reversible worst-case failure modes and legacy costs). The readings diverge most sharply on nuclear, which is the archetype beneficiary here, a contested case under the precautionary reading, and slow under the velocity reading."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "This constraint is one reading of technology_legitimacy_kernel: does legitimacy attach to firm capacity (this reading), to deployment speed, or to bounded worst-case risk?",
+      "resolution_mechanism": "Cross-reading comparison: generate the sibling readings as separate constraints and compare their beneficiary sets and extractiveness values over the same technology portfolio.",
+      "impact": "Where the readings differ structurally is the capacity-adequacy criterion itself: nuclear enters the beneficiary set here, enters the victim set under the precautionary reading, and is largely irrelevant under the velocity reading. If the kernel is better described as a portfolio test combining criteria, this reading's iff-formulation overstates its exclusivity.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer structure: where the three readings of the legitimacy kernel structurally disagree."
+    },
+    {
+      "id": "baseload_vs_dispatchable_necessity",
+      "question": "Does grid stability require baseload-capable generation specifically, or only flexible, dispatchable capacity plus inertia and reserve services?",
+      "resolution_mechanism": "System-adequacy studies in high-renewable grids with storage, demand response, and synchronous condensers, compared against observed reliability outcomes in jurisdictions with low baseload share.",
+      "impact": "If dispatchability without baseload suffices, the baseload clause is extraction rather than coordination, the nuclear beneficiary seat loses its structural justification, and the computed type moves toward snare.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the baseload clause is load-bearing physics or incumbent advantage."
+    },
+    {
+      "id": "storage_cost_attribution",
+      "question": "Are the firming costs imposed on intermittent generators a genuine system externality of their output, or an artifact of markets that under-procure flexibility?",
+      "resolution_mechanism": "Compare firming costs borne by developers against the marginal system cost of their output under alternative market designs: effective load-carrying capability accreditation, dedicated flexibility markets, and capacity-deficit pricing.",
+      "impact": "If the costs are an artifact, part of the measured extraction is market design rather than physical intermittency, and the ratepayer burden is a transfer rather than a reliability cost.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether intermittency costs are physical or institutional."
+    },
+    {
+      "id": "reliability_cost_incidence",
+      "question": "Do ratepayers bear reliability costs, or do they receive reliability benefits that exceed them?",
+      "resolution_mechanism": "Value-of-lost-load analysis against capacity charges, segmented by household income and by proximity to peaking plants.",
+      "impact": "If reliability benefits exceed costs on average while being regressive in incidence, the ratepayer seat is correct in distribution but wrong in aggregate, and its directionality would shift toward symmetric.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether ratepayers are net payers or net beneficiaries of the reliability criterion."
+    },
+    {
+      "id": "carbon_budget_tradeoff",
+      "question": "Does the reliability criterion's slow-deployment effect cost more carbon than the reliability it buys?",
+      "resolution_mechanism": "Integrated assessment of deployment rates under each legitimacy criterion against remaining carbon-budget timelines.",
+      "impact": "If the deployment-speed reading is closer to the mitigation goal, the reliability criterion is defensible as engineering but not as a climate-mitigation test, and its extraction includes foregone abatement.",
+      "confidence": "low",
+      "type_class": "preference",
+      "description": "Trade-off between near-term reliability and carbon-budget timeline."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "technology_legitimacy_kernel__velocity_primacy_reading",
+      "technology_legitimacy_kernel__precautionary_reading"
+    ],
+    "dual_formulation_note": "Family decomposition of technology_legitimacy_kernel into three readings of a single legitimacy question. Each reading has its own extractiveness value, beneficiary set, and stakeholder surface; they are linked rather than merged because changing the criterion changes the extraction measured, which by the invariance principle means changing the constraint."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "expertise",
+    "interpretation_layer_present": true,
+    "reference_frame": "dispatchable_capacity_adequacy_frame",
+    "drift_state": {
+      "moment": "post_inverter_based_resource_penetration",
+      "direction": "axiom_overriding",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "velocity_primacy_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "precautionary_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "firm_dispatchable_capacity_is_a_precondition_of_mitigation_legitimacy",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "intermittency_costs_are_attributed_to_the_intermittent_generator",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

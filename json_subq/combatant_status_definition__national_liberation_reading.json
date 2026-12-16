@@ -1,0 +1,298 @@
+{
+  "header": {
+    "constraint_id": "combatant_status_definition__national_liberation_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-20",
+    "status": "ACTIVE",
+    "story_uid": "96668b5e-8d06-4c93-bc1e-0fbae614e8ce"
+  },
+  "base_properties": {
+    "extractiveness": 0.62,
+    "suppression": 0.7,
+    "theater_ratio": 0.3,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Combatant Status for National Liberation Forces under AP I Article 1(4)",
+    "topic_domain": "legal/international_humanitarian_law",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "national_liberation_movements",
+      "occupied_civilian_population"
+    ],
+    "victims": [
+      "liberation_fighters_in_detention",
+      "colonial_or_occupying_powers"
+    ],
+    "vindicated_propositions": [
+      "self_determination_is_a_legal_entitlement"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "national_liberation_movements",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Organizes armed forces against a colonial or occupying administration and claims Party status under AP I Article 1(4). If it can show organization and command control it gains legal standing and prisoner-of-war protection for captured members; if its structure is judged decentralized it loses both. It bears the discipline that status requires (visible command, responsible conduct, records) and the counterterrorism designation that follows from the adversary's framing. Exit is constrained: it can demobilize or negotiate, but abandoning armed struggle abandons the self-determination claim it exists to pursue."
+    },
+    {
+      "name": "liberation_fighters_in_detention",
+      "role": "payer",
+      "secondary_role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Captured while fighting for a liberation movement and held by the adverse Party. Whether they are treated as prisoners of war turns on a judgment their captor makes about whether their movement was organized and command-controlled. They face long detention, prosecution under the captor's domestic law as criminals or terrorists, or release. They have almost no standing in the proceeding that decides their status and no control over the movement structure on which it turns."
+    },
+    {
+      "name": "colonial_or_occupying_powers",
+      "role": "payer",
+      "secondary_role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Administers the territory and holds captured fighters. Under this reading it owes combatant immunity and prisoner-of-war treatment to organized liberation forces, an obligation it must satisfy or openly evade. It also controls custody and, in practice, the status determination, so the fighters' legal position runs through its own institutions. Its exits are constrained: compliance is legally required, evasion invites international criticism, and withdrawal from the territory is a political decision its courts do not make."
+    },
+    {
+      "name": "occupied_civilian_population",
+      "role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Lives under the colonial or occupying administration and is the nominal object of the self-determination claim. Gains from the internationalization of the conflict, since the full body of humanitarian law applies, and from the fighter/civilian distinction that combatant status preserves; also bears the fighting itself. Has no seat in either party's status determination and no control over either party's compliance."
+    },
+    {
+      "name": "icrc",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "civilizational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Visits detainees, advises on the classification of conflicts, and promotes the treaty framework under which the reading is made. It does not determine status and cannot compel a detaining power to grant it; it documents the distance between the legal reading and the practice, and its access depends on the detaining power's consent."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Solves the reciprocity and identification problem of armed conflict: by tying combatant status to organized, command-controlled forces, it creates an identifiable counterpart for exchange and repatriation, assigns responsibility for a force's conduct to a command, and keeps a workable line between fighters and civilians in conflicts without uniforms or front lines.",
+    "transfer_function": "Moves legal immunity and prisoner-of-war protection from the detaining power to captured fighters, and legal standing from the international order to the movement; in the opposite direction it moves custody, adjudicative authority, and the legitimacy of detention from fighters to the detaining power.",
+    "absent_voices": "Detained fighters are normally absent from the status determination that decides their fate and rarely have counsel or a tribunal of their own; the occupied civilian population is not represented when a movement decides whether to accept the command discipline that status requires; decentralized resistance groups that cannot meet the command criterion never enter the regime at all and have no seat from which to object.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the rule vanished overnight, captured liberation fighters would fall back on Common Article 3 and the detaining power's domestic criminal law. The detaining power would lose the exchange framework and the movement would lose the legal standing that makes it a Party. Detention would continue, but its legal form, the exchange channel, and the monitoring role of the ICRC would all have to be rebuilt.",
+    "founding_problem": "Anti-colonial and occupation conflicts were legally internal matters of the ruling power, so captured fighters were tried under metropolitan criminal law, the prisoner-of-war regime did not apply, and no international legal handle existed on the conflict.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The ICRC Commentary to AP I Article 1(4) and its field practice attest the problem of internal legal framing; UN General Assembly Resolution 3103 (1973) attests it from the self-determination side; the diplomatic conference record shows Western states opposing the provision and Soviet-bloc and non-aligned states supporting it. The detaining powers attest that the problem is dead, arguing the colonial limb is spent and the provision is misused. No party outside the beneficiary set attests that the problem is fully live for the colonial limb; the occupation limb has independent attestation from the ICRC and from UN bodies."
+  },
+  "gain_flow": "national_liberation_movements",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 50
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.4
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.6
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 50,
+      "value": 0.62
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.08
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.13
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.19
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 50,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.25
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.35
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.66
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 50,
+      "value": 0.7
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_reading_contest",
+      "question": "Which reading of the combatant_status_definition kernel governs: the national-liberation reading (organized liberation movements are Parties whose forces are combatants) or a sibling reading (state-centric categorical exclusion, or status-independent functional protection)?",
+      "resolution_mechanism": "Apply the readings to the same referent (the standing combatant-status arrangement) against AP I Articles 1(4), 43 and 44, GC III Article 4, the ICRC Commentary, Article 5 tribunal determinations, and jurisprudence from specific conflicts.",
+      "impact": "Under this reading the detaining power carries a substantial immunity obligation; under the state-centric reading the fighters become domestic criminals and that obligation disappears; under the functional-protection reading status is irrelevant and protection rests on minimum guarantees alone.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Kernel contest over whether non-state Party status is legally possible."
+    },
+    {
+      "id": "organization_criterion_determination_seat",
+      "question": "Who decides whether a liberation movement is 'organized and command-controlled', and is that decision made independently of the detaining power?",
+      "resolution_mechanism": "Compare Article 5 tribunal practice, ICRC detention findings, and determinations across movements with different degrees of centralization.",
+      "impact": "If the detaining power decides, the condition reproduces categorical exclusion under liberation rhetoric and effective extraction on fighters rises; if an independent body decides, the reading genuinely extends status.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the organizational criterion is applied by the captor or independently."
+    },
+    {
+      "id": "civilian_protection_effect_of_status_extension",
+      "question": "Does extending combatant status to organized liberation forces improve or worsen protection of civilians in the conflicts concerned?",
+      "resolution_mechanism": "Comparative study of civilian harm in conflicts where movements claimed AP I Article 1(4) status versus those where they did not, controlling for force ratios, urban terrain, and external support.",
+      "impact": "If protection worsens, the coordination function is weakened and the case for the extraction reading strengthens; if it improves, the humanitarian function is corroborated.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Humanitarian consequence of extending status without uniform requirements."
+    },
+    {
+      "id": "occupying_power_obligation_versus_capture",
+      "question": "Is the occupying power primarily a target of this constraint (bearing the immunity obligation) or its practical capturer (holding custody and controlling the status determination)?",
+      "resolution_mechanism": "Count prisoner-of-war determinations actually granted against detentions in conflicts where AP I Article 1(4) was invoked, and examine who made the determination.",
+      "impact": "If capture dominates, the occupying power's directionality moves toward the beneficiary end and the constraint is capture-shaped at that seat; if obligation dominates, it stays a target.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the occupying power pays the obligation or captures its administration."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "In armed conflicts where a people fights against colonial domination, alien occupation, or a racist regime, AP I Article 1(4) makes the conflict international. On this reading a national liberation movement is a Party to the conflict: its armed forces are the armed forces of a Party, and members who fall into the power of the adverse Party qualify for prisoner-of-war status under GC III Article 4A(1) when the movement is organized and command-controlled. The reading treats the standing arrangement as one in which the detaining power owes combatant immunity and prisoner-of-war treatment to such fighters, while those fighters remain in the custody of the power that decides whether their movement satisfied the criteria. The authored metrics describe the arrangement's actual operation rather than its promise: extraction is substantial (detention, adversary-adjudicated status, criminal prosecution), suppression is high (designation, security detention, the practical impossibility of contesting the criteria), and a genuine coordination function persists (exchange, command responsibility, the fighter/civilian distinction) in conflicts with no uniforms or front lines.",
+    "logic_rationale": "extractiveness 0.62: protection is delivered conditionally, and the condition is judged by the party holding the prisoner, so the material transfer (liberty, legal immunity) runs from fighters toward the detaining power in the normal case. suppression 0.70: the coercive component is not incidental. A captured fighter cannot contest the organization criterion, the movement faces designation as a terrorist organization, and custody is the default state. theater_ratio 0.30: part of the regime is functional (exchange, camp administration, ICRC visits) and a growing share is declaratory, since treaty invocations frequently do not alter classification outcomes. accessibility_collapse 0.45: alternatives persist on both sides, namely demobilization, exile, Common Article 3 and Article 75 minimum guarantees, domestic prosecution, and negotiation, but none restores what the status regime promises. resistance 0.55: the detaining power resists the obligation while the movement resists the discipline, so the constraint is contested from both directions. The claimed type is tangled rope because a genuine coordination function and an asymmetric extraction run through the same structure. The measurement series runs on one shared grid from the adoption of AP I to the contemporary period; extraction rises as the counterterrorism framework hardens while the humanitarian function stays roughly constant, which is why the theater ratio rises with it.",
+    "directionality_logic": "national_liberation_movements and occupied_civilian_population are beneficiaries: the movement collects Party status, prisoner-of-war protection for its members, and international standing; the civilian population collects the application of full humanitarian law and the fighter/civilian distinction. liberation_fighters_in_detention and colonial_or_occupying_powers are the seats the constraint extracts from, in opposite directions: the fighters lose liberty and face status determination by their captor, while the occupying power owes combatant immunity and prisoner-of-war treatment it would rather not grant. That opposition is the reading's structural core, and it is why the same rule produces a subsidy-shaped relation for the movement and a target-shaped relation for both the prisoner and the detainer.",
+    "perspectival_gap": "Seat divergence is sharp. From the movement's seat this is a recognition regime: it converts fighters into protected persons and the movement into a Party. From the fighter's seat the same regime is a custody regime: it confers a status the captor decides, and its failure mode is prosecution under domestic law as a criminal or a terrorist. From the occupying power's seat it is an obligation that constrains the security response and legitimizes the adversary. From the civilian seat it is a distinction that limits harm but also legitimizes the fighting that harms them. The engine computes these divergences from power, exit, and role; they are not authored into the stakes.",
+    "mandatrophy_analysis": "The mandate was to internationalize anti-colonial conflicts and to give captured fighters a protected status. The colonial limb is largely spent after decolonization, the racist-regime limb is historically spent, and the alien-occupation limb remains live. Classifying the constraint as tangled rope rather than snare is deliberate: the coordination is real (exchange and repatriation have occurred, movements did obtain standing, the distinction protects civilians) and the extraction is real (the criteria are applied in custody and the practical result is usually detention rather than a prisoner-of-war camp). A pure-extraction classification would deny the genuine function; a pure-coordination classification would deny that the function is administered by the party that benefits from denying it. The receipt of the arrangement's legal gains is authored as landing with the movement, while the material custody stays with the detaining power, and that split is the capture the omegas leave open.",
+    "kernel_context": "This constraint is one reading of the combatant_status_definition kernel: the national-liberation reading. Sibling readings are state_centric_reading and functional_protection_reading. The readings locate their disagreement at two points: whether non-state Party status is legally possible at all, and whether the protection trigger is status or humanity. This reading holds that AP I Article 1(4) makes the movement a Party, so its organized and command-controlled forces are combatants; it does not dispute that minimum guarantees apply independently."
+  },
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "combatant_status_definition__state_centric_reading",
+      "combatant_status_definition__functional_protection_reading"
+    ],
+    "dual_formulation_note": "The combatant_status_definition kernel decomposes into readings that share one referent (the standing combatant-status arrangement) but assign different epsilon to it: the state-centric reading finds the arrangement largely protective of state prerogative and cheap for states; the national-liberation reading finds a conditional protection controlled by the detainer; the functional-protection reading finds status irrelevant and measures only the minimum-guarantee floor. They are linked so that contamination in one propagates to the others."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "distributed",
+    "reference_frame": "ap_i_1_4_self_determination_framework",
+    "drift_state": {
+      "moment": "contemporary_counterterrorism_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "state_centric_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "functional_protection_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "self_determination_conflict_is_international",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "organized_command_structure_conditions_combatant_status",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      },
+      {
+        "atom": "fixed_distinctive_sign_required_for_irregular_forces",
+        "role": "secondary",
+        "status": "overridden",
+        "grounding_type": "conventional"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

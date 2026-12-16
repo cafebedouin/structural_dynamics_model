@@ -1,0 +1,326 @@
+{
+  "header": {
+    "constraint_id": "bitcoin_consensus_kernel__utility_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "story_uid": "821b704a-a1da-482f-9ccf-2ef8a54985f4"
+  },
+  "base_properties": {
+    "extractiveness": 0.48,
+    "suppression": 0.42,
+    "theater_ratio": 0.38,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Bitcoin Consensus Kernel as an Iterable Improvement Mechanism (utility reading)",
+    "topic_domain": "cryptoeconomics/distributed_consensus",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "mining_pool_operators",
+      "layer_two_builders",
+      "custodial_etf_issuers"
+    ],
+    "victims": [
+      "ossification_aligned_holders",
+      "resource_constrained_node_operators"
+    ]
+  },
+  "interval": {
+    "start": 0,
+    "end": 16
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.1
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 3,
+      "value": 0.2
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.3
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 9,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.44
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 16,
+      "value": 0.48
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.08
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 3,
+      "value": 0.14
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 9,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.35
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 16,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.16
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 3,
+      "value": 0.22
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.32
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 9,
+      "value": 0.37
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 16,
+      "value": 0.42
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_reading_under_determination",
+      "question": "Does the whitepaper fix monetary policy as a covenant, or specify a minimum viable mechanism whose improvement is the point?",
+      "resolution_mechanism": "No measurement decides it: the text under-determines both readings. Bearing evidence would be the social layer's response to a serious base-layer proposal with broad technical support, and the observed behavior of holders when a change is activated.",
+      "impact": "If the covenant reading holds, this reading's iterability claim is extraction against holders' reliance interest and the constraint is snare-like from their seat; if the floor reading holds, the ossification camp is a blocking minority imposing delay costs on everyone else.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Kernel-reading under-determination: covenant versus minimum viable specification."
+    },
+    {
+      "id": "soft_fork_consent",
+      "question": "Does a soft fork obtain consent from non-upgrading node operators, or impose new semantics on them without exit?",
+      "resolution_mechanism": "Compare non-upgrading node behavior across past soft forks (P2SH, segwit, taproot): whether old nodes still validate their own chain under their own rules, and what happens to the contract semantics of their coins after activation.",
+      "impact": "If soft forks override without consent, the legitimate-iteration claim conceals coercion and suppression should be revised upward; if consent is preserved because old nodes remain valid under old rules, the coordination story holds.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether soft-fork activation preserves consent for non-upgrading validators."
+    },
+    {
+      "id": "incidence_of_base_layer_change",
+      "question": "Who actually bears the cost when the base layer changes: holders relying on the fixed-supply pledge, or the whole network through delayed improvements?",
+      "resolution_mechanism": "Measure the economic incidence of past changes (segwit, taproot) across holder cohorts and contract authors, and compare with the counterfactual cost of blocked improvements over the same period.",
+      "impact": "Decides whether the declared victims or the declared beneficiaries are the true cost bearers, which flips the directionality of the moderate seat and can move the computed type between tangled_rope and snare.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Incidence of base-layer change: reliance-interest holders versus the network."
+    },
+    {
+      "id": "mining_rent_share",
+      "question": "What share of block subsidy plus fees is rent rather than the necessary cost of security provision?",
+      "resolution_mechanism": "Estimate the competitive margin under free entry using hashprice, energy cost curves, and miner margins across halving cycles; compare with observed pool concentration and hardware supply conditions.",
+      "impact": "If most of the flow is competitive cost, extractiveness should be revised downward and the constraint moves toward rope; if it is rent captured by concentrated hashpower, the extraction half is confirmed and larger.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Rent versus security cost in the issuance and fee flow."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "Bitcoin's consensus kernel is a single persisting commitment: the rules by which a permissionless network agrees on transaction ordering, issuance, and validity. Parties read the founding whitepaper differently, and each reading instantiates a different constraint. This story instantiates the utility reading: the whitepaper is treated as a minimum viable consensus mechanism, a specification of a working system whose point is to keep working and improve, so soft forks, new script capabilities, and layer-2 constructions are legitimate evolution rather than violations. The kernel is contested: the maximalist reading treats the text as a covenant fixing monetary policy, and the pragmatic synthesis holds base-layer monetary rules immutable while permitting upper-layer innovation. This reading is generated as one epsilon-invariant constraint: the contest is recorded in omegas and kernel_context, not folded into the metrics.",
+    "key_agents": [
+      "- core_protocol_contributors: agenda setter (organized/mobile) â writes, reviews, and activates consensus changes",
+      "- mining_pool_operators: primary beneficiary (organized/mobile) â collects issuance and fees, signals for upgrades",
+      "- layer_two_builders: beneficiary (organized/mobile) â builds on base-layer settlement guarantees, captures upper-layer fees",
+      "- custodial_etf_issuers: beneficiary (institutional/arbitrage) â packages the asset and monetizes custody and administration",
+      "- ossification_aligned_holders: payer (moderate/constrained) â hold the fixed-supply pledge as a covenant and bear the cost of base-layer change",
+      "- resource_constrained_node_operators: payer (powerless/trapped) â must store, relay, and validate an ever-growing chain",
+      "- non_technical_holders: excluded (powerless/constrained) â would object but cannot participate in review",
+      "- nation_state_regulators: analytical observer (institutional/analytical) â shapes the legal environment from outside"
+    ],
+    "logic_rationale": "Claimed type is tangled_rope because the structure has both halves: a genuine coordination function (a shared ledger and issuance schedule without a trusted issuer, consumed by every seat) and asymmetric extraction (issuance and fees flow to hashpower; agenda-setting authority concentrates in contributors, miners, and businesses; node operators bear rising verification costs). Metrics describe this reading's view of the arrangement's actual operation, authored independently of the claim: extractiveness 0.48 (moderate, rising from near-zero at launch), suppression 0.42 (social-consensus veto, mempool policy filtering, and the practical impossibility of objecting without technical capacity), theater_ratio 0.38 (miner-signaling rituals and decentralization metrics that do less than advertised), accessibility_collapse 0.45 (exit exists, but exit means abandoning the asset or forking off with a minority), resistance 0.55 (the ossification faction actively resists base-layer change). Temporal series share one six-point grid (0, 3, 6, 9, 12, 16) so every metric is authored at every examined point; suppression_requirement is tracked because the interval contains real enforcement-capacity change (the blocksize war, segwit activation, taproot's speedy trial, post-2021 mempool policy disputes), not a flat enforcement picture.",
+    "perspectival_gap": "Seats diverge structurally. From the agenda-setter and builder seats, the kernel is a platform: rules are a protocol to extend, and the cost of change falls on people who can adapt. From the ossification-aligned holder seat, the same rules are a promise about scarcity, and each soft fork is a precedent that erodes the promise's credibility even when the supply cap is untouched. From the resource-constrained node operator seat, the kernel is neither promise nor platform but a growing storage and bandwidth bill. The engine computes per-seat classifications from power and exit; the authored claim does not adjudicate these divergences.",
+    "directionality_logic": "Beneficiaries: hashpower operators (receive subsidy and fees), layer-2 builders (capture fee flows that depend on base-layer settlement finality), custodial issuers (monetize access and custody) â each nearer the beneficiary end (low d). Victims: ossification-aligned holders (their reliance interest is diluted by every accepted change and they hold no veto), resource-constrained node operators (they pay verification costs and cannot exit without losing self-custodial verification) â each nearer the target end (high d), amplified by constrained and trapped exit. No directionality overrides are declared: the derivation from beneficiary/victim declarations plus exit options already produces the right ordering, and the interesting asymmetry (miners who are beneficiaries but carry real sunk-capital risk) is described rather than overridden.",
+    "mandatrophy_analysis": "There is no mandatrophy in the strict sense: the founding problem (a shared ledger without a trusted issuer) is live and the arrangement's function has not atrophied. The classification question is different: does the coordination half justify the extraction half? Claiming tangled_rope rather than snare prevents reading the fee and issuance flow as pure extraction while ignoring the settlement service every seat consumes; claiming tangled_rope rather than rope prevents reading the coordination function as covering the concentration of agenda-setting power and the uneven incidence of change. The maximalist reading would classify the same arrangement as a snare from the holder seat; per-seat computation surfaces that divergence instead of the author's claim settling it.",
+    "kernel_context": "Kernel: bitcoin_consensus_kernel. This story is the utility_reading: the whitepaper establishes a minimum viable consensus mechanism enabling iterative improvement. Siblings: maximalist_reading (immutable monetary policy; change violates the founding covenant) and pragmatic_synthesis (base-layer monetary rules immutable, upper layers innovative). The readings disagree about what the text commits its readers to, not about the text's words; the disagreement is located at base-layer iterability."
+  },
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "bitcoin_consensus_kernel__maximalist_reading",
+      "bitcoin_consensus_kernel__pragmatic_synthesis"
+    ],
+    "dual_formulation_note": "Constraint family decomposition of bitcoin_consensus_kernel per the epsilon-invariance principle: the label 'Bitcoin consensus' conflates readings with different claimed commitments. utility_reading treats the whitepaper as a floor specification (iterability legitimate); maximalist_reading treats it as a covenant (immutability required); pragmatic_synthesis splits the difference (base-layer monetary immutability, upper-layer innovation). Each reading is one constraint with its own epsilon; the shared kernel identity is recorded in omegas and kernel_context, not by merging the readings."
+  },
+  "stakeholders": [
+    {
+      "name": "core_protocol_contributors",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Write, review, and shepherd consensus proposals through the BIP process, maintain the reference implementation, and decide which changes are worth pursuing. They hold agenda-setting authority without a formal office: their power is the credibility of their review and the willingness of node operators and miners to adopt what they ship. Exiting means leaving for another project or another chain, which many do."
+    },
+    {
+      "name": "mining_pool_operators",
+      "role": "beneficiary",
+      "secondary_role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Convert energy and hardware into blocks, collecting the block subsidy and transaction fees, and coordinate hashpower that determines which chain accumulates most work. They signal readiness for upgrades and can delay or accelerate activation. Their capital is sunk and their revenue halves on schedule, so they carry real cost while collecting the issuance."
+    },
+    {
+      "name": "layer_two_builders",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Build payment and contract systems on top of base-layer settlement, capturing routing and service fees that depend on the base chain's security and finality. They gain from every change that expands script capability and from the credibility of the underlying ledger. Exit is easy at the application level and hard at the infrastructure level."
+    },
+    {
+      "name": "custodial_etf_issuers",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "biographical",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Package the asset into regulated vehicles, monetize custody, administration, and trading spreads, and speak in policy forums as the voice of large holders. They depend on the base layer's rules being legible to regulators and can relocate to friendlier jurisdictions. Base-layer changes reach them as compliance questions rather than engineering ones."
+    },
+    {
+      "name": "ossification_aligned_holders",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Hold the asset because its issuance schedule is fixed and treat the supply limit as a covenant rather than a parameter. Every accepted base-layer change costs them something even when the cap is untouched, because it establishes that the rules can change. They can sell, but selling abandons the thesis; they can refuse to upgrade, but a minority chain is worth little; their objections are voiced in forums rather than in code review."
+    },
+    {
+      "name": "resource_constrained_node_operators",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Run validating nodes on limited bandwidth, storage, and electricity, bearing the cost of an ever-growing chain and of policy decisions about what their mempool will relay. They secure verification guarantees without collecting fees. Exiting means giving up self-custodial verification and trusting someone else's node."
+    },
+    {
+      "name": "non_technical_holders",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Own the asset and depend on the rules being what they were told they are, without the capacity or time to read consensus proposals. They would have something to say about changes to script semantics or supply, but they are not in the review conversation; they learn of changes after the fact and can only accept, exit, or complain."
+    },
+    {
+      "name": "nation_state_regulators",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Observe the network's rules from outside, classify the asset, and shape the legal environment in which custodial issuers and mining operators act. They take testimony, publish guidance, and can raise the cost of participation without being able to change the protocol itself."
+    }
+  ],
+  "gain_flow": "mining_pool_operators",
+  "fixing_cost": "prohibitive",
+  "six_questions": {
+    "coordination_function": "Maintains a single permissionless, probabilistically final ledger across mutually distrusting participants: ordering transactions, preventing double spends without a trusted issuer, and issuing new units on a schedule fixed in advance. It also coordinates a public upgrade process (proposals, review, activation) by which participants converge on rule changes.",
+    "transfer_function": "Moves value from transaction senders and holders (fees plus the dilution of new issuance) to hashpower providers, and moves agenda-setting authority from the broad holder base to the small set of contributors, miners, and businesses who write, review, and activate proposals.",
+    "absent_voices": "Ordinary holders without the technical capacity or time to review consensus changes; future holders who inherit rule changes they could not have consented to; and users priced off the base chain by fees. They are absent from the review process, though they can exit or sell.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the consensus kernel vanished overnight, a global settlement network with accumulated proof-of-work, a large holder base, and an industrial hardware supply chain would go with it: miners would lose a revenue stream, holders would lose a bearer asset, layer-2 businesses would lose their anchor chain, and transactors would fall back to custodial rails or competing chains. The double-spend problem would not vanish, but the specific arrangement around it would reorganize.",
+    "founding_problem": "How can mutually distrusting parties maintain a shared ledger and a predictable issuance schedule without a trusted third party or a central issuer?",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Attested from outside the beneficiary set: academic distributed-systems literature treats the problem as genuine and solved-in-operation (Nakamoto consensus analyses, selfish-mining and finality research), and competing chains keep attempting the same problem, which corroborates that the justification is not manufactured. The maximalist reading attests it is live but contends the solution's terms include immutability; the utility reading attests it is live and contends the terms include iterability. No party attests it is dead."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "minimum_viable_consensus_specification",
+    "drift_state": {
+      "moment": "post_taproot_social_layer",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "maximalist_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "pragmatic_synthesis",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "whitepaper_is_minimum_viable_specification",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "iterative_improvement_is_legitimate_authority",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "header": {
+    "constraint_id": "jewish_territorial_claim__political_zionism_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "story_uid": "4eb84164-6ef3-4b8f-abf4-27042819f28d"
+  },
+  "base_properties": {
+    "extractiveness": 0.72,
+    "suppression": 0.78,
+    "theater_ratio": 0.35,
+    "accessibility_collapse": 0.62,
+    "resistance": 0.75,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Political Zionism: Jewish Statehood through Territorial Sovereignty and Demographic Majority",
+    "topic_domain": "political/historical",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "jewish_immigrants_and_refugees",
+      "zionist_political_institutions"
+    ],
+    "victims": [
+      "palestinian_arab_population",
+      "palestinian_refugees"
+    ]
+  },
+  "interval": {
+    "start": 1896,
+    "end": 2024
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1896,
+      "value": 0.2
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1917,
+      "value": 0.28
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1936,
+      "value": 0.4
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1947,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1948,
+      "value": 0.62
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1967,
+      "value": 0.66
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2000,
+      "value": 0.69
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2024,
+      "value": 0.72
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1896,
+      "value": 0.1
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1917,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1936,
+      "value": 0.16
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1947,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1948,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1967,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2000,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2024,
+      "value": 0.35
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1896,
+      "value": 0.15
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1917,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1936,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1947,
+      "value": 0.62
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1948,
+      "value": 0.72
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1967,
+      "value": 0.75
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2000,
+      "value": 0.76
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2024,
+      "value": 0.78
+    }
+  ],
+  "omegas": [
+    {
+      "id": "reading_committer_structure",
+      "question": "This constraint is one reading of the jewish_territorial_claim kernel: which structural element does the political-Zionist reading fix, and what would a sibling reading change?",
+      "resolution_mechanism": "Cross-reading comparison once the sibling constraints (labor, cultural, revisionist) are compiled: they differ on whether the kernel's substance is sovereignty, settlement and labor, cultural content, or maximalist territory.",
+      "impact": "If the kernel's substance is cultural rather than sovereign, this reading's high extractiveness attaches to the state-building program rather than to the kernel itself.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer structure: one reading of a contested kernel."
+    },
+    {
+      "id": "transfer_necessity",
+      "question": "Was a Jewish majority unattainable without displacing the Arab population, or was transfer one political choice among feasible alternatives?",
+      "resolution_mechanism": "Demographic reconstruction of immigration capacity and land purchase absent expulsion, compared with the archival record of transfer proposals (Peel 1937, Ben-Gurion's 1937-38 statements, the 1948 expulsions and flight).",
+      "impact": "If a majority was possible by immigration and natural growth alone, the displacement is extraction separable from the coordination function and the constraint moves toward the snare end; if not, part of the extraction is the price this reading assigns to sovereignty.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether demographic majority required displacement."
+    },
+    {
+      "id": "self_determination_vs_settler_colonial_extraction",
+      "question": "Is the arrangement best read as national self-determination for a persecuted people or as settler-colonial dispossession, and are those mutually exclusive?",
+      "resolution_mechanism": "Comparative analysis of settler-colonial cases (Algeria, South Africa, Australia) and national-liberation cases, attending to whether the indigenous population was incorporated, excluded, or expelled, and to documented policy intent.",
+      "impact": "The settler-colonial framing raises epsilon and treats the coordination function as cover; the self-determination framing lowers epsilon for the Jewish seat and centers refuge. The whole-constraint epsilon depends on which framing governs, while the per-seat computation already registers both.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Framing under-determination: liberation versus dispossession."
+    },
+    {
+      "id": "antisemitism_solution_efficacy",
+      "question": "Did territorial sovereignty actually reduce the vulnerability it was meant to solve?",
+      "resolution_mechanism": "Long-run comparison of antisemitic violence and legal vulnerability among Jews in diaspora states and in Israel, including the state's own regional entanglements and the threats they generate.",
+      "impact": "If statehood did not reduce vulnerability and generated new threats, the founding problem's status shifts toward dead or transformed and the arrangement looks mandatrophic; if it did, the coordination benefit is real and the tangled-rope classification is reinforced.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether statehood solved the problem it was founded on."
+    },
+    {
+      "id": "majority_territorial_scope",
+      "question": "Over what territory is the Jewish majority required: the land as a whole, the partitioned state, or the area of effective control?",
+      "resolution_mechanism": "Trace the majority premise through each partition proposal and through the post-1967 arrangement, where demographic control over the greater land is preserved by withholding citizenship.",
+      "impact": "Scoped to the whole land, the reading converges on the revisionist one; scoped to a sovereign state, the post-1967 arrangement must explain why the majority is preserved by exclusion rather than by consent.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "The territorial scope of the majority requirement."
+    }
+  ],
+  "stakeholders": [
+    {
+      "name": "zionist_political_institutions",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "The World Zionist Organization and Jewish Agency, the Jewish National Fund, and after 1948 the Israeli state: they raise money from diaspora Jewry, buy and hold land in perpetual trust, allocate immigration certificates, negotiate with Britain, the League and later the United Nations, and administer the bodies that become a government. Land, demographic weight, and sovereign authority accumulate in their hands; they decide who enters, who is settled where, and whose property is taken."
+    },
+    {
+      "name": "jewish_immigrants_and_refugees",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Jews leaving pogroms, war, and later persecution in the Middle East and North Africa, who arrive to receive land, work, a language, and a nationality. They come from dispossession and gain collective protection; in return they pay taxes, serve in the military, and bear the wars. They can emigrate again, but they cannot leave the conflict their new state sits inside."
+    },
+    {
+      "name": "palestinian_arab_population",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "The Arab majority of Mandate Palestine: peasants, townspeople, a press, national committees, and notables. They watch their country promised to another people, tenants evicted from purchased land, and their labor excluded from Jewish enterprise. They strike in 1936 and revolt, and the revolt is crushed by the mandatory power. After 1948 those who remain become a minority ruled by military administration until 1966. The constraint governs their land, and there is no outside to exit to."
+    },
+    {
+      "name": "palestinian_refugees",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Those expelled or who fled during the 1947-49 war, roughly 700,000 to 750,000 people, and their descendants. They keep keys and deeds, live under camp administrations and in diaspora states, and are refused return by the state holding their property. Their options were flight, camp, or unequal citizenship elsewhere."
+    },
+    {
+      "name": "british_mandatory_authority",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "The imperial power holding the Mandate from 1920 to 1948. It endorsed a Jewish national home in 1917, administered land transfers and immigration, suppressed the Arab Revolt with troops, then reversed policy with the 1939 White Paper and handed the question to the United Nations. It absorbs costs from both populations and can leave, which it does in 1948."
+    },
+    {
+      "name": "great_powers_and_united_nations",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "The League of Nations, the UN General Assembly, and the great powers (Britain, the United States, the Soviet Union). They adjudicate the claim's legitimacy from outside: the UN votes partition in November 1947, and the powers extend recognition in 1948. Their standing is not at stake in the country's daily life, and their verdicts shift with international politics."
+    },
+    {
+      "name": "non_zionist_jewish_diaspora",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Bundists, Orthodox anti-Zionists, assimilationists, and diaspora communists who argue for civil emancipation, diaspora national-cultural autonomy, or religious waiting. They object that agencies claiming to speak for world Jewry do not represent them and that a state makes them a nation-in-exile whether or not they choose it. They are not in the diplomatic room where the claim is adjudicated."
+    },
+    {
+      "name": "arab_league_states",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "regional",
+      "situation": "The neighboring and regional states that claimed guardianship of Palestine, rejected partition, went to war in 1948 and lost, signed the armistices, and later administered the camps, the West Bank, and Gaza. Their own sovereignty is not at stake; they can negotiate, absorb, or refuse refugees, and they set much of the Arab side's political terms while the Palestinian population bears the daily consequences."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Organizes a dispersed, persecuted minority into a self-governing collective: it pools diaspora capital, acquires and allocates land, absorbs immigrants, builds a language and labor market, and provides defense and diplomatic representation. The problem it addresses is collective insecurity and statelessness.",
+    "transfer_function": "Moves land, political authority, and demographic weight from the Palestinian Arab population to Jewish immigrants and the institutions representing them; moves diaspora Jewish capital and labor into Palestine; after 1948 moves the property of expelled Arabs into state custody and redistributes it.",
+    "absent_voices": "The Palestinian Arab population was present in the country but absent from the forums deciding its future (Balfour-era diplomacy, the implementation of partition, the UN vote it had no veto over, and armistice talks where it was not a party). Non-Zionist Jewish voices were excluded from the agencies claiming to speak for the Jews. Both would say the solution was decided over their heads; the Palestinians would add that it was decided at their expense.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the territorial claim and the state built on it vanished overnight, land, population, and the region's balance would reorganize immediately: refugees could return, the property regime would unwind, and Jewish residents would face an acute status question. It is not a natural fact whose removal changes nothing.",
+    "founding_problem": "European antisemitism and the absence of a secure legal status for Jews: pogroms, expulsions, restricted citizenship, and the apparent failure of emancipation and assimilation to prevent persecution.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Zionist institutions and Israeli official historiography attest it is still live, citing continuing antisemitism. Outside the beneficiary set, anti-Zionist historians (Pappe, Khalidi), the Palestinian national movement, and many Jewish diaspora critics attest that the European statelessness problem was substantially addressed by other means (emancipation, the postwar human-rights order, migration to the Americas) and that the arrangement now persists on national-identity and security grounds. Independent antisemitism scholars attest the persistence of antisemitism while not endorsing territorial sovereignty as its remedy."
+  },
+  "gain_flow": "zionist_political_institutions",
+  "fixing_cost": "prohibitive",
+  "commentary": {
+    "narrative_context": "Political Zionism, from Herzl's Der Judenstaat and the 1897 Basel Program through the British Mandate and the establishment of the State of Israel, treats Jewish statehood as the answer to antisemitism: if the Jewish Question is a national question produced by statelessness, the remedy is a sovereign state with a Jewish majority. This reading is state-centered: cultural content is instrumental, diplomacy and institutions are primary, and the demographic majority is a condition of sovereignty rather than a by-product. In Mandate Palestine the Arab population was the majority; the pursuit of a Jewish majority treated that population as an obstacle, and proposals for its transfer (Peel 1937, Ben-Gurion's statements of 1937-38, the 1948 displacement) mark where the demographic requirement becomes an extraction mechanism. The coordination function for Jews is real: refuge from persecution, self-rule, protected national existence. The asymmetric extraction from Arabs is also real: land, political rights, homes, and in 1948 lives and villages, sustained by active enforcement. Assumption: metrics describe the standing arrangement over 1896-2024, not the reading's ideal or any sibling reading's program.",
+    "key_agents": [
+      "zionist_political_institutions: agenda setter (institutional/mobile) - administers the claim; land and authority accumulate here",
+      "jewish_immigrants_and_refugees: primary beneficiary (powerless/constrained) - receive protection and nationality; bear service and war",
+      "palestinian_arab_population: primary target (organized/trapped) - lose land and political standing; resist and are suppressed",
+      "palestinian_refugees: target (powerless/trapped) - displaced and denied return",
+      "british_mandatory_authority: administrator (institutional/mobile) - enables, restricts, then exits",
+      "great_powers_and_united_nations: external adjudicator (institutional/analytical) - legitimacy and recognition",
+      "non_zionist_jewish_diaspora: excluded claimant (organized/mobile) - represented without consent",
+      "arab_league_states: regional guardian (institutional/mobile) - sets Arab political terms and administers refugees"
+    ],
+    "logic_rationale": "Extractiveness is authored high (final 0.72) because the constraint's operation includes dispossession, not merely redistribution: land purchases with tenant evictions, exclusion from labor, military government, and the 1948 displacement of most of the Arab population of the territory that became Israel. Suppression is higher (0.78) because persistence has depended on active force at every stage: crushing the 1936-39 revolt, martial administration of Arab citizens until 1966, occupation after 1967, and continuing military administration. Theater stays moderate (0.35) and rises: the functional core is real (a state exists and absorbs immigrants), but the justificatory narrative increasingly performs work the practice no longer does (the peace process, the only-democracy claim, the security rationale for settlement). All three metrics run on one shared grid (1896, 1917, 1936, 1947, 1948, 1967, 2000, 2024), so each value is asserted at every examined point.",
+    "perspectival_gap": "The same structure computes differently by seat. From the immigrant and refugee seat it is a rope: land, protection, and nationality obtained at the price of service and war. From the Palestinian seats it is a snare: the coordination vocabulary (a land without a people, national home, self-defense) covers a transfer of land and political control. From the institutional seat it is a tangled rope whose administrators know the extraction funds the coordination. The engine derives per-seat classification from power, exit, and the beneficiary/victim declarations; the authored claim settles none of it.",
+    "directionality_logic": "Beneficiaries are the immigrants and the institutions: they collect protection, land, and authority, so their directionality sits near the beneficiary end with low or negative effective extraction. The Palestinian population and refugees are the targets: they bear the transfer and are trapped (no return, no exit from the governed territory), so their directionality sits near the target end and their effective extraction is amplified. The British authority, the great powers, and the Arab states are neither declared beneficiary nor victim; they are transient administrators and guardians with real exit, so they fall to the fallback rather than to a target polarity. No overrides are authored: the declarations plus exit options already distinguish the seats.",
+    "mandatrophy_analysis": "The founding problem is European antisemitism and statelessness. If that problem is solved or transformed (postwar rights regimes, emancipation, migration) while the arrangement persists on national identity, security, and sovereign fact, the arrangement is a mandatrophy candidate. The classification distinguishes the cases: it is not a piton, because concentrated beneficiaries still collect and enforcement is active and costly; it is not pure rope, because the extraction is asymmetric and enforced; the tangled rope records that the coordination function is genuine and the extraction rides on it. The R5 mismatch check (founding_problem_status contested against disappearance_verdict world_rearranges) flags the genealogy question without adjudicating it.",
+    "kernel_context": "Kernel jewish_territorial_claim; this constraint instantiates the political_zionism_reading. The political reading locates the kernel's content in sovereign statehood secured by diplomacy and state institutions, with a Jewish demographic majority as the operative condition. The labor_zionism_reading locates it in settlement and conquest of labor, the cultural_zionism_reading in a spiritual-cultural center that does not require sovereignty, and the revisionist_zionism_reading in immediate sovereignty over both banks of the Jordan backed by military force. The readings share the kernel commitment to a Jewish national existence in the land while disagreeing about what makes the claim structurally real."
+  },
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "jewish_territorial_claim__labor_zionism_reading",
+      "jewish_territorial_claim__cultural_zionism_reading",
+      "jewish_territorial_claim__revisionist_zionism_reading"
+    ],
+    "dual_formulation_note": "The kernel jewish_territorial_claim is decomposed into four readings because each instantiates a structurally distinct constraint with its own epsilon, beneficiary/victim structure, and demographic premise. This file is the political reading; the others are separate constraints linked here."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reference_frame": "sovereign_statehood_as_jewish_question_solution",
+    "drift_state": {
+      "moment": "contemporary_post_sovereignty",
+      "direction": "axiom_overriding",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "cultural_zionism_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "labor_zionism_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "revisionist_zionism_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "sovereignty_required_for_jewish_security",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "jewish_majority_required_for_jewish_sovereignty",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

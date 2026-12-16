@@ -1,0 +1,354 @@
+{
+  "header": {
+    "constraint_id": "software_source_status__utilitarian_hybrid_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "1d7c2e64-c171-4f9c-98bf-8de4f385ee46"
+  },
+  "base_properties": {
+    "extractiveness": 0.52,
+    "suppression": 0.58,
+    "theater_ratio": 0.42,
+    "accessibility_collapse": 0.4,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Mixed Source-Availability Licensing Regime (Utilitarian Hybrid Reading)",
+    "topic_domain": "software_engineering/political_economy/intellectual_property",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "proprietary_platform_vendors",
+      "cloud_service_providers"
+    ],
+    "victims": [
+      "locked_in_end_users",
+      "small_maintainers",
+      "downstream_software_firms"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "proprietary_platform_vendors",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Sells subscriptions and licenses for closed-source software and sets the terms under which customers may use, inspect, or modify it. Controls interoperability boundaries and file formats that make switching costly. Consumes open-source components without paying the maintainers of those components. Can relicense, dual-license, or open parts of its stack when markets shift, so its own position is mobile while its customers' is not. Collects the license and platform revenue."
+    },
+    {
+      "name": "cloud_service_providers",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Runs hosted services on top of open-source infrastructure, often under licenses that permit commercial hosting without contributing code back. Earns the operating margin of services built on components maintained elsewhere. Can switch projects, fork, or sponsor selectively, which gives it most of the bargaining power in its relationships with foundations and maintainers. Benefits from open terms without bearing proportional maintenance cost."
+    },
+    {
+      "name": "locked_in_end_users",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Pay subscriptions and license fees for software whose source they cannot inspect or change. Depend on proprietary file formats, workplace mandates, and compatibility with colleagues, so moving is possible only at real cost in money and time. Get polished products and support in return. Bear the price of the rents and of interoperability limits, and have little individual voice in the terms."
+    },
+    {
+      "name": "small_maintainers",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "identity_locked",
+      "spatial_scope": "global",
+      "situation": "Maintain critical open-source libraries that large companies, hospitals, and governments depend on. Work without pay or with small grants, absorb security reports and hostile demands, and are often the only person who understands the code. Cannot leave without stranding dependents, and stewardship is part of how they understand their professional identity. Bear the costs of the security and stability that others rely on."
+    },
+    {
+      "name": "downstream_software_firms",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Build products that combine proprietary and open-source components. Pay license fees to vendors and spend engineering time on license compliance, audits, and compatibility. Small enough to have little negotiating power over terms, large enough to face legal exposure. Can sometimes substitute open components for proprietary ones, but migration cost is real."
+    },
+    {
+      "name": "open_source_foundations",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Steward licenses, trademarks, and project governance for open-source communities. Run security initiatives and accept corporate donations, which gives funding members influence over priorities. Can change project policy and license administration, but depend on the same companies that earn most of the ecosystem's value."
+    },
+    {
+      "name": "legislatures_and_courts",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Set the statutory background: copyright scope, patent eligibility, anticircumvention rules, antitrust standards, and contract enforceability. Hear disputes among vendors, foundations, and users, and can impose remedies that reshape licensing terms. Heavily lobbied by rights-holders, with limited direct exposure to day-to-day effects."
+    },
+    {
+      "name": "low_resource_users",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Would use software but cannot afford proprietary licenses and lack the expertise to assemble open alternatives. Need modification and local-language support that neither model reliably provides. Not represented in license-policy debates, which are conducted by vendors, foundations, and lawyers. Have no realistic exit to a different regime."
+    },
+    {
+      "name": "empirical_software_researchers",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Measure the effects of licensing regimes on investment, quality, security, and adoption using project data, natural experiments from relicensing events, and econometric analysis. Have no direct stake in the rents but depend on data access from vendors and foundations. Their findings are the main external check on the welfare claims made by all sides."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "The licensing regime defines who may copy, modify, distribute, and run software. It solves the public-goods problem of code production: developers can recover investment, firms can share a common pool of components under clear terms, and interoperability expectations are stabilized across an ecosystem of proprietary and open producers.",
+    "transfer_function": "Moves money and labor: subscription and license fees from users to vendors; unpaid maintenance and security labor from individual maintainers to the organizations that depend on their code; patent-license royalties from implementers to rights-holders.",
+    "absent_voices": "Users with no procurement power (low-resource users, disabled users needing modification rights), maintainers of critical libraries, and future users of abandoned code are not represented in license-policy debates, which are dominated by vendors, foundations, and lawyers. Would-be competitors blocked by interoperability limits also go unvoiced.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Without license terms there is no legal mechanism distinguishing open from closed source: copyleft obligations vanish, proprietary distribution loses its statutory footing, and investment shifts toward secrecy, trade secrets, and hosted services. The software economy would reorganize around possession and contract rather than source status.",
+    "founding_problem": "Software is non-rival and cheap to copy. Without an allocation of rights and obligations, producers underinvest and shared infrastructure fragments, while users face vendor control over their machines and data.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Independent empirical software economists (Lerner, Tirole, von Hippel) and government security agencies (CISA, NIST supply-chain reports), plus the documented xz-utils and Log4j incidents, attest from outside the benefiting parties that both the investment problem and the maintenance-underfunding problem remain live. Vendors attest the investment problem; maintainers and security agencies attest the maintenance problem. The freedom-imperative community contests the framing itself."
+  },
+  "gain_flow": "proprietary_platform_vendors",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.45
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.51
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.52
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.31
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.36
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.39
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.44
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.51
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.54
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.56
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.58
+    }
+  ],
+  "commentary": {
+    "narrative_context": "Software licensing regimes determine whether source code is available or restricted, and the mixed regime of copyright, patent, contract, and standard-form licenses is the standing arrangement this story is about. This constraint is one reading of the software_source_status kernel: the utilitarian hybrid reading, which holds that licensing terms should be judged by aggregate welfare, that neither open nor proprietary form is categorically privileged, that infrastructure and interoperability needs favor open terms, that specialized tools with high development cost may justify proprietary terms, and that mixed ecosystems are acceptable where they outperform either pure model. The reading sees genuine coordination in the regime and also real asymmetric transfer: license and subscription rents flow to vendors whose customers face switching costs, and unpaid maintenance labor flows from individual maintainers to the organizations that depend on their code. The claimed type is tangled rope, and the metrics are authored independently of that claim. The interval spans thirty years from the consolidation of standard-form licenses to contemporary platform consolidation.",
+    "key_agents": [
+      "proprietary_platform_vendors: beneficiary (institutional/arbitrage) - collect license and platform rents from locked-in users",
+      "cloud_service_providers: beneficiary (institutional/arbitrage) - earn the operating margin of open-source infrastructure without bearing proportional maintenance cost",
+      "locked_in_end_users: payer (organized/constrained) - bear subscription rents, data-format lock-in, and restricted modification",
+      "small_maintainers: payer (powerless/identity_locked) - bear uncompensated security and maintenance labor for critical libraries",
+      "downstream_software_firms: payer (moderate/constrained) - pay proprietary license costs and license-compliance overhead",
+      "open_source_foundations: agenda setter (institutional/mobile) - steward licenses and projects, funded substantially by the companies that earn most ecosystem value",
+      "legislatures_and_courts: agenda setter (institutional/mobile) - set copyright, patent, and antitrust parameters and adjudicate disputes",
+      "low_resource_users: excluded (powerless/trapped) - priced out of proprietary tools and unrepresented in license-policy debates",
+      "empirical_software_researchers: analytical observer (analytical/analytical) - measure welfare effects across licensing models"
+    ],
+    "logic_rationale": "Extractiveness 0.52: the standing mixed regime transfers substantial value through license rents and unpaid maintenance, but the open alternative is real and widely used, so the transfer is not totalizing. Suppression 0.58: enforcement runs through copyright law, anticircumvention rules, contract, and platform gatekeeping; open licenses are legal, so pressure operates through lock-in and interoperability limits rather than prohibition. Theater ratio 0.42: license headers, compliance audits, and 'open' branding do substantial performative work relative to the security and maintenance the regime claims to fund. Accessibility collapse 0.40: public domain, permissive, and copyleft alternatives remain genuinely available; switching costs and compatibility barriers explain the remainder. Resistance 0.55: free-software advocates, right-to-repair movements, antitrust enforcers, and strained maintainers all push back. The temporal series run on one shared grid (0, 6, 12, 18, 24, 30) so every metric is authored at every examined point. The suppression_requirement series is included because the interval tracks a real enforcement-capacity change: anticircumvention law, app-store gatekeeping, patent assertion, and license-compliance tooling hardened over the period, so rising suppression is a narrative fact rather than a static enforcement picture.",
+    "perspectival_gap": "From the vendor seat the regime is coordination plus legitimate reward for investment. From the maintainer seat it is uncompensated obligation. From the locked-in user seat it is a rent relationship. From the excluded seat it is an inaccessible one. The engine computes per-seat classifications from the declared roles, power, and exit options rather than from this prose.",
+    "directionality_logic": "Beneficiaries (proprietary vendors, cloud hosts) have arbitrage-grade exits and collect the transfers, so they sit near the beneficiary end. The listed victims are payers with constrained or identity-locked exits, so they sit near the target end. Maintainers are the most trapped: dependents would break and their stewardship identity is fused with the work. Users are organized but constrained by switching costs and data gravity. Foundations and legislatures are agenda setters that neither collect the rents nor bear the maintenance burden directly, so their directionality is intermediate.",
+    "mandatrophy_analysis": "The founding problem of the regime is the public-goods problem of software production: non-rival code is underinvested without rights and fragmented without shared terms. That problem is live, not dead: maintenance and security of critical infrastructure remain underfunded while the value is earned elsewhere. Because the founding problem is live, the mixed regime is coordination-with-asymmetric-transfer rather than an atrophied institution, and the welfare case for optimization is exactly the case that the function remains real while the distribution is misaligned. Fixing the distribution would require international legal coordination and would face organized opposition from the seats that collect the rents; the cost to fix exceeds what any single administrator bears, which is why fixing_cost is prohibitive.",
+    "kernel_context": "Kernel: software_source_status, the commitment about whether software source is available or restricted. This constraint is the utilitarian_hybrid_reading: aggregate welfare is the criterion, and open and proprietary models are each justified where they serve it. Siblings: freedom_imperative_reading (software freedom is a fundamental ethical requirement), pragmatic_development_reading (open source is a superior development methodology, freedom instrumental to quality), property_rights_reading (creators have a legitimate right to restrict access and modification). The readings disagree over where the justification for source status is located: in freedom, in quality, in property, or in consequences."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_utilitarian_hybrid",
+      "question": "This constraint is one reading of the software_source_status kernel. What would the sibling readings change structurally, and where is the disagreement located?",
+      "resolution_mechanism": "Compare against the sibling stories linked in network.affects_constraints. Each instantiates a different constraint over the same commitment: freedom_imperative_reading assigns a categorical victim set (users of proprietary software); property_rights_reading assigns a categorical beneficiary set (creators); pragmatic_development_reading centers developer quality. Resolution would come from a shared welfare accounting applied across all four.",
+      "impact": "If a categorical reading is correct, this story's context-dependent victim set collapses into a universal one and extractiveness shifts substantially (up for the freedom reading, down for the property reading). If this reading is correct, the categorical readings are special cases of context.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "One reading of the software_source_status kernel; sibling readings instantiate different constraints over the same commitment."
+    },
+    {
+      "id": "welfare_aggregation_weights",
+      "question": "How should aggregate welfare weight users, vendors, maintainers, downstream firms, and future persons, and does the weighting change which licensing model is justified in a given context?",
+      "resolution_mechanism": "Specify distributional weights normatively, then run sensitivity analysis over empirical estimates of price, quality, security, and maintenance effects.",
+      "impact": "With user-weighted welfare, open terms dominate more contexts; with producer-weighted welfare, proprietary terms survive in more contexts. Which contexts count as coordination and which as capture moves with the weights.",
+      "confidence": "low",
+      "type_class": "preference",
+      "description": "Welfare aggregation across affected populations is underdetermined."
+    },
+    {
+      "id": "openness_causal_effect",
+      "question": "Does source availability causally improve security, quality, and longevity, or is the correlation explained by which developers choose open models?",
+      "resolution_mechanism": "Paired comparisons of open and closed implementations of the same function, vulnerability-disclosure data, and natural experiments from relicensing events.",
+      "impact": "If causal, the welfare case for open terms extends to safety-critical and infrastructure code; if selection-driven, the case for proprietary terms in specialized tools strengthens.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Causal effect of source availability on software quality and security."
+    },
+    {
+      "id": "maintainer_labor_accounting",
+      "question": "How much uncompensated maintenance and security labor does the regime absorb, and which seats receive its value?",
+      "resolution_mechanism": "Dependency-graph and time-use accounting, foundation grant records, and incident forensics from security failures in critical libraries.",
+      "impact": "If large, the standing arrangement's extractiveness is higher than the license-fee measure suggests, and the mixed regime's welfare accounting must include an unpaid-labor transfer.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Unmeasured maintenance labor transferred from maintainers to dependents."
+    },
+    {
+      "id": "infrastructure_versus_specialized_tool_boundary",
+      "question": "Where is the line between infrastructure, where open terms are said to dominate, and specialized tools, where proprietary terms may be justified?",
+      "resolution_mechanism": "Empirical study of substitution patterns and of cases where proprietary tools were replaced by open ones or the reverse.",
+      "impact": "A wide infrastructure category favors open terms broadly; a narrow one leaves more room for proprietary justification and lowers the reading's expected extractiveness.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "The context boundary that determines which licensing model serves welfare."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "freedom_imperative_reading",
+      "pragmatic_development_reading",
+      "property_rights_reading"
+    ],
+    "dual_formulation_note": "The software_source_status kernel decomposes into four readings, each a separate constraint over the same commitment. This is the utilitarian hybrid reading. The freedom imperative reading assigns a categorical victim set and reads the same regime as pure injustice; the property rights reading assigns a categorical beneficiary set and reads it as legitimate entitlement; the pragmatic development reading judges it by engineering quality rather than welfare. Each has its own extractiveness, beneficiary/victim structure, and claimed type; they are linked here as a family rather than averaged into one story."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "distributed",
+    "reading_relations": [
+      {
+        "sibling_id": "freedom_imperative_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "pragmatic_development_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "property_rights_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "aggregate_welfare_is_licensing_criterion",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      },
+      {
+        "atom": "source_status_context_dependent",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "unconditional_openness_maximizes_welfare",
+        "role": "secondary",
+        "status": "overridden",
+        "grounding_type": "empirically_contingent"
+      }
+    ],
+    "reference_frame": "welfare_calibrated_license_pluralism",
+    "drift_state": {
+      "moment": "contemporary_platform_consolidation",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

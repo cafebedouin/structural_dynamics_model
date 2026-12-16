@@ -1,0 +1,266 @@
+{
+  "header": {
+    "constraint_id": "statutory_debt_ceiling__coordination_scaffold_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "96bbdc78-f06b-40d7-ad93-ecdd24ce84ca"
+  },
+  "base_properties": {
+    "extractiveness": 0.24,
+    "suppression": 0.22,
+    "theater_ratio": 0.3,
+    "accessibility_collapse": 0.32,
+    "resistance": 0.3,
+    "claimed_type": "scaffold",
+    "human_readable": "Statutory Debt Ceiling as Aggregate Borrowing Coordination",
+    "topic_domain": "constitutional/political_economy/fiscal_governance",
+    "requires_active_enforcement": true,
+    "has_sunset_clause": true,
+    "beneficiaries": [
+      "congress",
+      "us_treasury",
+      "treasury_securities_holders"
+    ],
+    "victims": [
+      "federal_payment_recipients"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "congress",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Sets and periodically adjusts the aggregate borrowing limit. It receives Treasury's borrowing projections, attaches conditions in some cycles, and authorizes increases or time-limited suspensions. It owns the fiscal checkpoint and can remove or reform the limit by ordinary legislation, though it also bears blame if borrowing authority lapses."
+    },
+    {
+      "name": "us_treasury",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Manages federal debt issuance, auctions, refunding, and cash balances under the aggregate cap. When the cap binds it suspends reinvestment in certain trust funds and prioritizes payments. It gains standing authority to operate in deep markets without instrument-by-instrument approval, but cannot raise the limit itself and must plan around Congress's calendar."
+    },
+    {
+      "name": "treasury_securities_holders",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Hold domestic and foreign Treasury debt. They depend on predictable auction schedules and timely coupons, and can shorten duration, demand a premium, or exit when the cap creates technical-default risk. The adjustment cycle gives them periodic information; it also gives them periodic repricing risk."
+    },
+    {
+      "name": "federal_payment_recipients",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Households, contractors, and program beneficiaries who receive federal payments. When the cap binds, they bear payment prioritization risk and uncertainty without a seat in the adjustment negotiation. They cannot exit the arrangement; they depend on Treasury's cash management and on Congress's adjustment timing."
+    },
+    {
+      "name": "future_taxpayers",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Will service the debt accumulated under the arrangement but are not present in any adjustment negotiation. Their exposure is structural and long-lived, and no mechanism gives them voice in the periodic limit decisions."
+    },
+    {
+      "name": "fiscal_policy_analysts",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "biographical",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Estimate the X-date, model Treasury cash flows, and assess whether the limit changes spending. They hold no negotiating seat but supply the shared factual basis used by the other seats."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Sets an aggregate borrowing envelope so Congress controls total debt while Treasury handles continuous debt issuance, refunding, and cash management without case-by-case authorization; it also regularizes the flow of debt-stock information to Congress and the market.",
+    "transfer_function": "Moves borrowing authority from Congress to Treasury within a cap; moves debt-stock and cash information from Treasury to Congress; and moves the costs of binding episodes (uncertainty, extraordinary measures, payment-prioritization risk) onto payment recipients and market participants.",
+    "absent_voices": "Future taxpayers, who inherit the debt but sit in no adjustment negotiation; federal payment recipients, who bear prioritization risk without negotiating access; and holders in jurisdictions with no political channel into the process.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the limit vanished overnight, Treasury would keep issuing debt and Congress would keep its spending power, but the periodic aggregate checkpoint, the X-date apparatus, the extraordinary-measures playbook, and the adjustment ritual would need replacement; market participants would reprice the technical-default premium away, and payment recipients would no longer face prioritization risk. The coordination function would migrate to appropriations and Treasury reporting rather than vanish.",
+    "founding_problem": "Congress needed aggregate control over federal borrowing and a check on executive debt management without authorizing each debt instrument; Treasury needed standing authority to issue, refund, and manage cash in deep markets.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Treasury's cash-management statements and auction calendars attest the operational need; GAO and CBO reports document the aggregate control problem; fiscal-policy analysts outside the beneficiary set model the X-date and note that the limit does not constrain spending decisions already enacted. The instrument is contested; the underlying problem is not."
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.1
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.13
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.15
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.27
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.19
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.15
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.36
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.3
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where is the structural disagreement among readings of the statutory debt ceiling kernel located?",
+      "resolution_mechanism": "Compare the sibling readings' authored structural data over the same referent: each reading's epsilon, beneficiary and victim declarations, and per-seat classifications. The disagreement is located at whichever structural element moves between readings: the extraction level of binding episodes, the victim set, or the constitutional validity of the statutory limit.",
+      "impact": "If the disagreement is located in the extraction level of binding episodes, this reading's low epsilon is the contested value and the snare reading's high epsilon is its counterpart; if it is located in constitutional validity, this reading's coordination account is orthogonal to the nullity dispute and both can be held.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "This story is one reading of kernel statutory_debt_ceiling: the coordination_scaffold_reading, which holds the limit to be a procedural borrowing checkpoint. Sibling readings are the extraction_snare_reading, which would raise epsilon and widen the victim set, and the constitutional_nullity_reading, which contests the limit's validity rather than its operation."
+    },
+    {
+      "id": "routine_adjustment_vs_structural_brinkmanship",
+      "question": "Are debt-limit adjustments routine administrative events, or is brinkmanship the operating logic?",
+      "resolution_mechanism": "Measure binding episodes per adjustment cycle, time from binding to adjustment, use of extraordinary measures, and market repricing across cycles; compare eras with and without standoffs.",
+      "impact": "If standoffs are frequent and systematically extract concessions, this reading's low extractiveness is falsified and the arrangement is better described as extraction; if adjustments remain routine, the coordination reading holds.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether periodic adjustments are routine housekeeping or structural hostage-taking."
+    },
+    {
+      "id": "treasury_discretion_under_the_cap",
+      "question": "How much operational discretion does Treasury actually retain within the aggregate cap?",
+      "resolution_mechanism": "Examine Treasury's extraordinary-measures inventory, cash-management choices, and the legal opinions constraining payment prioritization during binding episodes.",
+      "impact": "If discretion collapses when the cap binds, the operational-autonomy component of this reading is overstated and the Treasury seat's extraction is higher than the base epsilon suggests.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "The scope of Treasury's operational autonomy inside the limit."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The statutory debt ceiling caps total federal debt outstanding and must be adjusted periodically by Congress. This reading treats the cap as a procedural coordination device: Congress fixes an aggregate borrowing envelope, and Treasury manages issuance, refunding, cash balances, and debt composition inside it without seeking authorization for each instrument. Adjustments take the form of limit increases or time-limited suspensions with sunset dates, so the arrangement runs on recurring reauthorization rather than a single fixed state. The reading's metrics describe what its own record shows: low extractiveness with episodic excursions when the cap binds, moderate theater around adjustment votes, and alternatives (suspension, repeal, extraordinary measures) that remain partly open. The claimed type states what the reading holds the arrangement to be; the metrics state what it observes.",
+    "key_agents": [
+      "congress: agenda setter and secondary beneficiary (institutional/mobile) - sets and adjusts the aggregate limit, owns the fiscal checkpoint",
+      "us_treasury: primary beneficiary and administrator (institutional/constrained) - manages debt operations within the cap, invokes extraordinary measures",
+      "treasury_securities_holders: beneficiary (organized/mobile) - rely on predictable issuance and servicing, can reprice or exit",
+      "federal_payment_recipients: payer (powerless/trapped) - bear payment-prioritization risk during binding episodes without a negotiating seat",
+      "future_taxpayers: excluded (powerless/trapped) - inherit the debt but are absent from adjustment negotiations",
+      "fiscal_policy_analysts: analytical observer (analytical/analytical) - estimate the X-date and assess the limit's fiscal effects"
+    ],
+    "logic_rationale": "Scaffold: the arrangement's justification is the recurring transition between authorizations (suspensions carry sunset dates), not a permanent steady state, which is why has_sunset_clause is true and active enforcement is declared. Extractiveness 0.24: the cap imposes procedural friction and episodic risk, but no systematic transfer; the value is read at the interval's end. Suppression 0.22: the limit binds Treasury operationally (extraordinary measures, cash prioritization) but Congress can adjust it and has done so repeatedly. Theater 0.30: adjustment votes have performative content (votes that do not change spending already enacted) alongside real information and control functions. Accessibility collapse 0.32: suspension, repeal, and extraordinary measures remain available, so alternatives are only partly closed. Resistance 0.30: condition-attachers, repeal advocates, and Treasury's constrained operations all push against the routine mode. Temporal record: the interval (0-30) covers the modern statutory-limit era; one shared six-point grid (0, 6, 12, 18, 24, 30) is used for both tracked metrics, every metric is authored at every point, the standoff-era point (18) is an excursion rather than the baseline, and the final values equal the base properties. Receipt: the coordination gains are diffuse across seats; no seat captures the extraction.",
+    "perspectival_gap": "The seats should compute differently. From Congress's position the limit is a control instrument it owns and can adjust; from Treasury's position it is a periodic operational constraint that forces cash-management workarounds; from holders' positions it is a priced event they can reprice or shorten around; from payment recipients' positions it is concentrated risk with no exit. The base metrics are the aggregate; the engine derives per-seat classifications from the declared roles, powers, exits, and beneficiary/victim data, and this story expects the payment-recipient seat to compute as the most extracted even though the aggregate is low.",
+    "directionality_logic": "Declared beneficiaries are Congress (aggregate control and information without micromanagement), Treasury (standing authority to operate in debt markets), and holders (predictable issuance and servicing). Declared victims are payment recipients, who bear prioritization risk when the cap binds. Beneficiaries with mobile or constrained exit derive toward the beneficiary end; the trapped payment-recipient seat derives toward the target end. Holders are mobile, so their directionality sits nearer the symmetric midpoint: they can exit by shortening duration, and they price the risk rather than absorb it. No directionality overrides are declared because the beneficiary and victim declarations plus exit options already distinguish the seats.",
+    "mandatrophy_analysis": "The founding problem (aggregate borrowing authority without repeated congressional micromanagement) is live: the operational need for debt issuance and cash management is permanent, and no party claims it has disappeared. The reading therefore does not produce the capture signature the R5 mismatch consumer reads: founding_problem_status is live, and disappearance_verdict is world_rearranges because arrangements (adjustment cycles, auction calendars, X-date monitoring) depend on the limit. The reading distinguishes coordination from extraction by locating the mechanism's regular operation in routine adjustment and market function; it does not claim that binding episodes never extract, only that extraction is episodic rather than the operating logic.",
+    "kernel_context": "Kernel statutory_debt_ceiling. This story is the coordination_scaffold_reading: the limit as an aggregate borrowing checkpoint that preserves Treasury's operational discretion. Sibling readings are the extraction_snare_reading (the limit as a weaponized boundary enabling legislative-minority extraction under default threat) and the constitutional_nullity_reading (the limit as constitutionally void under the Fourteenth Amendment's public debt clause). All three share the referent; this reading authors low epsilon for the standing arrangement because it sees routine adjustment, while the sibling readings locate the contest in binding episodes and constitutional validity respectively."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "routine_aggregate_adjustment_framework",
+    "drift_state": {
+      "moment": "contemporary_standoff_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "extraction_snare_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "constitutional_nullity_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "aggregate_limit_coordinates_fiscal_authority",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "routine_adjustment_dominates_hostage_dynamics",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "statutory_debt_ceiling__extraction_snare_reading",
+      "statutory_debt_ceiling__constitutional_nullity_reading"
+    ],
+    "dual_formulation_note": "The statutory debt ceiling decomposes into three readings of one kernel: the coordination scaffold reading (this story, low epsilon), the extraction snare reading (high epsilon, hostage-taking), and the constitutional nullity reading (the limit is void under the Fourteenth Amendment's public debt clause). Each reading authors its own epsilon over the same standing arrangement; they are linked as a family rather than merged into one story with a measurement parameter."
+  },
+  "gain_flow": "diffuse",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

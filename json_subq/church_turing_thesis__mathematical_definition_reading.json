@@ -1,0 +1,265 @@
+{
+  "header": {
+    "constraint_id": "church_turing_thesis__mathematical_definition_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-12",
+    "status": "ACTIVE",
+    "story_uid": "d4920c52-5e56-4bdd-9048-747143a86aaf"
+  },
+  "base_properties": {
+    "extractiveness": 0.06,
+    "suppression": 0.04,
+    "theater_ratio": 0.18,
+    "accessibility_collapse": 0.3,
+    "resistance": 0.25,
+    "claimed_type": "rope",
+    "human_readable": "Church-Turing Thesis as Stipulative Definition of Effective Computability",
+    "topic_domain": "philosophy of mathematics / foundations of computer science",
+    "requires_active_enforcement": false,
+    "beneficiaries": [
+      "computability_theorists",
+      "theoretical_computer_scientists",
+      "non_standard_computing_researchers"
+    ],
+    "vindicated_propositions": [
+      "effective_computability_is_model_invariant"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "computability_theorists",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Formulate the standard definition of effective computability, prove the equivalence of formal models, and teach the canon. The shared definition is what makes their theorems comparable across formalisms, so they both administer the terminology and rely on it. Leaving is easy in principle: any of them could adopt a rival notion, but the coordination benefit disappears for whoever leaves, so they stay."
+    },
+    {
+      "name": "theoretical_computer_scientists",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "State decidability and complexity results about algorithms. Because every reasonable model of computation is identified by the definition, an algorithm specified in one model is automatically a statement about computation as such; they collect this alignment without maintaining it. Their exit is easy: they could work inside a single formalism, at the cost of losing cross-model transfer."
+    },
+    {
+      "name": "non_standard_computing_researchers",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Work in alternative models (analog, quantum, neural, membrane). The definition supplies the benchmark against which a new model's power is stated: proving a model equivalent to Turing machines is what licenses it as a model of computation, and proving it stronger (as with real-number models) is what makes its status disputed. They rely on the benchmark and can move between models freely."
+    },
+    {
+      "name": "hypercomputation_advocates",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Argue that the thesis is an empirical claim about what the universe can compute, and that physical processes (relativistic spacetimes, analog systems) might exceed Turing machines. In the definitional conversation their objection is treated as a category error or as a question about a different word, so their voice does not enter the maintenance of the definition. They can publish in physics and philosophy venues but cannot alter the mathematical standard."
+    },
+    {
+      "name": "philosophers_of_computation",
+      "role": "observer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Analyze what kind of statement the thesis is, distinguish its definitional, epistemic, and empirical versions, and document how the mathematical community uses it. They neither set the definition nor bear its costs; their seat is interpretive, and they can study the practice without depending on it."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Fixes one meaning for 'effectively computable' by identifying it with Turing-machine computability (equivalently lambda-definability and mu-recursiveness), so that a theorem proved in one formalism is a theorem about computation as such and the word 'computable' has a definite extension across subfields.",
+    "transfer_function": "Moves meaning rather than goods: the informal notion is transferred into a formal definition, and results are transferred freely between formalisms. The coordination benefit is distributed to everyone who uses the term; nothing is transferred away from a paying seat.",
+    "absent_voices": "Hypercomputation advocates and physical-computation theorists would object that the thesis is an empirical claim and that the definitional reading makes their question vanish by renaming it; they are outside the maintenance of the definition and publish mainly in physics and philosophy venues.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the stipulation vanished overnight, the equivalence theorems would remain true, but the shared reference of 'effectively computable' would be gone: results stated in different formalisms would no longer transfer automatically, textbooks and curricula would need to re-coordinate, and the word 'computable' would fragment across subfields. The community would almost certainly re-stipulate an equivalent definition, so the rearrangement would be a re-coordination rather than a change in mathematical content.",
+    "founding_problem": "In the 1930s several formalizations of computability (recursive functions, lambda calculus, Turing machines) were proved equivalent, but it was unclear what they were all formalizing; Goedel doubted that any formalism had captured the informal notion of effective computability. The founding problem was to give 'effectively computable' a definite meaning so that the equivalence results could be understood as results about one notion, and so that undecidability could be stated as a property of the notion rather than of a formalism.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "The historical problem is attested from outside the beneficiary communities by historians of logic (Davis, Soare) and by the primary sources themselves (Goedel's 1934 remark, Turing's and Church's 1936 papers). The status is contested: hypercomputation advocates (Copeland, Siegelmann) attest that the question of what can be computed in principle is not settled by stipulation. Within computability theory the coordination problem recurs with each new model of computation, so the arrangement is maintained rather than vestigial."
+  },
+  "interval": {
+    "start": 1936,
+    "end": 2026
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1936,
+      "value": 0.03
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1950,
+      "value": 0.04
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1965,
+      "value": 0.05
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1980,
+      "value": 0.05
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1995,
+      "value": 0.06
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2010,
+      "value": 0.06
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2026,
+      "value": 0.06
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1936,
+      "value": 0.05
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1950,
+      "value": 0.08
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1965,
+      "value": 0.1
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1980,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1995,
+      "value": 0.14
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2010,
+      "value": 0.16
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2026,
+      "value": 0.18
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_reading_identity",
+      "question": "Which reading of the church_turing_thesis kernel does this constraint instantiate, and where is the disagreement with sibling readings located?",
+      "resolution_mechanism": "Compare the structural profiles authored by each reading of the kernel. This reading treats the thesis as a stipulation: no victim set, very low extractiveness, coordination type. A physical-claim reading would author an empirical-claim structure with a different extractiveness and beneficiary set; an epistemological-boundary reading would treat it as a limit on formal knowledge.",
+      "impact": "If the definitional reading is adopted, the thesis is analytic and cannot be refuted by any finding; if a sibling reading is adopted, the same kernel statement becomes empirically contingent or epistemically substantive, and this constraint's extractiveness and type would change.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "This story is the mathematical_definition_reading of the church_turing_thesis kernel; the omega records where sibling readings would diverge structurally."
+    },
+    {
+      "id": "stipulation_vs_discovery",
+      "question": "Does the identification of effective computability with Turing computability stipulate a meaning, or capture a pre-existing informal notion?",
+      "resolution_mechanism": "Examine the pre-1936 content of 'effectively computable'. Goedel's 1934 remark doubted that any formalism had captured it, suggesting the informal notion was not yet determinate; contrary evidence would be a demonstration that the notion already had a fixed extension before the formalisms.",
+      "impact": "If stipulative, the thesis cannot be refuted and the constraint is pure coordination; if it captures a prior notion, the thesis is a substantive claim that could in principle be wrong, and the constraint's extractiveness rises because the claim would need defending.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether the definition fixes a meaning or formalizes one already fixed."
+    },
+    {
+      "id": "scope_of_the_stipulation",
+      "question": "Over what domain does the stipulation govern: number-theoretic functions computed by an ideal human computor, or also interactive, infinitary, and physical computations?",
+      "resolution_mechanism": "Track how the community extends the definition to new model classes (oracles, interactive and distributed computation, analog and quantum models) and whether each extension preserves the Turing-equivalence class or requires a new notion.",
+      "impact": "If the stipulation is narrower than the uses of 'computable', the coordination is incomplete and cross-subfield confusion persists; if it is broader, the definition absorbs distinctions it was not designed for.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "The domain over which the stipulation governs the word 'computable'."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This constraint is the mathematical-definition reading of the Church-Turing thesis: 'effectively computable' means computable by a Turing machine (equivalently lambda-definable, mu-recursive), and the thesis is the stipulation that fixes this meaning rather than a hypothesis about the world. On this reading the 1936 equivalence proofs are mathematical theorems and the thesis itself is true by convention: there is nothing in nature it could fail to match, and no empirical finding could refute it; an apparent counterexample would be a different notion under the same word. The constraint's function is coordination: it aligns the vocabulary of logicians, computer scientists, and philosophers so that results about computation transfer across formalisms. It has no victims, because a definition cannot be violated, only used or replaced; its beneficiaries are the communities that share the terminology.",
+    "key_agents": [
+      "computability_theorists: agenda setter and primary beneficiary (organized/mobile) - formulates, teaches, and uses the definition",
+      "theoretical_computer_scientists: beneficiary (organized/mobile) - relies on model equivalence for decidability and complexity results",
+      "non_standard_computing_researchers: beneficiary (moderate/mobile) - uses the Turing class as the benchmark for alternative models",
+      "hypercomputation_advocates: excluded voice (moderate/constrained) - argues the thesis is an empirical claim; kept outside the definition's maintenance",
+      "philosophers_of_computation: analytical observer (moderate/analytical) - interprets the thesis's status without setting or paying"
+    ],
+    "logic_rationale": "The metrics are authored from what a definition does, not from what a debate about it feels like. Extractiveness is very low (0.06): the stipulation transfers no material resource and cannot extract from anyone, since anyone may define a different notion; the residual value is the maintenance cost of shared terminology. Suppression is near zero (0.04): nothing is enforced; the definition holds because it is useful, not because exit is blocked. Theater is modest (0.18): the definition is genuinely operated in proofs, but a share of its citation in textbooks and philosophical discussion is ceremonial repetition of 'the Church-Turing thesis' with no operative content. Accessibility collapse is low (0.30): alternative notions (oracle, real-number, hyper-) remain definable; the definition organizes the default, it does not exhaust the space. Resistance is low (0.25), coming from those who treat the thesis as an empirical claim. The claimed type (rope) is my structural judgment, authored independently of these numbers; the measurement series run on one shared grid (1936-2026) so the stable, very low extraction is visible across the interval rather than asserted at a single point.",
+    "directionality_logic": "The beneficiary seats (computability theorists, computer scientists, non-standard model researchers) sit near the full-beneficiary end: the definition subsidizes their work by making results portable, and their exit is mobile, so nothing traps them in it. The excluded hypercomputation advocates are not victims of extraction: the definition imposes no cost on them; their position is simply outside the maintenance of the terminology, which is why they are excluded rather than paying. Philosophers of computation are analytical: they study the arrangement without collecting from it or bearing it. No overrides are needed because the beneficiary/excluded/observer structure already separates the seats.",
+    "perspectival_gap": "From the mathematical seat the thesis is not a claim at all: it is the definition that makes 'computable' a word with a referent, and challenges to it look like challenges to a definition, which cannot be refuted, only replaced. From the excluded seat it looks like a substantive assertion about the limits of the physical world, one that could be false and that is being protected from testing by a verbal maneuver. The gap is not a disagreement about facts but about what kind of thing the thesis is; per-seat types should diverge because the seats have different exits and different flows.",
+    "mandatrophy_analysis": "The coordination function is live, not atrophied: every new model of computation (quantum, analog, distributed, interactive) raises the question of whether it is equivalent to the Turing class, and the definition is the benchmark that answers it. There is no concentrated capturer: no seat collects rents from the definition, so it is not a snare wearing coordination's clothes, and the low theater ratio keeps it from being a piton. The classification matters because the thesis's rhetorical use in empirical disputes ('computers cannot do X, by Church-Turing') could be mistaken for extraction by a community that benefits from a claim it polices; the definitional reading shows the benefit is shared coordination rather than extraction, and the correct remedy for misuse is disambiguation, not abolition.",
+    "kernel_context": "Kernel: church_turing_thesis. This story instantiates the mathematical_definition_reading: the thesis as a stipulation fixing what 'effectively computable' means. Sibling readings: physical_claim_reading and epistemological_boundary_reading. The disagreement is located in the thesis's empirical testability and in whether it states a fact or fixes a meaning. The drift_state records a minor practice drift: mathematical practice keeps the stipulation, while surrounding discourse often treats it as an empirical claim, and the authority structure does not explicitly mark the gap."
+  },
+  "boltzmann": {
+    "coordination_type": "information_standard"
+  },
+  "network": {
+    "affects_constraints": [
+      "church_turing_thesis__physical_claim_reading",
+      "church_turing_thesis__epistemological_boundary_reading"
+    ],
+    "dual_formulation_note": "One member of the church_turing_thesis family: the same kernel statement decomposed into structurally distinct readings, each with its own extractiveness, beneficiary structure, and classification."
+  },
+  "gain_flow": "diffuse",
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "expertise",
+    "interpretation_layer_present": true,
+    "reference_frame": "stipulative_definition_framework",
+    "drift_state": {
+      "moment": "contemporary_hypercomputation_debate",
+      "direction": "practice_drift",
+      "magnitude": "minor",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "physical_claim_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "epistemological_boundary_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "effective_computability_is_fixed_by_stipulation",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "thesis_has_no_empirical_content",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

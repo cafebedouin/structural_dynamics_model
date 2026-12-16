@@ -1,0 +1,312 @@
+{
+  "header": {
+    "constraint_id": "income_support_conditionality__wage_subsidy_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "story_uid": "94f77f1c-0460-4a89-91e9-56a714f02b55"
+  },
+  "base_properties": {
+    "extractiveness": 0.55,
+    "suppression": 0.4,
+    "theater_ratio": 0.26,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.42,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Unconditional Income Floor as Implicit Wage Subsidy",
+    "topic_domain": "political_economy/labor_economics",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "employers_of_low_wage_labor"
+    ],
+    "victims": [
+      "low_wage_workers"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "low_wage_workers",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Receive the transfer and work for wages the transfer allows to stay near or below subsistence. Their alternative to a job is the transfer alone, which is a floor and not an exit: it covers subsistence and nothing more, so refusing work means a minimal life rather than a bargaining position. The transfer is visible in their account each month; the wage they did not receive is not. They bear the adjustment as a flat paycheck while living costs already reflect the floor."
+    },
+    {
+      "name": "employers_of_low_wage_labor",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Hire in retail, logistics, food service, care, and hospitality. When a subsistence transfer guarantees the floor of a worker's income, the wage they must offer to fill a position no longer has to cover subsistence, so pay can stay flat or lag inflation while positions still fill. They do not administer the transfer; they collect its effect through the wage bill. Their exit is real: they can relocate, automate, or change the mix of labor they use."
+    },
+    {
+      "name": "transfer_administration",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Sets the benefit level, the indexation formula, and the payment machinery. Its mandate is income security and administrative simplification; it has no wage-setting authority and no data channel that would let it see whether the payment ends in wages or in payroll savings. It can raise, lower, or re-index the level, which is exactly the lever that determines how much of the payment employers can absorb."
+    },
+    {
+      "name": "taxpayer_base",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Funds the transfer from general taxation while also receiving it, since the payment is universal; net contributors are the middle and upper deciles. They have no direct view of whether the money reaches workers or substitutes for payroll. The payment's popularity rests on the visible transfer rather than on its incidence."
+    },
+    {
+      "name": "non_wage_recipients",
+      "role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "People outside the wage relation for long stretches: caregivers, students, disabled people, people between jobs. For them no employer stands between the payment and subsistence, so the transfer does exactly what it advertises. They are the group whose income security is unambiguously produced by the arrangement, and the group least represented in the debate about its labor-market effects."
+    },
+    {
+      "name": "labor_standards_enforcement",
+      "role": "excluded",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Sets and enforces statutory wage floors and hours standards. It is not a party to transfer design and receives no incidence data from the transfer administration; when the transfer suppresses the wage, its floor binds less often and its inspections chase violations that matter less to workers whose subsistence is already covered. It would argue for coupling the floor to the transfer level, but it has no seat where the level is set."
+    },
+    {
+      "name": "labor_economists",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "biographical",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Study who actually bears the cost of transfers and wage floors. They are the only seat with a method for separating worker retention from employer capture, and they disagree: estimates range from near-zero to substantial pass-through into wages. They hold no stake in the level, but their estimates are what the readings of this kernel disagree about."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Guarantees a subsistence floor independent of conditions, so that people between jobs, caregiving, or unable to work do not have to prove destitution to live, and so that the administrative apparatus does not have to police eligibility case by case.",
+    "transfer_function": "Moves cash from the taxpayer base to all residents and, in the low-wage labor market, moves part of the wage bill from employers to the transfer system: workers accept lower pay when a floor is guaranteed, so the transfer substitutes for payroll the employer would otherwise have to pay.",
+    "absent_voices": "Low-wage workers are absent from both wage-setting and transfer design; labor standards bodies are absent from the design table; the non-wage recipients who benefit most are absent from the labor-market debate. The seats that would object to the wage effect never sit where the benefit level is set.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the transfer vanished overnight, consumption at the bottom would collapse before wages adjusted, positions at current pay would go unfilled or pay would have to rise, and non-wage recipients would lose their entire income. The relationship that absorbs the shock is the wage bargain, which is why this reading treats the transfer as a wage subsidy.",
+    "founding_problem": "The conditional safety net left people without income when they did not satisfy eligibility rules, and it produced poverty traps, stigma, and heavy case-management costs at the point of need.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The transfer administration attests the income-security problem is live, citing poverty rates and take-up; non-wage recipient groups corroborate the floor's function from their own seat. Employers contest the wage-capture mechanism, and no one inside the employer beneficiary set attests that the founding problem is solved. The only corroboration from outside the beneficiary set for the reading's central claim is the wage-incidence literature, and its estimates are disputed."
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 5,
+      "value": 0.35
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.41
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.46
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 25,
+      "value": 0.53
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.1
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 5,
+      "value": 0.13
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.16
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.19
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 25,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.26
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 5,
+      "value": 0.49
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.46
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 15,
+      "value": 0.44
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 25,
+      "value": 0.41
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.4
+    }
+  ],
+  "commentary": {
+    "narrative_context": "An unconditional cash transfer guarantees every resident an income floor independent of employment, eligibility interviews, or work requirements. This reading asks what that floor does to the wage bargain at the bottom of the labor market. The floor is the lowest income a worker can obtain without a job, so employers setting wages in low-wage sectors face a workforce whose subsistence no longer depends on the wage they offer. Wages can settle toward the transfer level, and the transfer system absorbs payroll cost employers would otherwise bear. The coordination function is real: the transfer delivers income security without case-by-case policing. The capture is real too: the wage adjustment concentrates the benefit on employers who hire low-wage labor while the workers receiving the transfer bear the corresponding wage loss. Both run through the same structure and depend on the same tax-and-transfer machinery to hold, which is why this reading claims a hybrid rather than pure coordination or pure extraction. The reading assesses the standing arrangement as administered, not the arrangement its author would prefer.",
+    "key_agents": [
+      "low_wage_workers: Primary target (powerless/constrained) â bear the wage adjustment while receiving the transfer",
+      "employers_of_low_wage_labor: Primary beneficiary (organized/mobile) â collect the transfer's effect through the wage bill",
+      "transfer_administration: Agenda setter (institutional/arbitrage) â sets and indexes the level but cannot see wage incidence",
+      "taxpayer_base: Secondary payer (organized/constrained) â funds the transfer through general taxation while also receiving it",
+      "non_wage_recipients: Beneficiary (powerless/constrained) â no employer stands between the payment and subsistence",
+      "labor_standards_enforcement: Excluded (institutional/constrained) â would couple the floor to the transfer, has no seat at the design table",
+      "labor_economists: Analytical observer (analytical/analytical) â the only seat with a method for separating worker retention from employer capture"
+    ],
+    "logic_rationale": "Extractiveness (0.55) is set from the incidence claim: a substantial share of the transfer substitutes for wages rather than adding to worker income. Suppression (0.40) is the labor-market discipline the transfer permits rather than coercion it applies directly: no one is required to work, but the floor is set at subsistence, so exit from employment exists and does not bind. Theater (0.26) records the gap between the stated purpose (income security) and the wage effect: the payment is functional, but the poverty-reduction account of what it accomplishes is partly performative because the wage adjustment offsets the gain. Accessibility collapse (0.45): the transfer displaces informal support and conditional programs, but the wage relation remains available and the transfer is itself an exit from employment. Resistance (0.42): employers contest the incidence claim, labor standards bodies contest the design, and recipients have no organized channel to contest the level. The temporal series runs on one shared grid and traces a conditional, case-managed safety net (high suppression_requirement, low extractiveness) maturing into an unconditional floor (lower suppression_requirement, higher extractiveness): coercion moved out of the welfare office and into the wage relation.",
+    "perspectival_gap": "From the transfer administration's seat the arrangement is a straightforward income floor with a simple mandate: pay everyone, index the level, reduce stigma. From the employer's seat the floor is relief on the wage bill. From the low-wage worker's seat the transfer is visible and the wage loss is not: total compensation appears to rise when the payment arrives, and the adjustment is experienced as the market rate rather than as a transfer to the employer. From the labor standards body's seat the floor is an invisible variable when the statutory minimum is set. The engine computes each seat's type from power, exit, and role; the divergence is structural, not a difference of opinion.",
+    "directionality_logic": "Employers of low-wage labor are the beneficiary set: they collect the transfer's effect through the wage bill, hold organized power, and are mobile across jurisdictions. Low-wage workers are the victim set: they bear the wage adjustment, hold no organized power, and their exit options are constrained, since the transfer is a floor set at subsistence rather than a bargaining position. Non-wage recipients sit nearest the full-beneficiary end: no employer stands between the payment and their subsistence. The taxpayer base is a payer seat with a mirrored beneficiary interest, since the payment is universal and the net cost falls on higher deciles. The administration is the agenda-setter: it can change the level and the indexation formula but cannot observe wage incidence. Labor standards enforcement is excluded: it would want the floor coupled to the transfer and is not a party to the design.",
+    "mandatrophy_analysis": "Reading this as pure coordination would stop at the floor: income is delivered, stigma falls, administration simplifies. Reading it as pure extraction would stop at the wage effect: the capture is a transfer to employers and the coordination account is cover. The hybrid classification holds both, because the coordination is genuine (especially for non-wage recipients) and the capture is genuine and asymmetric (employers, not recipients, collect the wage effect). The mandatrophy question is whether the coordination function has outlived its mandate: if the wage adjustment fully offsets the transfer for employed recipients, the income-security justification survives only for the non-wage population, and the arrangement persists on the strength of the employer benefit plus the payment's popularity. The R5 fields record this as contested rather than dead, because the income problem is attested as live from outside the beneficiary set while the capture claim rests on disputed incidence estimates. The receipt surface records employers as the gain flow and the cost of fixing as prohibitive: closing the capture means raising wage floors or extending sectoral bargaining against the organized interest that collects the gain, while retaining the payment for the non-wage recipients who depend on it.",
+    "kernel_context": "This constraint is one reading of the income_support_conditionality kernel: the wage_subsidy_reading. Sibling readings are the freedom_floor_reading (the transfer decommodifies labor and enables refusal) and the dependency_trap_reading (the transfer creates dependency and skill atrophy). The readings differ chiefly on the beneficiary set rather than on the fact of the payment: this reading puts employers of low-wage labor in it, the freedom-floor reading leaves them out, and the dependency-trap reading locates the cost in the recipient's own labor attachment. The disagreement is located in one structural element: whether the transfer raises the worker's effective reservation wage or is absorbed by wage adjustment."
+  },
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "gain_flow": "employers_of_low_wage_labor",
+  "fixing_cost": "prohibitive",
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "distributed",
+    "reading_relations": [
+      {
+        "sibling_id": "freedom_floor_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "dependency_trap_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "wage_adjustment_captures_subsistence_transfer",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "labor_decommodification_requires_wage_floor_coupling",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_committer",
+      "question": "This story is one reading of the income_support_conditionality kernel: which reading is it, and where does it diverge structurally from its siblings?",
+      "resolution_mechanism": "Compare the three readings' constraint files on the beneficiary set (employers in or out), the victim set, and the claimed type; wage-incidence evidence adjudicates between them empirically.",
+      "impact": "If employer capture is small, this reading collapses toward the freedom-floor reading (employers leave the beneficiary set and the type moves toward rope); if capture is large, the freedom-floor reading's mechanism is undermined and the dependency-trap reading's employment premise is displaced.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Kernel-reading committer: this reading versus the freedom-floor and dependency-trap readings."
+    },
+    {
+      "id": "incidence_share_ambiguity",
+      "question": "What share of the transfer is captured by employers through wage adjustment, and what share is retained by workers?",
+      "resolution_mechanism": "Quasi-experimental incidence estimates, border-discontinuity designs, cross-jurisdiction variation in transfer levels, and low-wage wage series around implementation dates.",
+      "impact": "High capture supports the hybrid or extraction-side classification; near-zero capture supports pure coordination and the freedom-floor reading.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the transfer lands in worker income or in employer payroll savings."
+    },
+    {
+      "id": "institutional_coupling_counterfactual",
+      "question": "Is the wage effect a property of the unconditional transfer itself, or of the transfer operating without a coupled wage floor or sectoral bargaining?",
+      "resolution_mechanism": "Compare jurisdictions with similar transfer levels but different wage-floor institutions, and observe wage compression after floor changes.",
+      "impact": "If coupling is the cause, the measured cost is attributable to the missing wage floor rather than to the transfer, which shifts the victim and beneficiary structure toward the labor-standards regime.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether the transfer or the absent wage floor produces the suppression."
+    },
+    {
+      "id": "subsistence_level_endogeneity",
+      "question": "Is the transfer level set by what employers pay, or do employers set wages against the transfer level?",
+      "resolution_mechanism": "Trace benefit-setting history: legislative benchmarks (inflation, subsistence baskets) versus wage data, and examine who lobbies on the level.",
+      "impact": "If employer wage policy drives the level, the beneficiary relation is strengthened; if the level is set independently, capture is a market-side adjustment only.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Direction of determination between the transfer level and low-wage pay."
+    }
+  ],
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "header": {
+    "constraint_id": "bitcoin_whitepaper__digital_gold_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "story_uid": "d61e0782-3993-4477-b135-172d42d66096"
+  },
+  "base_properties": {
+    "extractiveness": 0.55,
+    "suppression": 0.25,
+    "theater_ratio": 0.32,
+    "accessibility_collapse": 0.3,
+    "resistance": 0.4,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Bitcoin as Scarce Digital Store of Value (Digital Gold Reading)",
+    "topic_domain": "cryptocurrency_economics/monetary_systems",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "long_term_holders",
+      "hashrate_providers",
+      "custodial_intermediaries"
+    ],
+    "victims": [
+      "late_entrants",
+      "low_value_transactors"
+    ],
+    "vindicated_propositions": [
+      "credible_scarcity_without_issuer"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "long_term_holders",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Hold the asset as savings against depreciating currencies. They gain from every later buyer because supply cannot expand, they set the public narrative that the asset is savings rather than payment, and they can sell at any time, so their commitment is voluntary."
+    },
+    {
+      "name": "hashrate_providers",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Operate mining hardware that orders the ledger and enforces the consensus rules. They receive the block subsidy and transaction fees; as the subsidy halves, fee revenue becomes their income, which aligns them with high-value settlement over cheap payments. They can redeploy hardware or shut it down."
+    },
+    {
+      "name": "custodial_intermediaries",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Exchanges, fund sponsors, and custodians hold coins for clients and take fees on entry, exit, and holding. They widen access for those who cannot self-custody, concentrate ownership, and mediate the savings function through regulated rails that policy can close."
+    },
+    {
+      "name": "protocol_maintainers",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Core developers and full-node operators who maintain the consensus rules. Under this reading their mandate is to preserve the fixed issuance schedule and refuse changes that would weaken the scarcity property; their work is conservative and socially enforced, and a fork is the only route around them."
+    },
+    {
+      "name": "late_entrants",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Buy into a fixed supply after most of the appreciation has already happened. Every purchase pays earlier holders the difference between their cost and the current price; the alternatives are to stay out and forgo the hedge, or to buy anyway. Holding for years is required to avoid regret, and the price is set by those already positioned."
+    },
+    {
+      "name": "low_value_transactors",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Need cheap settlement for small payments or remittances and cannot outbid high-value transfers for block space. They are pushed toward custodial or off-chain layers where they take counterparty risk, or they are excluded; under this reading their exclusion is an acceptable cost of securing the settlement layer."
+    },
+    {
+      "name": "medium_of_exchange_advocates",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Hold the view, expressed in the p2p cash reading, that the asset should prioritize cheap, censorship-resistant payments. They would argue against optimizing for savings, but block space is allocated by fee bids rather than debate, so their objection has no channel inside the arrangement."
+    },
+    {
+      "name": "monetary_authorities",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Central banks and treasuries whose issuance and inflation record is the reference against which the hedge claim is judged. They do not participate in the arrangement, but their policy determines whether the hedge works, and their banking and regulatory rules shape who can reach it."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Maintains a single agreed ledger with a fixed issuance schedule enforced by open-source rules rather than an issuer, so any participant can verify scarcity and settle ownership transfers without trusting a central party not to inflate or reverse them.",
+    "transfer_function": "Moves purchasing power from later buyers to earlier holders through appreciation; moves block space from low-fee to high-fee transactions; moves block subsidy and fees to hashrate providers; moves custody, trading, and access fees to intermediaries.",
+    "absent_voices": "People who need a cheap, censorship-resistant medium of exchange rather than a savings asset: remittance senders, unbanked households, merchants accepting small payments. They appear here only as the excluded medium_of_exchange_advocates seat; the p2p cash reading is where their objection would live.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the arrangement vanished overnight, holders' balance sheets, mining infrastructure, custody and fund businesses, and the inflation-hedge narrative would all have to reorganize; the underlying demand for a non-sovereign savings asset would migrate to substitutes rather than disappear. The world would not be unchanged for the seats that depend on it.",
+    "founding_problem": "Electronic money needed an issuer, and an issuer can inflate, censor, and fail; two parties transacting online also needed to agree on ownership without a trusted third party.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The holder community attests the inflation problem as live, which is self-serving. Outside the beneficiary set, hard-money economists and central-bank researchers accept that credible scarcity is a real monetary problem, while payments researchers and Lightning developers attest that the exchange problem remains unsolved on the base layer and has been pushed to layered or custodial rails. No one outside the holder set attests that the present arrangement is the best available answer to both halves."
+  },
+  "interval": {
+    "start": 0,
+    "end": 16
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.08
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 4,
+      "value": 0.2
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 8,
+      "value": 0.34
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.46
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 16,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.04
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 4,
+      "value": 0.1
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 8,
+      "value": 0.17
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.25
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 16,
+      "value": 0.32
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.05
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 4,
+      "value": 0.1
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 8,
+      "value": 0.16
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.21
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 16,
+      "value": 0.25
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This constraint is the digital_gold_reading of the bitcoin_whitepaper kernel: the reading under which Bitcoin's product is a fixed-supply savings asset and settlement is the service that protects it. The same whitepaper text supports a p2p_cash_reading (cheap, censorship-resistant exchange) and a protocol_ossification_reading (change is illegitimate absent near-universal consensus). These are structurally distinct constraints, not one constraint seen from three angles: the digital gold reading's beneficiary set is early holders, hashrate providers, and custodial intermediaries, and its victim set is late entrants priced out by appreciation and small transactors priced out by the fee market; the p2p cash reading locates the cost in the exclusion of cheap payments and its victims among censored transactors. Their epsilon values differ for that reason. This story is one reading with one epsilon; the family is linked through network.affects_constraints.",
+    "key_agents": [
+      "long_term_holders: primary beneficiary (powerful/mobile) â capture appreciation",
+      "hashrate_providers: agenda-setter and beneficiary (organized/mobile) â collect subsidy and fees",
+      "custodial_intermediaries: beneficiary (institutional/mobile) â collect custody and trading fees",
+      "protocol_maintainers: agenda-setter (organized/constrained) â preserve the issuance schedule",
+      "late_entrants: primary target (powerless/constrained) â buy at prices set by earlier holders",
+      "low_value_transactors: target (powerless/trapped) â excluded from base-layer settlement",
+      "medium_of_exchange_advocates: excluded (moderate/constrained) â would object that savings use has subordinated payments",
+      "monetary_authorities: observer (institutional/analytical) â the inflation reference the hedge is measured against"
+    ],
+    "logic_rationale": "Extractiveness (0.55) is substantial but not dominant: the arrangement coordinates something real (credible scarcity and settlement finality without an issuer) while moving value from later buyers to earlier holders and from transactors to block-space winners. Suppression (0.25) is low by the standards of most constraints because exit by selling is always available and no one is coerced into holding; the residual is gatekeeping at on-ramps and the exclusion of low-fee transactions. Theater (0.32) reflects that part of the savings function is delivered (verifiable scarcity) and part is narrative (the inflation hedge is weak in short samples). Accessibility collapse (0.30) is low: alternatives are abundant, so the constraint must compete rather than foreclose. Resistance (0.40) comes from payment-oriented holders, regulators, and critics. The measurement series share one time grid (0, 4, 8, 12, 16) so every tracked metric has an authored value at every point.",
+    "perspectival_gap": "From the holder seat this is sound money with a bright adoption curve; from the late entrant seat it is an asset whose entry price already contains other people's gains; from the small transactor seat it is a queue they cannot afford; from the miner seat it is a business whose margin depends on fee pressure; from the custodian seat it is a fee stream mediated by regulators. The engine computes each seat's classification from power, exit, and beneficiary/victim position; the authored claim does not adjudicate among them.",
+    "directionality_logic": "Beneficiaries get low d: long_term_holders (mobile exit, powerful), hashrate_providers (organized, mobile: hash can be redeployed or switched off), custodial_intermediaries (institutional, mobile). Targets get high d: late_entrants (constrained: the exits are to buy anyway or to forgo the hedge), low_value_transactors (trapped: their use case has no base-layer path). late_entrants sit nearer the target end than a purely voluntary buyer would because the alternative is exclusion from the asset class rather than an equivalent substitute. No directionality overrides are declared: the structural declarations already distinguish the seats.",
+    "mandatrophy_analysis": "The founding problem has two halves with different status. The payments half (a trusted third party in electronic transactions) is at best partially addressed on the base layer, and the fee market addresses it less over time. The savings half (issuer inflation) remains live for anyone holding a depreciating currency. The R5 status is contested for that reason, and the disappearance verdict is world_rearranges because holders, miners, and custodians actually depend on the arrangement. A pure snare classification would ignore the genuine coordination: open participation, verifiable supply, finality without an issuer. A pure rope classification would ignore the asymmetric transfer to early holders and the fee-market exclusion. Tangled rope records both, and the claim is authored independently of the metrics so the engine can measure any divergence.",
+    "kernel_context": "Kernel: bitcoin_whitepaper. This story instantiates the digital_gold_reading. Siblings: bitcoin_whitepaper__p2p_cash_reading and bitcoin_whitepaper__protocol_ossification_reading. The readings diverge on the purpose assigned to block space (savings settlement vs. cheap exchange) and on what legitimizes protocol change (market adoption vs. near-universal consensus). This file describes one reading only; it does not average epsilon across the set."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_locus_digital_gold",
+      "question": "This constraint is the digital_gold_reading of the bitcoin_whitepaper kernel: what structural element distinguishes it from the p2p_cash_reading and the protocol_ossification_reading?",
+      "resolution_mechanism": "Compare the compiled stories: the readings differ in the purpose assigned to block space (savings settlement vs. cheap exchange) and in what legitimizes protocol change (market adoption vs. near-universal consensus).",
+      "impact": "If the readings turn out to differ only in rhetoric, they should be merged into one constraint; if they differ in beneficiary and victim sets, as the fee market suggests, they are distinct constraints linked by network edges.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Where the three whitepaper readings structurally diverge."
+    },
+    {
+      "id": "inflation_hedge_empirical_status",
+      "question": "Does the scarce-supply property actually deliver an inflation hedge, or is the hedge narrative doing work the correlation data does not support?",
+      "resolution_mechanism": "Long-horizon correlation of returns with realized inflation and with liquidity conditions across multiple monetary regimes.",
+      "impact": "If the hedge fails empirically, part of the savings function is narrative rather than delivered service, raising the theater ratio and weakening the coordination half.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether digital gold delivers the hedge it promises."
+    },
+    {
+      "id": "fee_market_security_sustainability",
+      "question": "Can transaction fees sustain the security budget as the block subsidy halves, without fees rising so high that only large settlements remain viable?",
+      "resolution_mechanism": "Track fee revenue as a share of miner income across halving epochs and observe settlement demand elasticity.",
+      "impact": "If fees cannot sustain security at accessible levels, the arrangement either takes more from transactors or degrades its security property; either outcome shifts the extraction balance.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the fee market can fund security without excluding small payments."
+    },
+    {
+      "id": "late_entrant_cost_voluntary_or_structural",
+      "question": "Is the late entrant's cost a voluntary market price, or a structural exclusion from the hedge at any reasonable price?",
+      "resolution_mechanism": "Compare wealth-adjusted participation rates and entry cost across income groups; measure the share of supply held by cohorts by entry date.",
+      "impact": "If entry is genuinely voluntary and the asset is one option among many, the victim status weakens and the arrangement moves toward rope; if entrants are priced out structurally, the snare-ward reading strengthens.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether late entrants are priced out or merely pay a market price."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "bitcoin_whitepaper__p2p_cash_reading",
+      "bitcoin_whitepaper__protocol_ossification_reading"
+    ],
+    "dual_formulation_note": "The whitepaper label covers at least three structurally distinct claims. The digital gold reading treats scarcity as the product; the p2p cash reading treats cheap exchange as the product; the ossification reading concerns the legitimacy of change rather than the purpose of the asset. They share a kernel and a text but not an epsilon, a beneficiary set, or a victim set, so they are authored as separate constraints linked by network edges rather than as one constraint with a measurement parameter."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "self_custodial_hard_money_savings",
+    "drift_state": {
+      "moment": "contemporary_custodial_fund_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "p2p_cash_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "protocol_ossification_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "scarce_supply_is_the_primary_monetary_product",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      },
+      {
+        "atom": "fee_market_is_the_legitimate_block_space_allocator",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "gain_flow": "long_term_holders",
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

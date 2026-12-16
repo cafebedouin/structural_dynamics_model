@@ -1,0 +1,331 @@
+{
+  "header": {
+    "constraint_id": "acceptable_risk_for_energy__expected_value_dominant",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "c3c1cf26-4c2e-4f5d-b0ca-5ec2b6371785"
+  },
+  "base_properties": {
+    "extractiveness": 0.58,
+    "suppression": 0.35,
+    "theater_ratio": 0.38,
+    "accessibility_collapse": 0.55,
+    "resistance": 0.45,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Expected-Value Acceptability Criterion for Energy Risk",
+    "topic_domain": "risk assessment / energy policy / public safety governance",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "nuclear_operators",
+      "electricity_ratepayers",
+      "quantitative_risk_analysts"
+    ],
+    "victims": [
+      "host_communities",
+      "downstream_waste_communities",
+      "non_evacuable_residents",
+      "future_generations"
+    ],
+    "vindicated_propositions": [
+      "commensurable_risk_comparison",
+      "probabilistic_risk_assessment_validity"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "energy_regulator",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Administers the acceptability criterion: reviews license applications, requires probabilistic risk assessment and cost-benefit analysis, and issues or denies operating authority. Its legitimacy rests on the technical defensibility of the analysis rather than on the preference of any party. It does not collect the license value; it produces the commensurability on which the decision rests, and it is bound by statute and by judicial review of the record it builds."
+    },
+    {
+      "name": "nuclear_operators",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Submit the risk assessments and the cost-benefit cases that determine whether their plants may operate or be extended. When the expected-value ledger is favorable they hold a license whose value is large and whose residual liabilities are capped and only partly insured. Their capital is sunk once built, but new construction can be shifted between jurisdictions."
+    },
+    {
+      "name": "electricity_ratepayers",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Receive dispatchable low-carbon electricity and, where displaced fossil generation is counted as a credit, the climate benefit of the substitution. Pay for the plant through rates, including decommissioning and insurance components, without choosing the risk level they accept. They can move between service territories but not out of the grid or out of the risk pool."
+    },
+    {
+      "name": "quantitative_risk_analysts",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Produce the fault trees, dose estimates, and monetary valuations that the criterion consumes. Their methods define what counts as a consequence and how small a probability is still credible at the tail. The framework is the condition of their employment; they are mobile across domains, but their professional authority depends on the criterion remaining the accepted standard."
+    },
+    {
+      "name": "host_communities",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Live within the emergency planning zone and absorb the residual: property-value exposure, evacuation obligations, and the probability-weighted chance of a loss that would not be repaid in the event. They receive tax revenue and employment while the plant operates. Their objection must be voiced through a proceeding whose currency is the very expected value that averages their loss to a small number."
+    },
+    {
+      "name": "downstream_waste_communities",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Are asked to host or to live near interim storage and the eventual repository. The isolation burden extends over many thousands of years while the benefit was collected in the decades of operation. Their consent is sought late, and the compensation package is set against a calculation in which the long-dated cost is discounted to near zero."
+    },
+    {
+      "name": "non_evacuable_residents",
+      "role": "payer",
+      "secondary_role": "excluded",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Are counted in the population-dose calculation but could not leave in the window the plan assumes: mobility-limited, institutionalized, or without a vehicle. The arithmetic treats them as an average dose over an average person. They have no seat in the proceeding, no expert of their own, and no way to contest the average that stands in for them."
+    },
+    {
+      "name": "future_generations",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "civilizational",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Inherit the waste and the residual tail without having been party to the decision. In the arithmetic they appear only through a discount rate: at conventional rates their losses count for a small fraction of a present benefit. No legal mechanism gives them standing, and no seat at the table represents them."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Makes heterogeneous energy hazards commensurable on one scale so that a license, a subsidy, or a shutdown can be decided and reviewed: probability times consequence, plus the climate benefit of displaced fossil generation, compared against cost. Without a common currency, decisions across technologies with different hazard profiles are neither comparable nor judicially reviewable.",
+    "transfer_function": "Converts non-transferable and largely uninsurable harms (accident tails, waste isolation, evacuation burden, deferred cost) into a weighted number small enough to be outweighed, and assigns the residual to those who bear it, while assigning the license value, the insured liability cap, and the rate base to operators and their financiers.",
+    "absent_voices": "People who could not evacuate in the assumed window, and future generations who inherit the waste, are outside the proceeding: no standing, no expert, no counsel. They would object that a loss which is not repaid in the event cannot be averaged by its probability. Where are they: in the emergency-plan annex and in the discount rate, which is where the arithmetic puts them.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Licensing would fall back on case-by-case judgment or on a precautionary default; operators could not demonstrate acceptability in a common currency, and comparing a reactor to a coal plant would lose its language. The comparability function would be rebuilt in some other form, because the underlying problem does not go away, but the present allocation of risk and benefit would be renegotiated from scratch.",
+    "founding_problem": "How to decide whether an energy technology's risk is acceptable when the hazards are of different kinds and magnitudes, so that a regulator can license, a court can review, and the public can compare a reactor to a coal plant rather than to zero risk.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The comparability problem is attested from outside the benefiting parties: by cost-benefit scholars who defend the criterion, by host-community and waste-site intervenors who concede the need to compare while contesting the metric, and by regulators in other jurisdictions who adopted variants. What is attested by no one outside the framework is that weighted expected value solves it: intervenors and several risk scholars attest that the founding problem is solved only for the hazards that can be priced."
+  },
+  "gain_flow": "nuclear_operators",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 50
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.47
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 50,
+      "value": 0.58
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.27
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.31
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.35
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 50,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.22
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.24
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.27
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.32
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 50,
+      "value": 0.35
+    }
+  ],
+  "commentary": {
+    "narrative_context": "A regulatory decision criterion for energy technologies: a technology is acceptable when its annual expected costs, including probability-weighted accident consequences, are outweighed by its expected benefits, of which displaced fossil emissions are the largest single term. The criterion is administered by an energy regulator applying probabilistic risk assessment and cost-benefit analysis, and it governs who may operate a plant, who bears the residual, and who is compensated. Its genuine function is commensurability: it makes a reactor comparable to a coal plant rather than to zero risk. Its transfer is located in the weighting step: harms that are large, irreversible, and not repaid in the event are converted into small numbers by their probability, and the conversion is performed with probabilities authored by the party seeking the license. The constraint is claimed as tangled rope while the authored metrics describe an arrangement that is substantially, though not purely, extractive; the claim and the metrics are authored independently.",
+    "logic_rationale": "Extractiveness is 0.58 rather than higher because the coordination is real: the comparability the criterion supplies is not a pretext, and the alternative to it is not a benign world but a paralyzed or arbitrary one. It is not lower because the harms it converts are non-transferable: a community that is destroyed does not receive its expected value. Suppression is low (0.35) by the reading's own structure: tail-risk framing is not excluded from the proceeding but admitted and weighted, which is a more effective neutralization than exclusion and requires less visible coercion. Theater is moderate (0.38): the analysis is technically real, but the tail numbers rarely change a decision the license process has already framed. Accessibility collapse (0.55) reflects that the alternatives remain thinkable but are institutionally costly to hold. Resistance (0.45) is the intervenor and waste-site opposition plus the internal dissent of risk scholars. The measurement series run on one shared time grid so every metric is authored at every examined point.",
+    "perspectival_gap": "From the regulator's seat the criterion is a neutral commensurability device; from the operator's seat it is a license that a favorable ledger justifies. From the host community's seat the same arithmetic is the mechanism by which an unrecoverable loss is made small enough to be outweighed, and the community's objection must be expressed in the currency that devalues it. From the future generation's seat there is no seat: the discount rate is the only representation. The non-evacuable resident is not a party at all, only an average dose. The engine computes these divergences from the structural data; the authored claim does not adjudicate them.",
+    "directionality_logic": "Operators, ratepayers, and risk analysts are beneficiaries: the license value, the electricity and climate benefit, and the professional demand flow to them, so their d sits toward the beneficiary end, modulated by their exit options. Host communities, waste communities, non-evacuable residents, and future generations are targets: they bear the residual, they cannot exit the risk pool, and their losses are non-transferable, so their d sits toward the full-target end. No directionality overrides are declared: the override mechanism keys on power atom, and this story contains several institutional agents with opposed roles (regulator and operator), so a per-atom override would necessarily misassign one of them.",
+    "mandatrophy_analysis": "The criterion's mandate has not atrophied into pure theater, but it has drifted: the analysis that once opened the decision now closes it, and the founding comparability problem is contested rather than solved. Classifying it as simple coordination would miss that the weighting step transfers a real and unrecovered loss; classifying it as pure extraction would miss that the comparability it provides is genuine and would be rebuilt if it vanished. The tangled-rope claim holds both. The piton question is left open rather than asserted, because a concentrated beneficiary (the licensee) demonstrably exists and would maintain the arrangement.",
+    "kernel_context": "This constraint is one reading of the kernel acceptable_risk_for_energy: the expected_value_dominant reading, in which a technology is acceptable when its annual expected costs, net of climate benefit, are favorable. Sibling readings are catastrophic_tail_dominant (irreversibility and intergenerational burden treated as constraints rather than as terms) and comparative_risk_dominant (acceptability only relative to competing energy risks, with no absolute threshold)."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_expected_value_dominant",
+      "question": "This constraint is one reading of the kernel acceptable_risk_for_energy. Would a sibling reading classify the same standing arrangement differently?",
+      "resolution_mechanism": "Compare against the sibling readings as separately authored constraints: catastrophic_tail_dominant moves nuclear into the victim set and raises extraction sharply by treating irreversibility as a constraint rather than a term; comparative_risk_dominant drops the absolute threshold and re-anchors acceptability on the coal-and-climate comparison, shifting the beneficiary set toward the fossil-displacement account. The disagreement is located at the weighting step: whether probability weighting is decisive for non-compensable loss.",
+      "impact": "If tail dominance is the correct framing, this constraint is far more extractive than authored here and host communities are its primary targets rather than one payer among several. If the comparative framing is correct, extraction is lower and the beneficiary set is broader.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer structure: this is the expected_value_dominant reading of the acceptable_risk_for_energy kernel; siblings would change the victim set and the extraction magnitude."
+    },
+    {
+      "id": "discount_rate_intergenerational_weight",
+      "question": "At what discount rate are the waste isolation burden and the deferred accident tail weighed against present benefit?",
+      "resolution_mechanism": "Sensitivity analysis over the discount rate, plus a stated ethical position on intergenerational weighting; the defensible range spans orders of magnitude.",
+      "impact": "At conventional market rates future losses count near zero and the burden on future generations is invisible in the ledger; at near-zero rates the same losses dominate and the acceptability verdict inverts.",
+      "confidence": "high",
+      "type_class": "preference",
+      "description": "The discount rate, not the physics, decides how much future harm enters the expected value."
+    },
+    {
+      "id": "noncompensable_loss_representability",
+      "question": "Can a non-transferable catastrophic loss be adequately represented by probability times consequence?",
+      "resolution_mechanism": "Examination of whether expected-value ranking ever reverses between a low-probability catastrophic option and a high-probability incremental one when the loss is unrecoverable, plus the empirical evidence on how people actually value such losses.",
+      "impact": "If it cannot, the transfer is structural rather than a matter of a conservative probability estimate: no refinement of the risk assessment closes the gap, and the payers' objection is not an information deficit.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether expected value can represent irreversible loss at all."
+    },
+    {
+      "id": "risk_estimate_authorship_independence",
+      "question": "How much do the tail probabilities change under independent rather than licensee-produced analysis?",
+      "resolution_mechanism": "Comparison of licensee probabilistic risk assessments with independent regulatory or academic re-estimates; the historic spread on core damage frequency is large.",
+      "impact": "If independent estimates are materially higher at the tail, the acceptability verdict is sensitive to who authors the probability, and the burden on host communities is larger than the ledger shows.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the probability term is independent of the party seeking the license."
+    },
+    {
+      "id": "aggregation_necessity_vs_construct",
+      "question": "Is expected-value aggregation a mathematical necessity for any decision, or an institutional choice among defensible criteria?",
+      "resolution_mechanism": "Formal analysis of whether any decision rule satisfying basic consistency axioms must be representable as expected value maximization, and whether those axioms are themselves normative choices.",
+      "impact": "If necessity, the constraint has a fixed core and its transfer is the price of any decision at all; if a choice, the transfer is attributable to the criterion rather than to the problem.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether the criterion is a limit of decision theory or a policy selection."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "information_standard"
+  },
+  "network": {
+    "affects_constraints": [
+      "acceptable_risk_for_energy__catastrophic_tail_dominant",
+      "acceptable_risk_for_energy__comparative_risk_dominant"
+    ],
+    "dual_formulation_note": "Constraint family decomposition of the acceptable_risk_for_energy kernel: this story is the expected_value_dominant reading. The sibling readings share the same standing arrangement but locate the weighting step differently, which changes the victim set and the extraction magnitude. The readings are linked rather than merged because their epsilon values differ under the epsilon-invariance test: measuring the arrangement by tail dominance yields clearly higher extraction than measuring it by expected value."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "expertise",
+    "interpretation_layer_present": true,
+    "reference_frame": "commensurable_expected_net_benefit",
+    "drift_state": {
+      "moment": "contemporary",
+      "direction": "axiom_overriding",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "catastrophic_tail_dominant",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "comparative_risk_dominant",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "probability_weighted_consequence_is_the_acceptability_criterion",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      },
+      {
+        "atom": "climate_benefit_offsets_accident_expected_cost",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

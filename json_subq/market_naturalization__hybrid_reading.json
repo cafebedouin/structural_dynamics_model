@@ -1,0 +1,409 @@
+{
+  "header": {
+    "constraint_id": "market_naturalization__hybrid_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-04",
+    "status": "ACTIVE",
+    "story_uid": "8f1ee81b-4108-4eb5-bb46-41b166b5e000"
+  },
+  "base_properties": {
+    "extractiveness": 0.54,
+    "suppression": 0.55,
+    "theater_ratio": 0.44,
+    "accessibility_collapse": 0.6,
+    "resistance": 0.5,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Dollar-Centered International Settlement and Reserve Arrangement",
+    "topic_domain": "political_economy/economic_history/institutional_analysis",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "us_treasury",
+      "dollar_financial_intermediaries",
+      "foreign_reserve_holders",
+      "trade_dependent_exporters"
+    ],
+    "victims": [
+      "peripheral_borrower_states",
+      "sanctioned_states",
+      "emerging_market_households"
+    ],
+    "vindicated_propositions": [
+      "triffin_dilemma"
+    ]
+  },
+  "interval": {
+    "start": 1944,
+    "end": 2024
+  },
+  "stakeholders": [
+    {
+      "name": "us_treasury",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Issues the reserve asset, runs the sanctions apparatus, and sets the terms on which foreign institutions may hold and clear dollars. It collects seigniorage and borrows more cheaply than it otherwise would, and it can change the rules unilaterally. It is not subject to the arrangement so much as it administers it; forgoing the privilege is possible but would cost a large advantage, so its position is best described as arbitrage over the arrangement's terms."
+    },
+    {
+      "name": "federal_reserve",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Provides dollar liquidity at home and, through swap lines, to a select set of foreign central banks; sets the policy rate and the terms of dollar funding. It carries the tension between domestic monetary goals and global liquidity supply, and it backstops the system without directly collecting the seigniorage, which is remitted to Treasury. Swap access is discretionary and uneven across countries, so the central bank is part of the maintenance structure, not a neutral bystander."
+    },
+    {
+      "name": "dollar_financial_intermediaries",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Global banks, dealers, clearing houses, and asset managers that intermediate dollar payments, Treasury issuance, and offshore dollar funding. They earn transaction, custody, and funding-spread income from the network's scale, and they operate the clearing infrastructure in practice. They can shift business to other currencies, but their profitability presently depends on the dollar network's depth, so they have both the means and the motive to defend it."
+    },
+    {
+      "name": "foreign_reserve_holders",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Foreign central banks and sovereign funds holding dollar reserves and Treasury securities. They receive a liquid, deep, and legally robust asset, and they bear valuation risk, sanctions risk, and policy dependence on the issuer. Their exit is constrained: diversifying in size would move the very prices they hold, and no alternative asset combines depth with convertibility. They collect services and pay dependence, which is why their position is genuinely mixed."
+    },
+    {
+      "name": "peripheral_borrower_states",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Middle-income and low-income sovereigns that must earn or borrow dollars to service dollar-denominated debt and pay import bills. When the dollar rises or funding stops, they are pushed into adjustment: fiscal contraction, reserve drawdowns, and lending programs with conditionality. They have some voice through quotas and diplomacy but little structural power over the arrangement, and their exit is constrained by the need to import and refinance."
+    },
+    {
+      "name": "sanctioned_states",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "States excluded from dollar clearing and often from correspondent banking entirely, with reserves frozen and trading partners exposed to secondary sanctions. They bear trade diversion, higher transaction costs, and currency stress, and they attempt workarounds through third-country banks, gold, barter, and non-dollar payment systems. While sanctions persist their exit is effectively closed, and their exclusion is the most openly coercive component of the arrangement's maintenance."
+    },
+    {
+      "name": "emerging_market_households",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Ordinary households in economies on the dollar's periphery. They do not choose the currency but absorb its cycles: food and fuel prices rise with the dollar, borrowing costs spike, export-sector jobs swing, and crises reach them first. They sit at no table where the arrangement is administered, and they cannot opt out of a currency they are paid in and indebted under."
+    },
+    {
+      "name": "trade_dependent_exporters",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Exporting firms and their workers in surplus economies that invoice and settle in dollars. They gain a stable unit of account and deep financing markets, and they are exposed to dollar swings, funding costs, and the possibility that their clearing access could be restricted. Their governments often accumulate reserves as insurance, which binds them more tightly to the arrangement they might otherwise wish to escape."
+    },
+    {
+      "name": "rival_currency_issuers",
+      "role": "excluded",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Euro-area and Chinese authorities, among others, that would prefer a multipolar monetary system and have built alternative payment channels. They face the incumbent's market depth, the convertibility limits of their own currencies, and the knowledge that any successful alternative becomes a target of the same clearing-access machinery. Their proposals are discussed in the administering institutions but not adopted, so they have standing without structural admission."
+    },
+    {
+      "name": "imf_multilateral_lender",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Administers surveillance, lending, and conditionality in dollar-denominated resources. It presents itself as technocratic and neutral, but its lending reinforces adjustment conducted in dollar terms, and its quota structure gives the issuer and its allies effective veto. It observes and adjudicates from an analytical distance while remaining part of the enforcement chain."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Provides one unit of account, a deep safe asset, and a clearing network so that parties who do not trust each other's currencies can settle trade, hold reserves, and borrow across borders; supplies lender-of-last-resort liquidity in crises when private funding freezes.",
+    "transfer_function": "Moves claims and real resources toward the issuer and its intermediaries: seigniorage and lower sovereign funding costs for the US Treasury, transaction and intermediation rents for dollar banks and dealers, and liquidity services to reserve holders. It moves adjustment costs onto peripheral borrowers, sanctioned states, and households in the form of higher borrowing premia, forced adjustment, asset freezes, and crisis losses. During crises the liquidity transfer partly reverses direction.",
+    "absent_voices": "Households in peripheral debtor countries and populations under sanctions appear only as adjustment statistics or as targets; rival issuers and alternative clearing initiatives are kept marginal in the institutions that administer the arrangement. They would argue against adjustment asymmetry and for a multipolar settlement system, but the table where reserve and clearing rules are made seats the issuer, its banks, and the lending institutions, not them.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Dollar clearing, reserve demand, and Treasury market depth are load-bearing for cross-border trade, bank funding, and commodity pricing. If they vanished overnight, contracts would have to be re-denominated, trade credit would freeze until another settlement asset emerged, reserve holders would take large losses, and the sanctions apparatus would lose its main lever; the world would reorganize over years around whatever replacement emerged, which is why the arrangement is not a mere convention.",
+    "founding_problem": "The interwar collapse of sterling-gold convertibility, competitive devaluations, and exchange controls left the post-war economy without a stable settlement unit or a lender of last resort. The arrangement was built to supply a liquid reserve asset, fixed parities, and crisis liquidity under a single issuer while reconstruction was financed.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Economic historians outside the beneficiary set (Eichengreen on sterling's interwar collapse, Kindleberger on the 1930s' missing lender of last resort) attest the settlement-liquidity problem, and IMF staff analyses plus central banks in peripheral economies attest the adjustment-cost side. The US Treasury and Federal Reserve attest that the reserve function remains necessary, but they are the benefiting parties and their attestation is not independent."
+  },
+  "gain_flow": "us_treasury",
+  "fixing_cost": "prohibitive",
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where is the disagreement between the readings of the market_naturalization kernel located?",
+      "resolution_mechanism": "Locate the disagreement on the mix axis: all readings accept that the dominance exists and is used; they differ on how much of its persistence is maintenance-independent lock-in versus defended closure, and on whether maintenance is concentrated in beneficiaries.",
+      "impact": "Determines whether the family's constraints classify as rope, tangled rope, snare, or piton; this story's hybrid classification is only stable if the mix is genuinely intermediate.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Kernel-reading identity: hybrid_reading of market_naturalization."
+    },
+    {
+      "id": "maintenance_mix_quantification",
+      "question": "What share of dollar dominance persists through lapsed lock-in (network effects, sunk contracts, habit) versus active maintenance (sanctions, swap lines, market-structure policy)?",
+      "resolution_mechanism": "Counterfactual study of reserve composition and settlement shares after identified maintenance shocks (2008 swap lines, 2014 and 2022 sanctions, Federal Reserve liquidity programs) plus cross-currency network analysis, compared with sterling's interwar decline, where maintenance effort was high but erosion continued.",
+      "impact": "If mostly lapsed lock-in, this reading collapses toward the lapsed_alternative_reading and the classification moves toward rope or piton; if mostly active maintenance, it moves toward the beneficiary_maintained_reading and the peripheral seats approach snare.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "The lapsed-versus-maintained mix ratio, the kernel's central contested quantity."
+    },
+    {
+      "id": "exorbitant_privilege_net_size",
+      "question": "What is the net transfer to the dollar issuer after subtracting the safe-asset, liquidity, and crisis-insurance services it provides?",
+      "resolution_mechanism": "Decompose the issuer's financial advantage into valuation effects, convenience yield on Treasuries, seigniorage, and crisis-period liquidity costs, updating with post-2022 data and with the Fed's swap-line provision during stress.",
+      "impact": "A large positive net transfer supports higher extractiveness and a more snare-like seat at the periphery; a near-zero net transfer supports rope. The sign may flip during crises, which matters for time-horizon-dependent seats.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether reserve-currency issuance is net extraction or net insurance."
+    },
+    {
+      "id": "suppression_or_security_motive",
+      "question": "Is exclusion from dollar clearing structural suppression of alternatives, or a targeted security response to specific conduct?",
+      "resolution_mechanism": "Compare sanctions scope across targets and over time, examine whether secondary sanctions reach third parties with no security claim, and observe whether alternative payment channels are permitted when the target is otherwise compliant.",
+      "impact": "If structural, suppression is higher and the arrangement sits nearer snare; if targeted, the coercion component is lower and the maintenance share is smaller.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Motive behind the coercive component of maintenance."
+    },
+    {
+      "id": "lapsed_alternative_reading_delta",
+      "question": "What would change if the lapsed_alternative_reading were correct: that market dominance is a lapsed closure requiring no active maintenance?",
+      "resolution_mechanism": "Measure the maintenance budget actually expended (legal, diplomatic, financial, military) to keep alternatives closed; if it is small relative to the size of the rents, the lapsed reading is correct.",
+      "impact": "claimed_type would shift from tangled_rope toward rope or piton; suppression would fall toward the network-effect level; incumbent beneficiaries would be incidental rather than defended; extractiveness would be lower at peripheral seats.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Sibling-reading delta: pure lapsed closure."
+    },
+    {
+      "id": "beneficiary_maintained_reading_delta",
+      "question": "What would change if the beneficiary_maintained_reading were correct: that market dominance is actively defended by incumbent capital holders?",
+      "resolution_mechanism": "Trace whether incumbent holders act to defend the arrangement against feasible alternatives (sanctions campaigns, capital and collateral rules, clearing-access decisions, lobbying), and whether maintenance effort responds to the emergence of alternatives rather than to security events.",
+      "impact": "extractiveness and suppression would both be higher; peripheral and sanctioned seats would classify closer to snare; the coordination story would be downgraded to cover.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Sibling-reading delta: pure beneficiary maintenance."
+    },
+    {
+      "id": "alternative_reserve_asset_feasibility",
+      "question": "Could a non-dollar reserve and clearing alternative operate at scale for large economies?",
+      "resolution_mechanism": "Assess euro, renminbi, gold, and SDR capacity: safe-asset supply, capital-account openness, legal robustness, crisis depth, and issuers' willingness to run external deficits; observe take-up where alternatives technically exist.",
+      "impact": "Feasible-but-unused alternatives point to active maintenance or preference; infeasible alternatives point to lapsed lock-in; feasible-and-used alternatives would lower the arrangement's persistence and its extractiveness over time.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether exit is structurally available at scale or only nominally."
+    }
+  ],
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1944,
+      "value": 0.28
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1960,
+      "value": 0.34
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1971,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1985,
+      "value": 0.45
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2000,
+      "value": 0.49
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2014,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2022,
+      "value": 0.56
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2024,
+      "value": 0.54
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1944,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1960,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1971,
+      "value": 0.36
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1985,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2000,
+      "value": 0.32
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2014,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2022,
+      "value": 0.46
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2024,
+      "value": 0.44
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1944,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1960,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1971,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1985,
+      "value": 0.34
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2000,
+      "value": 0.32
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2014,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2022,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2024,
+      "value": 0.55
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This constraint is the hybrid_reading of the market_naturalization kernel, instantiated on the dollar-centered international settlement and reserve arrangement. Its dominance is neither purely a lapsed closure nor purely a defended privilege: gold convertibility, sterling's reserve role, and fixed parities lapsed with no maintenance at all, while clearing access, swap lines, Treasury market depth, and sanctions are actively maintained. The story is authored as a tangled rope - a genuine coordination function (settlement asset, safe asset, crisis liquidity) and asymmetric extraction (issuer advantage, adjustment costs on the periphery, exclusion of sanctioned states) run through the same structure. Metrics describe the standing arrangement, not the reading's preferred alternative; the claim and the metrics are authored independently.",
+    "key_agents": [
+      "us_treasury: agenda setter (institutional/arbitrage) - issues the reserve asset and administers sanctions",
+      "federal_reserve: agenda setter (institutional/arbitrage) - supplies liquidity and discretionary swap access",
+      "dollar_financial_intermediaries: beneficiary (organized/mobile) - operate clearing and collect intermediation rents",
+      "foreign_reserve_holders: beneficiary and payer (institutional/constrained) - hold the asset and bear dependence",
+      "peripheral_borrower_states: payer (moderate/constrained) - absorb forced adjustment",
+      "sanctioned_states: payer (moderate/trapped) - are excluded from clearing and lose reserves",
+      "emerging_market_households: payer (powerless/trapped) - bear inflation, crisis, and unemployment",
+      "trade_dependent_exporters: beneficiary and payer (organized/constrained) - settle in dollars and hold reserves as insurance",
+      "rival_currency_issuers: excluded (institutional/constrained) - build alternatives that are not admitted",
+      "imf_multilateral_lender: observer (institutional/analytical) - administers conditionality in dollar terms"
+    ],
+    "logic_rationale": "Extractiveness is moderate (0.54): the issuer's financial advantage is documented but contested in size and partly offset by liquidity provision, and it varies strongly by seat, from near-nothing for Treasury to severe for sanctioned states. Suppression (0.55) is driven by the coercive component - clearing exclusion, asset freezes, secondary sanctions - which rose sharply after 2014 and 2022, while the network component remains voluntary. Theater (0.44) is the gap between the narrative that the market chose the dollar and the visible maintenance apparatus. Accessibility collapse (0.60) and resistance (0.50) record that alternatives exist but are constrained, and that de-dollarization advocacy is real but weakly coordinated. The measurement series share one grid (1944, 1960, 1971, 1985, 2000, 2014, 2022, 2024) so every metric is authored at every point; suppression traces a U-shape - high under Bretton Woods capital controls, low in the liberalization era, high again with the sanctions build-up - which is a regime dynamic, not intermittent reinforcement.",
+    "perspectival_gap": "The seats diverge sharply. Treasury and the Fed experience a coordination success and a public good; dollar intermediaries experience a profitable market; reserve holders experience a useful asset with policy dependence; peripheral borrowers experience forced adjustment; sanctioned states experience coercion; households experience the costs as inflation and unemployment. The same arrangement is a coordination structure from one seat and a coercive one from another, which is exactly what the tangled-rope classification records.",
+    "directionality_logic": "Beneficiaries (Treasury, intermediaries, reserve holders, exporters) sit toward the beneficiary end: they collect financing advantage, rents, liquidity, or settlement stability, and the strongest among them have mobile or arbitrage exit. Victims (peripheral borrowers, sanctioned states, households) sit toward the target end: they bear adjustment, exclusion, and crisis costs with constrained or trapped exit. Reserve holders and exporters are genuinely mixed - listed as beneficiaries because they collect services, but their constrained exit keeps them from the full-beneficiary end. The IMF is analytical; rival issuers are constrained competitors rather than targets.",
+    "mandatrophy_analysis": "The classification prevents both mislabels. Reading the arrangement as pure rope would ignore the exclusion of sanctioned states and adjustment asymmetry; reading it as pure snare would ignore that most participants use it voluntarily and that crisis liquidity is genuinely supplied. The hybrid tangled-rope classification keeps both facts. If maintenance decays and the sanctions apparatus erodes while use persists, theater rises and the arrangement drifts toward piton. If extraction concentrates further on the excluded and the periphery while beneficiary seats defend it, it moves toward snare. The omega variables name which measurement would decide.",
+    "kernel_context": "Kernel: market_naturalization (whether market dominance is naturalized/lapsed or maintained). This constraint is the hybrid_reading: dominance combines lapsed elements with active maintenance. Sibling readings: lapsed_alternative_reading (dominance is a lapsed closure needing no maintenance) and beneficiary_maintained_reading (dominance is actively defended by incumbent capital holders). The readings do not disagree about whether the dollar is used or about the coordination function; they disagree about the mix ratio and where maintenance is concentrated. The disagreement is located at the maintenance budget relative to the size of the rents, and at whether maintenance responds to alternative feasibility or to incumbent interest."
+  },
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "market_naturalization__lapsed_alternative_reading",
+      "market_naturalization__beneficiary_maintained_reading"
+    ],
+    "dual_formulation_note": "The market_naturalization kernel is decomposed into three readings that instantiate distinct constraints: lapsed_alternative_reading (dominance as maintenance-free lock-in), beneficiary_maintained_reading (dominance as defended privilege), and this hybrid_reading (a mix of both). They share a referent - the standing arrangement of dollar-centered dominance - but disagree about the maintenance budget, so they carry different extractiveness and suppression values and must not be averaged into one constraint. This story links to its siblings so contamination and comparison analyses can traverse the family."
+  },
+  "cs_structure": {
+    "kernel_codification": "distributed",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "lapsed_alternative_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "beneficiary_maintained_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "lapsed_lock_in_and_active_maintenance_coexist",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "net_extraction_bounded_by_reserve_service",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ],
+    "reference_frame": "hybrid_lapse_maintenance_regime",
+    "drift_state": {
+      "moment": "contemporary_sanctions_intensive_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

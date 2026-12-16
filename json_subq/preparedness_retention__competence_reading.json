@@ -1,0 +1,295 @@
+{
+  "header": {
+    "constraint_id": "preparedness_retention__competence_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-12",
+    "status": "ACTIVE",
+    "story_uid": "bac0ce78-80ea-49fa-a437-0b035aaa7c7c"
+  },
+  "base_properties": {
+    "extractiveness": 0.25,
+    "suppression": 0.22,
+    "theater_ratio": 0.2,
+    "accessibility_collapse": 0.3,
+    "resistance": 0.3,
+    "claimed_type": "rope",
+    "human_readable": "Preparedness Retention as Live Exercised Competence",
+    "topic_domain": "governance/disaster_preparedness/institutional_memory",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "at_risk_population",
+      "frontline_responders",
+      "critical_infrastructure_operators"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "emergency_management_agencies",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Design and fund the exercise program, set drill standards, convene after-action reviews, and allocate training resources across hazards. They gain operational legitimacy and budget justification from a visible preparedness record, while their choices are constrained by mandates, fiscal cycles, and the need to keep multiple jurisdictions synchronized."
+    },
+    {
+      "name": "regulatory_inspection_bodies",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Translate preparedness doctrine into inspection criteria, audit exercise records and performance evidence, and can sanction operators for noncompliance. They sit above the operating agencies in the accountability chain; their work is analytical and documentary as much as field-observed, and they can change the standards that define what counts as demonstrated competence."
+    },
+    {
+      "name": "frontline_responders",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Participate in drills, tabletop exercises, and no-notice simulations; they are the people whose skills are supposed to be retained. They gain competence and confidence, but they also give up time, sleep, and operational attention, especially when exercises are scheduled around inspection cycles rather than actual skill decay."
+    },
+    {
+      "name": "critical_infrastructure_operators",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Run facility drills, participate in cross-sector exercises, and submit to inspection. They receive resilience benefits when systems are tested, and they bear the cost of disrupted operations, staff time, and documentation. Their exit is constrained by regulatory obligation and by the fact that their infrastructure cannot relocate away from the hazards it serves."
+    },
+    {
+      "name": "at_risk_population",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Receives the protection that readiness is supposed to provide. They have little direct voice in exercise design or inspection criteria, and they cannot exit the hazard zone in the way an operator can exit a market. Their safety depends on the competence of agencies and operators they rarely see."
+    },
+    {
+      "name": "people_with_access_needs",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Would be among the first to be affected by evacuation, shelter, and communication failures, but are rarely seated in exercise design or standard-setting. They would object that drills are calibrated to able-bodied assumptions and that inspection metrics do not measure whether they would actually be served. Their exclusion is structural, not incidental."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Maintains collective operational readiness for rare, multi-jurisdictional emergencies by rehearsing inter-agency response, testing communications and logistics under realistic conditions, and converting after-action findings into revised plans. It solves the public-good problem that no single organization has both the incentive and the authority to keep shared response capacity current.",
+    "transfer_function": "Moves training time, budget, attention, and operational risk from frontline responders and critical infrastructure operators into a shared stock of readiness that protects the at-risk population; inspection bodies move compliance information and sanction authority from operators back to oversight institutions.",
+    "absent_voices": "People with access needs, residents of hazard-exposed communities without organized representation, and future generations who inherit deferred maintenance would object that exercise scenarios and inspection metrics are built around the capabilities of agencies and operators rather than the people most exposed. They are not seated in exercise design or standard-setting; their concerns enter, if at all, through after-action commentary.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the drill and inspection regime vanished overnight, the routines that synchronize agencies, hospitals, utilities, and local responders would lose their rehearsal surface: communications protocols, evacuation assumptions, and mutual-aid arrangements would go untested until an actual emergency. Competence would decay with turnover, and plans would revert to declarative documents. The world would rearrange around unexercised assumptions, not stay unchanged.",
+    "founding_problem": "Rare, high-consequence emergencies exceed any single organization's routine capacity: coordination among agencies, infrastructure operators, and responders must be practiced before it is needed, and latent failure modes must be discovered under controlled conditions rather than during a disaster.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "The problem is attested from outside the benefiting agencies by independent after-action reports of actual disasters, audit offices that document untested assumptions, and disaster researchers who compare exercised versus unexercised response systems. Frontline responders and infrastructure operators also corroborate it from the paying seats: the exercises expose gaps they would otherwise meet for the first time in an emergency."
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.15
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.18
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.2
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.22
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.24
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.25
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.1
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.14
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.16
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.2
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.12
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.14
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.16
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.18
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.2
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.22
+    }
+  ],
+  "commentary": {
+    "narrative_context": "Preparedness retention is the institutional practice of keeping operational capacity live through exercises, drills, inspections, and after-action review. Agencies design and fund the program, inspectorates audit it, responders and infrastructure operators perform it, and the at-risk population depends on it. The constraint coordinates a public good that no single organization can produce alone: shared response routines, tested communications, and discovered failure modes must exist before a rare, multi-jurisdictional emergency makes them necessary. This story models the regime as competence-preserving: drills are treated as the rehearsal surface on which declarative plans become exercised knowledge, and inspections as the validation that the rehearsal is real rather than documentary.",
+    "key_agents": [
+      "emergency_management_agencies: Agenda setter (institutional/constrained) â designs, funds, and convenes the exercise program",
+      "regulatory_inspection_bodies: Agenda setter and validator (institutional/analytical) â audits compliance and can sanction",
+      "frontline_responders: Primary competence bearer and cost bearer (organized/constrained) â drills, retains skill, gives time",
+      "critical_infrastructure_operators: Regulated operator (organized/constrained) â drills, submits to inspection, bears disruption",
+      "at_risk_population: Ultimate beneficiary (moderate/constrained) â receives protection, has little voice",
+      "people_with_access_needs: Excluded voice (powerless/trapped) â affected first, rarely seated in design"
+    ],
+    "logic_rationale": "The claimed type is rope because the arrangement solves a public-good coordination problem and the reading holds that participants are net beneficiaries. The metrics are authored independently and descriptively: extractiveness 0.25 reflects real drill and inspection costs, suppression 0.22 reflects mandates and inspection authority, theater 0.20 reflects documentation ceremony that has not displaced the functional core, accessibility collapse 0.30 reflects the availability of alternative training paths, and resistance 0.30 reflects drill burden and unfunded mandates. The temporal series use one shared grid (0, 6, 12, 18, 24, 30) for all three tracked metrics so no metric is sampled on a foreign grid; the mild upward drift models professionalization and documentation growth, not a collapse into ceremony.",
+    "perspectival_gap": "The same regime looks different from each seat. Agencies and inspectorates see an administered coordination instrument; frontline responders and operators see a competence practice that also consumes their time; the at-risk population sees a diffuse protection they cannot directly inspect; people with access needs see an exclusion. The engine computes each seat's type from power, exit, and beneficiary/victim structure rather than from this prose.",
+    "directionality_logic": "The at-risk population is the clearest beneficiary: it receives protection, cannot exit the hazard, and has little agenda power, so its directionality should sit near the beneficiary end. Frontline responders and infrastructure operators are dual-positioned: they collect competence and bear drill costs, so their directionality should sit nearer the middle than a pure beneficiary's. Agencies and inspectorates are agenda setters rather than beneficiaries or targets; their directionality comes from the power-atom fallback and from the fact that they administer the regime. People with access needs are excluded from design and bear unaccounted costs, so their structural position is closer to the target end even though they are not declared victims.",
+    "mandatrophy_analysis": "The mandate is live: the founding problem persists, the theater ratio remains low, and the exercise function is still connected to operational capacity. That is what distinguishes this reading from a degraded piton or a pure snare. The classification does not assume coordination is pure: inspections and mandates are coercive overhead, and the over-investment omega keeps open the possibility that some activity is rent-seeking. If the theater ratio rose and skill retention failed, the same structure would compute as extractive rather than coordinative.",
+    "kernel_context": "Kernel: preparedness_retention. This story instantiates the competence_reading: preparedness is live exercised knowledge, and drills/inspections are competence-preserving. Sibling readings are husk_reading (memorial performance lacking live competence) and hybrid_reading (stratified: technical competence retained in specialized institutions while broader societal memory becomes ceremonial). The disagreement is located in what drill participation produces: retained operational skill versus felt familiarity versus stratified retention."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_competence_premise",
+      "question": "This story instantiates the competence_reading of the preparedness_retention kernel; where exactly is the structural disagreement with the husk_reading and hybrid_reading located?",
+      "resolution_mechanism": "Compare jurisdictions and organizations whose drills are live, no-notice, or performance-assessed against those whose drills are documentation-only, and locate the difference in drill design, inspection criteria, or organizational memory rather than in the general claim that preparedness matters.",
+      "impact": "If the disagreement is located in drill design, this reading's low-extraction profile holds wherever exercises are live; if inspection criteria drive behavior, the constraint is more extractive than the competence reading claims and the hybrid_reading's stratification becomes the better fit.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Kernel-reading location: live exercise versus memorial performance versus stratified retention."
+    },
+    {
+      "id": "competence_vs_familiarity_measurement",
+      "question": "Do drills and inspections produce retained operational competence, or only increased familiarity and confidence that decay without live exercise?",
+      "resolution_mechanism": "Blinded performance assessment before and after drills, delayed-retention testing, comparison of scripted versus no-notice exercises, and inspection criteria tied to demonstrated performance rather than documentation.",
+      "impact": "If familiarity dominates, the measured theater ratio is too low and the constraint's extractiveness is higher than authored; if competence is retained, the reading's profile is supported.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether exercise participation maintains skill or only felt readiness."
+    },
+    {
+      "id": "overinvestment_threshold",
+      "question": "At what drill and inspection intensity does competence preservation tip into fiscal inefficiency or ritual over-investment?",
+      "resolution_mechanism": "Marginal-cost analysis of additional exercise hours and inspection requirements against measured readiness gains, comparing jurisdictions across spending levels and outcome measures.",
+      "impact": "If over-investment is established, a taxpayer-payer class becomes structurally real and the constraint moves toward tangled_rope; if not, the beneficiary-only picture holds.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the regime is over-invested relative to marginal readiness gains."
+    },
+    {
+      "id": "distributional_blind_spot",
+      "question": "Do drill and inspection designs distribute their competence gains to people with access needs and unorganized residents, or concentrate protection on the already-served?",
+      "resolution_mechanism": "Accessible-evacuation performance audits, comparison of exercise scenarios against the demographic profile of actual hazard exposure, and testimony from disability and community organizations.",
+      "impact": "If protection is concentrated, the at_risk_population beneficiary declaration is too broad and an unaccounted victim class exists, changing the directionality of the excluded seat.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether competence gains are equitably distributed."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "exercise_sustained_operational_capacity",
+    "drift_state": {
+      "moment": "contemporary_risk_governance_era",
+      "direction": "practice_drift",
+      "magnitude": "minor",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "husk_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "hybrid_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "live_exercise_preserves_operational_capacity",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "inspection_validates_retained_competence",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "gain_flow": "diffuse",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

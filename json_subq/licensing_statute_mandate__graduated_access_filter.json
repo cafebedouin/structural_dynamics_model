@@ -1,0 +1,349 @@
+{
+  "header": {
+    "constraint_id": "licensing_statute_mandate__graduated_access_filter",
+    "version": "1.0",
+    "generated_date": "2026-08-04",
+    "status": "ACTIVE",
+    "story_uid": "b0e0c6d0-81a0-4a2c-93f6-a603d386fe9f"
+  },
+  "base_properties": {
+    "extractiveness": 0.74,
+    "suppression": 0.7,
+    "theater_ratio": 0.42,
+    "accessibility_collapse": 0.63,
+    "resistance": 0.44,
+    "claimed_type": "snare",
+    "human_readable": "Statutory Credential Mandate as Graduated Access Filter",
+    "topic_domain": "labor_economics/regulatory_policy/public_administration",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "licensed_incumbent_practitioners",
+      "accredited_training_programs"
+    ],
+    "victims": [
+      "low_income_aspiring_entrants",
+      "immigrant_trained_practitioners",
+      "justice_impacted_applicants"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "state_legislature",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Enacts the credentialing statute, delegates scope-of-practice definitions to a board, and can amend or repeal the mandate at will. Members hear from licensed practitioners and their associations on every relevant bill and hear almost nothing from people who never made it into the field. The legislature bears no direct cost of the current rules and has wide latitude to change them, which is why its inaction is itself a choice."
+    },
+    {
+      "name": "state_licensing_board",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Administers the statute: sets examination and experience requirements, reviews applications, investigates unlicensed practice, and disciplines licensees. Seats are typically filled by practicing members of the licensed field, and operating revenue comes from application and renewal fees. Its discretion is real but bounded by statutory text and by the professional community from which its members are drawn and to which they return."
+    },
+    {
+      "name": "licensed_incumbent_practitioners",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Hold the credential and with it the legal right to practice. Restricted entry raises the wage they can command and shields them from price competition from uncredentialed workers. Their credential travels through reciprocity agreements, they are represented by trade associations that testify on every bill, and many of them sit on the boards that write the rules they benefit from."
+    },
+    {
+      "name": "accredited_training_programs",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Deliver the required pre-licensure coursework and approved continuing education. Because the curriculum is mandated by statute or board rule, every entrant must pass through them and pay tuition. Accreditation gives them a protected position, and they lobby for higher hour and degree requirements, which expand their market share of the entry pathway."
+    },
+    {
+      "name": "low_income_aspiring_entrants",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Want to work in the field but must first pay tuition, examination fees, and often work unpaid supervised hours before earning anything. They have no savings buffer, no relative who already holds the credential, and no seat at the board. Quitting means abandoning the plan after sunk costs; continuing means debt and years of delayed income, and many drop out along the way without ever being counted as denied."
+    },
+    {
+      "name": "immigrant_trained_practitioners",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Already trained and often experienced in their home country, but their credentials are not recognized without re-education, re-examination, or language requirements only loosely tied to the work they would do. They can pay for a long requalification path, take work below their training, or leave the field. They have professional networks abroad and few in the domestic licensing conversation."
+    },
+    {
+      "name": "justice_impacted_applicants",
+      "role": "payer",
+      "secondary_role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Record-based good-character provisions let a board deny a license for convictions often unrelated to the work. They carry the cost of the denial without an appeal path most can afford, and the conviction does not expire from the file. They are rarely seated in rulemaking; their objection is voiced, if at all, by legal aid attorneys rather than by them."
+    },
+    {
+      "name": "unlicensed_informal_workers",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Work in the margins of the same trade, in domestic care, informal construction, or street commerce, where the credentialed market does not reach them and the statute treats their work as a violation whenever it overlaps. They could describe what the practice actually requires, but enforcement proceedings and board hearings treat them as the offense rather than as witnesses."
+    },
+    {
+      "name": "regulated_service_consumers",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Receive an assurance, however indirect, that the person serving them met some threshold, and rely on the license as a cheap signal where they cannot judge competence themselves. They also pay higher prices and face thinner supply where entry is hardest, and that burden falls most heavily on low-income and rural customers who have the fewest substitutes."
+    },
+    {
+      "name": "regulatory_reform_commission",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Reviews whether licensing statutes achieve their stated aims, compares scope of practice across jurisdictions, and recommends sunsets, fee waivers, or universal recognition. It hears from every seat, though the seats do not arrive with equal resources, and it can propose changes that the legislature then either ignores or adopts."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Establishes one legible entry standard for a field whose quality a customer cannot easily judge in advance: a single examination, a defined scope of practice, and a disciplinary channel, instead of per-transaction verification of competence by each buyer.",
+    "transfer_function": "Moves entry rights, wage levels, and status from uncredentialed workers to credentialed practitioners and the training institutions that supply the credential, and moves fees from applicants to boards, examiners, and schools.",
+    "absent_voices": "The people the statute most shapes are the ones who never cleared the tuition, the examination, or the background check, and they are the least present in board and legislative proceedings: low-income entrants who dropped out, immigrant-trained practitioners without domestic networks, justice-impacted applicants, and informal workers whose work is treated as an offense. Their objections are usually voiced second-hand by legal aid, worker centers, and academic researchers, if at all.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the credential requirement vanished overnight, incumbents would face immediate price competition and the credential wage premium would compress; training programs would lose a mandated revenue stream; consumers would lose a cheap signal and gain access; boards, examination infrastructure, and unlicensed-practice enforcement would have nothing to administer. The arrangement is not a natural fact, so its removal reorganizes the labor market, the education sector, and the regulatory apparatus at once.",
+    "founding_problem": "Occupational practice with no entry standard at all leaves customers unable to distinguish a competent practitioner from an incompetent one, and leaves entry to whoever a guild, a family, or a patron admits.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The safety rationale is attested by boards, incumbents, and training providers, all of whom sit inside the benefiting set and therefore cannot corroborate it independently. Outside that set, independent labor economists using cross-state comparisons and service-outcome data attest that the competence problem is real but that the measured wage premiums and the wide cross-state variance in requirements are not explained by competence differences; reform commission reviews, immigrant credential coalitions, and legal aid attorneys for justice-impacted applicants attest that the barriers fall unevenly by class and prior resources. No one outside the benefiting parties attests that the current barrier structure is the minimum necessary to address the founding problem."
+  },
+  "gain_flow": "licensed_incumbent_practitioners",
+  "fixing_cost": "prohibitive",
+  "omegas": [
+    {
+      "id": "kernel_reading_commitment",
+      "question": "Which reading of the licensing kernel does this constraint instantiate, and what would a sibling reading change structurally?",
+      "resolution_mechanism": "Compare this file's authored structure against the sibling readings of the same kernel: the elements that differ are the beneficiary composition (credentialed class and training providers here), the mechanism attributed to the barrier (class-sorted incidence rather than competence verification or incumbent surplus capture), and the victim set (workers lacking credential-acquisition resources).",
+      "impact": "If barrier-incidence evidence dissolves, this reading collapses toward a sibling; if it holds, the graduated filter is a structurally distinct constraint with its own epsilon.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "This is the graduated_access_filter reading of the licensing_statute_mandate kernel; sibling readings are public_safety_coordination and rent_seeking_suppression."
+    },
+    {
+      "id": "safety_versus_sorting_attribution",
+      "question": "Is the marginal barrier set by class-correlated costs (tuition, unpaid hours, examination and background fees) or by a genuine competence threshold?",
+      "resolution_mechanism": "Conditional pass and completion analysis by income stratum, comparing entrants with similar examination performance but different capacity to absorb unpaid hours and fees.",
+      "impact": "If completion gaps are driven by resources rather than competence, this reading is supported and extraction is class-concentrated; if not, the competence justification gains support and the measured extraction should be attributed elsewhere.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the barriers sort by class and prior resources or by competence."
+    },
+    {
+      "id": "credential_signal_validity",
+      "question": "Does holding the license actually predict service quality for the consumer, or does it certify only that a training pathway was completed?",
+      "resolution_mechanism": "Outcome studies comparing complaint, injury, or satisfaction rates between licensed and unlicensed providers of the same service across jurisdictions with different scope of practice.",
+      "impact": "Weak signal validity would raise the extraction attributable to the mandate's informational justification; strong validity would lower it.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the credential carries competence information or only completion information."
+    },
+    {
+      "id": "wage_premium_incidence",
+      "question": "How much of the entry restriction's surplus accrues to incumbents versus being dissipated into training costs, examination fees, and board administration?",
+      "resolution_mechanism": "Decomposition of the credential wage premium against tuition, examination, and continuing-education outlays plus board fee revenue across jurisdictions of differing requirement stringency.",
+      "impact": "High incumbent incidence supports a capture characterization; high dissipation supports a wasteful-but-diffuse characterization in which nobody captures much and everyone pays.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Where the restricted-entry surplus actually lands."
+    },
+    {
+      "id": "victim_coalition_prospects",
+      "question": "Can the excluded entrant groups form an effective coalition against the mandate, or do their interests diverge enough to keep them apart?",
+      "resolution_mechanism": "Track whether universal-recognition, fee-waiver, and second-chance licensing reforms pass as a package or separately, and whether the affected groups testify together or in competition.",
+      "impact": "If a coalition is viable, the suppression estimate is overstated and reform is cheaper than the metric implies; if not, the graduated filter persists on the fragmentation of the people it excludes.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the excluded groups can act together."
+    }
+  ],
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.57
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.63
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.68
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.72
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.74
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.25
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.29
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.34
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.46
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.57
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.62
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.66
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.7
+    }
+  ],
+  "commentary": {
+    "narrative_context": "Statutory credential requirements condition the legal right to work in a field on completing a state-defined training pathway, passing examinations, paying fees, and clearing background review. The mandate is written as a competence standard; its operation is a set of graduated gates whose costs fall unevenly on entrants according to what resources they already hold, so that the credential marks a class position as much as a skill level. The credentialed practitioner and the training institution that sells the required coursework both collect from the arrangement, while the entrant with no savings, the immigrant whose training is not recognized, and the applicant with a record absorb its costs. This story treats the arrangement as one persistent constraint and models the filtering structure that sustains it.",
+    "key_agents": [
+      "state_legislature: agenda setter (institutional/arbitrage) â enacts and can repeal the mandate",
+      "state_licensing_board: agenda setter (institutional/constrained) â administers requirements from inside the licensed field",
+      "licensed_incumbent_practitioners: primary beneficiary (organized/mobile) â collect the restricted-entry wage premium",
+      "accredited_training_programs: beneficiary (institutional/mobile) â collect mandated tuition",
+      "low_income_aspiring_entrants: primary target (powerless/constrained) â bear tuition, fees, and unpaid hours",
+      "immigrant_trained_practitioners: target (moderate/constrained) â bear non-recognition of prior training",
+      "justice_impacted_applicants: target (powerless/trapped) â bear record-based bars with no affordable appeal",
+      "unlicensed_informal_workers: excluded (powerless/trapped) â treated as the offense rather than a party",
+      "regulated_service_consumers: beneficiary/payer (moderate/constrained) â receive a signal, pay prices and thinner supply",
+      "regulatory_reform_commission: analytical observer (institutional/analytical) â reviews aims against outcomes"
+    ],
+    "logic_rationale": "Extractiveness is high (0.74) because the transfer is not a one-time fee but a standing restriction on who may earn in the field, supporting a wage premium the uncredentialed cannot reach. Suppression is 0.70, slightly below extractiveness, because most of the force is structural rather than dramatic: denial of the legal right to work, board investigation of unlicensed practice, and the fact that the cheapest exit for a failing entrant is to leave the field rather than contest. Theater is 0.42: the competence function is genuinely instantiated (examinations exist, discipline occurs) but a growing share of board activity is application processing, fee collection, and enforcement against unlicensed work rather than quality assurance. Accessibility collapse is 0.63: alternatives exist (interstate reciprocity, adjacent occupations, unlicensed margins) but each is costly and none restores the entrant's position. Resistance is 0.44: there is real pushback from reform commissions, immigrant advocates, and second-chance campaigns, but it is not mass resistance because the excluded are fragmented and many have already left. The measurement series is monotone rather than cyclical: requirement layers accumulate (degree, hours, examination, continuing education, background review) and are rarely removed once added, so all three tracked metrics share one six-point grid across the interval. The identity_coordination type is declared because the credential is a membership token, not because professional identity justifies the extraction; the floor is left at its default.",
+    "perspectival_gap": "From the board and incumbent seat the arrangement reads as a professional standard with real obligations attached: examinations to maintain, discipline to administer, a field whose reputation depends on what the credential means. From the entrant's seat the same arrangement reads as a sequence of tolls, each affordable only if the previous one was, and the credential appears as a gate rather than a guarantee. From the training provider's seat it is a guaranteed market. From the consumer's seat it is a cheap proxy for quality that also thins out supply. The engine computes each seat's classification from the structural data; this divergence is expected and is the point of the story.",
+    "directionality_logic": "The licensed incumbents and the accredited training programs are the declared beneficiaries: the first collect the restricted-entry wage premium, the second collect mandated tuition. Both hold portable, transferable positions and therefore sit near the beneficiary end of d. The three victim groups are target seats: they pay fees and forgo wages, and they cannot carry their position anywhere else, so their d sits near the target end, with justice-impacted applicants nearest full-target because a record-based bar is not something they can work off by working harder. Consumers sit near symmetric: they receive a genuine signal and pay higher prices and thinner supply. Informal workers are outside the coordination entirely: their work is the object of enforcement rather than a seat in the arrangement.",
+    "mandatrophy_analysis": "The arrangement's mandate is competence assurance for a field. Whether that mandate still matches the function is exactly the contest this reading enters: boards still examine and discipline, so the function is not purely theatrical, but the graduated cost structure means the barrier does more sorting than its justification admits. Classifying the arrangement as a graduated filter avoids two errors in opposite directions: calling it a cartel would miss that entry standards coordinate something real for consumers, while calling it a safety measure would miss that the incidence falls on those least able to pay it. The wage-premium-incidence omega is what would resolve whether the surplus is concentrated (capture) or dissipated (waste).",
+    "kernel_context": "One reading of the licensing_statute_mandate kernel: graduated_access_filter. The kernel is the persistent statutory commitment that the legal right to work in a field depends on a credential. This reading holds that the operative structure is a graduated filter whose barriers sort by class and prior resource access. Sibling readings: public_safety_coordination (the mandate as minimum competence protection) and rent_seeking_suppression (the mandate as labor supply restriction and incumbent rent extraction)."
+  },
+  "boltzmann": {
+    "coordination_type": "identity_coordination"
+  },
+  "network": {
+    "affects_constraints": [
+      "licensing_statute_mandate__public_safety_coordination",
+      "licensing_statute_mandate__rent_seeking_suppression"
+    ],
+    "dual_formulation_note": "Constraint family for the licensing_statute_mandate kernel: the same statutory text read three ways. The readings share a kernel and a referent but not an epsilon, because each measures extraction against a different function (competence protection, incumbent surplus, class-sorted barrier incidence). They are separate stories because the measured constraint differs, not because the text differs. This file is the graduated_access_filter member."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "public_safety_coordination",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "rent_seeking_suppression",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "barrier_incidence_tracks_prior_resources",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "credential_tiers_map_to_class_tiers",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

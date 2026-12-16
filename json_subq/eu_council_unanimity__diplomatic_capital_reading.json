@@ -1,0 +1,278 @@
+{
+  "header": {
+    "constraint_id": "eu_council_unanimity__diplomatic_capital_reading",
+    "version": "1.0",
+    "generated_date": "2026-07-01",
+    "status": "ACTIVE",
+    "story_uid": "6423f97f-2fe9-4863-8383-f7104ae9e6c9"
+  },
+  "base_properties": {
+    "extractiveness": 0.26,
+    "suppression": 0.2,
+    "theater_ratio": 0.22,
+    "accessibility_collapse": 0.38,
+    "resistance": 0.32,
+    "claimed_type": "rope",
+    "human_readable": "EU Council Unanimity as Consensus-Building (Diplomatic Capital Reading)",
+    "topic_domain": "institutional/political",
+    "requires_active_enforcement": false,
+    "beneficiaries": [
+      "holdout_member_states",
+      "small_member_states"
+    ],
+    "victims": [
+      "action_seeking_member_states"
+    ],
+    "vindicated_propositions": [
+      "consensus_decision_norm"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "council_presidency",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "immediate",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Holds the six-month chair. Sets the Council agenda, drafts compromise texts, runs negotiating rounds, and brokers the package deals that bring every delegation to consent. Gains at most reputational credit for success and owns the blame for stalled files. Cannot exit the institution it chairs; its influence depends on all sides trusting it as an honest broker."
+    },
+    {
+      "name": "european_commission",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Holds the formal right of initiative in most unanimity domains: drafts the proposal, adjusts it through negotiation, and can withdraw it if consensus fails. Has no vote in the Council. Its officials must anticipate every capital's red lines before the first meeting, and adoption is the measure of success."
+    },
+    {
+      "name": "action_seeking_member_states",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Governments that want a common decision (a sanctions package, a treaty-level tax measure) and therefore carry the costs of persuasion: bilateral outreach, linkage offers, and waiting. They contribute to packages that satisfy blockers and absorb the domestic cost of delay. They cannot leave the Council, and changing the voting rule would require consent from the very states they must persuade."
+    },
+    {
+      "name": "holdout_member_states",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Governments whose consent is withheld and whose objections must be addressed. Their position converts into text adjustments, derogations, or linked concessions, though which state plays this role rotates across files and time. They also bear isolation pressure and reputational cost when they block."
+    },
+    {
+      "name": "small_member_states",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Governments whose voting weight is small but whose consent is formally equal under unanimity. The rule gives them a seat at every table and leverage disproportionate to their size; under majority voting their preferences would more often be outvoted. They defend the rule across policy areas, not only when they block."
+    },
+    {
+      "name": "european_parliament",
+      "role": "excluded",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Is consulted, not deciding, in the unanimity domains (taxation, parts of foreign policy, treaty change). Has repeatedly called for majority voting; its members can publicize blockage but cannot unlock it. Sees the negotiation from outside the chamber where it happens."
+    },
+    {
+      "name": "court_of_justice_eu",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "continental",
+      "situation": "Adjudicates legal-basis disputes: whether a measure falls under a unanimity basis (taxation, foreign policy) or a majority basis, and whether unanimity-based measures respect the treaties. Does not set policy; its rulings shift which decision rule applies and therefore where negotiation happens."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Provides a decision rule under which sovereign, heterogeneous member states can undertake joint commitments (sanctions, foreign policy, treaty-level tax measures) only after every government's objection has been negotiated into the package. Iteration aggregates red lines into a text all can own, which is what lets the decision be implemented by the states rather than imposed on them.",
+    "transfer_function": "Moves diplomatic capital, time, and negotiated concessions: action-seeking governments spend persuasion and linkage resources; withholding governments receive text adjustments, derogations, or linked offers; the presidency transfers brokering capacity; and the adopted measure carries transferred legitimacy into national implementation.",
+    "absent_voices": "European publics, NGOs, and would-be policy beneficiaries are not at the table; the European Parliament is consulted but does not decide. They would push for faster action and for majority voting where they see blockage serving particular interests. Sanction targets and regulated firms affected by the eventual measure are likewise absent. The consent recorded is therefore consent of governments, not of policy publics.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the rule vanished overnight, the Council's bargaining pattern, the presidency's brokerage role, small states' leverage, and package-deal logrolling would reorganize immediately. Decisions would arrive faster and with a different durability profile, and the consent protection governments currently claim would be gone.",
+    "founding_problem": "How to bind sovereign states with heterogeneous interests, in policy areas touching core state prerogatives (tax, foreign policy, treaty change), to collective action each government would own and implement.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "The European Commission and the European Parliament (neither a beneficiary of the rule) attest the sovereignty concern differently: the Commission works the process daily and Parliament repeatedly demands its abolition, both documenting that the problem is live. Historians of European integration document the founding concern from outside current beneficiaries. No independent body attests that unanimity as practiced today solves the problem rather than serving those who hold vetoes."
+  },
+  "gain_flow": "holdout_member_states",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.18
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.2
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.21
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.22
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.24
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.1
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.14
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.16
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.19
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.22
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The EU Council's unanimity requirement governs treaty change, core foreign and security policy, and treaty-level tax measures (among other areas). This story is the diplomatic_capital_reading of that kernel: unanimity is a consensus-building requirement that forces iterative negotiation and, by making every government an author of the final package, strengthens policy legitimacy and durability. The reading is authored alone, as one constraint with one extractiveness: the sibling readings (sovereignty_guarantor_reading, veto_trap_reading) are separate constraints linked in the network, not perspectives folded into this file. Interval 0-30 is read as 1993-2023, from the Maastricht CFSP pillar through the post-2022 sanctions era; base_properties are the interval-end (T=30) values. Explicit assumption: the constraint is the unanimity rule as practiced in the Council, not any single policy file.",
+    "key_agents": [
+      "council_presidency: administers and brokers the negotiation (organized/constrained)",
+      "european_commission: proposal power, no Council vote (institutional/constrained)",
+      "action_seeking_member_states: bear persuasion and delay costs (powerful/constrained)",
+      "holdout_member_states: consent is the scarce good, accommodations flow their way (powerful/constrained)",
+      "small_member_states: formal parity at the table under unanimity (moderate/constrained)",
+      "european_parliament: consulted, not deciding (institutional/constrained)",
+      "court_of_justice_eu: adjudicates legal-basis boundaries (institutional/analytical)"
+    ],
+    "logic_rationale": "Extractiveness 0.26 is low relative to majoritarian-extraction constraints but not zero: negotiation consumes time and diplomatic resources and produces accommodations that are not shared by all. Suppression 0.20: the rule does not coerce acceptance of a decision, but it forecloses majority voting in its domains and exerts consensus pressure on holdouts. Theater 0.22: most negotiating activity is substantive drafting and coalition work; a share of public 'consensus' language in conclusions is declaratory. Accessibility collapse 0.38: alternatives persist nearby (QMV in adjacent domains, passerelle clauses, enhanced cooperation, intergovernmental agreements), yet changing the rule itself requires unanimity, so exit from the rule is far costlier than exit from any decision. Resistance 0.32: reform-minded governments, the European Parliament, and policy advocates actively resist the rule. The temporal series shares one grid (0, 6, 12, 18, 24, 30): extractiveness and theater rise modestly as membership grew from 12 to 27 and bargaining rounds multiplied; no suppression series is authored because this story does not track enforcement-capacity change (the static enforcement picture is carried by the scalar). Claimed type (rope) and the metrics are authored independently: the claim states the reading's structural belief, the metrics state what the arrangement's operation looks like, and any divergence between them is a measurement, not an error to reconcile.",
+    "perspectival_gap": "Seats diverge structurally, not rhetorically. Small states and holdouts experience unanimity as protection and leverage: their consent cannot be bypassed, so their directionality sits on the beneficiary side. Action-seeking governments experience the same rule as friction and package cost: high directionality. The presidency and Commission sit near symmetric as brokers, gaining reputational credit while bearing negotiation work. Within the 'institutional' power atom the three institutional seats still diverge: the Commission sets the proposal, Parliament is shut out of the decision, and the Court polices the boundary. Parliament sees a closed door rather than a cost or a benefit. The engine computes these per-seat classifications from the authored structural data; the authored rope claim does not adjudicate them.",
+    "directionality_logic": "Declared beneficiaries are holdout_member_states and small_member_states: the consent requirement delivers accommodations to the first and equal voice to the second, so their derived directionality sits on the beneficiary side (low d). Declared victims are action_seeking_member_states: they carry persuasion costs, package payments, and delay, so their derived directionality sits on the target side (high d). The presidency, Commission, Parliament, and Court appear in neither array; their d comes from power-atom fallbacks, which correctly leaves them near symmetric or outside the extraction axis (Parliament is excluded from the deciding chamber rather than paying or collecting). No directionality_overrides are authored: overrides apply per power atom, and holdouts and action-seekers share the 'powerful' atom, so an override would blur two seats the structural data already distinguishes. All member-state seats are continental, so the engine's scope modifier applies uniformly.",
+    "mandatrophy_analysis": "The classification question is whether unanimity's consensus function is live or whether its mandate is dead and only ritual persists. This reading says live: negotiation produces texts governments later implement. The veto-trap reading says atrophied into side-payment extraction. Two omegas carry the resolving evidence: side_payment_capture (are concessions policy-relevant improvements or rents?) and durability_payoff (do unanimous decisions actually comply better?). Policy-relevant concessions plus a measurable durability difference support the live-function account; pure rents with no durability difference support mandatrophy. The R5 pair authored here is founding_problem_status=live with disappearance_verdict=world_rearranges, which is not the dead-plus-world_rearranges mismatch, and the underlying question stays genuinely open in the omega set.",
+    "kernel_context": "Kernel eu_council_unanimity; this constraint instantiates diplomatic_capital_reading. Sibling readings are sovereignty_guarantor_reading and veto_trap_reading. The disagreement is located in what the negotiation structure does: this reading holds that iteration produces mutual acceptability and legitimacy; the sovereignty reading holds that individual consent is a protective right against majoritarian coercion; the veto-trap reading holds that blocking power enables minoritarian extraction. This file authors only its own reading and does not describe the siblings' theses; they are separate constraints linked in network.affects_constraints."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "This story is one reading (diplomatic_capital_reading) of the kernel eu_council_unanimity; sibling readings (sovereignty_guarantor_reading, veto_trap_reading) classify the same formal rule very differently. Where is the disagreement structurally located?",
+      "resolution_mechanism": "Compare the three readings' authored extractiveness, beneficiary declarations, and stakeholder directionalities for the same formal rule, and identify which structural element (negotiation cost, consent protection, blocking leverage) drives each classification difference.",
+      "impact": "If the veto-trap reading better fits a given domain (for example sanctions bargaining), the low extractiveness authored here is wrong for that domain; if the sovereignty reading better fits taxation, the coordination framing here overstates mutuality.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer structure: same kernel, three live readings with different extractiveness."
+    },
+    {
+      "id": "side_payment_capture",
+      "question": "Are the adjustments, derogations, and linked concessions that bring holdouts along legitimate improvements to the common policy, or rents exchanged for consent?",
+      "resolution_mechanism": "Case-level study of concessions in specific files: whether the accommodation is policy-relevant (improves the shared measure for all parties) or benefits the holdout alone (budget transfers, permanent opt-outs, unrelated linkage).",
+      "impact": "If rents dominate, the receipt is not diffuse but concentrated in holdout_member_states and the arrangement reads as asymmetric extraction rather than consensus-building; extractiveness would be substantially higher than authored.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether holdout accommodations are policy improvements or rents."
+    },
+    {
+      "id": "durability_payoff",
+      "question": "Do decisions adopted unanimously actually produce more durable compliance than comparable qualified-majority decisions?",
+      "resolution_mechanism": "Compare implementation and defection rates for Council decisions adopted by unanimity versus by qualified majority in comparable policy areas (transposition, sanctions follow-through, foreign-policy implementation).",
+      "impact": "If there is no durability difference, the legitimacy payoff that justifies the negotiation cost is unproven and the low authored extractiveness reduces to coordination cost without its payoff; the reading collapses toward the veto-trap account.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the legitimacy payoff of unanimous consent is empirically real."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "eu_council_unanimity__sovereignty_guarantor_reading",
+      "eu_council_unanimity__veto_trap_reading"
+    ],
+    "dual_formulation_note": "Kernel eu_council_unanimity is decomposed into three readings linked as a constraint family: diplomatic_capital_reading (this file), sovereignty_guarantor_reading, and veto_trap_reading. The readings share the formal rule and differ in authored extractiveness, beneficiary structure, and stakeholder directionalities. This file authors only its own reading."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "sovereignty_guarantor_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "veto_trap_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "consent_produces_durable_compliance",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "iterative_negotiation_improves_mutual_acceptability",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ],
+    "reference_frame": "negotiated_consent_legitimacy",
+    "drift_state": {
+      "moment": "contemporary_polarization_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

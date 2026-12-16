@@ -1,0 +1,328 @@
+{
+  "header": {
+    "constraint_id": "dignified_death__autonomy_primary",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "story_uid": "b30e9411-c2f7-4015-9b2b-a23756eacc9f"
+  },
+  "base_properties": {
+    "extractiveness": 0.55,
+    "suppression": 0.72,
+    "theater_ratio": 0.4,
+    "accessibility_collapse": 0.58,
+    "resistance": 0.62,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Self-Determination at the End of Life: Individual Final Authority versus Medical Gatekeeping",
+    "topic_domain": "bioethics/medical_law/political_philosophy",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "gatekeeping_clinicians",
+      "state_life_authority",
+      "palliative_care_institutions",
+      "autonomy_qualifying_patients"
+    ],
+    "victims": [
+      "suffering_individuals_denied_exit",
+      "families_witnessing_suffering"
+    ],
+    "vindicated_propositions": [
+      "state_interest_in_preserving_life",
+      "professional_medical_gatekeeping_authority"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "suffering_individuals_denied_exit",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "The person in intractable suffering who wants death on their own terms. In most jurisdictions no one may help them, and where assistance is lawful they must still show assessors a terminal prognosis within a set window, decisional capacity, a stable request, and the absence of depression or pressure. Refusals and delays are common and the suffering continues meanwhile. Their alternatives are illicit self-help, stopping food and fluids, palliative sedation, travel to a permissive jurisdiction, or endurance. They control neither timing nor method without someone else's approval."
+    },
+    {
+      "name": "autonomy_qualifying_patients",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Patients whose circumstances fit the criteria: terminal prognosis inside the statutory window, capacity, a stable request, willing clinician sponsors. They obtain the death they ask for, after waiting periods and repeated assessments and only through clinicians willing to act. They experience the same apparatus as the denied group, but the criteria select them into access. Their benefit is real and bounded: the terms of their death are set by the criteria as much as by their own will."
+    },
+    {
+      "name": "gatekeeping_clinicians",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Attending physicians, consultants, and assessors who must certify capacity, prognosis, and the absence of coercion, and who may refuse. In prohibition jurisdictions they face criminal and professional exposure if they assist; in regulated ones they are the designated deciders whose approval makes death lawful. They carry genuine clinical and moral burdens, and the arrangement also gives them an effective veto over the patient's final decision and shields them when they use it. Professional norms and liability concerns shape the criteria they apply."
+    },
+    {
+      "name": "state_life_authority",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Legislatures, prosecutors, courts, and medical boards that set and enforce the legal frame. The state retains sovereignty over whether death may be hastened, defines eligibility where it permits it, and deflects the moral-legal responsibility that a fully permissive regime would place on it. Its legitimacy has long rested on an interest in preserving life, and the gatekeeping apparatus is how that interest is administered while the state still claims to protect the vulnerable."
+    },
+    {
+      "name": "palliative_care_institutions",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Hospices, palliative services, and pain programs designated as the sanctioned alternative to hastened death. Mandatory palliative consultation requirements and end-of-life funding flow toward them, and their standing grows with the arrangement's insistence that suffering be answered by care rather than exit. They help many patients, and they also benefit from a structure that keeps the exit route gated."
+    },
+    {
+      "name": "families_witnessing_suffering",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Partners, children, and other intimates who watch the suffering and often carry the caregiving. In most jurisdictions they cannot authorize anything; their interests (grief, inheritance, fatigue, love) pull in different directions, and the patient's request may relieve or wound them. They are secondary bearers of the prolonged suffering and of the procedural burden, without decision authority."
+    },
+    {
+      "name": "disability_advocacy_organizations",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Organized advocates who contest the assumption that a request for death expresses autonomy. They argue that pressure, inadequate support, and the devaluation of disabled lives contaminate requests, and they have shaped and tightened eligibility criteria. They are participants in setting safeguards rather than bystanders; their position is that gatekeeping protects people the autonomy framing leaves out."
+    },
+    {
+      "name": "nonverbal_suffering_patients",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Patients who suffer without being able to articulate a request: advanced dementia, disorders of consciousness, severe communication impairment. The decision structure presumes an articulable, capacitated request, so they are outside it: they cannot ask, cannot be assessed as requesting, and their suffering is managed by others or not at all. If they could speak, they would be the most direct test of the claim that dignity is self-determination."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Provides a single, trusted process for end-of-life decisions: capacity assessment, coercion screening, prognosis verification, and professional accountability, so that a request for death is not acted on impulsively or under pressure and so that families, clinicians, and the state can distinguish a genuine request from abuse.",
+    "transfer_function": "Moves decision authority and moral-legal liability. Authority flows from the suffering individual to clinicians, review bodies, and the state; liability flows from those who would assist death to the regulatory apparatus; suffering time stays with the patient and family during assessment and after refusal; care resources flow to the sanctioned palliative alternative.",
+    "absent_voices": "Patients who cannot articulate a request (nonverbal, cognitively impaired, sedated) are structurally outside the process; so are patients who want death but are deterred by criminal risk, those who die by self-help before any assessment, and families in prohibition jurisdictions with no standing. They would argue that the process tracks articulable competence and documented prognosis rather than actual suffering, and that those it excludes are exactly the people the protective rationale claims to serve.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the gatekeeping and legal authority vanished overnight, clinicians, boards, prosecutors, and palliative institutions would lose their power over dying; patients would decide and act with whoever they chose to involve; liability and trust arrangements would reorganize around a different allocation; and the coercion-protection question would reopen in a form the current criteria do not address. The suffering that motivates requests would remain, but the structure that administers it would not.",
+    "founding_problem": "End-of-life requests for death had to be handled without turning medicine into an instrument of murder: distinguish a genuine, informed, stable request from coercion, depression, or abuse; relieve unbearable suffering without making clinicians killers at will; and give families and the state a defensible process.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The gatekeeping institutions attest that the coercion-protection problem is live, citing pressure on elderly and disabled patients. Patients' rights litigants, autonomy advocates, and some palliative clinicians outside those institutions attest that the founding problem of unbearable suffering persists and is prolonged by the criteria; review data from permissive jurisdictions report low rates of coercion complaints, while disability advocates dispute whether those data are sufficient. No single source outside the benefiting parties attests both halves of the genealogy."
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.62
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.6
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.58
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.57
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.56
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.29
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.33
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.37
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.84
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.82
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.8
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.77
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.74
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.72
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This story is the autonomy-primary reading of the dignified-death kernel: dignity resides in self-determination, and the suffering individual holds final authority over the timing and method of their death. The arrangement under contest is the legal-medical apparatus that governs dying: criminal prohibition in most jurisdictions and, where assistance is lawful, an eligibility structure of terminal prognosis, decisional capacity, waiting periods, coercion screening, and clinician approval. Judged by the autonomy principle, the apparatus displaces the one authority the principle recognizes. The suffering individual must persuade assessors that the request is rational, stable, and uncontaminated, while the institutions that set the criteria do not share the suffering they prolong. Some patients satisfy the criteria and obtain the death they ask for; many do not, and their suffering continues against their will. Clinicians hold the operative veto, the state holds the legal frame, the palliative sector is the designated alternative, families absorb care burdens and witness the prolongation, and patients who cannot articulate a request sit outside the process altogether.",
+    "key_agents": [
+      "suffering_individuals_denied_exit: primary target (powerless/trapped) â bears the withheld authority and the prolonged suffering",
+      "autonomy_qualifying_patients: partial beneficiary (moderate/constrained) â obtains access, still pays gatekeeping costs",
+      "gatekeeping_clinicians: agenda-setter and beneficiary (organized/constrained) â holds the operative veto and legal protection",
+      "state_life_authority: sovereign agenda-setter (institutional/mobile) â sets eligibility, retains sovereignty, manages moral-legal liability",
+      "palliative_care_institutions: beneficiary of the sanctioned alternative (organized/mobile)",
+      "families_witnessing_suffering: secondary target (moderate/constrained) â witnesses and absorbs care burdens without decision authority",
+      "disability_advocacy_organizations: organized counter-power (organized/mobile) â shapes and tightens safeguards",
+      "nonverbal_suffering_patients: excluded (powerless/trapped) â cannot enter the request structure at all"
+    ],
+    "logic_rationale": "Extractiveness (0.55) is assessed against the standing arrangement, not against the permissive regime the reading would prefer: the individual's authority is real only after professional and legal approval, so much of the extraction is the withheld authority itself, compounded by prolonged suffering where access is denied. Suppression (0.72) is high because the arrangement is enforced by criminal law, professional discipline, institutional review, and the practical impossibility of a dignified self-help exit. Theater (0.40) is moderate: capacity and coercion screening do real work, but waiting periods, mandatory consultations, and palliative-alternative presentations also serve institutional risk management and public reassurance. Accessibility collapse (0.58) reflects that alternatives exist but are costly: illicit self-help, voluntary stopping of eating and drinking, palliative sedation, and travel to permissive jurisdictions. Resistance (0.62) is substantial: litigation, autonomy advocacy, clinicians willing to assist, and families who will not accept prolonged suffering. All three series share one time grid; over the interval, decriminalization lowered formal suppression while administrative gatekeeping absorbed the slack, and procedural theater rose as regulated regimes matured. Base extractiveness declines modestly because prohibition extraction fell where access was legalized, but the gatekeeping component kept the end value well above the coordination floor.",
+    "perspectival_gap": "From the gatekeeping seat the apparatus looks like prudence: a request for death is ambiguous, potentially coerced, and irreversible, and the clinician is the person legally and morally exposed if the assessment is wrong. From the suffering individual's seat the same apparatus is a veto over the one decision that is finally theirs: every assessment is a delay, every criterion is a reason someone else's judgment outranks theirs, and the suffering that motivates the request is not shared by the assessors. The state sees sovereignty and liability management; the patient sees authority held by strangers. The engine computes each seat's type from this structural data; the divergence is the measurement, not an error.",
+    "directionality_logic": "The beneficiary-side seats are those the arrangement serves: gatekeeping clinicians collect the operative authority and the legal protection that comes with certifying or refusing; the state collects sovereignty and avoids the moral-legal burden of permitting death; palliative institutions collect the mandate and resources of the sanctioned alternative; and patients who satisfy the criteria collect access to death while still paying the procedural cost. The target-side seats are those the arrangement holds: patients denied exit are the fullest targets, trapped by illness, law, and criteria with no authorized route; families bear the prolonged witness and care burden without decision authority. Nonverbal patients sit outside the structure entirely. The autonomy reading's structural claim is that the individual should sit near the beneficiary end (d near 0), and in the standing arrangement the individual sits near the target end (d near 1) while the gatekeeping institutions sit near the beneficiary end.",
+    "mandatrophy_analysis": "The classification question is whether the apparatus is genuine coordination with asymmetric extraction (tangled rope) or extraction wearing a protective story (snare). The protective function is not fictional: requests for death can be driven by depression, coercion, or reversible suffering, and someone must be accountable when they are. But the same structure gives assessors a veto they are not required to exercise in the requester's interest, and eligibility criteria track what medicine can document rather than what the patient endures. Keeping the coordination component visible while measuring the extraction is what a tangled-rope claim should do: if coercion screening were shown to be performative, this story would slide toward snare; if safeguards were shown to be tightly protective with minimal delay, it would slide toward rope.",
+    "kernel_context": "This constraint is one reading of the dignified_death kernel: autonomy_primary, holding that dignity resides in self-determination and that the suffering individual has final authority over the timing and method of death. Sibling readings are sanctity_primary (dignity in life's intrinsic value, consent-independent wrongness) and relational_autonomy (authority distributed across the patient-family-clinician triad with procedural safeguards). This story describes only the autonomy reading's structure; the committer structure is carried in the omegas."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where is the disagreement among readings of the dignified-death kernel located, and what would change structurally if this constraint were read through a sibling reading?",
+      "resolution_mechanism": "Compare the autonomy_primary reading against sanctity_primary and relational_autonomy on the same kernel: identify which structural element differs (locus of final authority, victim set, or beneficiary structure) and re-derive epsilon under each.",
+      "impact": "Under sanctity_primary the requesting individual would appear as a potential victim of a wrongful act rather than the authority; under relational_autonomy authority would be distributed across patient, family, and clinician, changing the victim set and the directionality of the clinician seat.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "This story is one reading (autonomy_primary) of the dignified_death kernel; sibling readings relocate the authority locus and change the victim and beneficiary structure."
+    },
+    {
+      "id": "prohibition_versus_gatekeeping_extraction",
+      "question": "How much of the measured extraction comes from criminal prohibition versus from eligibility criteria and medical gatekeeping?",
+      "resolution_mechanism": "Decompose suffering duration, refusal rates, and time-to-access across prohibition jurisdictions, permissive-with-gatekeeping jurisdictions, and any lower-gatekeeping regime; attribute extractiveness between the two components.",
+      "impact": "If gatekeeping dominates, legalization alone leaves extraction nearly unchanged; if prohibition dominates, decriminalization is the main lever.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Decomposition of extraction between legal prohibition and administrative gatekeeping."
+    },
+    {
+      "id": "coercion_screening_effectiveness",
+      "question": "Do the safeguards (capacity assessment, waiting periods, coercion screening) actually protect vulnerable patients, or are they performative?",
+      "resolution_mechanism": "Independent case review for coercion markers, comparison with vulnerable-population controls, and post-death family interviews.",
+      "impact": "If performative, the theater ratio is understated and the coordination component is thin, pushing the computed type toward snare; if effective, the suppression is partly protective rather than purely extractive.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether gatekeeping safeguards genuinely screen for coercion."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "dignified_death__sanctity_primary",
+      "dignified_death__relational_autonomy"
+    ],
+    "dual_formulation_note": "The dignified-death kernel decomposes into separate readings because the same vocabulary ('dignity', 'authority') picks out structurally different constraints: where final authority sits differs, and with it the victim set and the beneficiary structure. Each reading is authored as its own epsilon-invariant story and linked here as a family rather than averaged into one."
+  },
+  "gain_flow": "gatekeeping_clinicians",
+  "fixing_cost": "prohibitive",
+  "cs_structure": {
+    "kernel_codification": "distributed",
+    "authority_grounding": "distributed",
+    "reference_frame": "self_determination_final_authority",
+    "drift_state": {
+      "moment": "contemporary_regulated_access",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "sanctity_primary",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "relational_autonomy",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "self_determination_grounds_dignity",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "competent_person_holds_final_authority_over_death",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "procedural_safeguards_may_not_displace_individual_authority",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

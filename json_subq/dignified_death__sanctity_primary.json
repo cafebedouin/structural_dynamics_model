@@ -1,0 +1,376 @@
+{
+  "header": {
+    "constraint_id": "dignified_death__sanctity_primary",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "bd499197-3f1e-44cb-bac9-a75d27091642"
+  },
+  "base_properties": {
+    "extractiveness": 0.55,
+    "suppression": 0.7,
+    "theater_ratio": 0.48,
+    "accessibility_collapse": 0.6,
+    "resistance": 0.6,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Sanctity-of-Life Prohibition on Intentional Termination",
+    "topic_domain": "bioethics/medical law/political philosophy",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "magisterial_religious_authority",
+      "institutional_healthcare_providers"
+    ],
+    "victims": [
+      "terminally_ill_sufferers",
+      "impoverished_dying_patients",
+      "disabled_and_chronically_ill_people"
+    ],
+    "vindicated_propositions": [
+      "inviolability_of_life_doctrine"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "magisterial_religious_authority",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "civilizational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Teaches and interprets the sanctity doctrine and supplies the moral vocabulary that legislators, clinicians, and courts cite. Its institutional standing is magnified where the norm is publicly maintained. It neither runs hospitals nor decides cases, but it holds the doctrine that others administer. Its exit is constrained: it cannot abandon the teaching without ceasing to be what it is, and it cannot enforce it directly in secular legal orders."
+    },
+    {
+      "name": "medical_licensing_bodies",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Define the professional standard of care, adjudicate capacity, and discipline clinicians who hasten death. They are the operational gatekeepers of the prohibition and are also exposed to blame for the suffering it produces; their authority depends on the norm remaining publicly legitimate. They can revise guidelines and have done so at the edges (sedation, withdrawal of treatment), but they cannot legalize what the criminal law forbids."
+    },
+    {
+      "name": "institutional_healthcare_providers",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Terminal care is a substantial share of their activity and their revenue, particularly where payment follows treatment. The prohibition keeps dying patients inside the treatment pathway and gives providers discretion over what is offered. They can adapt to either regime, which is why their position is closer to arbitrage across jurisdictions than to commitment to the doctrine."
+    },
+    {
+      "name": "terminally_ill_sufferers",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Bear the cost of the prohibition directly: life continues past the point they would choose to end it, and the one decision that concerns only them is refused on grounds they cannot consent away. Their alternatives are palliative care, sedation to unconsciousness, stopping eating and drinking, or travel to a permissive jurisdiction, each of which depends on resources and on a clinician's willingness."
+    },
+    {
+      "name": "impoverished_dying_patients",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Have the fewest alternatives: no specialist palliative care, no funds to travel, no advocate, often no one who will document their wishes. The prohibition's exceptions are rationed by money and by the ability to articulate a case, so they bear its cost in its purest form, with no exit they can reach."
+    },
+    {
+      "name": "disabled_and_chronically_ill_people",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Their organizations are split. Some insist the prohibition protects them from a world that already regards disabled lives as worth less; others insist it devalues them by forcing endurance and by treating their suffering as something to be protected rather than relieved. They are simultaneously the class the norm claims to protect and a class whose members die under it, constrained by dependence on institutional care."
+    },
+    {
+      "name": "families_of_dying_patients",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Carry caregiving costs, moral conflict, and often the burden of decision. The prohibition spares them from having to authorize a death and also leaves them watching someone they love suffer. Some are the very source of pressure the protection norm fears; others are the ones pressing for the option the dying person wants."
+    },
+    {
+      "name": "conscientious_providers",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Clinicians who believe hastening death is sometimes the humane act work at the edge of what is permitted: sedation, withdrawal of treatment, stopping eating and drinking, where intent is ambiguous and documentation matters. They are constrained by licensing, liability, and stigma, and their practice is where the prohibition's bright line is actually negotiated."
+    },
+    {
+      "name": "patients_lacking_decision_capacity",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "They cannot speak in the debate: people with dementia, the sedated, those with cognitive disability. Their interests are represented by proxies chosen by others, and they have no exit from decisions made about them. What they would say is structurally absent from the negotiation."
+    },
+    {
+      "name": "constitutional_courts",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Adjudicate the conflict between the right to life, the protection of the vulnerable, and self-determination. They hear testimony from the other seats, examine foreign legalization regimes, and can invalidate or reshape the prohibition, as several have. Their relation to the constraint is analytical rather than participatory."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Provides a single administrable bright line for end-of-life decisions: because intent to hasten death is prohibited, clinicians, courts, and families share a rule that does not require adjudicating the worth of a life. It protects patients who cannot or would not resist pressure to die, preserves the expectation that clinicians are not agents of death, and spares families the burden of authorizing termination.",
+    "transfer_function": "Moves the burden of a shared moral order onto the bodies of the dying: continued existence, unwanted treatment, and prolonged suffering flow from patients while moral authority flows to religious institutions and discretionary authority and terminal-care revenue flow to medical institutions, with the costs borne by patients and their families.",
+    "absent_voices": "Those who cannot speak in the debate: patients with dementia or cognitive disability, the sedated, and the poor without advocacy or access to palliative care. Also absent are those who would want the option but fear the moral and legal consequences of saying so. The constraint's administrators speak in the first person while those who bear it speak through proxies.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "End-of-life medicine, criminal law, professional licensing, hospice funding, and the public standing of religious institutions would all reorganize: clinicians would face new authorization duties, hospitals would reprice terminal care, and the sanctity tradition would lose its legal anchor. The coordination problem the constraint solved (protecting the vulnerable from pressure) would need a new solution, which is why the verdict is rearrange rather than unchanged.",
+    "founding_problem": "Without a shared prohibition on intentional killing, the terminally ill and disabled would be exposed to cost-driven and convenience-driven termination, and medicine would lose the trust that patients will not be killed by those caring for them. The moral community also needed a limit on what may be done to a human life even with consent.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The magisterial authority and medical bodies attest the problem is live, but both are beneficiaries of the arrangement's continuation. Outside that set, disability-rights organizations opposing legalization attest it from their own experience of devaluation, while assisted-dying advocates and independent researchers reviewing permissive jurisdictions attest that coercion risk is real but small and manageable with safeguards, and that the prolongation harm is large and documented. No single outside source resolves the dispute."
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.44
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 5,
+      "value": 0.47
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.49
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.51
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 25,
+      "value": 0.54
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 5,
+      "value": 0.31
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.35
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.42
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 25,
+      "value": 0.45
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.82
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 5,
+      "value": 0.8
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.78
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 15,
+      "value": 0.76
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.74
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 25,
+      "value": 0.72
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.7
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The sanctity norm in medical law holds that human life has intrinsic value that no consent can alienate, so intentional termination is prohibited even at the patient's own request. The prohibition is morally articulated by the magisterial authority that owns the doctrine, operationally administered by the medical bodies that control end-of-life decisions, and enforced through licensing, criminal law, and ethics consultation. The dying who want to end their suffering, the poor who cannot reach any permissive alternative, and disabled people whose lives the norm claims to protect are the seats that bear its costs. Over a thirty-year interval, enforcement has loosened and the performative share of the protective rationale has grown, while medicine's growing capacity to extend dying has kept the underlying burden high.",
+    "key_agents": [
+      "- magisterial_religious_authority: agenda setter, secondary beneficiary (institutional/constrained) â owns the doctrine and gains moral authority from its public maintenance",
+      "- medical_licensing_bodies: agenda setter (organized/constrained) â administer the prohibition through standards of care, capacity adjudication, and discipline",
+      "- institutional_healthcare_providers: beneficiary (institutional/arbitrage) â terminal care is a major share of activity and revenue; can adapt to either regime",
+      "- terminally_ill_sufferers: primary target (powerless/constrained) â bear the prolongation; the decision is refused on grounds they cannot consent away",
+      "- impoverished_dying_patients: primary target (powerless/trapped) â the exits that exist are priced out of reach",
+      "- disabled_and_chronically_ill_people: target with a double position (organized/constrained) â the class the norm claims to protect and a class that dies under it",
+      "- families_of_dying_patients: payer with mixed benefit (moderate/constrained) â spared the decision, burdened by the care and the watching",
+      "- conscientious_providers: target (organized/constrained) â negotiate the bright line at the edge of sedation, withdrawal, and stopping eating and drinking",
+      "- patients_lacking_decision_capacity: excluded (powerless/trapped) â cannot speak in the debate; represented by proxies",
+      "- constitutional_courts: analytical seat (institutional/analytical) â adjudicate the conflict and can reshape the prohibition"
+    ],
+    "logic_rationale": "The constraint is claimed as a tangled rope: protecting patients who could not resist pressure to die is a genuine coordination function, and the same structure extracts from the suffering through active enforcement. The metrics are authored independently of the claim. Extractiveness is 0.55 because the burden is real and continuous but palliative alternatives absorb part of it. Suppression is 0.70 because the prohibition is backed by criminal law and professional licensing, though it has loosened over the interval. Theater is 0.48: roughly half of the enforcement activity is genuine screening and care, and half is ritual maintenance of a moral order that no longer tracks the resources actually provided. Accessibility collapse is 0.60: palliative care, sedation, stopping eating and drinking, and travel remain available but are rationed by money and clinician willingness. Resistance is 0.60, carried by assisted-dying litigation and advocacy. All measurements run on one shared seven-point time grid so every metric is authored at every examined time point. The manifest hypothesized a snare; the story authors tangled_rope because the coordination function survives inspection, and preserves the snare hypothesis as the omega protective_function_genuineness.",
+    "perspectival_gap": "From the magisterial seat the constraint is a protective boundary that shields the vulnerable from a culture of death, and its costs are the price of a moral order. From the medical body's seat it is an administrable rule that preserves professional discretion while exposing the profession to blame for suffering it cannot relieve. From the terminally ill patient's seat the same rule is coercion without appeal: the one decision that concerns them alone is made by others on grounds they cannot consent away. From the impoverished patient's seat even the exits (travel, private palliative care, legal counsel) are priced out of reach. The engine computes these divergences from power and exit; the story does not adjudicate them.",
+    "directionality_logic": "The magisterial authority and institutional providers are declared beneficiaries: the doctrine's public maintenance magnifies the former's moral authority, and terminal care is a substantial share of the latter's activity and revenue. They sit near the beneficiary end. The terminally ill, the impoverished dying, and disabled people are declared victims: they bear the prolongation and the suppressed option, and their exit options range from constrained to trapped, which pushes them toward the full-target end. Families and conscientious providers are payers with mixed positions. Medical licensing bodies are agenda setters without a beneficiary declaration: they administer the rule and are bound by it, so their derived position is near symmetric. No directionality override is used: the beneficiary/victim declarations plus exit differentiation already separate the seats, and an override keyed to a power atom could not separate seats that share one.",
+    "mandatrophy_analysis": "The founding mandate was to keep the vulnerable from being killed for convenience or cost. Two things have changed: the coercion risk is now measurable and appears small under safeguards, and the prolongation harm is large and documented. If the protective function can be preserved by procedural safeguards, the blanket prohibition is a mandate that has outlived its function and persists by institutional inertia and moral identity, which would make it piton-like where enforcement is nominal. The classification prevents both errors: calling it pure rope would hide the extraction, and calling it pure snare would hide the protection that keeps the prohibition legitimate to most of its subjects. In cs_structure terms, the reading's drift from its inviolability reference frame is practice drift of substantial magnitude, acknowledged by its own authority structure rather than denied. The (founding_problem_status x disappearance_verdict) pair is contested x world_rearranges: the problem is disputed, but arrangements do depend on the constraint, so no zombie-capture flag is asserted here.",
+    "kernel_context": "Kernel: dignified_death. This story is the sanctity_primary reading: dignity resides in life's intrinsic value, and intentional termination violates transcendent moral law regardless of consent. Sibling readings: autonomy_primary (dignity as self-determination, the suffering individual's final authority over timing and method) and relational_autonomy (dignity as relational, authority distributed across patient, family, and clinician with procedural safeguards). The readings diverge at two structural points: who holds decision authority, and the direction of the victim set (whether the vulnerable are protected from legalization or harmed by prohibition)."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_locus",
+      "question": "This story instantiates the sanctity_primary reading of the dignified_death kernel; at which structural element does it diverge from the sibling readings, and would a sibling reading change the constraint's identity or only its assessment?",
+      "resolution_mechanism": "Compare the three readings' structural data: decision authority (individual, triad, or moral law and its interpreters), victim-set direction, and extractiveness over the same referent. If extractiveness and victim sets invert across readings, they are distinct constraints in one family; if only the procedure differs, they are one constraint with a distribution parameter.",
+      "impact": "If the readings are structurally distinct constraints, each must be classified separately and the family links carry contamination analysis; if they differ only in procedure, the kernel is one constraint and the readings are parameterizations.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Where sanctity_primary structurally diverges from autonomy_primary and relational_autonomy."
+    },
+    {
+      "id": "protective_function_genuineness",
+      "question": "Is the prohibition's protection of vulnerable patients a genuine coordination function, or a legitimating cover for coercive prolongation?",
+      "resolution_mechanism": "Coercion data from permissive jurisdictions (Oregon, Washington, the Netherlands, Canada, Switzerland): rates of non-voluntary termination, reported pressure, and the socioeconomic composition of those who seek assisted dying, compared with the composition of those whose suffering goes untreated under prohibition.",
+      "impact": "If coercion is rare and safeguards hold, the protective function is genuine and the constraint is a tangled rope with asymmetric extraction; if coercion is systematic or the safeguards are performative, the coordination story is cover and the constraint is a snare.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the protection of the vulnerable is genuine coordination or legitimating cover."
+    },
+    {
+      "id": "victim_set_direction",
+      "question": "Are the vulnerable classes the prohibition names (elderly, disabled, poor) its protected beneficiaries or its actual payers?",
+      "resolution_mechanism": "Disaggregate outcomes by class under both regimes: under legalization, pressure to choose death; under prohibition, denied palliative access, forced prolongation, and financial exclusion from the few exits that exist.",
+      "impact": "If prohibition harms the same classes it claims to protect, the directionality inverts: declared beneficiaries become payers, and the seat classification changes at every level.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the vulnerable are the protected class or the harmed class."
+    },
+    {
+      "id": "transcendent_law_public_reason",
+      "question": "Can a transcendent moral law that not all citizens share ground medical law in a pluralist polity, or must the sanctity reading be restated in secular terms (inviolability, nonmaleficence, dignity) to be legitimate?",
+      "resolution_mechanism": "Read the constitutional jurisprudence: Germany's secular inviolability clause, Ireland's religious preamble and its repeal, and US cases grounded in liberty and medical ethics rather than theology.",
+      "impact": "If the theological grounding is not publicly admissible, the constraint's legal operation is a secular administration of moral order, and the beneficiary structure shifts from the magisterial seat to the medical-institutional one.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether the reading's transcendent grounding is publicly admissible in pluralist medical law."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "dignified_death__autonomy_primary",
+      "dignified_death__relational_autonomy"
+    ],
+    "dual_formulation_note": "The dignified_death kernel decomposes into three readings: autonomy_primary, relational_autonomy, and sanctity_primary. They share one referent (the standing end-of-life decision regime) and differ in who holds decision authority and in which classes they count as protected versus harmed. Each is authored as its own constraint with its own extractiveness, victim set, and type; the family links let contamination analysis propagate between them. This story is the sanctity reading."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reference_frame": "inviolable_life_under_transcendent_law",
+    "drift_state": {
+      "moment": "contemporary_pluralist_bioethics",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "autonomy_primary",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "relational_autonomy",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "intrinsic_life_value_grounds_dignity",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "consent_cannot_authorize_termination_of_innocent_life",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "theological"
+      },
+      {
+        "atom": "suffering_does_not_reduce_life_value",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      }
+    ]
+  },
+  "uke_scope": {
+    "epsilon_bin": "high",
+    "hypothesis": "snare"
+  },
+  "gain_flow": "magisterial_religious_authority",
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

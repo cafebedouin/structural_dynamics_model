@@ -1,0 +1,326 @@
+{
+  "header": {
+    "constraint_id": "competence_exercise_requirement__simulation_as_adequate_exercise",
+    "version": "1.0",
+    "generated_date": "2026-06-12",
+    "status": "ACTIVE",
+    "story_uid": "8d99428c-c2c6-4379-b553-378bf02a4803"
+  },
+  "base_properties": {
+    "extractiveness": 0.55,
+    "suppression": 0.5,
+    "theater_ratio": 0.4,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.4,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Recurrent Competence Certification via High-Fidelity Simulation",
+    "topic_domain": "safety_engineering/organizational_learning/high_reliability_organizations",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "simulator_training_providers",
+      "air_operators"
+    ],
+    "victims": [
+      "line_pilots"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "air_operators",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Buy certified simulator hours instead of scarce aircraft time to keep crews current, meeting licensing obligations at a fraction of the cost of live flying. Training expenditure is real but is priced into fares and fleet economics, and the arrangement lets schedules run without grounding aircraft for practice. They can move training between providers and jurisdictions, and they capture the difference between what device-based currency costs and what a line-operations anchor would cost."
+    },
+    {
+      "name": "simulator_training_providers",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Own and operate full-flight devices qualified to fixed levels, selling hours, instructor time and debriefing to operators and to individual crews. Revenue depends on recurrent cycles remaining mandatory and on the certification standard continuing to accept device time as the currency of competence. A shift toward real-world anchoring would strand tens of millions per device."
+    },
+    {
+      "name": "simulator_device_manufacturers",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Build and support the devices themselves, plus the data packages, visual systems and updates that keep a device at its qualification level. Each new standard for fidelity or scenario capability creates a new purchase cycle, and their commercial interest lies in the standard rising in complexity rather than in the adequacy question being settled against device training."
+    },
+    {
+      "name": "line_pilots",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Sit the recurrent checks in the device, where a single graded session determines whether the licence stays valid and whether the career continues. Training is often unpaid or partly self-funded, the check is a jeopardy event that is hard to appeal, and their actual flying skill is inferred almost entirely from how they perform in the box. Some value the practice highly and would choose more of it; others would trade device hours for line time."
+    },
+    {
+      "name": "check_airmen_instructors",
+      "role": "agenda_setter",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Administer the checks and sign the certificate, deciding in real time whether a performance counts as competent. They interpret the standard, run the debrief, and are themselves measured by pass rates and by whether a later accident implicates their judgment. They sit inside the gap between what the scripted profile covers and what the crew might actually face."
+    },
+    {
+      "name": "civil_aviation_authority",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Writes the qualification standards, certifies devices and mandates recurrent cycles. Its rules descend from a long accident-driven lineage and are developed in close consultation with the operators and manufacturers they regulate. It is accountable when an accident exposes a gap, but it owns no device and bears little of the cost of the regime it requires."
+    },
+    {
+      "name": "accident_investigation_boards",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Reconstruct accidents after the fact and occasionally find that a crew certified competent in the device did not recognize the situation when it happened for real. Their recommendations feed the rule lineage slowly, and they see the failures that the adequacy determination would otherwise never meet."
+    },
+    {
+      "name": "flying_public",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Bear the residual risk of any gap between what the device teaches and what the flight does. They have no seat in the adequacy determination, no access to training records, and the safety justification is stated on their behalf. Their only exit is not to fly."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Maintains and certifies distributed procedural and crew-coordination competence in a domain where real failures are rare, catastrophic and unobservable in between, without exposing crews or the public to the risk of practicing on live flights. It also standardizes procedures and checklists across an industry and makes rare events repeatable and debriefable.",
+    "transfer_function": "Moves training hours, money and career risk from operators and crews into a certified device network, and moves the safety dividend from crews' preparation to passengers and operators. Operators convert licence obligations into purchased simulator hours; providers convert those hours into revenue; crews convert their time and jeopardy exposure into a certificate.",
+    "absent_voices": "The flying public bears the residual risk of any fidelity gap but has no seat in the adequacy determination; low-seniority crew bear the sharpest consequences of a failed check but are represented only through their associations; accident investigators speak only after the fact. Critics inside the industry (human-factors researchers, upset-recovery advocates) are structurally outvoted by the operators and manufacturers who shape the standards.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the adequacy determination and the recurrent device regime vanished overnight, every pilot's currency would become undefined, operators would have to re-anchor training in aircraft and line operations within weeks, the training-center business would lose its captive demand, and regulators would lose the mechanism by which competence is certified at all. The world would not be unchanged; it would reorganize around a scarcer and more expensive way of exercising competence.",
+    "founding_problem": "How to keep competence in a high-consequence operation current and certified when the events that exercise it are rare, catastrophic and invisible between occurrences.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Operators, training providers and the authority attest that the problem is live and adequately solved by device training, pointing to catastrophe-free decades. Accident investigators and independent human-factors researchers attest that the problem is live but not solved for surprise and startle conditions, citing accidents in which device-certified crews failed to recognize the situation. The flying public attests nothing, being absent from the record. No source outside the benefiting parties attests that the arrangement is adequate."
+  },
+  "interval": {
+    "start": 1995,
+    "end": 2025
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1995,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2001,
+      "value": 0.45
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2007,
+      "value": 0.47
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2013,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2019,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2025,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1995,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2001,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2007,
+      "value": 0.29
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2013,
+      "value": 0.33
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2019,
+      "value": 0.36
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2025,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1995,
+      "value": 0.35
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2001,
+      "value": 0.37
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2007,
+      "value": 0.41
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2013,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2019,
+      "value": 0.47
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2025,
+      "value": 0.5
+    }
+  ],
+  "gain_flow": "air_operators",
+  "fixing_cost": "prohibitive",
+  "commentary": {
+    "narrative_context": "A civil aviation authority mandates recurrent training and checking in qualified full-flight simulators as the mechanism by which pilots remain competent and licensed. The arrangement is presented as a safety system: rare, catastrophic events are rehearsed without risk, and debriefing is said to convert experience into competence. This story is one reading of the contested kernel competence_exercise_requirement: simulation_as_adequate_exercise. Under this reading, catastrophe-free decades and the certification record validate the arrangement, and regulatory compliance is sufficient evidence of competence. The metrics tell a more mixed story than the reading: real coordination value coexists with asymmetric cost incidence on crews and passengers and with rents accruing to training providers, device manufacturers and operators.",
+    "key_agents": [
+      "line_pilots: Primary target (moderate/constrained) â undergo jeopardy checking, bear training time and cost, have their competence inferred from device performance",
+      "air_operators: Primary beneficiary (powerful/mobile) â substitute certified device hours for scarce aircraft time and satisfy currency obligations",
+      "simulator_training_providers: Primary beneficiary (institutional/mobile) â collect hours, instruction and device fees from the mandatory currency regime",
+      "simulator_device_manufacturers: Secondary beneficiary (institutional/mobile) â sell devices and the qualification updates that keep them certifiable",
+      "civil_aviation_authority: Agenda setter (institutional/constrained) â writes qualification standards, certifies devices, mandates cycles",
+      "check_airmen_instructors: Agenda setter (moderate/constrained) â administer the checks and interpret what counts as competent performance",
+      "accident_investigation_boards: Analytical observer (institutional/analytical) â reconstruct post-accident whether device-trained crews recognized what the device did not teach",
+      "flying_public: Excluded risk bearer (powerless/constrained) â carry residual risk of any fidelity gap with no seat at the adequacy determination"
+    ],
+    "logic_rationale": "The claim and the metrics are authored independently. The reading claims that simulation with debriefing is adequate exercise; the metrics record what the arrangement actually does. Extractiveness is 0.55 at the end of the interval because a real coordination service (repeatable, safe, standardized practice of rare procedures, crew coordination, debrief of visible errors) coexists with substantial asymmetric cost: crews absorb unpaid or partly self-funded training, jeopardy checking and career risk, while operators substitute cheap device hours for expensive line time and providers collect rents from a captive cycle. Suppression is 0.50 because the mechanism is not physical coercion but licence dependency: a failed check ends a career, and the standards that define the check are written with the regulated parties. Theater is 0.40: the debrief is the claimed active ingredient yet its quality is unmeasured and variable, and many sessions are scripted profiles that crews rehearse. Accessibility collapse is 0.45: alternatives (live aircraft practice, non-jeopardy audits, line operations) exist but are expensive and structurally discouraged. Resistance is 0.40: associations, researchers and upset-recovery advocates contest, and the authority has partially responded (evidence-based training, upset prevention and recovery training). The temporal series runs on a single shared grid (1995, 2001, 2007, 2013, 2019, 2025) for all three metrics. Rising extractiveness tracks provider consolidation, device capital costs and the shift of training burden to crews; rising theater tracks the proceduralization of debriefing; rising suppression tracks post-2001 licensing tightening and expanded checking. gain_flow names air_operators because the cost substitution between device and live flying is the seat where the structural gain lands, even though providers and manufacturers collect the monetary flow.",
+    "perspectival_gap": "From the agenda-setter seats (authority, check airmen) the arrangement is a safety system that works: catastrophe-free decades, standardized procedures, auditable records. From the operator seat it is a cheap and defensible way to meet an obligation. From the crew seat the same structure is a jeopardy regime: a single graded session in a box decides a career, and the box's fidelity is determined by people who never sit in it as a subject. From the public seat, which has no seat, the arrangement is a promise stated on its behalf. The engine computes these divergences from power, exit and role; the reading's claim does not adjudicate them.",
+    "directionality_logic": "Declared beneficiaries are air_operators and simulator_training_providers: they receive the arrangement's services and rents, and with mobile exits and powerful or institutional positions they sit near the beneficiary end. The declared victim is line_pilots: they pay in time, money and jeopardy exposure with constrained exit, since the licence is the career, so they sit near the target end. The flying public is not declared in the base arrays but bears residual risk with powerless standing and constrained exit, so its seat is target-leaning. Check airmen and the authority are neither declared beneficiaries nor victims: their exits are constrained and they bear accountability, so the derivation leaves them near symmetric with a lean toward the arrangement's continuation. No directionality overrides are authored: an override is keyed to a power atom and would move every institutional seat at once, which is wrong here, because the provider and authority seats differ structurally despite sharing a power atom.",
+    "mandatrophy_analysis": "The mandate has not outlived its function: the founding problem of rare catastrophic events is still live, so this is not a resolved mandatrophy. There is partial atrophy in the certification apparatus: qualification levels and paperwork maintain themselves while the one claimed active ingredient, debrief quality, is unmeasured. The classification as a hybrid of genuine coordination and asymmetric transfer, rather than pure extraction, turns on whether the coordination service is real; the transfer-gap omega is what would move it toward pure extraction if resolved against the reading. Conversely, if transfer evidence holds for the surprise conditions that matter, the measured extraction is mostly the price of a real coordination service and the type would move toward pure coordination.",
+    "kernel_context": "Kernel competence_exercise_requirement. This story instantiates the reading simulation_as_adequate_exercise: scheduled high-fidelity simulation with debriefing is sufficient exercise, catastrophe-free decades validate it, and regulatory compliance is sufficient evidence. Sibling readings are not part of this constraint: catastrophe_as_necessary_anchor holds that only real catastrophic events or near-misses supply irreducible exercise; hybrid_dependency holds that simulation is necessary but requires periodic real-world anchoring. The disagreement is located at transfer to surprise conditions and at who bears residual risk, not at whether simulation has any training value. In reading_relations this reading forecloses the catastrophe pole, since a sufficiency claim directly denies an irreducible-necessity claim, and influences the hybrid reading, whose practical program becomes scarcer and more expensive as device hours become the currency mechanism. The axioms name the distinguishing commitments: empirically contingent transfer, and the conventional claim that certified compliance constitutes currency."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_underdetermination",
+      "question": "This constraint is one reading (simulation_as_adequate_exercise) of kernel competence_exercise_requirement. Is 'adequate' a claim about transfer evidence, about regulatory certification, or about debrief-driven learning?",
+      "resolution_mechanism": "Hold the kernel fixed and vary the reading: compare this story's structural data with the catastrophe_as_necessary_anchor and hybrid_dependency readings. The disagreement is located at the sufficiency of transfer from synthetic to surprise conditions, not at whether simulation has any training value.",
+      "impact": "If hybrid_dependency is correct, line-operations time is a necessary cost component, the victim set widens to include crews denied real-world exposure, and extractiveness rises; if catastrophe_as_necessary_anchor is correct, the certification apparatus is substantially a pure-extraction structure whose coordination story is cover.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Kernel-reading under-determination: where the sibling readings locate the disagreement."
+    },
+    {
+      "id": "fidelity_transfer_gap",
+      "question": "Does high-fidelity simulation with debriefing transfer to the surprise and startle conditions in which catastrophic accidents actually occur?",
+      "resolution_mechanism": "Upset-recovery transfer studies, line operations safety audit data, and accident reconstructions where crews had device training for the situation they failed to recognize.",
+      "impact": "Limited transfer to surprise conditions would confirm the sibling readings and mean the public's residual risk is materially higher than the adequacy determination implies.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the reading's transfer premise holds for the conditions that matter most."
+    },
+    {
+      "id": "catastrophe_free_validation",
+      "question": "Do catastrophe-free decades validate the adequacy reading, or are they explained by the forgiving base rate of the operation?",
+      "resolution_mechanism": "Exposure-adjusted accident-rate analysis against training-regime changes across jurisdictions that adopted different amounts of device time.",
+      "impact": "If the base rate explains the record, the validation argument is a survival artifact and the reading's central evidence is circular.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the absence of catastrophe is evidence of competence or of low exposure."
+    },
+    {
+      "id": "cost_incidence",
+      "question": "Who actually bears recurrent training cost: operators, pilots, or the public?",
+      "resolution_mechanism": "Payroll and contract data across jurisdictions; prevalence of self-funded type ratings and unpaid training days.",
+      "impact": "If pilots bear it, the crew seat sits nearer the full-target end and the asymmetric-transfer account strengthens; if operators bear it and pass it to fares, it is nearer symmetric.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "The incidence of training cost determines how target-like the crew seat is."
+    },
+    {
+      "id": "debrief_quality_measurement",
+      "question": "Is the debrief the active ingredient the reading claims, and is it measured?",
+      "resolution_mechanism": "Instructor-calibration studies, inter-rater reliability of debrief grading, and comparison of debriefed versus non-debriefed simulator hours.",
+      "impact": "If debrief quality varies without measurement, part of the claimed adequacy is performative and theater_ratio is understated.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the claimed mechanism of adequacy is measured at all."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "identity_coordination"
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "catastrophe_as_necessary_anchor",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "hybrid_dependency",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "high_fidelity_simulation_transfers_competence",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "certified_device_compliance_constitutes_currency",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      }
+    ],
+    "reference_frame": "scheduled_synthetic_exercise_framework",
+    "drift_state": {
+      "moment": "post_upset_recovery_evidence_era",
+      "direction": "axiom_overriding",
+      "magnitude": "substantial",
+      "acknowledged": true
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

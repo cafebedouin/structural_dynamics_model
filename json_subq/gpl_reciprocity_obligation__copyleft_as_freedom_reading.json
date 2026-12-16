@@ -1,0 +1,315 @@
+{
+  "header": {
+    "constraint_id": "gpl_reciprocity_obligation__copyleft_as_freedom_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "story_uid": "8b718444-6134-4bee-ae2b-9c5b5fcdb952"
+  },
+  "base_properties": {
+    "extractiveness": 0.38,
+    "suppression": 0.62,
+    "theater_ratio": 0.25,
+    "accessibility_collapse": 0.55,
+    "resistance": 0.45,
+    "claimed_type": "tangled_rope",
+    "human_readable": "GPL Reciprocity Obligation (Copyleft-as-Freedom Reading)",
+    "topic_domain": "software_licensing/intellectual_property/open_source_governance",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "downstream_users",
+      "free_software_contributors"
+    ],
+    "victims": [
+      "proprietary_integrators",
+      "locked_device_owners"
+    ],
+    "vindicated_propositions": [
+      "software_freedom_principle"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "fsf_license_stewards",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Holds copyrights over much of the GNU userland, drafts the license text (GPLv2, GPLv3), publishes interpretive guidance, and runs a compliance lab responding to violation reports. Its authority rests on stewardship of the text, not on jurisdiction: it can act only where it holds copyright, and it cannot revoke a license once granted. It has pushed the text toward end-user freedom (anti-Tivoization, the Affero variant) over the objections of vendors who preferred GPLv2, and it is bound by its own founding commitments in what it can draft."
+    },
+    {
+      "name": "copyleft_compliance_enforcers",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Software Freedom Conservancy, gpl-violations.org and individual copyright holders negotiate with and sue distributors who ship GPL code without corresponding source. They must hold copyright or act for someone who does, and establishing that a product contains a derivative work is legally hard. Their leverage is settlement, publicity and community pressure rather than damages, and funders who dislike confrontational enforcement can withdraw support. They describe their aim as protecting end users' access to source rather than collecting payment."
+    },
+    {
+      "name": "downstream_users",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Receive source code, the right to modify it, and the right to reinstall on compliant devices. Most never compile anything: the practical benefit is that the code stays inspectable, that a vendor cannot withdraw it, and that forks can exist. They can leave for proprietary platforms at any time, which is why the benefit has to be real rather than locked-in, and the platforms they use daily are largely built on the licensed code."
+    },
+    {
+      "name": "free_software_contributors",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Write and maintain code under the same license they receive it under. Contributions are effectively irrevocable: once merged, a contributor cannot withdraw the license, and cannot reuse their own work in a proprietary product without the other copyright holders' permission. They draw on the shared pool and on the norm that improvements return to it. Their alternative is contributing to permissively licensed projects, where the same work can be enclosed downstream."
+    },
+    {
+      "name": "proprietary_integrators",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Build licensed code into devices and products. On distribution they must supply corresponding source for the covered work and license their derivative on the same terms, which means giving up exclusivity over their modifications. They can avoid this only by not using the code (for an embedded device, replacing kernel and toolchain) or by buying a separate commercial license from a copyright holder who offers one. Non-compliance is common and enforcement sporadic, so the practical obligation is a mixture of compliance programs and legal risk. They also receive a substantial kernel and toolchain at no royalty, which is why their position is dual."
+    },
+    {
+      "name": "locked_device_owners",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Buy devices whose firmware contains licensed code but whose bootloaders refuse images not signed by the vendor. They can obtain the source and cannot run it. Under GPLv2, which the Linux kernel remains on, this is lawful; the stewards treat it as a failure of the freedom the license promises and wrote GPLv3's installation-information requirement in response, which most device makers avoided by keeping their kernel on GPLv2. Their recourse is to buy different hardware, and the hardware they own is local and expensive to replace."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Establishes one shared permission structure so that code from many independent authors can be combined, distributed and modified without per-use negotiation, and so that the combined work stays available on the same terms to everyone downstream.",
+    "transfer_function": "Moves source code, modification rights and the associated engineering work from those who distribute derivative products into a non-excludable public pool, and moves reciprocal licensing obligations onto those distributors.",
+    "absent_voices": "Owners of locked devices, whose freedom is nominally protected but practically undelivered, are not in the room when license versions are drafted; neither are users of network services, who receive no source under GPLv2 or v3. Developers who prefer permissive licensing, and vendors who would take a commercial exception, are minority voices in a drafting process run by the stewards.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the reciprocity obligation vanished overnight, the Linux kernel and much of the GNU userland could be enclosed by any distributor: source would stop being published for device firmware, downstream forks would become legally impossible, and the embedded industry would reorganize around proprietary firmware. Contributors who chose copyleft precisely to prevent that would change where they contribute. What would not change is the experience of users of permissively licensed software, or of users who never exercised source rights in the first place.",
+    "founding_problem": "In the 1980s, improvements to shared software could be privatized by any downstream distributor: a commons could be enclosed by a single proprietary release, and users who received binaries could not study, modify or share them.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The stewards and compliance enforcers attest the problem is live, and their continued drafting and litigation is the evidence. Device makers and service providers attest by their behavior that enclosure pressure persists: locked bootloaders and service delivery without source. Permissive-license advocates attest from outside the beneficiary set that the problem is better solved by competitive markets, making the reciprocity cure worse than the disease. No independent adjudicator resolves the dispute."
+  },
+  "gain_flow": "diffuse",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.15
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.2
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.25
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.3
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.34
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.08
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.15
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.19
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.25
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.2
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.6
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The GPL reciprocity obligation is the copyleft condition that derivative distributions of licensed code carry the same license. This story is one reading of the contested kernel gpl_reciprocity_obligation: the copyleft_as_freedom_reading, which holds that viral licensing preserves user freedoms by preventing proprietary capture. Sibling readings (the commons reading and the restriction reading) are separate constraints with their own epsilon and their own beneficiary structures, linked through network.affects_constraints rather than folded into this one. The interval spans the license's life from its first version to the present, over which the obligation moved from a small-community norm to the legal substrate of the Linux kernel and most embedded devices.",
+    "logic_rationale": "Extractiveness is 0.38: the obligation imposes real costs on those who build licensed code into products (source disclosure, loss of exclusivity, compliance engineering), but it is a condition on a voluntary grant that can be refused by not using the code, so it does not reach the levels of a debt or labor constraint. Suppression is 0.62: inside the derivative-work boundary the alternatives collapse completely, since there is no lawful path to a proprietary derivative without the copyright holder's separate permission; outside it, nothing is suppressed. Theater is 0.25: enforcement is sporadic and mostly negotiated, yet the compliance work is functional rather than performative. Accessibility collapse is 0.55: once the obligation is understood the proprietary-derivative path closes, but the do-not-use path stays open. Resistance is 0.45: non-compliance is common and permissive-license advocates actively contest the model. The claimed type is tangled_rope because both components are real: a genuine coordination function (a shared, negotiable code pool) and an asymmetric obligation borne by identifiable parties, held in place by copyright enforcement. Note the claim/metric independence: the reading's own framing would predict a pure rope in which everyone gains freedom, and I have not tuned the metrics to that framing. The receipt surface is diffuse because the disclosed source is non-excludable: it enters a pool from which users, contributors and even the integrators who disclosed it draw, so no seat captures it exclusively. Fixing cost is prohibitive for the dominant case, since replacing a Linux-class dependency in an embedded product is a rewrite of the stack.",
+    "perspectival_gap": "From the steward's seat the obligation is a liberty-granting rule: users gain four freedoms and nobody loses anything they legitimately held. From the integrator's seat the same rule is a forced disclosure obligation backed by copyright liability, and the integrator is simultaneously its payer and a substantial commercial recipient of free kernel work. From the locked device owner's seat the promised freedom never arrives: the source is available and the hardware refuses to run it. From the contributor's seat the rule is a guarantee that their work cannot be enclosed, paid for with the irrevocability of their own contribution. These seats are differentiated structurally (power, exit, scope) rather than by narrative assertion, so the engine can compute them independently.",
+    "directionality_logic": "downstream_users and free_software_contributors are declared beneficiaries: collectively, the code pool and the rights over it flow toward them. proprietary_integrators and locked_device_owners are declared victims: the first bears compliance cost and non-exclusivity, the second bears lockout. Exit modulates the derived directionality. Integrators have constrained exit because the kernel is load-bearing for their products, so they sit nearer the target end than their power alone would suggest; a powerful-to-0.70 override corrects the derivation's default assumption that a powerful agent is necessarily a beneficiary, which would be wrong here: their power lowers compliance cost, it does not convert the obligation into a subsidy. Locked device owners are powerless and trapped, so they sit nearest the full-target end. The stewards and enforcers are agenda setters rather than beneficiaries: they administer the text and bear its enforcement costs, and their institutional interest in the obligation's survival is real but is not receipt of the extraction.",
+    "mandatrophy_analysis": "The reciprocity mandate is not atrophied. Enforcement is active (compliance programs, litigation, negotiated settlements) and the coordination function is live: a kernel of this scope would not exist in its current form without the reciprocity norm. The receipt surface (diffuse gains, prohibitive fixing cost) describes an exit-cost asymmetry, not an absence of function; it does not by itself make this arrangement inert, because the administrator could not drop the obligation without losing the pool it administers, and the payers are hurt enough to keep litigating over it. What is drifting is delivery rather than function: the freedom the reading promises reaches the source layer reliably and end users unreliably, as locked bootloaders and network-service delivery show. That drift is recorded in drift_state and tracked by the tivoization_delivery_gap and network_service_scope omegas. Were delivery shown to be wholly severed, the reading would degrade toward an inert arrangement for end users while remaining functional for developers: a split verdict, not a single one.",
+    "kernel_context": "Kernel gpl_reciprocity_obligation. This constraint instantiates the copyleft_as_freedom_reading: the reciprocity obligation is justified as preserving user freedoms against proprietary capture. Sibling readings are the copyleft_as_commons_reading (the obligation as an institutional technology against commons enclosure) and the copyleft_as_restriction_reading (the obligation as a constraint on business models). reading_relations declares coexists_with for the commons reading, since both are held simultaneously by the stewards and by scholars without either ruling the other out, and influences for the restriction reading, since the freedom framing sets the legitimacy conditions under which the restriction reading must argue: a restriction that cannot be justified as serving user freedom is now on the defensive. The axioms name what distinguishes this reading: proprietary_capture_is_freedom_violation (foundational, deontological) and source_disclosure_alone_is_sufficient_for_freedom (secondary, overridden within this reading's own tradition by GPLv3's installation-information requirement)."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where in the reciprocity obligation does the contested commitment actually sit: the commons it protects, the user freedoms it preserves, or the business models it constrains?",
+      "resolution_mechanism": "Compare the three sibling readings (commons, freedom, restriction) on their epsilon values and their party sets, and interview license drafters and litigants about which justification actually drives enforcement decisions.",
+      "impact": "If the kernel's content is primarily commons-preservation, this reading's user-freedom framing describes a downstream effect rather than the commitment itself, and its beneficiary set should be the developer commons rather than downstream users.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Location of the kernel's contested commitment across sibling readings."
+    },
+    {
+      "id": "tivoization_delivery_gap",
+      "question": "Does source disclosure deliver meaningful freedom to end users when device hardware refuses to run modified software?",
+      "resolution_mechanism": "Compare GPLv2-licensed device fleets on locked bootloaders against GPLv3 anti-Tivoization devices, measuring the fraction of owners actually able to exercise modification rights.",
+      "impact": "If disclosure alone is insufficient, locked_device_owners remain net payers and the reading's claim that users are the beneficiaries holds only for the source layer, not for end users.",
+      "confidence": "high",
+      "type_class": "empirical",
+      "description": "Whether source disclosure suffices for user freedom under hardware lockdown."
+    },
+    {
+      "id": "network_service_scope",
+      "question": "Does the reciprocity obligation reach software delivered as a network service, or does service deployment escape it?",
+      "resolution_mechanism": "Compare adoption of Affero-licensed components by service providers against GPL-licensed equivalents, and observe relicensing behavior when a product shifts from distribution to service.",
+      "impact": "If services escape the obligation, downstream users of services obtain no source access and a large share of contemporary software use falls outside the constraint's beneficiary structure.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether network-service delivery escapes the reciprocity obligation."
+    },
+    {
+      "id": "dual_license_capture",
+      "question": "Does the suppression of alternative licensing concentrate commercial gain in copyright holders who sell proprietary exceptions?",
+      "resolution_mechanism": "Audit dual-licensed projects for the revenue share attributable to customers who buy an exception specifically to avoid the reciprocity obligation.",
+      "impact": "If substantial, the extraction accrues to a concentrated seat rather than the commons, and the constraint's receipt structure shifts from diffuse to captured.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether copyleft's suppression of alternative licensing creates concentrated commercial rents."
+    },
+    {
+      "id": "extraction_or_permission",
+      "question": "Is the compliance burden on integrators extraction, or the price of a voluntary permission they could refuse?",
+      "resolution_mechanism": "Measure how often integrators avoid licensed code when an equivalent permissive alternative exists versus accept it and comply, and compare rewrite cost against compliance cost.",
+      "impact": "If the burden is the price of a refuseable permission, epsilon is lower than authored and the structural verdict shifts toward pure coordination; if integrators are locked in by infrastructure dependence, it shifts toward pure extraction.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether the integrator burden is extraction or a voluntary permission price."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "gpl_reciprocity_obligation__copyleft_as_commons_reading",
+      "gpl_reciprocity_obligation__copyleft_as_restriction_reading"
+    ],
+    "dual_formulation_note": "Constraint family gpl_reciprocity_obligation: three readings of one kernel, each authored as a separate constraint with its own epsilon, victim set and stakeholder surface. The commons reading locates the kernel's content in anti-enclosure institutional technology, the freedom reading in user liberties, the restriction reading in business-model constraint. They are linked as peers rather than as upstream/downstream claims because they do not differ in empirical confidence, only in what they locate as the commitment's content."
+  },
+  "directionality_overrides": [
+    {
+      "power_atom": "powerful",
+      "d_value": 0.7
+    }
+  ],
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reference_frame": "user_freedom_preservation",
+    "drift_state": {
+      "moment": "contemporary_locked_hardware_and_service_delivery",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "copyleft_as_commons_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "copyleft_as_restriction_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "proprietary_capture_is_freedom_violation",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "source_disclosure_alone_is_sufficient_for_freedom",
+        "role": "secondary",
+        "status": "overridden",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

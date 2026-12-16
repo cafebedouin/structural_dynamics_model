@@ -1,0 +1,302 @@
+{
+  "header": {
+    "constraint_id": "income_support_conditionality__freedom_floor_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-04",
+    "status": "ACTIVE",
+    "story_uid": "7f213ffe-61fb-4f2f-b936-723fbc8f6024"
+  },
+  "base_properties": {
+    "extractiveness": 0.34,
+    "suppression": 0.22,
+    "theater_ratio": 0.36,
+    "accessibility_collapse": 0.3,
+    "resistance": 0.58,
+    "claimed_type": "rope",
+    "human_readable": "Unconditional Income Floor as Labor Exit Option",
+    "topic_domain": "political_economy/social_policy/labor_economics",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "low_wage_workers",
+      "workers_bound_by_work_requirements",
+      "unpaid_caregivers"
+    ],
+    "victims": [
+      "employers_reliant_on_labor_compulsion",
+      "high_income_net_contributors",
+      "work_requirement_caseworkers"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "low_wage_workers",
+      "role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Receive the floor unconditionally and use it as a fallback. Their reservation wage rises, so a job paying less than the floor plus the disutility of the work no longer has to be accepted. They still face housing costs, discrimination, and thin local labor markets, so the exit is real but partial."
+    },
+    {
+      "name": "workers_bound_by_work_requirements",
+      "role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Hold support only by satisfying hours requirements, reporting duties, and sanctions. Under the floor the conditionality that binds them is removed; under the present arrangement they must accept whatever job clears the requirement or lose subsistence. Their exit is from the conditionality regime, not from the labor market."
+    },
+    {
+      "name": "unpaid_caregivers",
+      "role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "identity_locked",
+      "spatial_scope": "national",
+      "situation": "Perform work the wage relation does not pay for. The floor is the only income that recognizes the work without requiring them to leave it. Their exit is blocked less by law than by the relationship itself: the person they care for cannot be handed off."
+    },
+    {
+      "name": "employers_reliant_on_labor_compulsion",
+      "role": "payer",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Set terms in sectors where turnover is cheap and the fallback is destitution. The floor raises the wage they must offer and removes the sanction that made the offer takeable. They can absorb it, automate, relocate, or raise prices; their losses are concentrated in the low-wage margin, not in their existence."
+    },
+    {
+      "name": "high_income_net_contributors",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Pay more in tax than they receive in transfer. They also receive the demogrant and benefit from a less desperate labor market around them. Their net position is negative in cash and ambiguous in kind, and they can move or restructure income if the burden rises."
+    },
+    {
+      "name": "work_requirement_caseworkers",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Administer the conditions, verify hours, and impose sanctions. The floor removes their function while leaving them employed in an agency whose mandate shrinks. Their skills are specific to the apparatus they would lose."
+    },
+    {
+      "name": "income_support_administrators",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Set the level, the eligibility rules, and the conditions, and defend the program's legitimacy against both expansion and retrenchment. Their institutional survival is tied to the arrangement's continuation, which makes them a partial beneficiary of whatever form it takes."
+    },
+    {
+      "name": "labor_economists",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Measure reservation wages, labor supply responses, and incidence. Their estimates decide which reading gets empirical standing, and each reading hands them a different quantity to measure."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Establishes a common exit option: no one has to accept a job on any terms to avoid destitution. Individually, refusing a bad job is irrational when the alternative is loss of subsistence; held in common, refusal is affordable, and the reservation wage is set by the floor rather than by desperation. It also pays for care work that the wage relation does not.",
+    "transfer_function": "Moves income from net contributors, including the surplus employers capture from compelled labor, to all residents, and moves bargaining power from employers to workers by raising the fallback.",
+    "absent_voices": "Non-citizen residents and undocumented workers, who under most floor designs are excluded from the transfer, would object from outside the conversation; so would future taxpayers if the floor is debt-financed. The 'dependent' of the sibling readings is present only as a statistic, not as a seat.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the floor vanished overnight, the reservation wage would fall back to the compulsion level within months: low-wage employers would restore terms the floor currently makes expensive, caregivers would return to unpaid dependency, and the work-requirement apparatus would regain its function. The labor market's terms of trade, not its existence, would rearrange.",
+    "founding_problem": "Wage labor with no alternative to employment forces workers to accept terms set by whoever controls access to subsistence, and the unemployed discipline the employed downward.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Labor economists studying monopsony and reservation wages corroborate the mechanism from outside the beneficiary set, and employer associations attest the same mechanism while disputing its valence, describing it as labor shortage rather than compulsion. Comparisons of jurisdictions with and without a floor provide external attestation. No party outside the beneficiary set attests that the founding problem is dead."
+  },
+  "gain_flow": "low_wage_workers",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.14
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.19
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.24
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.28
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.31
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.34
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.1
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.15
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.31
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.36
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This is the freedom_floor_reading of kernel income_support_conditionality: a payment made without work requirements is read as decommodification, an exit option that raises the reservation wage and shifts the labor market's terms of trade toward workers. The referent for epsilon is the floor itself, the transfer instrument this reading names, not the conditional regime it opposes and not the fuller floor it would prefer; the conditional regime is a different constraint, and a reader who took it as the referent would author a much higher epsilon. The reading is contested: dependency_trap_reading reads the same transfer as a trap that erodes work incentives, and wage_subsidy_reading reads it as a subsidy that lets employers suppress wages. All three share a referent and disagree about incidence.",
+    "key_agents": [
+      "low_wage_workers: primary beneficiary (powerless/constrained) - receives the floor and gains refusal capacity",
+      "workers_bound_by_work_requirements: primary beneficiary (powerless/trapped) - released from sanctions by unconditionality",
+      "unpaid_caregivers: beneficiary (powerless/identity_locked) - paid for work the wage relation does not recognize",
+      "employers_reliant_on_labor_compulsion: primary payer (powerful/mobile) - loses wage-setting power",
+      "high_income_net_contributors: payer (organized/mobile) - finances the transfer, also receives the demogrant",
+      "work_requirement_caseworkers: payer (moderate/constrained) - loses function",
+      "income_support_administrators: agenda setter (institutional/constrained) - administers the program",
+      "labor_economists: analytical observer (analytical/analytical) - measures the contest"
+    ],
+    "logic_rationale": "Epsilon is 0.34: the transfer is real and someone pays for it, so extraction is not negligible, but under this reading most of it is corrective of a prior appropriation rather than rent layered on coordination. Suppression is 0.22: the floor imposes no work requirement, no behavioral condition, and no sanction, so its coercion is the tax and the administrative residue, not the governance of conduct. Theater is 0.36: delivery is cheap and functional, but the political production around the floor (pilots, framing, the perpetual demonstration project) runs well ahead of what is delivered. Accessibility collapse is 0.30: the floor opens alternatives rather than closing them; only the tax is inescapable. Resistance is 0.58: employers who rely on labor compulsion, workfare coalitions, and fiscal opponents actively contest it. The measurement series run on one shared grid, so every metric is authored at every examined time point and the final values are the base properties.",
+    "perspectival_gap": "The seats compute differently. From the low-wage worker seat the floor is an exit option; from the employer seat the same structure is a cost imposed by a transfer they cannot refuse; from the caseworker seat it is the dissolution of a function; from the administrator seat it is a mandate to defend. The reading's rope claim is the worker seat's description, and the employer seat's description of the same constraint is a snare in which they pay. Neither seat is wrong about the structure; they are positioned differently in it.",
+    "directionality_logic": "Beneficiaries get d near 0: low-wage workers, workers bound by work requirements, and unpaid caregivers all receive the floor and none of them administer it. Victims get d near 1: employers reliant on labor compulsion lose wage-setting power, high-income net contributors lose cash, and work-requirement caseworkers lose their function. The net contributor is the awkward seat, a payer in cash and a recipient of the same demogrant, so the derivation will place them nearer the target end than their felt position. gain_flow names low_wage_workers because the reading's specific claim is that the decommodification gain accrues to the seat with the least exit, even though the cash receipt is universal.",
+    "mandatrophy_analysis": "The conditionality apparatus is the mandatrophic element in the surrounding system: its founding problem, that support might undermine work, is contested at best, and on this reading it is dead while the apparatus persists because it employs people and serves employer interests. The distinction matters for the R5 fields: founding_problem_status is 'live' here because the floor's own founding problem, labor compulsion, is live. The two founding problems must not be conflated, or the mismatch check would read a zombie in the wrong place.",
+    "kernel_context": "Kernel: income_support_conditionality. This story is the freedom_floor_reading: unconditional support read as decommodification, an exit option that raises the reservation wage. Siblings: dependency_trap_reading (the same transfer read as a trap that erodes incentives) and wage_subsidy_reading (the same transfer read as an employer subsidy that permits wage suppression). The disagreement is located at incidence, which seat captures the transfer. This reading holds that the recipient does, as refusal capacity."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_contest",
+      "question": "Which reading of the income_support_conditionality kernel describes the transfer's incidence: decommodification (this reading), dependency (dependency_trap_reading), or employer subsidy (wage_subsidy_reading)?",
+      "resolution_mechanism": "Quasi-experimental comparison of jurisdictions that introduce or remove unconditional transfers, measuring reservation wages, labor supply, and employer wage responses together rather than separately.",
+      "impact": "If the dependency_trap reading holds, the constraint is a snare whose victims are the recipients; if the wage_subsidy reading holds, employers are beneficiaries rather than the payers named here, and the directionality inverts.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "One reading of kernel income_support_conditionality; siblings are dependency_trap_reading and wage_subsidy_reading, and the disagreement is located at the incidence of the transfer."
+    },
+    {
+      "id": "transfer_incidence",
+      "question": "Does the transfer raise the worker reservation wage, or is it absorbed into lower pre-transfer wages?",
+      "resolution_mechanism": "Incidence estimates across labor markets with different degrees of monopsony; if employers absorb it, wages fall roughly one-for-one with the transfer.",
+      "impact": "Absorption would move the employer seat from payer to beneficiary and invert this reading's beneficiary/victim structure without changing the transfer's amount.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the recipient or the employer captures the transfer."
+    },
+    {
+      "id": "employer_cost_status",
+      "question": "Is the cost borne by employers a genuine extraction, or the removal of an appropriation over labor they did not own?",
+      "resolution_mechanism": "Normative analysis of the counterfactual baseline: whether the wage set under compulsion is a legitimate entitlement or a capture of the worker's fallback gap.",
+      "impact": "If the employer's loss is removed appropriation, the victim set empties and the constraint is a pure rope; if it is extraction, the constraint is a tangled rope with employers as payers.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether employer losses count as extraction or as the end of one."
+    },
+    {
+      "id": "epsilon_referent_under_partial_conditionality",
+      "question": "Is the arrangement under contest the unconditional floor or the conditional regime that surrounds it?",
+      "resolution_mechanism": "Fix the referent before comparing readings: assess the same instrument, floor or conditional program, across all three readings.",
+      "impact": "Assessing the conditional regime would raise epsilon sharply and turn this into a snare claim; assessing the floor yields the moderate epsilon authored here.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Referent choice for epsilon in a partially conditional income support system."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "income_support_conditionality__dependency_trap_reading",
+      "income_support_conditionality__wage_subsidy_reading"
+    ],
+    "dual_formulation_note": "Constraint family for kernel income_support_conditionality. Family members share the referent, the income support arrangement, and differ in incidence assumptions, so they carry different epsilon values by the epsilon-invariance principle: the readings are not one constraint seen from three angles but three constraints over one arrangement."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "distributed",
+    "reading_relations": [
+      {
+        "sibling_id": "dependency_trap_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "wage_subsidy_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "labor_power_is_not_a_commodity",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "unconditional_floor_raises_reservation_wage",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "reciprocity_justifies_work_conditionality",
+        "role": "secondary",
+        "status": "overridden",
+        "grounding_type": "conventional"
+      }
+    ],
+    "reference_frame": "unconditional_labor_exit_floor",
+    "drift_state": {
+      "moment": "contemporary_workfare_consolidation",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

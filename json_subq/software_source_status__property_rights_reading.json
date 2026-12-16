@@ -1,0 +1,342 @@
+{
+  "header": {
+    "constraint_id": "software_source_status__property_rights_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "4ac99322-d52e-4362-85fb-5b626c808f8a"
+  },
+  "base_properties": {
+    "extractiveness": 0.58,
+    "suppression": 0.5,
+    "theater_ratio": 0.32,
+    "accessibility_collapse": 0.42,
+    "resistance": 0.52,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Software Copyright and Proprietary License Exclusion Right",
+    "topic_domain": "software engineering / political economy of technology / intellectual property",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "commercial_software_vendors",
+      "proprietary_platform_operators"
+    ],
+    "victims": [
+      "software_users",
+      "independent_developers",
+      "downstream_integrators",
+      "open_source_maintainers"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "commercial_software_vendors",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Hold copyright in large codebases and license them under negotiated or clickwrap terms. They collect license and subscription revenue and can enter or leave markets, but their product lines depend on the exclusion right remaining enforceable. They litigate against licensees who exceed the grant and treat the right as the legal object they sell."
+    },
+    {
+      "name": "proprietary_platform_operators",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Run the distribution channels and SDKs through which proprietary and third-party software reaches users. Their developer agreements layer contractual restrictions on top of copyright, they take a commission on licensed distribution, and they can change terms unilaterally for developers who depend on the channel."
+    },
+    {
+      "name": "software_users",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Accept clickwrap terms as a condition of using software, often without reading them. They carry license fees and restrictions on reverse engineering, transfer, and modification. Their practical exit is to stop using the software, which for embedded, workplace, or file-format-dependent tools means losing access to their own data and workflows. They hold no seat when terms are drafted or amended."
+    },
+    {
+      "name": "independent_developers",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Build on APIs, SDKs, and libraries whose licenses govern what they may do with their own code. They absorb compliance costs (audits, attribution, copyleft boundaries) and choose between paying for proprietary dependencies and rebuilding them. They may publish under their own licenses, but those licenses have force only because the ownership regime exists."
+    },
+    {
+      "name": "downstream_integrators",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Embed purchased and licensed components into products for clients. They inherit indemnity clauses, audit rights, and use restrictions from upstream vendors and pass them further downstream. They negotiate at scale but cannot step out of the license stack; exit would mean abandoning product lines."
+    },
+    {
+      "name": "open_source_maintainers",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Release code under licenses whose legal force rests on copyright. They receive attribution and standing from the ownership regime, but absorb compliance labor, face relicensing and contributor disputes, and see their work folded into proprietary products wherever the license permits. Their alternative is to stop publishing."
+    },
+    {
+      "name": "copyright_courts_and_legislatures",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Enact and interpret the statutory grant, define the scope of the exclusion right, and adjudicate infringement and license disputes. They both enforce the right and set its limits through fair use, exhaustion, and preemption doctrine. Their dockets are dominated by claims brought by rights holders."
+    },
+    {
+      "name": "free_software_advocates",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Argue in public debate and standards bodies that source access should not be withholdable, and build alternative commons where their position can be lived out. They hold no drafting authority over the terms governing most deployed software and cannot avoid proprietary infrastructure in devices, firmware, and employment."
+    },
+    {
+      "name": "ip_scholars",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Analyze the incentive, natural-right, and welfare justifications for software copyright alongside the empirical evidence for each. They shape doctrine indirectly through testimony and citation but bear none of the license costs they study."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Establish authorship provenance and a transferable bundle of rights over source code, so that a firm can invest in development knowing who may use, modify, or redistribute the artifact, and so that collaborators, employers, and downstream integrators can transact over it without renegotiating every use.",
+    "transfer_function": "Move license fees, royalties, and control rights from users, independent developers, and integrators to rights holders; move compliance obligations and audit exposure downward to licensees; and move code from the commons into proprietary products wherever the license permits.",
+    "absent_voices": "End users as a class are never party to license negotiation and hold no seat when terms are drafted or amended; maintainers whose code is absorbed into proprietary products are absent from the licensing conversation; dependents of orphaned works and future users cannot speak at all. Free software advocates speak in public debate but are excluded from the drafting table.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If copyright and license enforcement over software vanished overnight, the commercial software market would reorganize within months: vendors would shift toward services, secrecy, and hardware bundling; copyleft licenses would lose their legal force, since they operate only as copyright licenses; integration contracts would renegotiate around trade secrecy. Both the beneficiaries and the licensing instruments of the beneficiaries' critics depend on the arrangement.",
+    "founding_problem": "Software can be copied and modified at near-zero marginal cost, and developers needed a legal mechanism to recoup investment, control quality, and settle who owns a collaboratively produced artifact.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Rights holders and their trade associations attest that the problem is live, citing investment that depends on exclusivity. Corroborating sources outside the beneficiary set point the other way: open source ecosystems show large-scale software production without exclusivity, empirical work on developer motivation finds recoupment is only one driver, and competition authorities and free software advocates attest that the problem is substantially solved or transformed by other models."
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.46
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.53
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.56
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.58
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.16
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.19
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.23
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.29
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.32
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.34
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.5
+    }
+  ],
+  "commentary": {
+    "narrative_context": "Source code is authored as an intangible asset and transacted under a statutory exclusion right plus layered license terms. This story models the standing arrangement through which access to and modification of source code is granted or withheld: copyright establishes the owner, and licenses (proprietary EULA, negotiated enterprise terms, and copyleft licenses alike) define what anyone else may do. The arrangement addresses a real coordination problem, since software is copied at near-zero marginal cost and collaborative development needs a rule for who owns what and who may transact over it. It also concentrates returns with rights holders and shifts compliance costs onto users, independent developers, maintainers, and integrators. The claimed type is tangled rope: a genuine coordination function that cannot be delivered without an exclusion right that extracts from the people it coordinates. The metrics are authored independently of that claim.",
+    "key_agents": [
+      "commercial_software_vendors: Primary beneficiary (powerful/mobile) â collect license revenue and hold the exclusion right",
+      "proprietary_platform_operators: Beneficiary (institutional/mobile) â set channel terms layered on copyright",
+      "software_users: Primary target (powerless/constrained) â accept terms, bear restrictions, hold no drafting seat",
+      "independent_developers: Mixed seat (moderate/constrained) â pay compliance costs while depending on the regime for their own licenses",
+      "downstream_integrators: Target with organizational capacity (organized/constrained) â inherit and pass on obligations",
+      "open_source_maintainers: Mixed seat (moderate/constrained) â rely on copyright for license force, absorb compliance labor",
+      "copyright_courts_and_legislatures: Agenda setter (institutional/analytical) â enforce and delimit the right",
+      "free_software_advocates: Excluded voice (organized/constrained) â contest the reading publicly and build alternatives",
+      "ip_scholars: Analytical observer (analytical/analytical) â study the justification without bearing the costs"
+    ],
+    "logic_rationale": "Interval units are years, spanning roughly three decades of the commercial software licensing regime. Extractiveness is 0.58: license fees and control rights flow to owners largely decoupled from the marginal cost of distributing code, though maintenance, compatibility, and support are real services bundled with the rent. Suppression is 0.50: coercion is real but partial, since the exclusion right is backed by courts, audit clauses, and anti-circumvention law, yet a legal alternative commons exists and is widely used. Theater is 0.32: clickwrap terms go largely unread and most enforcement is threat rather than litigation, but the underlying exclusion is genuinely enforced when challenged. Accessibility collapse is 0.42: alternatives are visible and usable, though switching costs in data, interoperability, and employment are real. Resistance is 0.52: an organized movement contests the reading and jurisdictions periodically narrow it, but no serious coalition proposes abolishing software copyright. All three temporal series share one six-point grid, so no metric's end-state is substituted at earlier time points.",
+    "perspectival_gap": "From the rights-holder seat the same structure reads as a coordination institution that underwrites investment and makes licensing possible. From the user seat it reads as enforced restriction with no negotiating seat. From the integrator seat it reads as an inherited stack of obligations passed down a chain. The seats diverge because their exit options diverge: vendors are mobile across markets, users are constrained with no seat, and integrators are constrained but organized enough to negotiate. The engine computes these per-seat classifications from the structural data; the property reading does not adjudicate them in advance.",
+    "directionality_logic": "Commercial vendors and platform operators collect license revenue and control terms, so they sit near the beneficiary end (low d) with the ability to move between markets. Users, powerless with constrained exit and no drafting seat, sit nearest the full-target end. Independent developers and maintainers are mixed: they pay compliance costs but their own licenses are enforceable only through the same regime, so their d sits closer to the middle than users'. Integrators are targets with organizational capacity to pass obligations downstream. Courts administer the right without collecting or paying, with analytical exit. Free software advocates are an excluded voice: they can build alternatives but cannot exit the surrounding infrastructure.",
+    "mandatrophy_analysis": "A pure-extraction reading would ignore that the exclusion right solves a real problem: without an ownership rule, collaborative code has no transactable identity and investment has no legal object. A pure-coordination reading would ignore that the right is used to suppress alternatives, restrict modification, and collect returns decoupled from service cost. The tangled-rope classification keeps both facts in view: the coordination is genuine and the extraction rides the same structure. The founding problem is marked contested rather than dead because production without exclusivity is demonstrated at scale while the investment argument is still attested by holders. That contested status paired with a world_rearranges verdict is not a zombie signal, since the arrangement is depended on by beneficiaries and by the licensing instruments of their critics alike.",
+    "kernel_context": "Kernel: software_source_status. This story is the property_rights_reading: source code is a proprietary asset, licensing restrictions are legitimate exercises of ownership, and users hold contractual rights only. Sibling readings are separate constraints in the same family: freedom_imperative_reading (software freedom as an ethical requirement), pragmatic_development_reading (open source as a superior methodology), utilitarian_hybrid_reading (welfare-maximizing mix). The disagreement is located in the normative status of the exclusion right and in the nature of the user relationship (contract versus governance), not in the factual description of the licensing regime."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_localization",
+      "question": "This story instantiates the property_rights_reading of the software_source_status kernel. Where exactly does the disagreement with the sibling readings lie structurally, and what would each sibling change?",
+      "resolution_mechanism": "Cross-reading comparison of the compiled family: align the four stories on the shared referent (the standing arrangement governing source access) and diff their extractiveness, beneficiary and victim sets, and stakeholder directionality rather than their prose.",
+      "impact": "The property reading locates the disagreement in the normative status of the owner's exclusion right and in the user relationship (contract versus governance). The freedom reading relocates it to the moral status of restriction itself, the pragmatic reading to the empirical superiority of open development, and the utilitarian hybrid to context-dependent welfare comparison. If the four stories converge structurally, the kernel is not genuinely contested at this layer; expected divergence localizes the contest to the exclusion right, not to the factual description of licensing practice.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Committer structure: which reading this is, and what the sibling readings would change."
+    },
+    {
+      "id": "exclusion_coordination_separability",
+      "question": "Is the coordination function of software copyright (provenance, transferable rights, investment security) separable from the exclusion right that produces extraction?",
+      "resolution_mechanism": "Natural experiments where exclusion is narrowed while provenance is retained: EU interoperability exceptions, fair-use rulings of the kind in Google v. Oracle, and open source ecosystems that preserve attribution and licensing without owner-controlled access.",
+      "impact": "If separable, the exclusion right is extraction riding on a genuine coordination function and most of the extractiveness is rent; if inseparable, a substantial share is the price of the coordination and the utilitarian hybrid reading gains relative support.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether exclusion is structurally required by the coordination function."
+    },
+    {
+      "id": "natural_right_vs_instrumental_grant",
+      "question": "Is the creator's right to restrict access and modification a pre-legal entitlement or an instrumental statutory grant whose limits are internal to the grant?",
+      "resolution_mechanism": "Jurisprudential analysis comparing natural-right and moral-rights traditions (continental author's rights) with utilitarian copyright (the US constitutional clause), including how each treats user exceptions: as derogations from a right, or as the boundary of the grant.",
+      "impact": "If a pre-legal entitlement, user exceptions are revocable derogations and license terms may legitimately narrow them further; if an instrumental grant, exceptions are constitutive and attempts to contract around them are ultra vires. This fixes the reading's axiom status and feeds the axiom-overriding drift analysis.",
+      "confidence": "medium",
+      "type_class": "preference",
+      "description": "Whether the exclusion right is natural or instrumental."
+    },
+    {
+      "id": "contract_overlay_of_statutory_exceptions",
+      "question": "Do license terms legitimately bind users beyond the copyright grant itself (anti-reverse-engineering, anti-circumvention, audit clauses), or do they privatize exceptions the statute reserved to users?",
+      "resolution_mechanism": "Case law on copyright preemption and misuse, comparative enforceability of clickwrap versus negotiated licenses, and empirical study of how often the terms are actually enforced.",
+      "impact": "If terms can waive statutory exceptions, the effective right is broader than the kernel text and the reading's extractiveness is understated by a statutory-only measure; if not, the grant is the true boundary and the suppression metric should track enforcement rather than contract text.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether contract terms extend the exclusion right beyond the statutory grant."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "software_source_status__freedom_imperative_reading",
+      "software_source_status__pragmatic_development_reading",
+      "software_source_status__utilitarian_hybrid_reading"
+    ],
+    "dual_formulation_note": "The kernel 'software source status' decomposes into four structurally distinct constraints that share a referent (the standing arrangement governing access to source code) but differ in reading-indexed premise, extractiveness, and beneficiary/victim structure. This file is the property_rights_reading. Siblings are linked here and in their own network blocks so contamination analysis can propagate across the family."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reference_frame": "source_as_owned_asset",
+    "drift_state": {
+      "moment": "contemporary_open_source_ubiquity",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "freedom_imperative_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "pragmatic_development_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "utilitarian_hybrid_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "authorship_grounds_exclusive_control",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "user_entitlements_are_contractual_only",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      }
+    ]
+  },
+  "gain_flow": "commercial_software_vendors",
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

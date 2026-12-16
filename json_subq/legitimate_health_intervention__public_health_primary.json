@@ -1,0 +1,367 @@
+{
+  "header": {
+    "constraint_id": "legitimate_health_intervention__public_health_primary",
+    "version": "1.0",
+    "generated_date": "2026-07-27",
+    "status": "ACTIVE",
+    "story_uid": "ea6a93c1-2e27-4bf3-9ebb-9139e70889e9"
+  },
+  "base_properties": {
+    "extractiveness": 0.68,
+    "suppression": 0.6,
+    "theater_ratio": 0.32,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.62,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Compulsory Population-Health Intervention Authority",
+    "topic_domain": "public_health/medical_ethics/constitutional_law",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "immunocompromised_people",
+      "general_public",
+      "vaccine_manufacturers"
+    ],
+    "victims": [
+      "unvaccinated_individuals",
+      "healthcare_workers",
+      "adverse_event_claimants"
+    ]
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.35
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 5,
+      "value": 0.39
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.43
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 25,
+      "value": 0.64
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.68
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 5,
+      "value": 0.14
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.16
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 25,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.32
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.25
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 5,
+      "value": 0.29
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.33
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 15,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.47
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 25,
+      "value": 0.63
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.6
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_reading_contest",
+      "question": "Which reading of legitimate_health_intervention governs: population-outcome legitimacy, consent-based legitimacy, or proportional balancing?",
+      "resolution_mechanism": "Cross-reading comparison across the constraint family: each reading authors its own extractiveness and beneficiary/victim structure over the same standing arrangement, and the comparison shows how much of the classification is reading-dependent.",
+      "impact": "If the public-health reading is not the operative one, this constraint's extractiveness, victim set, and type shift toward the bodily-autonomy or proportionality story; the kernel's classification is then a distribution over readings rather than a single value.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "This constraint is one reading (public_health_primary) of kernel legitimate_health_intervention; siblings bodily_autonomy_primary and proportionality_reading locate legitimacy elsewhere."
+    },
+    {
+      "id": "marginal_coercive_yield",
+      "question": "How much additional uptake and disease reduction does coercion produce beyond voluntary measures, information, and access?",
+      "resolution_mechanism": "Natural experiments across jurisdictions with and without mandates, corrected for confounding; systematic review of mandate studies.",
+      "impact": "If the marginal yield is small, the coordination justification for the extraction shrinks and the constraint moves toward the snare side; if large, the tangled-rope reading is supported.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the enforcement component earns its extraction."
+    },
+    {
+      "id": "transmission_asymmetry",
+      "question": "Is the unvaccinated individual a dominant transmission vector compared with vaccinated individuals, as the externality premise requires?",
+      "resolution_mechanism": "Contact-tracing and household-transmission studies comparing infectiousness by immunity status and time since exposure.",
+      "impact": "If transmission is comparable across immunity status, the victim-set placement of unvaccinated people as disease vectors is empirically weak and the externality justification for exclusion loses its foundation.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether refusal uniquely imposes risk on others."
+    },
+    {
+      "id": "adverse_event_attribution",
+      "question": "What share of claimed injuries following mandated interventions are causally attributable to the intervention rather than to background incidence or the disease itself?",
+      "resolution_mechanism": "Pharmacovigilance signal evaluation, controlled studies, and comparison of compensation adjudication standards with epidemiological base rates.",
+      "impact": "High attribution would move adverse_event_claimants from statistical residue to recognized victims and would raise the measured extraction of the arrangement; low attribution would support the population-benefit frame that dismisses them.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the claimants are victims of the intervention or of the disease."
+    },
+    {
+      "id": "receipt_concentration",
+      "question": "Do the gains of the arrangement accrue to a concentrated seat (agencies, manufacturers) or diffuse to the population?",
+      "resolution_mechanism": "Budget, procurement, and authority analysis: who receives compliance, revenue, and expanded jurisdiction, compared with measured population health gains.",
+      "impact": "If gains are concentrated, the receipt surface should name that seat and the constraint reads closer to a snare with a coordination cover; if diffuse, the tangled-rope reading holds and the receipt is affirmatively diffuse.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the extraction is captured or diffuse."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This constraint is the public_health_primary reading of the kernel legitimate_health_intervention. The standing arrangement under contest is the authority of health agencies to compel medical interventions and to restrict access for those who decline, justified by measured population morbidity and mortality. From this reading's seat, legitimacy is an outcome question: an intervention is warranted when it demonstrably reduces death and disease at the population level, and an individual's refusal is not a private preference but an externality imposed on people who cannot protect themselves. The story authors the arrangement's operation, not the reading's advocacy: extraction is substantial because compliance is enforced through employment termination, exclusion from schooling and services, and professional licensing; coordination is real because immunocompromised people genuinely depend on others' immunity. Per the epsilon-invariance principle this is one reading of the kernel, not the kernel itself: sibling readings bodily_autonomy_primary and proportionality_reading are separate constraints with different extractiveness and different beneficiary/victim structures, linked through the network section.",
+    "key_agents": [
+      "- public_health_agencies: Primary administrator (institutional/constrained) â sets the intervention schedule, defines exemptions, defends measures in court, and accrues authority and budget from the regime.",
+      "- constitutional_courts: Analytical observer (institutional/analytical) â adjudicates the boundary between police power and individual liberty without collecting or paying.",
+      "- vaccine_manufacturers: Secondary beneficiary (powerful/mobile) â receives guaranteed demand and statutory liability protection.",
+      "- immunocompromised_people: Primary beneficiary (powerless/constrained) â depend on others' immunity for protection they cannot generate themselves.",
+      "- general_public: Mass beneficiary (organized/mobile) â receives reduced transmission risk and shares the intervention's residual risks.",
+      "- unvaccinated_individuals: Primary target (moderate/constrained) â bear exclusion from employment, schooling, and services as the price of refusal.",
+      "- healthcare_workers: Dual-positioned target (moderate/constrained) â protected by infection control while facing license-linked mandates.",
+      "- adverse_event_claimants: Secondary target (powerless/trapped) â complied, were injured, and face a causation standard built on population-benefit reasoning.",
+      "- previously_infected_people: Excluded voice (moderate/constrained) â carry natural immunity but were largely outside exemption criteria."
+    ],
+    "logic_rationale": "Extractiveness 0.68 at the end of the interval: the arrangement transfers bodily decision authority and labor-market access, not merely the cost of a medical product. Suppression 0.60: exclusion is administered rather than physically forced, so coercion runs through employers, schools, and licensing bodies. Theater 0.32: the surveillance and advisory machinery is functional, but a growing share of activity defends the mandate's form rather than improving outcomes. Accessibility collapse 0.45: legal challenge, exemptions, and voluntary alternatives remain available but costly. Resistance 0.62: sustained refusal, litigation, and political reversal. The temporal series is authored on one shared grid (t = 0, 5, 10, 15, 20, 25, 30) so every metric has a value at every examined point; extractiveness and suppression rise through the emergency period and only partly recede afterward, and the final measurements equal the base values.",
+    "perspectival_gap": "From the agency's seat the regime is coordination: a shared infrastructure producing measurable survival gains that no individual can provide alone. From the unvaccinated seat the same structure is extraction: a condition of employment and social participation imposed for a benefit that others already capture and that wanes among the compliant. From the immunocompromised seat it is protection that is simultaneously insufficient. From the manufacturer's seat it is guaranteed demand with limited liability. The engine computes these per-seat differences from power, exit, and beneficiary/victim position; the authored claim does not adjudicate among them.",
+    "directionality_logic": "Immunocompromised people, the general public, and manufacturers sit toward the beneficiary end: the constraint subsidizes them with protection, risk reduction, and revenue respectively. Unvaccinated individuals, healthcare workers, and adverse-event claimants sit toward the target end: they carry the exclusion, the license risk, and the causation burden. Agencies are administrators rather than declared beneficiaries, so their extraction relationship is not fixed by the beneficiary/victim declarations; courts are analytical with no extraction relationship at all. No overrides are declared because the beneficiary/victim declarations already differentiate the seats that the derivation can distinguish.",
+    "mandatrophy_analysis": "The founding problem, epidemic infectious disease killing people who cannot protect themselves, is real and has not disappeared, so this is not a simple case of a dead mandate. The mandatrophic question is narrower: does the enforcement apparatus that grew around the problem still serve it? The coercion machinery persists past the acute emergency, and its beneficiaries include institutions whose authority and revenue are tied to its continuation. Classifying the constraint as tangled rope rather than pure snare keeps the genuine coordination visible; classifying it as tangled rope rather than pure rope keeps the extraction visible. The mismatch consumer reads the (contested x world_rearranges) pair: no capture flag is asserted, because the founding problem is disputed rather than dead.",
+    "kernel_context": "Kernel legitimate_health_intervention; this story instantiates the public_health_primary reading. Sibling readings bodily_autonomy_primary and proportionality_reading instantiate the same kernel differently: the first locates legitimacy in consent regardless of outcome, the second weights outcome against intervention severity. The disagreement is located at the externality premise: whether refusal can be treated as an imposition, and whether measured population outcome is sufficient for legitimacy or merely necessary."
+  },
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "legitimate_health_intervention__bodily_autonomy_primary",
+      "legitimate_health_intervention__proportionality_reading"
+    ],
+    "dual_formulation_note": "The kernel legitimate_health_intervention decomposes into three readings with structurally different extractiveness over the same standing arrangement: public_health_primary (this story), bodily_autonomy_primary, and proportionality_reading. They are not one constraint seen from three angles: their beneficiary/victim structures and their classification differ, so they are linked as a family rather than averaged into one story."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "expertise",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "bodily_autonomy_primary",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "proportionality_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "population_outcome_grounds_legitimacy",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "refusal_is_externality_imposition",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "vaccination_blocks_transmission",
+        "role": "secondary",
+        "status": "overridden",
+        "grounding_type": "empirically_contingent"
+      }
+    ],
+    "reference_frame": "population_outcome_legitimacy",
+    "drift_state": {
+      "moment": "post_emergency_evidence_review",
+      "direction": "axiom_overriding",
+      "magnitude": "substantial",
+      "acknowledged": false
+    }
+  },
+  "stakeholders": [
+    {
+      "name": "public_health_agencies",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Surveillance bodies and health ministries that declare emergencies, set the intervention schedule, define who counts as exempt, and defend the measures in court. They read population data continuously and justify each measure by projected cases and deaths averted. Their authority, budgets, and standing expand when mandates survive challenge, and they cannot easily abandon the regime without conceding that earlier compulsion was unjustified."
+    },
+    {
+      "name": "constitutional_courts",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Hear challenges to mandates and choose between deferential police-power doctrine and a demanding major-questions standard. They neither collect from nor pay into the arrangement, but their doctrinal choices determine how much coercion agencies may administer. Their exit is analytical: they can reframe the doctrine without leaving their seats."
+    },
+    {
+      "name": "vaccine_manufacturers",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Produce the countermeasures for which mandates guarantee demand, shielded from most tort liability by statutory immunity. They collect public revenue and bear little of the downside when a product causes harm; their market position strengthens as mandates widen the pool of required buyers."
+    },
+    {
+      "name": "immunocompromised_people",
+      "role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Depend on other people's immunity to avoid exposures their bodies cannot resist. A failed immune response means the population effect is their main protection, and they cannot compel compliance themselves; they also bear prolonged isolation when others refuse. What flows to them is protection they cannot produce alone."
+    },
+    {
+      "name": "general_public",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Receive reduced transmission risk and shared disease-control infrastructure without administering it. Most comply and some carry the intervention's small risks; their political support sustains or withdraws the agency's authority."
+    },
+    {
+      "name": "unvaccinated_individuals",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Decline or delay the intervention and carry the consequence: exclusion from employment, schooling, and in some settings healthcare access. They argue that waning immunity among the vaccinated undercuts the claim that their refusal uniquely endangers others, and that they bear the burden alone. Their exit is compliance or exclusion; some leave professions they trained years for."
+    },
+    {
+      "name": "healthcare_workers",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Work at high exposure and face mandates from employers and licensing bodies simultaneously. They gain a protected workplace from the arrangement and lose license and livelihood if they refuse it; their professional credentials make exit costlier than for most workers."
+    },
+    {
+      "name": "adverse_event_claimants",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Complied, then suffered claimed injuries, and now face a compensation process whose causation standard requires them to prove an individual link against a population-benefit frame that treats their injury as statistical residue. They cannot exit the process without abandoning compensation, and the justification offered for the arrangement is collective rather than individual."
+    },
+    {
+      "name": "previously_infected_people",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Carry immunity from prior infection but were largely outside the exemption criteria. They would argue that the mandate's target set was not drawn from transmission evidence, and they have no seat in the advisory or exemption conversations; their exit from the mandate is compliance or exclusion, not recognition."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Sustains population immunity, surveillance, and countermeasure distribution so that people who cannot mount an immune response are protected by the immunity of others, and so that intervention intensity can be matched to measured disease burden instead of to individual preference.",
+    "transfer_function": "Moves bodily decision authority from individuals to health agencies; moves labor-market and educational access from those who refuse to those who comply; moves public funds to manufacturers; and shifts disease risk from the immunocompromised to the general population.",
+    "absent_voices": "Previously infected people with natural immunity, dissenting members of advisory committees, and adverse-event claimants are outside the exemption and compensation conversations. They would argue that transmission among the vaccinated undercuts the externality premise and that the causation standard inverts the burden of proof; their absence is what makes the intervention's justification look unanimous.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the mandate regime vanished overnight, employment and access exclusions would lift immediately, agencies would lose the legal authority on which their budgets and programs rest, manufacturers would lose guaranteed demand, and immunocompromised people would face a changed risk environment. Voluntary vaccination, testing, and isolation would continue, but the enforcement structure and its beneficiaries would reorganize.",
+    "founding_problem": "Infectious disease transmits from people who decline countermeasures to people who cannot be protected by their own immune response; without collective action on uptake, preventable death and disability fall on the most vulnerable.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Public health agencies and WHO attest that the problem remains live for ongoing pathogens. Independent evidence from outside the benefiting institutions attests that the marginal effect of coercion is smaller than claimed and that the externality is not one-directional: systematic reviews of mandate effects, transmission studies showing comparable infectiousness across immunity status, and courts that have struck mandates. No single attestation settles the status; that is why it is contested."
+  },
+  "gain_flow": "public_health_agencies",
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

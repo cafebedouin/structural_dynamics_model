@@ -1,0 +1,334 @@
+{
+  "header": {
+    "constraint_id": "acceptable_risk_energy__expected_value_dominant",
+    "version": "1.0",
+    "generated_date": "2026-08-04",
+    "status": "ACTIVE",
+    "story_uid": "134922d9-ce19-456f-91d3-20f1e6598248"
+  },
+  "base_properties": {
+    "extractiveness": 0.58,
+    "suppression": 0.69,
+    "theater_ratio": 0.3,
+    "accessibility_collapse": 0.42,
+    "resistance": 0.61,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Mortality-per-TWh Expected-Value Acceptable-Risk Standard",
+    "topic_domain": "risk_assessment/energy_policy/decision_theory",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "nuclear_power_operators",
+      "air_pollution_exposed_population",
+      "risk_assessment_community"
+    ],
+    "victims": [
+      "coal_generating_utilities",
+      "coal_mining_workforce",
+      "coal_dependent_communities",
+      "nuclear_host_communities"
+    ],
+    "vindicated_propositions": [
+      "mortality_per_twh_commensurability"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "energy_regulatory_bodies",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Adopt acceptable-risk thresholds and must defend them in rulemaking. They use mortality-per-TWh tables to compare reactor license renewals, coal emission limits, and renewable subsidy eligibility on one scale. Their exposure is procedural: a threshold that cannot survive a court challenge or a competing framing is withdrawn, so they need the metric to be simultaneously technically credible and publicly legible, and they cannot easily abandon it once it is embedded in code."
+    },
+    {
+      "name": "risk_assessment_community",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "analytical",
+      "time_horizon": "biographical",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Builds the dose-response models, accident-frequency estimates, and mortality conversion tables the comparison runs on. Professional standing, grant funding, and advisory access depend on the commensurability premise holding: if hazards across pathways were not comparable on one scale, the tables would be a technical exercise without a client. They can critique the numbers from inside without leaving the framework."
+    },
+    {
+      "name": "nuclear_power_operators",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Their worst outcomes are rare and enter the comparison at their probability-weighted value, which is small. The same tables that make coal look expensive make them look cheap, so they receive legitimacy and license-renewal advantage without having to argue that their tail is acceptable on its own terms. They remain bound by the same yardstick and cannot decline to be measured by it."
+    },
+    {
+      "name": "air_pollution_exposed_population",
+      "role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Lives downwind of combustion sources and carries chronic respiratory and cardiovascular harm. Under this comparison their mortality is counted at full weight, which is the strongest argument in the table for retiring coal. They do not sit at the table: the weighting is done on their behalf, and it would be done differently under a different aggregation rule."
+    },
+    {
+      "name": "coal_generating_utilities",
+      "role": "payer",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Bear the regulatory consequence of being the highest-mortality pathway on the table. Compliance costs, retirement schedules, and license to operate all track the published numbers. They contest the exposure estimates and can litigate, but they cannot exit the comparison: their plants are the reference case against which the other pathways are measured as safe."
+    },
+    {
+      "name": "coal_mining_workforce",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "regional",
+      "situation": "Their occupational deaths and injuries are one of the inputs that make their own industry score badly. Retirement of the plants removes both the hazard and the job, and the compensation is decided elsewhere. Their exposure and their livelihood point in opposite directions, and they have little say in which one the metric is used to address."
+    },
+    {
+      "name": "coal_dependent_communities",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "regional",
+      "situation": "Their tax base, employment, and local services are tied to the plants and mines the comparison marks for retirement. They also breathe the particulate matter the comparison counts, so the same number that justifies closure measures harm to them. They bear both sides and control neither."
+    },
+    {
+      "name": "nuclear_host_communities",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Accept an evacuated-radius hazard that the comparison prices at its probability. Their exposure is a low-probability, high-consequence event whose expected value is small, so under this rule their concern appears as a small number in a column. They receive employment and tax revenue from the plant and could not easily relocate the community that grew around it."
+    },
+    {
+      "name": "catastrophic_tail_advocates",
+      "role": "excluded",
+      "power": "analytical",
+      "time_horizon": "civilizational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Would argue that a low-probability, high-magnitude event is not adequately represented by its expectation, and that a comparison ranking pathways by mean mortality can prefer a pathway whose worst case is unbounded. They are not seated in the rulemaking: the metric's construction admits probabilities and magnitudes but not distributional shape, so their objection appears as a request to change the units rather than as a number within them."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Provides a single commensurable scale (mortality per terawatt-hour) so that regulators, grid planners, and insurers can compare heterogeneous energy hazards on one axis instead of case by case, which is otherwise impossible because chronic air pollution, mining accidents, and reactor accidents have entirely different signatures.",
+    "transfer_function": "Moves legitimacy and capital allocation away from high-mortality-per-TWh pathways (coal, and to a lesser degree oil and gas) toward low-mortality pathways (nuclear, wind, solar) by converting each pathway's harm into one comparable number; the same conversion transfers the burden of proof onto the suppressed pathway's workers and towns while discounting the tail borne by nuclear host communities.",
+    "absent_voices": "Catastrophic-tail advocates and nuclear host communities would object that expected-value aggregation prices a low-probability, high-magnitude accident at its expectation and thereby erases the disutility of distributional shape; they are excluded because the metric admits probabilities and magnitudes but not shape. Coal-dependent communities would object that the harm measured in them is also the justification for closing their employer, but they appear in the proceeding only as exposure statistics.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the mortality-per-TWh comparison vanished overnight, regulators would lose cross-pathway comparability: coal retirement justifications, reactor license renewals, insurance underwriting, and subsidy eligibility would all have to be re-argued on incommensurable grounds. Allocation would shift toward whichever pathway holds the strongest political seat rather than the lowest expected mortality, and the downwind population would lose its only quantified argument.",
+    "founding_problem": "Energy-safety decisions had no defensible way to compare wildly different hazard profiles across pathways (chronic air pollution, mining accidents, rare reactor accidents), so requirements and portfolio choices were driven by the salience of a hazard rather than its magnitude.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The risk-assessment community and the regulatory bodies attest the problem is still live, citing continued salience-driven allocation. Catastrophic-tail advocates and nuclear host communities attest the salience problem has merely been inverted: rare catastrophic hazards are now under-weighted rather than over-weighted. Independent decision-theory literature on expectation versus tail aversion corroborates that the dispute is structural rather than rhetorical; no party outside the beneficiary set attests that the current weighting is neutral."
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.36
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.41
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.46
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.58
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.23
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.25
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.44
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.51
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.57
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.62
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.66
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.69
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This constraint is the expected-value reading of the acceptable-risk kernel: a hazard is acceptable when the aggregate expected harm it produces, computed as mortality per terawatt-hour across every energy pathway, is minimized. It is the incumbent regulatory default and the only reading with an operational table behind it. Its coordination work is real: without a common scale, energy-safety decisions track the salience of a hazard (a reactor accident is memorable; particulate emissions are not) rather than its magnitude. Its extractive work is also real and is distributed asymmetrically: chronic fossil mortality is entered at full weight, which is the strongest argument in the table for retiring coal, while a reactor accident is entered at its probability-weighted value, which is the weakest argument in the table against nuclear. The same arithmetic that protects the downwind population suppresses the coal workforce and discounts the nuclear host community's worst case. The claimed type is tangled_rope because both functions are genuine and both are enforced; the metrics are authored independently of that claim.",
+    "key_agents": [
+      "energy_regulatory_bodies: agenda setter (institutional/constrained) - administers the acceptable-risk thresholds and cannot easily abandon the metric once codified",
+      "risk_assessment_community: agenda setter and beneficiary (analytical/analytical) - builds the mortality conversion tables and draws authority from their use",
+      "nuclear_power_operators: beneficiary (organized/constrained) - receives the legitimacy transfer produced by probability-discounting its worst outcomes",
+      "air_pollution_exposed_population: beneficiary (powerless/constrained) - has its chronic mortality weighted at full value without a seat at the table",
+      "coal_generating_utilities: payer (powerful/constrained) - bears the regulatory consequence of scoring worst on the table",
+      "coal_mining_workforce: payer (moderate/trapped) - occupational deaths are both the harm and the argument for ending the industry that employs them",
+      "coal_dependent_communities: payer (powerless/trapped) - bears the pollution and the closure, controls neither",
+      "nuclear_host_communities: payer (moderate/constrained) - bears a tail that the expectation renders small",
+      "catastrophic_tail_advocates: excluded (analytical/analytical) - would object that distributional shape is not a number in the column"
+    ],
+    "logic_rationale": "Extractiveness 0.58: a substantial share of what the constraint does is transfer rather than measurement - it moves legitimacy between pathways on the strength of a conversion table whose attribution conventions (occupational versus public exposure, chronic versus accident, discounting of latent mortality) are choices. Suppression 0.69: the fossil pathway is not merely ranked low, it is scheduled for retirement, and the schedule is enforced through emission limits, licensing, and subsidy eligibility, so the constraint requires active enforcement rather than eliciting compliance. Theater 0.30: the dose-response models and mortality tables do real work, but a portion of the activity maintains the appearance of one unified scale across quantities measured quite differently. Accessibility collapse 0.42: the sibling readings remain thinkable and are held by real parties - what collapses is their institutional traction, not their conceivability. Resistance 0.61: litigation from the fossil seats plus objection from host communities and tail advocates. All three temporal series are authored on one shared grid (0, 6, 12, 18, 24, 30) so that no metric is backfilled from its end state at an earlier time point. The claim (tangled_rope) and the metrics are independent authored facts; the engine computes per-seat types from the structural data.",
+    "perspectival_gap": "From the regulatory and analytical seat the comparison looks like coordination: a common scale that lets heterogeneous hazards be ranked, which nobody could do case by case. From the coal-community seats the same scale looks like an externally administered verdict - the number that measures harm to them is also the number that closes their employer, and neither side of that is under their control. From the nuclear-host seat it looks like a discount applied to a catastrophe they would actually experience rather than expect. From the downwind seat it looks like the first time their harm has been counted at all. The engine computes these divergent per-seat results from power and exit data; the authored claim does not adjudicate between them.",
+    "directionality_logic": "Beneficiaries are declared where the metric's operation lowers the cost the agent bears: nuclear operators (tail priced at its probability), the downwind population (chronic mortality counted at full weight), and the assessment community (whose tables become the decision surface). Victims are declared where the metric's operation raises the cost the agent bears: coal utilities and their workforce and towns (the pathway is suppressed) and nuclear host communities (their tail is discounted). Exit options modulate within each group: the mining workforce and coal-dependent towns are trapped, so they sit nearer the target end than the utilities, which can litigate and are mobile in capital terms even though they cannot exit the comparison. No directionality overrides are authored: the beneficiary/victim declarations plus exit options already produce the correct ordering, and an override keyed to a power atom would smear across agents with genuinely different positions.",
+    "mandatrophy_analysis": "Calling this a rope would accept the commensurability story and ignore that the suppression of one pathway is organized and enforced rather than incidental. Calling it a snare would ignore that the comparison solves a real problem nobody else solves: without it, hazard salience rather than hazard magnitude drives the portfolio, and the exposed downwind population has no quantified argument at all. The mandate is not atrophied - the founding problem (salience-driven risk regulation) is still live, which is why this is not a piton despite a theater ratio of 0.30 - but it is contested, because the same operator that fixes salience for chronic harm under-weights shape for catastrophic harm. The tangled_rope classification keeps both facts in view: a genuine coordination function and an asymmetric extraction running through the same structure.",
+    "kernel_context": "One reading of the contested kernel acceptable_risk_energy. This file instantiates expected_value_dominant: acceptable risk minimizes aggregate expected harm across all energy pathways using mortality-per-TWh metrics. Sibling readings are catastrophic_tail_dominant (acceptability prioritizes avoiding low-probability catastrophic outcomes even at higher expected aggregate harm) and option_value_preserving (acceptability maintains multiple pathways to preserve decision flexibility under deep uncertainty). All three agree on the referent - the standing energy-safety arrangement - and differ on the aggregation operator over the harm distribution: expectation, a catastrophic floor, or a diversification premium. This reading is generated as a clean single constraint; the contest is recorded in the omegas and in cs_structure, not folded into the metrics."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_committer_structure",
+      "question": "This constraint is one reading of the acceptable_risk_energy kernel. Where exactly do the sibling readings diverge structurally from this one, and what would change if a sibling were adopted?",
+      "resolution_mechanism": "Adjudicate the aggregation operator directly: present the same pathway-level harm distributions to all three readings and compare the resulting accept/reject decisions. The divergence is located in the mapping from a harm distribution to a scalar acceptability index - expectation here, a lexicographic catastrophic floor for tail-dominant, a diversification premium for option-preserving.",
+      "impact": "Under tail-dominant, nuclear_power_operators would lose most of their legitimacy transfer and nuclear_host_communities would move to the center of the victim set; under option-preserving, cost would be spread across all pathways as an insurance premium and fossil suppression would be attenuated rather than eliminated. The tangled_rope classification could read as snare under the tail-dominant reading's assessment of it.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer structure: this reading versus its siblings, and where the divergence sits."
+    },
+    {
+      "id": "mortality_estimate_robustness",
+      "question": "Are the mortality-per-TWh figures for each pathway robust to estimation method - cohort epidemiology versus atmospheric modeling, occupational versus public exposure, accident attribution, discounting of latent chronic exposure?",
+      "resolution_mechanism": "Multi-model comparison of pathway mortality estimates with pre-registered sensitivity analysis over attribution conventions, and replication of the pathway ranking under each convention.",
+      "impact": "If the ranking is not robust, the metric's apparent objectivity encodes the estimator's assumptions, and the suppression of the fossil pathway would rest on an artifact rather than on measured harm.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the pathway ranking survives estimation-method variation."
+    },
+    {
+      "id": "tail_discount_value_legitimacy",
+      "question": "Does probability-weighting a catastrophic accident correctly aggregate identical statistical lives, or does it erase a disutility that no expectation can capture - the difference between a diffuse chronic toll and a concentrated catastrophe?",
+      "resolution_mechanism": "Test whether tail aversion is a stable preference under reflection (structured elicitation, cross-domain consistency), and compare regulatory domains that already use catastrophic floors rather than pure expectation (dam safety, aviation certification).",
+      "impact": "If tail aversion is a genuine value rather than a cognitive error, this reading shifts from a coordinating analytic standard toward an extractive one with respect to nuclear host communities, and the tail-dominant sibling gains standing.",
+      "confidence": "low",
+      "type_class": "preference",
+      "description": "Whether the expectation operator aggregates or erases."
+    },
+    {
+      "id": "fossil_suppression_justification",
+      "question": "Is the high suppression of the fossil pathway an extraction from coal-dependent communities, or the correct internalization of a harm previously externalized onto the downwind population?",
+      "resolution_mechanism": "Full-cost accounting of both transfers: compare the transition support actually delivered to the coal workforce and dependent communities against the mortality reduction realized in exposed populations.",
+      "impact": "If internalization dominates, the fossil-side agents are payers of a correct cost rather than victims of an administrative verdict and the constraint moves toward rope; if extraction dominates, it moves toward snare.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether fossil suppression is internalization or extraction."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "information_standard"
+  },
+  "network": {
+    "affects_constraints": [
+      "acceptable_risk_energy__catastrophic_tail_dominant",
+      "acceptable_risk_energy__option_value_preserving"
+    ],
+    "dual_formulation_note": "Kernel family decomposition of the acceptable-risk concept. This reading is the incumbent default and is upstream of its siblings in the sense that the tail-dominant and option-preserving readings are defined against it: both must argue within or against the expectation operator this reading installs. The three stories share a referent (the standing energy-safety arrangement) and differ on the aggregation operator, which changes the victim set and the beneficiary set rather than the existence of harm."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "expertise",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "catastrophic_tail_dominant",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "option_value_preserving",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "aggregate_expected_harm_is_the_acceptability_criterion",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      },
+      {
+        "atom": "mortality_per_twh_is_a_sufficient_common_scale",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "gain_flow": "nuclear_power_operators",
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

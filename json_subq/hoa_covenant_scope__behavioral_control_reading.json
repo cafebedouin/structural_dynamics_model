@@ -1,0 +1,338 @@
+{
+  "header": {
+    "constraint_id": "hoa_covenant_scope__behavioral_control_reading",
+    "version": "1.0",
+    "generated_date": "2026-07-25",
+    "status": "ACTIVE",
+    "story_uid": "b60d1f69-c38b-4d5b-aab9-27db0ab431a4"
+  },
+  "base_properties": {
+    "extractiveness": 0.43,
+    "suppression": 0.62,
+    "theater_ratio": 0.35,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.42,
+    "claimed_type": "snare",
+    "human_readable": "HOA Covenant Behavioral-Conformity Enforcement",
+    "topic_domain": "property_law/collective_governance/urban_planning",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "conformist_majority",
+      "board_aligned_homeowners"
+    ],
+    "victims": [
+      "nonconformist_residents",
+      "marginal_aesthetic_residents"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "hoa_board",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "local",
+      "situation": "Interprets and enforces the recorded covenants: issues violation letters, runs the architectural review committee, levies fines and assessments, and can place liens. Its authority is delegated from the recorded declaration and sustained by homeowner elections. Board members are themselves owners inside the same regime, so they hold both administrative discretion over the rules and personal exposure to them."
+    },
+    {
+      "name": "board_aligned_homeowners",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "local",
+      "situation": "Residents who share the board's aesthetic preferences, vote for board slates, and serve on committees. They receive a uniform streetscape, predictable resale conditions, and informal discretion over variances and citation timing that non-aligned residents do not get. Compliance is cheap for them because the standard already matches their practice, and they can move without bearing the enforcement machinery."
+    },
+    {
+      "name": "conformist_majority",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "local",
+      "situation": "The numerical majority of owners who follow the appearance rules at low personal cost. They receive the amenity of a uniform environment and the value expectation the covenant promises, and they back enforcement at elections. They pay assessments but rarely pay fines; the burden of enforcement falls on their neighbors. They can sell and leave with the covenant's value premium intact."
+    },
+    {
+      "name": "nonconformist_residents",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Residents cited for visible departures from the covenant: unpainted fences, alternative landscaping, work vehicles, visible equipment, or lifestyle patterns the board deems inconsistent with the neighborhood. They receive violation letters, fines, and liens, and their appeals go to the same board that cited them. Exit means conforming, paying, or selling; selling is possible but costly and often requires curing the violation first."
+    },
+    {
+      "name": "marginal_aesthetic_residents",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Residents whose aesthetic practices are culturally marginal rather than plainly rule-breaking: vernacular landscaping, religious or ethnic displays, multigenerational use of yards, and nonstandard home-based practices. They are exposed to subjective review because no written standard explains why their practice is a violation while a neighboring practice is not. They bear the cost of proving their expression is reasonable within a standard they did not write."
+    },
+    {
+      "name": "prospective_homebuyers",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "People looking to buy in the region. They receive the covenant as a take-it-or-leave-it condition of purchase and are bound by rules whose enforcement style they cannot observe before closing. In many submarkets non-HOA housing is scarce, so their choice is between accepting the covenant and leaving the region. They have no vote in the association until after purchase."
+    },
+    {
+      "name": "civil_liberties_advocates",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Legal and advocacy organizations that contest the covenant's reach over yard signs, flags, religious displays, and lifestyle restrictions. They are not in the association's governance conversation; they act through litigation, state legislation, and public testimony. Their interventions can change the scope of enforcement without changing the covenant text."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Maintains shared expectations about exterior appearance, common-area upkeep, parking, and neighbor behavior so residents can predict what their surroundings will look like and can settle disputes without ad hoc confrontation. It also operates a pooled assessment mechanism for common areas.",
+    "transfer_function": "Moves aesthetic freedom, lifestyle latitude, and compliance labor from nonconformist and culturally marginal residents to the association, and moves the resulting amenity and value expectation to the conformist majority; fines and assessments move money from cited owners into the association budget administered by the board.",
+    "absent_voices": "Residents who want to display signs, flags, or nonstandard landscaping; renters who are bound by the rules but cannot vote; prospective buyers who must accept the covenant before they can observe its enforcement; and civil-liberties advocates who would challenge the reach of aesthetic and speech restrictions. They are absent because the covenant is accepted at closing, amendment requires a supermajority, and the board controls the hearing process.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the covenant and its enforcement vanished overnight, the board, committees, management contracts, and assessment machinery would lose their function; residents who bought for uniformity would face unpriced aesthetic change; and the value expectations tied to the covenant would be repriced. Shared maintenance would still need some coordination, but the specific conformity regime and its beneficiaries would reorganize.",
+    "founding_problem": "Subdivisions built by a single developer needed a mechanism to maintain common areas and preserve the residential character promised to buyers after the developer exited. The covenant was the instrument for binding successors to those expectations.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The board and conformist majority attest that maintenance and resale stability remain live concerns. Outside that beneficiary set, state legislators and civil-liberties advocates attest that enforcement scope has outgrown the founding problem, and cited residents attest that the covenant now regulates lifestyle and expression rather than shared infrastructure. Independent property-value research is mixed about how much of any premium comes from enforcement rather than location and market conditions."
+  },
+  "gain_flow": "conformist_majority",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.29
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 5,
+      "value": 0.32
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.35
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.4
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 25,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.43
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.16
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 5,
+      "value": 0.19
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.29
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 25,
+      "value": 0.32
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.35
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.44
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 5,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.51
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 15,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 25,
+      "value": 0.6
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.62
+    }
+  ],
+  "commentary": {
+    "narrative_context": "A homeowners association enforces a recorded covenant governing exterior appearance and resident behavior. The covenant's stated purpose is to preserve property values by keeping the neighborhood visually uniform and behaviorally quiet; in operation, board enforcement reaches paint colors, landscaping, visible equipment, yard signs, flags, lifestyle patterns, and neighbor disputes. This constraint story treats the covenant as a behavioral-control regime whose extraction falls on residents who are nonconforming or aesthetically marginal, while the conformist majority and board-aligned homeowners receive the amenity and value expectation the regime produces.",
+    "key_agents": [
+      "hoa_board: administrative and enforcement seat (institutional power, arbitrage exit)",
+      "conformist_majority: primary beneficiary (organized power, mobile exit)",
+      "board_aligned_homeowners: beneficiary faction (moderate power, mobile exit)",
+      "nonconformist_residents: primary target (powerless, constrained exit)",
+      "marginal_aesthetic_residents: target of subjective review (powerless, constrained exit)",
+      "prospective_homebuyers: excluded at purchase (moderate power, constrained exit)",
+      "civil_liberties_advocates: excluded external challenger (organized power, analytical exit)"
+    ],
+    "logic_rationale": "The claimed type is snare and the metrics are authored independently of that claim. Extractiveness 0.43 reflects moderate but real extraction through fines, compliance labor, restricted expression, and sale friction. Suppression 0.62 reflects the association's coercive instruments: fines, liens, foreclosure authority, and control of the hearing process. Theater ratio 0.35 reflects that maintenance functions are real but a growing share of enforcement activity is aesthetic review and selective citation. Accessibility collapse 0.45 reflects that alternatives remain: conform, appeal, sell, litigate, or seek legislative relief. Resistance 0.42 reflects pushback from cited owners, advocacy groups, and some legislatures. The measurement series runs on one shared grid [0, 5, 10, 15, 20, 25, 30] so every metric is authored at every time point; extraction and suppression rise as enforcement scope expands from architectural upkeep to behavior and speech.",
+    "perspectival_gap": "From the board and conformist-majority seat the covenant is a value-preserving coordination institution: rules are uniform, accepted at purchase, and democratically administered. From the cited-resident seat the same rules are an unappealable extraction: the standard is subjective, the hearing is controlled by the enforcer, and the cost of exit is a forced sale or a costly cure. The engine computes per-seat classifications from the structural data; this story does not adjudicate the gap.",
+    "directionality_logic": "Beneficiaries (conformist majority, board-aligned homeowners) receive the amenity and value expectation and face low compliance cost, so they sit near the beneficiary end. Victims (nonconformist residents, marginal aesthetic residents) bear fines, liens, compliance labor, and constrained exit, so they sit near the target end. The board administers the regime with discretionary power and is not on either list; its directionality is left to the engine's structural derivation.",
+    "mandatrophy_analysis": "The covenant's founding mandate was to maintain common areas and preserve the developer's promised residential character. The behavioral-control reading identifies a mandate that may have outlived its infrastructure function: enforcement now covers signs, flags, lifestyle, and subjective aesthetics, which are not common-area maintenance. Whether the mandate is dead or still live is contested and carried in the R5 fields; the story does not resolve it by metric tuning. Classification as snare rather than rope rests on asymmetric extraction under an actively enforced subjective standard, not on the mere existence of coordination.",
+    "kernel_context": "Kernel hoa_covenant_scope. This constraint instantiates the behavioral_control_reading: the covenant's authority is read as enforcing aesthetic uniformity and behavioral conformity as a property-value maximization strategy. Sibling readings, authored as separate constraints with their own metrics: coordination_reading (shared-infrastructure coordination and externality resolution) and extraction_reading (fine proliferation and board power consolidation). The readings differ on what covenant enforcement is for, which changes the beneficiary set, the extractiveness, and the classification."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_underdetermination",
+      "question": "Which reading of the covenant-scope kernel correctly describes the constraint: behavioral control, coordination, or extraction?",
+      "resolution_mechanism": "Comparative analysis of enforcement records, budget allocation, board behavior, and independent property-value studies across associations. The sibling readings are separate constraints with their own metrics, so resolution requires comparing their computed classifications rather than re-reading one story.",
+      "impact": "Adopting a sibling reading would change the beneficiary set, the victim set, the extractiveness, and the classification. This story authors the behavioral-control reading only.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Kernel-level underdetermination among the covenant's declared readings."
+    },
+    {
+      "id": "property_value_premium_evidence",
+      "question": "Does covenant enforcement actually produce the property-value premium that justifies its scope?",
+      "resolution_mechanism": "Hedonic pricing studies comparing HOA and non-HOA properties with controls for location, school quality, and housing stock; natural experiments from associations that dissolved or reduced enforcement.",
+      "impact": "If the premium is small or driven by selection rather than enforcement, the behavioral-control justification loses its instrumental warrant and the extraction is harder to distinguish from pure aesthetic preference. If the premium is large, part of the extraction is a priced benefit that buyers accept.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether enforcement delivers the value it claims to protect."
+    },
+    {
+      "id": "aesthetic_subjectivity_boundary",
+      "question": "Where does objective maintenance review end and subjective aesthetic judgment begin?",
+      "resolution_mechanism": "Blind coding of violation notices against written standards; comparison of citation rates for comparable conditions across residents; review of variance decisions.",
+      "impact": "If most citations track written, objective standards, the constraint is closer to coordination. If citations concentrate on culturally marginal practices and discretionary judgments, the suppression component is higher than the formal rule text suggests.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "The boundary between maintenance standards and aesthetic discretion."
+    },
+    {
+      "id": "expressive_speech_scope",
+      "question": "Are restrictions on yard signs, flags, and displays a legitimate covenant interest or an illegitimate suppression of expression?",
+      "resolution_mechanism": "Legal analysis under state and federal speech doctrines and HOA statutes; comparison of associations with narrow versus broad display rules.",
+      "impact": "If displays are outside legitimate covenant scope, the suppression metric is understated and the victim set should include all residents whose expression is chilled, not only those cited. If displays are legitimately regulable, part of the measured suppression is the price of a voluntary private agreement.",
+      "confidence": "medium",
+      "type_class": "preference",
+      "description": "Whether expressive displays fall within legitimate covenant scope."
+    },
+    {
+      "id": "majority_support_level",
+      "question": "Does a majority of owners actually support expansive enforcement, or does a minority use the board to impose its preferences?",
+      "resolution_mechanism": "Board election turnout and results, surveys of owner preferences, and analysis of who initiates citations.",
+      "impact": "If support is a vocal minority rather than a majority, the beneficiary structure shifts from conformist_majority to board_aligned_homeowners and the constraint looks more like factional capture than a majoritarian norm.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether enforcement reflects majority preference or a minority faction."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "identity_coordination"
+  },
+  "network": {
+    "affects_constraints": [
+      "hoa_covenant_scope__coordination_reading",
+      "hoa_covenant_scope__extraction_reading"
+    ],
+    "dual_formulation_note": "The hoa_covenant_scope kernel is decomposed into separate constraint stories per the epsilon-invariance principle: each reading carries its own extractiveness, beneficiary and victim structure, and classification. This story is the behavioral_control_reading."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reference_frame": "conformity_as_property_value_preservation",
+    "drift_state": {
+      "moment": "contemporary_expansive_enforcement",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "coordination_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "extraction_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "aesthetic_uniformity_preserves_property_value",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      },
+      {
+        "atom": "behavioral_conformity_is_a_covenant_interest",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

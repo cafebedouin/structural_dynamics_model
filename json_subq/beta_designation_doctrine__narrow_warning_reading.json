@@ -1,0 +1,332 @@
+{
+  "header": {
+    "constraint_id": "beta_designation_doctrine__narrow_warning_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "9422bf5d-cc27-41c7-b12c-14298b26bcb9"
+  },
+  "base_properties": {
+    "extractiveness": 0.52,
+    "suppression": 0.38,
+    "theater_ratio": 0.48,
+    "accessibility_collapse": 0.35,
+    "resistance": 0.4,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Beta Designation as Time-Bounded Testing Disclosure with Preserved Base Liability",
+    "topic_domain": "technology_law/software_liability/consumer_protection",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "software_vendors",
+      "platform_beta_channel_operators"
+    ],
+    "victims": [
+      "beta_end_users",
+      "independent_developers",
+      "early_access_purchasers"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "software_vendors",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Apply the beta label to releases, draft the license terms that accompany it, and decide when a testing phase ends (often when a business goal is met rather than when an exit criterion is satisfied). They receive field telemetry, bug reports, and reduced exposure to defect claims while the label holds. Under this reading the shield is conditional: they must be able to show real testing, and they cannot disclaim the base liability that survives the label."
+    },
+    {
+      "name": "platform_beta_channel_operators",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Run the beta tracks through which most testing is distributed (mobile test channels, storefront early-access programs), set admission terms developers must accept, collect a platform share on any paid beta, and receive testing telemetry at no cost. Intermediary liability rules and channel terms buffer them from product-defect claims. They can rewrite channel rules at will; developers and users cannot."
+    },
+    {
+      "name": "beta_end_users",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Install beta builds, often to reach a feature available nowhere else or because an employer, school, or family account sits on the beta track. They lose data, hit crashes, and file the bug reports that make the testing phase 'genuine'. Personal-injury claims survive the label, but the harms they actually suffer are mostly data loss and wasted time, which the license terms disclaim. Declining usually means losing access, not merely losing stability."
+    },
+    {
+      "name": "independent_developers",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Ship through the same channels without the legal staff of a large vendor. They must document a genuine testing phase to keep their own shield, pay channel fees on paid betas, and absorb the support burden of users recruited by the platform's discovery surface. Leaving the channel means losing distribution entirely."
+    },
+    {
+      "name": "early_access_purchasers",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Pay for software advertised as unfinished, expecting the consumer protections that attach to a purchase, and receive roadmap influence and early features in return. They carry the product's defect risk while also funding its development, and they can usually stop buying. Their organized complaints and refund demands are the main pressure that keeps a paid beta from running forever."
+    },
+    {
+      "name": "non_user_third_parties",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "regional",
+      "situation": "Share data, devices, or infrastructure with beta software they never installed and received no notice of: a partner's synced calendar, a client's corrupted file format, a household device on an automatic update channel. They have no contractual relationship with the vendor and no seat in the beta conversation; their only avenue is a post-hoc liability claim, which the label is used to complicate. They would object that the tester's consent is not their consent."
+    },
+    {
+      "name": "courts_and_regulators",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Adjudicate warranty and consumer-protection disputes in which 'beta' is offered as a defense, review the terms platforms and vendors impose, and decide case by case what counts as genuine testing and which liabilities survive. They depend on records the vendor produces, see only the disputes that are litigated, and can impose remedies that would change channel terms across a jurisdiction."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Provides a shared vocabulary for software maturity and a voluntary channel for real-world testing: users calibrate expectations and opt in, vendors stage rollouts and collect defect data, and courts get a recognizable signal to interpret when a defect claim arrives.",
+    "transfer_function": "Moves defect risk, testing labor, and bug-report data from vendors and channel operators to beta users, early-access buyers, and small developers; moves a liability discount, a maturity signal, and telemetry in the other direction; and takes a channel fee on paid beta transactions to platform operators.",
+    "absent_voices": "People harmed by beta software they never installed have no seat: they would object that the tester's informed consent does not bind them. Users in mandatory-update or platform-locked environments also cannot decline the beta track, so their 'consent' is not audible as refusal. Both are excluded seats; neither the vendor nor the platform represents them.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the beta designation vanished overnight, testing would not stop but would be relabeled (early access, preview, insider build, developer channel), and the liability allocation now argued through the label would migrate into warranty terms, fitness-for-purpose claims, and ordinary negligence. Vendors would lose a cheap maturity signal, users a warning, and courts a recognizable status. Channel operators would reorganize their track names and terms, and excluded third parties would gain a slightly clearer path to ordinary liability.",
+    "founding_problem": "Software is defective when it ships and cannot be fully validated before release; early release needs a way to be honest about maturity while obtaining real-world testing and feedback, without either pretending the software is finished or letting the vendor escape responsibility altogether.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Vendors attest the problem is live, citing staged rollouts, crash telemetry, and developer-preview programs where testing is real. Outside the benefiting set, consumer-protection regulators, HCI researchers who study beta programs, and plaintiffs' counsel attest that much consumer-facing beta is marketing plus a liability device: releases run for years without exit criteria and users rarely see the defect data. Courts have split, treating the label as relevant context in some disputes and as ordinary marketing in others. No single authority resolves it, which is why the status is contested rather than live or dead."
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.36
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.47
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.52
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.31
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.44
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.2
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.25
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.29
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.33
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.36
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.38
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "This constraint is the narrow_warning_reading of the kernel beta_designation_doctrine; where is the disagreement with sibling readings structurally located?",
+      "resolution_mechanism": "Compare the readings' structural elements: the duration condition (bounded vs indefinite), the liability element (base liability preserved vs comprehensive waiver vs categorical unavailability), and the scope element (all software contexts vs critical-systems carve-out). Identify which element each pair differs on.",
+      "impact": "If the disagreement sits at the duration condition, the narrow reading is a boundary dispute inside one testing framework; if it sits at the liability element, the readings are different constraints with different victim sets and different epsilon, and family decomposition rather than a single averaged story is the correct representation.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Where the contested kernel's readings structurally diverge from this one."
+    },
+    {
+      "id": "genuine_testing_measurability",
+      "question": "What operational test distinguishes a genuine testing phase from a marketing label that persists indefinitely?",
+      "resolution_mechanism": "Pre-registered exit criteria, defect-discovery rate per unit time, rollback frequency, telemetry review cadence, and whether fixes reach the beta cohort before general release. An external audit of a sample of beta programs could measure these.",
+      "impact": "If no test is administrable, the narrow reading collapses into the expansive one in practice: the duration condition becomes unenforceable, the shield is indefinite by default, and effective extractiveness rises substantially.",
+      "confidence": "high",
+      "type_class": "empirical",
+      "description": "Whether 'genuine testing phase' can be operationalized and audited."
+    },
+    {
+      "id": "consent_vs_adhesive_risk_transfer",
+      "question": "Does a beta disclosure convert risk-bearing into informed consent, given that users cannot evaluate defect probability from the label?",
+      "resolution_mechanism": "Compare comprehension studies of beta notices against actual defect rates, and examine whether opt-in is meaningful where the feature is beta-only. Survey data on why users join beta tracks.",
+      "impact": "If the label does not produce comprehension, the 'informed' half of the warning reading does less work than it appears, and the user seat's directionality moves toward the full-target end even under the narrow reading.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether disclosure is consent or adhesive risk transfer."
+    },
+    {
+      "id": "base_liability_boundary",
+      "question": "Where does 'base product liability' end and disclaimable economic loss begin for beta software harms (data loss, device corruption, downstream business loss)?",
+      "resolution_mechanism": "Map the actual distribution of beta-related harms in warranty and consumer-protection adjudication against the liability categories that survive disclaimers in each jurisdiction.",
+      "impact": "If most real beta harms fall on the disclaimable side, the narrow reading's promise of preserved liability protects a small share of the experienced cost, and the arrangement's effective extraction is higher than the reading's self-description implies.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "The boundary between non-waivable base liability and disclaimable economic loss."
+    },
+    {
+      "id": "kernel_referent_ambiguity",
+      "question": "Is the kernel beta_designation_doctrine best framed as the contractual text of beta terms, the industry practice of beta programs, or the judicial doctrine interpreting both?",
+      "resolution_mechanism": "Check which framing the structural data (kernel_codification, authority_grounding) actually describes, and whether a different framing would change the commitment-system classification.",
+      "impact": "Under a contract-text framing the kernel is fixed_text with lineage authority; under the practice framing used here it is distributed with practice authority. The relative force of the readings changes with the framing: a text framing tends to favor the expansive reading, a practice framing tends to favor the narrow reading.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Framing under-determination for the kernel's referent."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The beta designation is a legal-informational convention: software released under a beta label is presented as pre-release, under active testing, and not yet fit for production, and the label is used in license terms, storefronts, and courtrooms. This story instantiates the narrow warning reading of that kernel: the designation is a time-bounded testing disclosure, the base product liability that attaches to a defective product survives the label, and the shield lasts only as long as the testing phase is genuine. The arrangement described is the standing beta practice the reading is about, assessed from the reading's own seat. Structurally it is a real coordination mechanism (a shared maturity vocabulary, an opt-in channel for field testing, a recognizable signal for courts) that simultaneously transfers defect risk and testing labor from vendors and channel operators to users and small developers. The reading does not deny the coordination function; it denies that the label can be a comprehensive or indefinite shield, and it holds the disclosure to a standard of real testing with a real end.",
+    "key_agents": [
+      "software_vendors: agenda setter and primary beneficiary (powerful/mobile) - apply the beta label, draft the terms, decide when testing ends, capture the liability discount and field telemetry",
+      "platform_beta_channel_operators: institutional beneficiary (institutional/arbitrage) - run the beta distribution channels, set admission terms, take platform fees, receive testing data",
+      "beta_end_users: primary target (powerless/constrained) - install beta builds, absorb defects and data loss, supply bug reports, face economic-loss disclaimers",
+      "independent_developers: secondary target (moderate/constrained) - depend on platform channels and carry documentation burdens without legal resources",
+      "early_access_purchasers: paying target (organized/mobile) - buy unfinished software with consumer expectations and fund its development",
+      "non_user_third_parties: excluded seat (powerless/trapped) - harmed without notice or privity",
+      "courts_and_regulators: analytical observer (institutional/analytical) - adjudicate what counts as genuine testing and which liability survives"
+    ],
+    "logic_rationale": "The interval (0-30) models roughly three decades of commercial beta practice, 1995-2025. Base extractiveness ends at 0.52: the transfer of defect risk and testing labor is real, but this reading's preservation of base liability bounds it well below the pure-extraction range. Suppression is 0.38: clickwrap terms, arbitration clauses, and platform lock-in narrow exit without eliminating it, and stable releases usually remain available, which is why accessibility collapse is only 0.35. Theater is 0.48 and rises fastest of the three series, because a growing share of beta-labeled consumer releases have no exit criteria and no defect-discovery function - the label performs maturity while delivering marketing and legal cover. Resistance at 0.40 reflects consumer-advocacy, regulatory, and class-action pressure against indefinite beta shields. The three series share one time grid so every metric is authored at every examined time point; the final values are the base_properties values.",
+    "directionality_logic": "Declared beneficiaries are the seats that collect from the arrangement: software vendors (liability discount, telemetry, testing labor) and platform channel operators (channel fees, data). Declared victims are the seats that bear its costs: beta end users (defect risk, data loss, unpaid testing labor), independent developers (documentation burden, channel fees, support load), and early-access purchasers (defect risk while funding development). Exit modulates the derived directionality: end users and independent developers have constrained exit and sit nearest the full-target end; early-access purchasers can decline to buy, which pulls them toward the middle. The vendor seat would derive as nearly a pure beneficiary, so it carries an override (power atom powerful, d = 0.20) reflecting that this reading imposes genuine compliance costs on vendors - they must show a real testing phase and cannot disclaim base liability. The platform seat needs no override: arbitrage-grade exit and an intermediary position already produce a near-zero d. The receipt surface names software_vendors as gain_flow, since the liability discount and testing labor accrue to the vendor that applies the label, while platform operators capture a separate channel rent.",
+    "perspectival_gap": "The same doctrine looks different from each seat. From the vendor's seat beta is a voluntary testing convention with informed participants and a bounded shield; from the platform seat it is a distribution feature with neutral-looking track names; from the user seat it is the only route to a feature, carrying data loss and an arbitration clause; from the small developer's seat it is a compliance burden plus a channel fee; from the excluded third party's seat it is a warning addressed to someone else entirely. The engine computes these differences from power and exit data rather than from authored classification: constrained payer seats land near the target end, mobile beneficiary seats near the beneficiary end, and early-access purchasers land closer to symmetric than other payers because they can walk away from a purchase.",
+    "mandatrophy_analysis": "The mandate behind the beta designation is a testing disclosure: the label exists to be honest about maturity while testing happens and to expire when it stops. Under the narrow reading whether the mandate is alive is a per-program factual question, not a global one, and the evidence is genuinely split: security and platform developer previews have real exit criteria and defect flows, while consumer-facing betas routinely run for years and end on a marketing decision. The tangled_rope classification keeps both halves visible. A default to snare would mislabel the real coordination function (shared maturity vocabulary, opt-in testing, telemetry) as pure extraction; a default to rope would hide the asymmetric transfer of defect risk and the enforcement machinery required to keep the expiry real. The R5 check is the diagnostic: founding_problem_status is contested and the disappearance verdict is world_rearranges, so no capture or zombie flag is raised. Fixing cost is authored prohibitive for the dispersed payers - terms are adhesive, disputes are typically arbitrated, and the seat capturing the gains has the legal resources to litigate each boundary - even though a single jurisdiction's statutory clarification would be administratively cheap; the effective cost of dislodging the arrangement system-wide is what the field records.",
+    "kernel_context": "This constraint is one reading of the contested kernel beta_designation_doctrine: it instantiates the narrow_warning_reading, which holds that a beta designation is a time-bounded testing disclosure, that base product liability is preserved, and that the duration must correspond to a genuine testing phase. Sibling readings of the same kernel: expansive_shield_reading (comprehensive liability waiver, indefinite duration permissible, all software contexts) and severity_carve_out_reading (categorically unavailable for life-safety, financial, or other critical systems). The disagreement is located on three structural elements - the duration condition, the liability element, and the scope element. This reading differs from the first sibling on duration and liability, and from the second on scope."
+  },
+  "boltzmann": {
+    "coordination_type": "information_standard"
+  },
+  "network": {
+    "affects_constraints": [
+      "beta_designation_doctrine__expansive_shield_reading",
+      "beta_designation_doctrine__severity_carve_out_reading"
+    ],
+    "dual_formulation_note": "Kernel-family decomposition: the same beta-designation commitment emits structurally distinct constraints under different readings. This file is the narrow warning reading; the edges point to the other readings of the same kernel. Each member carries its own epsilon, beneficiary/victim set, and classification; nothing is averaged across the family."
+  },
+  "directionality_overrides": [
+    {
+      "power_atom": "powerful",
+      "d_value": 0.2
+    }
+  ],
+  "cs_structure": {
+    "kernel_codification": "distributed",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "time_bounded_testing_disclosure_with_preserved_liability",
+    "drift_state": {
+      "moment": "platformized_perpetual_beta_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "expansive_shield_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "severity_carve_out_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "base_liability_survives_beta_label",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "shield_lapses_with_genuine_testing_phase",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "gain_flow": "software_vendors",
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "header": {
+    "constraint_id": "competence_exercise_validity__real_catastrophe_only",
+    "version": "1.0",
+    "generated_date": "2026-06-20",
+    "status": "ACTIVE",
+    "story_uid": "4f96f762-521d-4805-b9f6-7cf5de05ef06"
+  },
+  "base_properties": {
+    "extractiveness": 0.55,
+    "suppression": 0.42,
+    "theater_ratio": 0.35,
+    "accessibility_collapse": 0.3,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Real-Event-Only Competence Validation Standard",
+    "topic_domain": "safety_engineering/organizational_learning",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "hazard_site_licensees"
+    ],
+    "victims": [
+      "exposed_communities",
+      "control_room_crews"
+    ],
+    "vindicated_propositions": [
+      "model_reality_gap_irreducibility"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "hazard_site_licensees",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Operates the hazardous facility and files the safety case. Decides what evidence of competence goes in: operating history, incident response, drill attendance. Under a standard where only real events count, its adequacy claim cannot be tested in the good years and its training budget is discretionary spending rather than a proof obligation. It keeps the saved cost while nothing happens and bears the event if one comes, with the downside bounded by insurance limits, corporate form, and the penalty schedule."
+    },
+    {
+      "name": "licensing_authorities",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Reviews the safety case and decides whether the evidence is acceptable. It has no validated method for judging whether a simulator demonstrates competence, so it falls back on operating history and incident records. It administers the criteria that keep simulation out of the validation column, and its own legitimacy depends on never having approved an inadequate program before an event."
+    },
+    {
+      "name": "control_room_crews",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "identity_locked",
+      "spatial_scope": "local",
+      "situation": "The people whose competence is at issue. They rehearse in simulators that omit the plant's drifted configuration, the absent shift supervisor, the smell and the noise; they say so and are told nothing short of the real thing counts. They are first on scene and first to be killed. Their professional identity is bound up with being capable, so conceding that the drills do not exercise them is costly, and leaving means losing the identity and the pension."
+    },
+    {
+      "name": "exposed_communities",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Live within the exclusion radius. Do not sit where acceptance criteria are written. Their exposure settles the adequacy question: if the competence was there, they are fine; if not, they find out first. Relocation is economically and culturally out of reach, so they stay and wait."
+    },
+    {
+      "name": "simulation_training_providers",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Build high-fidelity simulators, scenario libraries, and instructor programs. Under this standard their product is inadmissible as evidence by definition, so their market is familiarization budgets. They would argue that fidelity can be audited and omitted variables can be named and addressed; they are not in the room where the criteria are written."
+    },
+    {
+      "name": "insurance_underwriters",
+      "role": "observer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Price the residual risk. They want evidence that correlates with loss; where competence cannot be validated they price on loss history, a sparse and lagging signal. They neither run the site nor stand in the radius, but they allocate the cost."
+    },
+    {
+      "name": "accident_investigators",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Reconstruct after the event what had never been exercised. They see training records beside the failure modes that were actually encountered, and their reports are the only systematic evidence about whether the event exercised competence or merely selected survivors. They have no authority over the standard."
+    },
+    {
+      "name": "dissenting_instructors",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Run the drills and report that the scenarios omit the failure modes that matter. They are answered with the doctrine: nothing short of the real thing exercises competence, so the drill's inadequacy is not a defect to fix. Pushing it further risks their job; they have no standing in the acceptance process."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Aligns operators, regulators, insurers, and courts on when competence may be presumed. By tying validation to events rather than to models, it supplies a standard that no simulator's own assumptions can game, and it keeps the epistemic burden of proof conservative.",
+    "transfer_function": "Moves the cost of proving competence off the organizations that operate hazards and onto the people exposed to them: adequacy is presumed until an event, the event's cost is paid by whoever is present, the avoided validation spend stays with the licensee, and the adjudication cost stays with the regulator.",
+    "absent_voices": "The exposed communities are represented only through the regulator; the crews who know the drills miss the real failure modes have no standing in the acceptance process; the simulation engineers who could name the omitted variables are excluded from the criteria. They would object that the test is being run on people who did not consent to it and cannot leave it.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the doctrine vanished overnight, acceptance criteria would have to be rewritten, drill and simulation budgets would expand and be audited, scenario providers would gain an evidentiary market, insurers would reprice, and licensees would have to demonstrate competence rather than record it. The safety-case economy is organized around it.",
+    "founding_problem": "Industrial catastrophes repeatedly falsified paper safety cases: models and drills certified systems that then failed in ways nobody had modeled, through unexpected interactions, human factors under stress, and configuration drift. The doctrine was the conservative response: trust only the event.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Accident investigation boards, outside the beneficiary set, repeatedly document that simulated training did not cover the failure modes actually encountered, which attests the problem is live. The same investigations show the event did not exercise the competence of the dead, and post-event recurrence shows weak learning, which attests the doctrine's solution is dead or misspecified. Simulator-transfer researchers corroborate the contested middle. No corroboration of the strong status comes from anyone who bears the event."
+  },
+  "gain_flow": "hazard_site_licensees",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 5,
+      "value": 0.45
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 25,
+      "value": 0.54
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 5,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.29
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.32
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 25,
+      "value": 0.34
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.35
+    }
+  ],
+  "commentary": {
+    "narrative_context": "A competence-validation standard widespread in safety-critical industry: because a simulator is a model and models omit what actually kills, only a real event counts as true exercise of competence, and in the absence of an event adequacy is presumed. The constraint's referent is the standing arrangement for validating operational competence. This file is one reading of the competence_exercise_validity kernel (siblings: simulation_as_proxy, continuous_refresh_hybrid), linked through network.affects_constraints. The readings share the referent but not the assessment: this one holds the gap is irreducible and therefore that the safety record is a survival record, while the siblings hold that simulation exercises enough to be evidentiary. Their epsilon values differ for that reason, not because they describe different arrangements. Structurally the arrangement is mixed: it performs real epistemic coordination, since it is the only standard a simulator's own assumptions cannot game, and it transfers the cost of the unexercised remainder onto parties who did not choose the test. The claimed type is authored independently of the metric profile; the engine computes the seat classifications.",
+    "key_agents": [
+      "hazard_site_licensees: agenda setter and beneficiary (institutional/constrained) - files the adequacy claim, keeps the avoided validation cost, bears the event with bounded downside",
+      "control_room_crews: primary target (moderate/identity_locked) - the competence at issue, first on scene, first to die",
+      "exposed_communities: primary target (powerless/trapped) - the question is settled against them",
+      "licensing_authorities: agenda setter (institutional/constrained) - administers the criteria that keep simulation out of the validation column",
+      "simulation_training_providers: excluded (organized/constrained) - would supply admissible evidence if the criteria admitted it",
+      "dissenting_instructors: excluded (powerless/constrained) - report the drill gap and are answered with the doctrine",
+      "insurance_underwriters: observer (organized/mobile) - allocate the residual cost",
+      "accident_investigators: analytical observer - the only systematic post-event evidence"
+    ],
+    "logic_rationale": "The claim and the metrics are independent authored facts. Extractiveness 0.55, rising across the interval from 0.42: the arrangement's cost is not the drills it runs but the remainder it leaves unexercised, and that remainder is closed by events whose cost falls on people who did not choose the test while the avoided validation spend stays with the licensee. Suppression 0.42: nothing is criminalized, but simulation-based evidence is inadmissible in the safety case, dissenters have no standing, and a crew member who concedes the drills are inadequate damages their own professional standing. Theater ratio 0.35: the drill program is real work, but a growing share is documentation and checkbox exercise that would not change any outcome, and the doctrine itself is maintained more by rhetorical force than by active testing. Accessibility collapse 0.30: the alternative readings are widely practiced and technically available, so understanding the constraint does not close them off. Resistance 0.55: simulator providers, crews, transfer researchers, and parts of the regulator push back. Both tracked metrics are sampled on one shared grid (t = 0, 5, 10, 15, 20, 25, 30) so no metric is absent where another is present.",
+    "perspectival_gap": "Seat divergence is structural, not attitudinal. From the licensee seat (institutional power, constrained exit, national scope) the standard is prudent humility: it refuses to certify adequacy from a model and keeps the burden of proof conservative; the licensee is a declared beneficiary, so the engine derives a low directionality and a subsidized effective extraction. From the crew seat (moderate power, identity-locked exit, local scope) the same standard is a refusal to look at what they already know is missing; the identity lock pushes them toward full-target directionality, so their effective extraction is amplified. From the community seat (powerless, trapped, local) it is a deferred sentence with no voice in the criteria. From the regulator seat (institutional, constrained) it is the only defensible posture toward an unanswerable adjudication. Same constraint, four computed positions.",
+    "directionality_logic": "The beneficiary declaration places hazard_site_licensees near d = 0: the arrangement relieves them of a validation obligation and leaves them the residual cost saving; their constrained exit keeps them from the extreme beneficiary end. Victims exposed_communities and control_room_crews are declared targets: the community is trapped and powerless, near d = 1, and the crew's identity lock pushes it toward the full-target end despite moderate power. Simulation providers are excluded rather than coordinated or targeted, so no directionality is derived for them; underwriters and investigators are analytical seats. No override is declared, because the beneficiary/victim declarations plus exit modulation already express the positions, and an override on the institutional atom would blur the licensee and the regulator together.",
+    "mandatrophy_analysis": "Reading the arrangement as pure coordination would miss that the unexercised remainder is not paid by the parties who decide the standard. Reading it as pure extraction would miss that the model-reality gap is real and that the standard coordinates a genuine epistemic problem no model-based standard can solve. Tangled rope holds both: the same fact, that only an event exercises the unmodeled, both protects the public in principle and shifts the cost of finding out onto them. On the R5 mismatch read, the founding problem is contested and the disappearance verdict is world_rearranges, so the zombie flag does not fire; the arrangement is load-bearing even where its mandate is disputed. A dead status against world_rearranges would be the capture signal.",
+    "kernel_context": "One reading of the competence_exercise_validity kernel: real_catastrophe_only. Siblings: simulation_as_proxy (drills are valid proxy-catastrophe that keeps competence occupied) and continuous_refresh_hybrid (simulation necessary but not sufficient; retention needs continuous cycles). This reading's distinct premise: exercising competence requires demands a model cannot present - unmodeled interaction, real stakes, irreversible consequence. The disagreement is located in what exercise means: stimulus fidelity versus demand structure. Recorded as the omega kernel_reading_location."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where is the disagreement between this kernel's readings actually located: in the fidelity of the stimulus (real versus simulated) or in the demand structure of the exercise (novelty, stakes, ambiguity, social coordination)?",
+      "resolution_mechanism": "Compare transfer outcomes from high-fidelity simulation against outcomes from real events over the same competence set, and code incident reports for which demand dimensions the real event exercised that the drill did not.",
+      "impact": "If demand structure is the operative variable, this reading's premise collapses into a simulation-design problem and continuous_refresh_hybrid gains; if fidelity is irreducible, real_catastrophe_only stands.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Locates the kernel disagreement for the real_catastrophe_only reading."
+    },
+    {
+      "id": "catastrophe_as_teacher",
+      "question": "Does catastrophe actually exercise competence in the survivors, or does it mainly select and destroy the people who had it?",
+      "resolution_mechanism": "Longitudinal analysis of post-event organizational performance: whether safety indicators improve after an event or regress to the prior trend once the event cohort leaves.",
+      "impact": "If catastrophe mostly destroys rather than exercises, the reading's validation claim is empty and the arrangement reduces to cost transfer onto the exposed.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the real event teaches or only selects."
+    },
+    {
+      "id": "simulation_fidelity_frontier",
+      "question": "How much of the relevant competence can current simulation exercise, and is the frontier moving?",
+      "resolution_mechanism": "Transfer-of-training studies and incident comparison on specific competence classes: diagnosis under ambiguity, team coordination under surprise, procedural recall.",
+      "impact": "If simulation covers most competences the strong reading is over-broad; if it covers only peripheral ones the reading is approximately right.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "The size of the simulation gap."
+    },
+    {
+      "id": "naturalness_of_the_model_gap",
+      "question": "Is the model-reality gap a structural feature of the world or a current engineering limitation?",
+      "resolution_mechanism": "Conceptual: whether any model can, by construction, represent the unmodeled interaction that produces novel failure.",
+      "impact": "Structural means the constraint has natural-law content and the extraction lives only in its institutional use; an engineering limitation means it is a scaffold for underinvestment.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Natural limit versus engineering limit for the unmodeled remainder."
+    },
+    {
+      "id": "cost_bearer_asymmetry",
+      "question": "Does the value of untestable adequacy accrue to the licensee while the event cost falls on the exposed, and is that asymmetry actually bounded by insurance, corporate form, and penalties?",
+      "resolution_mechanism": "Compare insurance limits, corporate structure, and penalty schedules against the tail cost of a major event.",
+      "impact": "If bounded, the arrangement is a net expected-value transfer to licensees and the mixed reading is confirmed; if unbounded, the licensee shares the risk and the beneficiary declaration weakens.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the cost asymmetry is real or absorbed by the licensee."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "competence_exercise_validity__simulation_as_proxy",
+      "competence_exercise_validity__continuous_refresh_hybrid"
+    ],
+    "dual_formulation_note": "Kernel decomposition: all three stories share one referent (how safety-critical competence is validated) and one kernel (competence_exercise_validity), but assess it differently. This reading assigns the higher epsilon because it treats the unexercised remainder as a cost paid by the exposed; simulation_as_proxy assigns a different epsilon because it treats drills as genuine exercise, leaving only the residual gap as cost; continuous_refresh_hybrid sits between, treating drills as real but insufficient without continuous cycles. The readings are linked, not merged: each is epsilon-invariant on its own."
+  },
+  "cs_structure": {
+    "kernel_codification": "distributed",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "unmediated_operational_experience_as_standard",
+    "drift_state": {
+      "moment": "contemporary_safety_case_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "simulation_as_proxy",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "continuous_refresh_hybrid",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "simulation_cannot_exercise_unmodeled_demands",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "survival_record_is_not_competence_evidence",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

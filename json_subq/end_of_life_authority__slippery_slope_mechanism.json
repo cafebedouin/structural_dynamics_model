@@ -1,0 +1,340 @@
+{
+  "header": {
+    "constraint_id": "end_of_life_authority__slippery_slope_mechanism",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "d1107507-6098-4b99-8828-02d3c2535d45"
+  },
+  "base_properties": {
+    "extractiveness": 0.66,
+    "suppression": 0.52,
+    "theater_ratio": 0.42,
+    "accessibility_collapse": 0.55,
+    "resistance": 0.6,
+    "claimed_type": "tangled_rope",
+    "human_readable": "End-of-Life Authority: Autonomy-Based Eligibility Expansion (Slippery-Slope Reading)",
+    "topic_domain": "medical_ethics/bioethics/end_of_life_policy",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "competent_terminal_patients",
+      "healthcare_institutions"
+    ],
+    "victims": [
+      "incompetent_patients",
+      "non_terminal_chronic_suffering_patients",
+      "socially_isolated_terminally_ill"
+    ]
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 5,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.47
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.54
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.59
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 25,
+      "value": 0.63
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.66
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 5,
+      "value": 0.17
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.23
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.29
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.34
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 25,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 5,
+      "value": 0.35
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 15,
+      "value": 0.44
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.47
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 25,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.52
+    }
+  ],
+  "omegas": [
+    {
+      "id": "slippery_slope_drift_attribution",
+      "question": "Is the eligibility expansion documented as interpretation drift under unchanged statutory criteria, or as explicit legislative amendment?",
+      "resolution_mechanism": "Compare statutory histories against accepted-case characteristics over time (Dutch and Belgian annual reports, Canadian MAID monitoring data, Oregon and Washington public reports): which criteria changed in law, and which changed only in how assessors applied the same text?",
+      "impact": "If drift occurs under unchanged text, this reading's mechanism claim is supported and extractiveness rises; if expansion is fully legislated and reversible, the autonomy reading's account gains support and this reading's extractiveness falls toward the bounded-framework value.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether expansion is interpretation drift or legislated extension."
+    },
+    {
+      "id": "sibling_reading_structural_delta",
+      "question": "What would the sibling readings of the end_of_life_authority kernel change structurally?",
+      "resolution_mechanism": "Author autonomy_reading and sanctity_reading as separate constraint stories with their own extractiveness, beneficiary/victim sets, and stakeholders, then compare the per-seat classifications.",
+      "impact": "The autonomy reading treats the same arrangement as bounded voluntary self-determination, shrinking the victim set to near-empty and lowering extractiveness; the sanctity reading treats every patient as a victim regardless of consent and raises suppression. This reading sits between them: it accepts the autonomy premise for the original population but denies that its criteria bound themselves.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Structural differences among the kernel's readings."
+    },
+    {
+      "id": "suppression_mechanism_structural_or_internalized",
+      "question": "Is the pressure on patients who request hastened death structural (care costs, family burden, scarcity of support) or internalized (the patient's own sense of being a burden)?",
+      "resolution_mechanism": "Post-decision interviews, family financial data, and palliative-care access data compared between patients who requested hastened death and those who did not.",
+      "impact": "If internalized, effective suppression is higher than the structural measure suggests: consent is constructed under scarcity rather than secured, and the victim set extends to patients who appear to choose.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Structural versus internalized pressure behind requests."
+    },
+    {
+      "id": "reported_case_undercount",
+      "question": "How many hastened deaths occur outside the reporting system?",
+      "resolution_mechanism": "Death-certificate studies and confidential surveys of physicians (the Dutch non-notification estimates and their Belgian replications).",
+      "impact": "Under-notification means the observed expansion understates the actual one and the measured theater ratio overstates the safeguard's function.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Reporting completeness for hastened deaths."
+    }
+  ],
+  "stakeholders": [
+    {
+      "name": "assisted_dying_practitioners",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Physicians and nurse practitioners who assess requests, certify eligibility, and administer or supervise the procedure. They hold delegated legal authority over who qualifies, and their accumulated case judgments become the working standard while the statutory text stays constant. Each extension of the criteria widens the professional domain and the statutory protection around it. Leaving the practice means abandoning a career investment; refusing to assess does not stop the case, it only moves it to another assessor."
+    },
+    {
+      "name": "competent_terminal_patients",
+      "role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Adults with decision capacity and a terminal diagnosis who ask for a hastened death. They receive genuine relief from intractable suffering and a lawful pathway where none existed. Their alternatives are bounded by illness and by what care is funded; they can decline or withdraw, but the suffering does not."
+    },
+    {
+      "name": "healthcare_institutions",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Hospitals, hospices, and regional health authorities that host the programs and absorb the capacity and cost consequences of prolonged terminal and chronic care. They write protocols, staff assessment services, and shape referral norms. They can expand or contract programs within the statutory frame, and an eligible request that proceeds carries no institutional liability."
+    },
+    {
+      "name": "incompetent_patients",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Patients with dementia, psychiatric conditions, intellectual disability, or other conditions that defeat contemporaneous consent, plus minors where the law permits them. Assessments work from written advance directives, earlier statements, or substituted judgment. The patient has no voice in the room and no exit from the decision; what their consent would have been is reconstructed by others."
+    },
+    {
+      "name": "non_terminal_chronic_suffering_patients",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "People with chronic, non-terminal conditions, including psychiatric and disability-related suffering, who become eligible as the terminal requirement erodes. They may genuinely suffer and genuinely want relief, but the availability of a lethal pathway reorganizes how their suffering is answered: treatment and support investment thins, and declining the offer becomes a costlier social position."
+    },
+    {
+      "name": "socially_isolated_terminally_ill",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Terminally ill people with thin support networks and limited finances. They receive the same offer under different conditions: the choice set presented to them includes a death that relieves others of care obligations. Their consent is real and shaped by scarcity, by isolation, and by the expectation that they should not become a burden."
+    },
+    {
+      "name": "disability_rights_organizations",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Organizations representing disabled people that testify in legislative hearings and file comments but do not sit in the assessment room where individual eligibility is decided. They argue that the same suffering is treated as a reason to die when disabled people experience it and as a reason to live when others do. They can contest the framework publicly, but they cannot review a case."
+    },
+    {
+      "name": "bioethics_review_commissions",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Statutory review bodies and academic commissions that examine reported cases, publish annual data, and issue opinions on safeguards. They see the aggregate record and can recommend changes, but they read cases after the fact and their findings do not bind individual assessments."
+    }
+  ],
+  "gain_flow": "assisted_dying_practitioners",
+  "fixing_cost": "prohibitive",
+  "six_questions": {
+    "coordination_function": "Provides a legally regulated, medically supervised pathway for hastening death under intractable suffering, replacing violent or unassisted suicide with assessable and documented decisions, and allocates decision authority among patient, clinician, and review bodies.",
+    "transfer_function": "Moves decision authority over life-ending from the patient alone into a clinical assessment apparatus, shifts the costs of terminal and chronic care away from families and health systems, and moves the burden of proof -- and often the sense of being a burden -- onto patients.",
+    "absent_voices": "Patients who cannot speak in their own assessment (dementia, psychiatric conditions, minors) are the most directly affected and the least represented; disability rights organizations are heard in legislative testimony but not in the assessment room; palliative-care clinicians are consulted as experts but do not decide eligibility; and those who would object after the fact are dead.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the assisted-dying authority structure vanished overnight, patients in the pipeline would lose the lawful option, clinicians would face criminal exposure for ongoing cases, review committees and statutory reporting would disappear, and health systems would return to unmanaged end-of-life care. The relief of suffering would not vanish, but it would revert to palliative and informal channels.",
+    "founding_problem": "Terminally ill patients in intractable suffering had no lawful, medically supervised route to a hastened death, and physicians who provided sedation at the end of life faced criminal uncertainty.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Practitioners and review commissions attest continuity: each extension is presented as serving the same problem of unbearable suffering. Disability rights organizations, palliative-care clinicians, and independent bioethicists attest substitution: the population served has shifted toward chronic, psychiatric, and non-terminal cases, and no member of the benefiting set attests that the original terminal cohort required the expanded criteria."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "terminal_competent_voluntary_request",
+    "drift_state": {
+      "moment": "contemporary_expanded_eligibility_regime",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "autonomy_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "sanctity_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "autonomy_criteria_have_no_internal_stopping_point",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "no_life_ending_authority_without_contemporaneous_consent",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      }
+    ]
+  },
+  "commentary": {
+    "narrative_context": "This story is one reading of the end_of_life_authority kernel. It models the standing arrangement in permissive jurisdictions -- assisted-dying statutes plus the clinical assessment apparatus that applies them -- as this reading sees it: an autonomy-based eligibility framework that began with competent, terminally ill adults making contemporaneous voluntary requests and has empirically expanded to non-terminal chronic suffering, psychiatric conditions, minors in some jurisdictions, and patients whose consent is reconstructed from advance directives or substituted judgment. The reading's structural claim is that the expansion follows from the criteria themselves: autonomy criteria contain no internal stopping point, and the interpretive layer that applies them case by case becomes the de facto standard as its judgments accumulate. The expected structural delta is what the file records: incompetent patients enter the victim set, eligibility drifts from terminal-only to chronic suffering, and the autonomy framework ends up carrying purposes it was not built for. The arrangement does real work -- it relieves suffering and replaces violent suicide with assessable decisions -- which is why the story is claimed as a hybrid rather than as pure extraction.",
+    "key_agents": [
+      "assisted_dying_practitioners: administers eligibility and procedure (organized/constrained) -- the seat where the working standard is set",
+      "competent_terminal_patients: the original beneficiary (powerless/constrained) -- genuine relief",
+      "healthcare_institutions: institutional beneficiary (institutional/mobile) -- capacity and cost relief",
+      "incompetent_patients: target with no voice (powerless/trapped) -- consent reconstructed by others",
+      "non_terminal_chronic_suffering_patients: target of the expanded criteria (powerless/constrained)",
+      "socially_isolated_terminally_ill: target under scarcity (powerless/trapped)",
+      "disability_rights_organizations: excluded critic (organized/constrained)",
+      "bioethics_review_commissions: analytical observer (analytical/analytical)"
+    ],
+    "logic_rationale": "Metrics are authored independently of the claim. Extractiveness (0.66 at interval end, rising from 0.30) rises because the expanded criteria convert chronic suffering and social burden into authorized death while delivering genuine relief to the original population. Suppression (0.52) is moderate rather than high because coercion operates through scarcity and reconstructed consent, not force: patients are not compelled, but their alternatives -- treatment, support, palliative investment -- thin as the lethal pathway becomes the recognized response. Theater (0.42, rising from 0.12) rises because the review apparatus documents far more than it prevents: approval rates approach unanimity and review is retrospective. Accessibility collapse (0.55) reflects partial closure of alternatives; resistance (0.60) is substantial and organized. The measurement series share one time grid (0, 5, 10, 15, 20, 25, 30) so every metric is authored at every sampled point: base_extractiveness climbs monotonically as eligibility widens; theater_ratio climbs as the safeguard machinery becomes procedural; suppression_requirement climbs as the assessment apparatus matures and normalizes.",
+    "perspectival_gap": "The seats should compute differently. From the practitioner's seat the arrangement is a hard clinical service administered under statutory protection, with liability risk attached to refusing to assess. From the competent terminal patient's seat it is relief of unbearable suffering with real alternatives still present. From the incompetent patient's seat it is a decision made about their life by people they cannot address, with no exit. From the healthcare institution's seat it is capacity and cost management inside a legal frame that assigns no liability. From the disability organization's seat it is a public framework they can contest but cannot enter. The engine computes those divergences from the structural data; this file does not adjudicate them.",
+    "directionality_logic": "Beneficiaries: competent terminal patients (genuine relief; low d), healthcare institutions (capacity and cost relief; low d). Targets: incompetent patients (no voice, no exit; d near 1), non-terminal chronic suffering patients (expanded eligibility; high d), socially isolated terminally ill (scarcity-shaped consent; d near 1). The practitioner seat is mixed: statutory authority and professional gain pull d toward the beneficiary end while administrative burden pulls it back toward the middle. Disability organizations are outside the assessment relation: they bear class-level costs without a seat. Receipt: authority over the decision is the extraction's yield, and it lands in the practitioner corps that assesses and administers; institutions capture secondary cost relief but do not hold the decision. No overrides are declared because the beneficiary/victim declarations plus exit options already produce these directions.",
+    "mandatrophy_analysis": "Classification prevents two errors. Erasing the coordination function would produce a pure-extraction reading and lose the genuine relief the terminal patient receives; erasing the victim set would produce a pure-coordination reading and lose the patient who is killed without a voice. The hybrid claim keeps both, and the theater metric keeps the safeguard apparatus from being read as functional evidence. Whether the mandate has outlived its founding problem is left contested rather than asserted, because the parties dispute it and the corroboration field records who attests each side.",
+    "kernel_context": "Kernel: end_of_life_authority. This story instantiates the slippery_slope_mechanism reading: autonomy-based frameworks empirically expand beyond competent terminal cases to incompetent and non-terminal populations. Sibling readings are autonomy_reading (bounded voluntary self-determination) and sanctity_reading (intentional life-ending impermissible regardless of preference). This reading accepts the autonomy premise for the original population but denies that its criteria bound themselves; its dispute with the autonomy reading is empirical and structural, and its relation to the sanctity reading is coexistence rather than derivation."
+  },
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "end_of_life_authority__autonomy_reading",
+      "end_of_life_authority__sanctity_reading"
+    ],
+    "dual_formulation_note": "The end_of_life_authority kernel decomposes into three readings of one commitment: autonomy_reading, sanctity_reading, and this slippery_slope_mechanism reading. Each is a structurally distinct constraint with its own extractiveness, beneficiary/victim structure, and stakeholders, because measuring the same arrangement by autonomy, by intrinsic value, and by empirical expansion yields different extraction values. This reading links to the autonomy reading as an empirical critique of its boundedness assumption and to the sanctity reading as an empirical neighbor without logical dependence in either direction."
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

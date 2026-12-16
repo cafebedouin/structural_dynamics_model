@@ -1,0 +1,336 @@
+{
+  "header": {
+    "constraint_id": "fisa_702_statutory_text__incidental_collection_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "36aa355f-9b50-4cc6-87f2-5659a4c83e3a"
+  },
+  "base_properties": {
+    "extractiveness": 0.45,
+    "suppression": 0.62,
+    "theater_ratio": 0.42,
+    "accessibility_collapse": 0.68,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "FISA Section 702 Incidental Collection and Warrantless Query Authority (incidental-collection reading)",
+    "topic_domain": "legal/national_security/surveillance",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "nsa_signals_intelligence_collectors",
+      "fbi_investigative_units"
+    ],
+    "victims": [
+      "us_persons_incidentally_collected",
+      "us_person_query_subjects",
+      "telecommunications_providers"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "nsa_signals_intelligence_collectors",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Receives and operates the targeting directives that compel service providers to hand over communications of non-U.S. persons abroad. It retains incidentally acquired U.S. person communications in queryable databases under minimization procedures it helps draft, and sets technical retention periods and access controls. From its seat the arrangement is a lawful, certified intelligence authority, and it holds the data that other agencies query."
+    },
+    {
+      "name": "fbi_investigative_units",
+      "role": "beneficiary",
+      "secondary_role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Runs U.S. person identifiers against the 702 database in national-security and criminal investigations without a probable-cause warrant, relying on a foreign intelligence purpose or on evidence-gathering justifications. Receives the query results and can use them in investigations, prosecutions, and intelligence products. Faces internal approval and audit requirements that changed after FISC compliance findings, but no adversarial review before access."
+    },
+    {
+      "name": "us_persons_incidentally_collected",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Communicate with foreign targets â journalists, aid workers, business contacts, relatives abroad â and their communications are acquired and retained without notice. They cannot opt out of using communications infrastructure, cannot see what is held, and face standing and state-secrets barriers if they try to challenge retention. Their data remains queryable for years under the retention regime."
+    },
+    {
+      "name": "us_person_query_subjects",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Have their identifiers run against the 702 database in investigations that may be national-security or domestic-criminal. They are never notified of a query, cannot contest it in advance, and typically learn of it only through classified-cleared defense counsel or declassification. Query rules were tightened after the FISC found noncompliance, but access continues under revised procedures."
+    },
+    {
+      "name": "telecommunications_providers",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Are compelled to facilitate acquisition and to keep it secret under gag orders. Bear compliance costs, legal exposure, and reputational risk; can challenge directives before the FISC but face contempt for noncompliance. Their cooperation is the physical precondition of the database, and their exit is constrained rather than absent."
+    },
+    {
+      "name": "fisa_court",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Reviews certifications and minimization procedures ex parte and in secret, approves targeting and query rules, and has issued opinions finding FBI query noncompliance. It can impose corrective procedures but cannot give affected U.S. persons a role in its proceedings, and its authority is bounded by the statute it interprets."
+    },
+    {
+      "name": "privacy_advocacy_plaintiffs",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Litigate and lobby against 702 and would contest this reading's core premise if admitted to the certification process. Face standing barriers, state-secrets privileges, and closed FISC proceedings; their practical leverage runs through Congress and public opinion rather than the court that authorizes collection."
+    },
+    {
+      "name": "congress_oversight_committees",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Receive classified briefings, reauthorize 702 on sunset cycles, and have periodically reformed query rules. Depend on executive-branch testimony and classified reporting; their leverage is the reauthorization clock rather than day-to-day administration."
+    },
+    {
+      "name": "foreign_targets_abroad",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Are the nominal targets of 702 collection and have no standing or presence in U.S. proceedings. Their communications are the lawful object of collection; U.S. person communications are acquired only through contact with them. They would object to the collection itself but are outside the legal conversation entirely."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Congressional authorization and FISC certification give the intelligence community a lawful channel to collect signals intelligence from non-U.S. persons abroad, while a single set of minimization rules governs how incidentally acquired U.S. person communications are handled across agencies.",
+    "transfer_function": "Moves communications content and metadata from global networks into government databases, then into investigative and intelligence products; U.S. persons in contact with targets and compelled service providers bear the costs, while the collection and query agencies receive the data access.",
+    "absent_voices": "U.S. persons whose communications are retained or queried are never notified and cannot appear in the ex parte certification and minimization proceedings; foreign targets have no standing in U.S. courts; privacy advocates and criminal defendants are excluded from the process that authorizes access to their communications. Only the government and the FISC are in the room.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the 702 authority vanished overnight, the NSA would lose a primary foreign-intelligence collection channel, FBI warrantless query access would close, providers would be relieved of compelled assistance and gag orders, and already-retained U.S. person data would become a disposition problem. Intelligence and investigative units would fall back to other authorities and individualized warrants, and the annual FISC certification apparatus would cease. National-security practice would rearrange around alternative collection.",
+    "founding_problem": "The 2007-2008 warrantless-surveillance controversy left foreign-intelligence collection without clear statutory footing. Congress sought to authorize targeting of non-U.S. persons abroad while creating minimization protections for incidentally acquired U.S. person communications and FISC oversight.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The executive branch attests the foreign-intelligence problem remains live. FISC compliance opinions and declassified query statistics corroborate that the minimization half of the bargain has been substantially displaced by domestic query access; privacy advocates and academic analysts outside the beneficiary set attest the contest. The agencies attest compliance, while the FISC â not a beneficiary â has found noncompliance."
+  },
+  "interval": {
+    "start": 0,
+    "end": 15
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.28
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 3,
+      "value": 0.32
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.36
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 9,
+      "value": 0.4
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.43
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.45
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.25
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 3,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.32
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 9,
+      "value": 0.36
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.39
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 3,
+      "value": 0.49
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.53
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 9,
+      "value": 0.56
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.59
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 15,
+      "value": 0.62
+    }
+  ],
+  "commentary": {
+    "narrative_context": "Section 702 of the Foreign Intelligence Surveillance Act authorizes the Attorney General and the Director of National Intelligence to compel electronic communication service providers to assist in targeting non-U.S. persons reasonably believed to be abroad, under certifications approved by the Foreign Intelligence Surveillance Court. Communications of U.S. persons are acquired incidentally when they communicate with targets. This constraint is the incidental-collection reading of the statutory text: it treats the statute as permitting retention of those communications and their warrantless query by U.S. person identifiers when the query is justified by a foreign intelligence purpose, with administrative minimization procedures rather than a probable-cause warrant governing access. The practical consequence is that a database built from foreign-targeting authority becomes available to domestic investigative units, and Fourth Amendment protection is displaced by ex parte administrative rules.",
+    "key_agents": [
+      "nsa_signals_intelligence_collectors: collection administrator and beneficiary (institutional/arbitrage) â operates targeting directives and retains the resulting database",
+      "fbi_investigative_units: query beneficiary and secondary agenda setter (institutional/arbitrage) â accesses the database for domestic and national-security investigations without warrants",
+      "us_persons_incidentally_collected: primary target (powerless/trapped) â communications acquired and retained without notice",
+      "us_person_query_subjects: primary target (powerless/trapped) â identifiers queried without notice or adversarial process",
+      "telecommunications_providers: compelled intermediary (organized/constrained) â facilitates acquisition under gag orders",
+      "fisa_court: authorizing forum and agenda setter (institutional/constrained) â reviews certifications and minimization ex parte",
+      "privacy_advocacy_plaintiffs: excluded challenger (organized/constrained) â litigates against standing and secrecy barriers",
+      "congress_oversight_committees: oversight observer (institutional/mobile) â reauthorizes and reforms on sunset cycles",
+      "foreign_targets_abroad: nominal collection target (moderate/constrained) â has no standing in U.S. proceedings"
+    ],
+    "logic_rationale": "Metrics are authored from the reading's own operation, not tuned to a predicted classification. Extractiveness is 0.45: the arrangement has a genuine coordination function (statutory foreign-intelligence collection with real signals-intelligence value) while converting incidentally acquired U.S. person communications into a queryable domestic database under administrative rather than judicial authorization. Suppression is 0.62 because the constraint operates through secrecy, classification, ex parte review, and standing barriers rather than visible coercion; the lack of exit is structural, not physical. Theater ratio is 0.42 because minimization procedures are real but partial: they constrain some handling while permitting the queries that produce the U.S. person exposure, and FISC opinions have found noncompliance with the very procedures that justify the regime. Accessibility collapse is 0.68: a U.S. person cannot exit the communications infrastructure, cannot see what is retained, and faces doctrinal barriers when challenging it. Resistance is 0.55: litigation, congressional reform pressure, and FISC compliance findings contest the arrangement without displacing it. The claimed type is tangled rope because both a genuine coordination function and asymmetric extraction are present and the arrangement requires active enforcement. The measurement series share a single time grid (0, 3, 6, 9, 12, 15) so every tracked metric is authored at every examined point; suppression_requirement rises with the hardening secrecy and compliance apparatus rather than being imputed from the scalar. gain_flow names the FBI query seat because the U.S. person-specific gain is realized at query; the NSA holds the underlying collection.",
+    "perspectival_gap": "Seat divergence is structural. From the NSA seat the arrangement is a certified intelligence authority with real coordination value; from the FBI seat it is an investigative tool; from the U.S. person seats it is a no-notice, no-exit arrangement with no forum; from the provider seat it is compelled cooperation under gag; from the FISC seat it is a compliance problem it can partially correct but not adjudicate adversarially. The engine computes per-seat classifications from power, exit, and beneficiary/victim position; the aggregate claim of tangled rope does not decide any seat's perception.",
+    "directionality_logic": "The collector and query seats sit near the beneficiary end: the constraint hands them data access at others' expense and they control its terms. U.S. persons in contact with targets and query subjects sit near the full-target end: their communications are acquired and queried, they cannot exit the communications infrastructure, and they have neither notice nor an adversarial process. Compelled providers sit intermediate: they are targets of compulsion but are organized, compensated, and able to litigate, so their derived directionality should be lower than the U.S. person seats'. The FISC and Congress are analytical seats that neither collect from nor pay into the arrangement in the same sense. Foreign targets abroad are the nominal objects of collection and are outside the U.S. legal conversation.",
+    "mandatrophy_analysis": "Reading the constraint as pure extraction would erase the genuine foreign-intelligence coordination function and the statutory and FISC structure that distinguishes it from a rogue program; reading it as pure coordination would erase the no-notice, no-exit, warrantless-query condition of U.S. persons. Tangled rope preserves both, and the seat-level computation lets the U.S. person seat resolve toward extraction while the agency seats resolve toward coordination. The R5 mismatch check records founding_problem_status contested against disappearance_verdict world_rearranges: the arrangement is load-bearing even though the minimization compromise that justified it is contested.",
+    "kernel_context": "Kernel fisa_702_statutory_text. This constraint is the incidental_collection_reading: foreign targeting lawfully acquires U.S. person communications incidentally, retention is permitted, and warrantless query is permitted when a foreign intelligence purpose is asserted, with administrative minimization as the operative Fourth Amendment safeguard. Sibling readings: foreign_target_strict_reading (incidental U.S. person data must be minimized and inaccessible for domestic purposes) and constitutional_floor_reading (a probable-cause warrant is required for U.S. person content queries regardless of statutory authorization). The readings differ on where the Fourth Amendment boundary sits and on whether the targeting language is a ceiling on collection or only a floor on procedure."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_incidental_collection",
+      "question": "This constraint instantiates the incidental-collection reading of the FISA 702 statutory kernel; what would the sibling readings change structurally?",
+      "resolution_mechanism": "Structural comparison of this reading against foreign_target_strict_reading and constitutional_floor_reading, holding the kernel text fixed.",
+      "impact": "Under the strict reading the U.S. person victim set narrows to retention-only harms and domestic query access disappears; under the constitutional-floor reading the administrative minimization regime is displaced by a warrant requirement, reducing extractiveness while also reducing collection scope.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Kernel provenance: one reading of fisa_702_statutory_text."
+    },
+    {
+      "id": "query_purpose_boundary",
+      "question": "How often are U.S. person queries actually justified by a foreign intelligence purpose rather than a domestic criminal investigation, and how porous is the boundary?",
+      "resolution_mechanism": "Declassified query statistics, FISC compliance opinions, and inspector-general audits that separate foreign-intelligence from domestic-criminal query justifications.",
+      "impact": "If domestic use predominates, the coordination function is cover for extraction and the U.S. person seat moves toward a pure-extraction classification; if the foreign-intelligence purpose genuinely constrains queries, part of the measured extraction is the price of real coordination.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether foreign-intelligence purpose is a real constraint or a label."
+    },
+    {
+      "id": "fourth_amendment_search_character",
+      "question": "Is a database query of U.S. person communications a Fourth Amendment search requiring a warrant, or does the foreign-intelligence exception plus minimization make it reasonable?",
+      "resolution_mechanism": "Litigation testing query access under Carpenter v. United States and the foreign-intelligence exception, eventual appellate resolution, and comparison with statutory regimes that require warrants for database queries.",
+      "impact": "If queries are searches, the warrantless access is constitutionally coercive rather than administratively voluntary; if not, the adequacy of the minimization regime is the whole question and the suppression measure is doing most of the classification work.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether warrantless U.S. person queries are constitutionally permissible."
+    },
+    {
+      "id": "minimization_theater",
+      "question": "Do minimization procedures actually restrict retention and access, or do they mainly document after the fact that access was authorized?",
+      "resolution_mechanism": "Audit of query approvals against minimization standards, comparison of query volumes before and after the 2024 reforms, and the FISC compliance opinions.",
+      "impact": "If minimization is largely theatrical, the authored theater_ratio is understated and extractiveness is closer to raw retention; if it genuinely constrains, extraction is lower and the coordination story strengthens.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether minimization is a functional constraint or compliance theater."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "fisa_702_statutory_text__foreign_target_strict_reading",
+      "fisa_702_statutory_text__constitutional_floor_reading"
+    ],
+    "dual_formulation_note": "All three constraints are readings of the same FISA 702 kernel text; this file instantiates the incidental-collection reading and links to its sibling readings for contamination-propagation and family analysis. See commentary.kernel_context for the reading-level distinctions."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reference_frame": "foreign_targeting_with_administrative_minimization",
+    "drift_state": {
+      "moment": "post_fisc_compliance_opinions",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "foreign_target_strict_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "constitutional_floor_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "incidental_acquisition_is_lawful_incident_of_foreign_targeting",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "administrative_minimization_is_adequate_substitute_for_warrant",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "gain_flow": "fbi_investigative_units",
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

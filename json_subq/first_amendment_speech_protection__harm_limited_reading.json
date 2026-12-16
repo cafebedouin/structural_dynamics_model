@@ -1,0 +1,318 @@
+{
+  "header": {
+    "constraint_id": "first_amendment_speech_protection__harm_limited_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-14",
+    "status": "ACTIVE",
+    "measurement_id_prefix": "fa_speech_harm_limited",
+    "story_uid": "18304952-eef0-4d19-beeb-8b10e7656d0d"
+  },
+  "base_properties": {
+    "extractiveness": 0.55,
+    "suppression": 0.6,
+    "theater_ratio": 0.4,
+    "accessibility_collapse": 0.5,
+    "resistance": 0.65,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Harm-Bounded Speech Protection (First Amendment, harm-limited reading)",
+    "topic_domain": "legal/constitutional/speech",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "hate_speech_targets"
+    ],
+    "victims": [
+      "harm_causing_speakers",
+      "chilled_speakers"
+    ],
+    "vindicated_propositions": [
+      "millian_harm_principle"
+    ]
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.35
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.4
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.45
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.32
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.36
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.35
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.6
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_reading_commitment",
+      "question": "This constraint is one reading of the first_amendment_speech_protection kernel; what would the sibling readings change structurally, and where is the disagreement located?",
+      "resolution_mechanism": "Compare the compiled sibling constraints (absolutist_reading, categorical_balancing_reading) against this one: they share the kernel but differ at the harm-boundary element, so their extractiveness, victim sets, and beneficiary sets are read side by side rather than averaged.",
+      "impact": "If the absolutist reading is adopted the protected set is categorical and the victim set shifts toward audiences harmed by speech; if categorical balancing is adopted the harm requirement is replaced by ad hoc weighting and the beneficiary set becomes less determinate. This story's classification holds only for the harm-limited reading.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Committer-axis note: one reading of the first_amendment_speech_protection kernel; disagreement located at the harm boundary."
+    },
+    {
+      "id": "demonstrability_standard",
+      "question": "What evidentiary standard makes harm 'demonstrable', and does it vary with the resources of the parties?",
+      "resolution_mechanism": "Coding of decided cases by standard of proof and by party resources, compared across jurisdictions and across public and private adjudication.",
+      "impact": "If demonstrability is applied selectively, measured extractiveness understates the effective burden on under-resourced speakers and the arrangement's classification moves toward snare.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the demonstrable-harm standard is applied uniformly across parties."
+    },
+    {
+      "id": "harm_boundary_elasticity",
+      "question": "Is 'unconsented-to harm' a stable boundary, or does it expand to cover offense, discomfort, or political injury?",
+      "resolution_mechanism": "Longitudinal coding of what courts and platform moderators accept as cognizable harm; check whether accepted harm categories grow without corresponding evidentiary tightening.",
+      "impact": "If harm expands to mere offense the protected speech set collapses, the constraint becomes substantially more extractive, and the tangled-rope classification would move toward snare.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether the harm boundary is stable or elastic under institutional pressure."
+    },
+    {
+      "id": "chill_internalization",
+      "question": "Is the suppression experienced by chilled speakers structural or internalized?",
+      "resolution_mechanism": "Observe expression after a doctrinal or statutory change removes the threatened sanction: if chilled speakers resume expression the suppression was structural; if they do not, it was internalized.",
+      "impact": "If internalized, effective suppression exceeds the measured structural suppression and the target directionality of chilled speakers should be read nearer 1.0.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Structural versus internalized suppression among speakers who never litigate."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The harm-limited reading holds that First Amendment protection is defeasible: expression that causes demonstrable, unconsented-to harm falls outside the protection and may be regulated. The reading treats the harm principle as the kernel's true structure rather than an exception grafted onto it: the protected speech set contracts around the harm boundary, and the declared beneficiary of the contraction is the vulnerable audience that bears the cost of unprotected expression, while the speakers whose expression causes harm bear the constraint's coercive weight. This story is one reading of the first_amendment_speech_protection kernel; the sibling readings (absolutist_reading, categorical_balancing_reading) are separate constraints with their own beneficiaries, victims, and extractiveness, not alternatives folded into this one.",
+    "key_agents": [
+      "hate_speech_targets: primary beneficiary (powerless/constrained) - protected from targeted expression",
+      "harm_causing_speakers: primary target (moderate/constrained) - bear injunction, damages, or prosecution",
+      "chilled_speakers: secondary target (powerless/trapped) - self-censor without ever appearing in the record",
+      "speech_adjudicating_courts: agenda setter (institutional/analytical) - draw the harm boundary case by case",
+      "harm_regulating_legislatures: agenda setter (institutional/constrained) - codify harm-based limits",
+      "platform_speech_moderators: agenda setter (institutional/arbitrage) - administer a private harm boundary at global scope",
+      "constitutional_scholars: analytical observer (analytical/analytical) - contest whether harm is the kernel's true structure"
+    ],
+    "logic_rationale": "Extractiveness is moderate (0.55): the constraint burdens the speakers it reaches and chills those it never reaches, but most expression is untouched. Suppression is higher (0.60) because the constraint persists through active enforcement machinery - injunctions, damages, prosecution, platform moderation - rather than through voluntary compliance. Theater is moderate (0.40): the 'demonstrable harm' inquiry is often a consensus declaration reached before the evidence is weighed, so a substantial share of adjudicative activity defends an outcome already fixed by institutional judgment. Accessibility collapse (0.50) and resistance (0.65) reflect that alternative framings remain live and strongly defended. The measurement grid runs 1990-2020 on one shared time grid (0-30, sampled every six years); extraction, theatricality, and suppression requirement rise together as the harm boundary migrates from constitutional courts to statutory codes and private platform governance. The receipt surface records that the extraction is receipted as protection for the harmed audience - that is why removal is costed prohibitive: unwinding the boundary would touch defamation, threats, incitement, harassment, and moderation at once, and would leave conceded harms without remedy.",
+    "perspectival_gap": "From the hate_speech_targets seat the same structure is provision of protection; from the harm_causing_speakers seat it is a liability regime; from the platform moderator seat it is an unconstrained private authority that the public courts have largely vacated. The seats diverge because their structural positions differ - power, exit options, and beneficiary/victim standing - not because they describe different constraints. The engine computes these per-seat divergences from the structural data rather than from the descriptions the parties give of themselves.",
+    "directionality_logic": "Hate_speech_targets are beneficiaries: the coercive weight falls on others and their protection is the declared purpose, so their directionality sits near the beneficiary end. Harm-causing speakers are targets: they bear legal costs, and exit is constrained because ceasing or modifying the expression is the only reliable way out. Chilled speakers sit nearer the full-target end than litigants: they are trapped, unrepresented, and carry suppression internally, so their effective burden exceeds what the record shows. Courts, legislatures, and platforms set the boundary and gain authority from administering it rather than collecting its protection; they are agenda setters, and their directionality should not be read as beneficiary merely because the reading names them as the mechanism of protection.",
+    "mandatrophy_analysis": "The classification question is whether the harm principle is coordination (rope), a hybrid that coordinates while extracting from speakers (tangled rope), or a cover story for institutional control of speech (snare). The tangled-rope classification keeps both halves visible: there is a genuine coordination function - harm from speech is real, and adjudicating it solves a collective-action problem no speaker can solve alone - and there is asymmetric extraction: the harm boundary is set by institutions that bear little of its cost, and the burden of proving non-harm falls on speakers in proportion to their resources. Calling it a rope would accept the reading's self-description as measurement; calling it a snare would accept the critics' description and discard the coordination that even critics concede. The omega variables keep the boundary open where the evidence cannot decide.",
+    "kernel_context": "Kernel: first_amendment_speech_protection. This story instantiates the harm_limited_reading: protection yields on demonstrable unconsented harm. Sibling readings: absolutist_reading (protection categorical except narrow historical exclusions) and categorical_balancing_reading (protected/unprotected categories via case-by-case balancing). The readings disagree at the harm-boundary element - whether such a boundary exists, and if so whether it is principled (harm) or adjudicative (balancing) - not at the kernel text, which all three treat as fixed."
+  },
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "first_amendment_speech_protection__absolutist_reading",
+      "first_amendment_speech_protection__categorical_balancing_reading"
+    ],
+    "dual_formulation_note": "The three readings share the first_amendment_speech_protection kernel but instantiate distinct constraints with distinct extractiveness: the absolutist reading protects a categorical set, the categorical-balancing reading protects whatever survives ad hoc weighing, and the harm-limited reading protects whatever does not cause demonstrable unconsented harm. They are linked as a family, never averaged into one story."
+  },
+  "stakeholders": [
+    {
+      "name": "hate_speech_targets",
+      "role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Bear targeted expression aimed at their identity. They can seek redress only through the same courts and platforms that define what counts as harm, so their protection depends on convincing an adjudicator that the harm was demonstrable and unconsented. Exit is unavailable: they cannot leave the audience of speech directed at them, and abandoning public life is the only way to reduce exposure."
+    },
+    {
+      "name": "harm_causing_speakers",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Face injunction, damages, or prosecution when their expression is found to have caused unconsented harm. They may argue the harm was consented to, was not demonstrable, or was mere offense, but the boundary is drawn by others; the practical exit is to modify or abandon the expression, which is why their position is constrained rather than mobile."
+    },
+    {
+      "name": "chilled_speakers",
+      "role": "payer",
+      "secondary_role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Never litigate. They self-censor because the cost of an adverse harm determination - legal fees, exposure, reputational damage - exceeds what they can bear. Their suppression is silent and appears nowhere in the record the courts and platforms use to define harm, so the conversation about where the boundary sits proceeds without them."
+    },
+    {
+      "name": "speech_adjudicating_courts",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Decide whether harm is demonstrable and unconsented, and thereby draw the protected/unprotected boundary case by case. They do not speak; they define what counts as harm and who must prove it. Their authority grows as the boundary moves from the constitutional text into their judgments."
+    },
+    {
+      "name": "harm_regulating_legislatures",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Enact statutes - harassment, defamation, incitement, hate crime, campus speech codes - that codify harm-based limits. They are constrained by courts that may strike those statutes down, and each enactment shifts resources toward the harm-determination machinery rather than toward the speakers or the harmed."
+    },
+    {
+      "name": "platform_speech_moderators",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Apply private harm-based rules to billions of utterances without constitutional constraint. They define harm operationally - harassment, hate, misinformation - and their determinations are usually unappealable, so they administer much of the harm boundary that public courts have left unpoliced. They can relocate operations across jurisdictions, which is why their exit options are arbitrage."
+    },
+    {
+      "name": "constitutional_scholars",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Analyze whether the harm principle is the true structure of the First Amendment or a rationalization layered over institutional convenience. They neither bear the constraint's costs nor collect its benefits, but their readings shape which arguments courts and legislators treat as serious."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Defines a shared boundary between protected and regulable expression: it tells speakers, audiences, and adjudicators in advance that expression causing demonstrable unconsented harm may be regulated, so communication can proceed on terms everyone can anticipate without each utterance being litigated from scratch.",
+    "transfer_function": "Moves expressive liberty from speakers to those harmed by their speech, and moves boundary-setting authority from the constitutional text to courts, legislatures, and platform moderators: when harm is proven, the speaker's immunity is transferred to the harmed party's protection.",
+    "absent_voices": "Chilled speakers who never litigate, and audiences who lose access to controversial expression, are absent from the record. They would object that the cost of proving non-harm falls on those least able to bear it, and that the harm boundary is drawn by institutions that gain from expanding it. The seated absence is real: the adjudication hears only those who can afford to appear.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the harm boundary disappeared overnight, either the First Amendment would become categorical - leaving the audiences protected by defamation, threats, and incitement law without remedy - or the boundary would collapse into ad hoc state discretion, the bad-tendency regime the doctrine replaced. Either way the allocation of speaking liberty and of protection from speech would reorganize: platforms would absorb the entire harm boundary, and speakers would be either freed from all liability or exposed to unprincipled regulation.",
+    "founding_problem": "Unconstrained expression imposes costs the people bearing them never consented to: fraud, defamation, threats, incitement, targeted harassment. The founding problem is to distinguish those costs from mere offense without handing the state general power over opinion.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Attested from outside the benefiting parties by empirical research documenting the material effects of targeted harassment; by international instruments (ICCPR Articles 19-20) and comparative speech law; and by free-speech advocates who concede harm from speech is real while disputing the boundary. The harmed parties attest it as well, but their testimony is not the only source."
+  },
+  "gain_flow": "hate_speech_targets",
+  "fixing_cost": "prohibitive",
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "absolutist_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "categorical_balancing_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "unconsented_harm_defeats_speech_protection",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "harm_must_be_demonstrable_not_merely_offensive",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ],
+    "reference_frame": "harm_principle_liberty_framework",
+    "drift_state": {
+      "moment": "contemporary_doctrinal_moment",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": true
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

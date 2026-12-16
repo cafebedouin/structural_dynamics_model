@@ -1,0 +1,306 @@
+{
+  "header": {
+    "constraint_id": "competence_retention_exercise__simulation_as_sufficient",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "f5cca0ef-aa39-4ec8-bd55-637446935d77"
+  },
+  "base_properties": {
+    "extractiveness": 0.55,
+    "suppression": 0.55,
+    "theater_ratio": 0.42,
+    "claimed_type": "tangled_rope",
+    "human_readable": "High-Fidelity Simulation as Sufficient Competence Maintenance",
+    "topic_domain": "safety_engineering/organizational_learning/high_reliability_organizations",
+    "requires_active_enforcement": true,
+    "accessibility_collapse": 0.55,
+    "resistance": 0.45,
+    "beneficiaries": [
+      "training_providers",
+      "simulator_manufacturers"
+    ],
+    "victims": [
+      "trainee_operators",
+      "exposed_communities"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "licensing_and_regulatory_bodies",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Writes the standard that defines competence as a number of simulator hours at a given fidelity level, approves the providers who deliver them, and audits the record. It depends on the training industry for the technical expertise that informs the standard, and on operators for incident data it rarely receives in usable form, so its authority is real but its independence is bounded."
+    },
+    {
+      "name": "training_providers",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Designs and delivers the mandated simulation curriculum: scenario libraries, instructor teams, and performance scoring. Revenue comes from operator organizations and from regulatory approval of its courses, and its product is the credential that lets an operator work. It experiences the exercises as teaching and as a business at the same time, and it cannot easily exit a market it helped define."
+    },
+    {
+      "name": "simulator_manufacturers",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Builds and sells high-fidelity simulators, motion platforms, and scenario software. Every increase in required fidelity or mandated hours expands its market. It sells across sectors and countries, so it is not tied to any single regulator or operating organization."
+    },
+    {
+      "name": "trainee_operators",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Must complete mandated hours and pass scored evaluations to hold a license. The scores follow them through their career and a failed check can end it. They can leave the profession, but not cheaply, and the scenarios they face are written by the people whose product is their certification."
+    },
+    {
+      "name": "exposed_communities",
+      "role": "payer",
+      "secondary_role": "excluded",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Live near the facilities whose operators are certified this way. They carry the residual risk of any gap between simulator performance and real-event performance, hold no seat in the standards process, and cannot exit the exposure."
+    },
+    {
+      "name": "human_factors_researchers",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Study skill decay, transfer of training, and stress effects, and publish results that both support and challenge the equivalence claim. They have access to the data and to publication but no authority over the standard, and their findings enter the standards process slowly if at all."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Provides a repeatable way to practice rare high-consequence scenarios without risk to people or equipment, a shared competence benchmark across sites and shifts, and a venue for team coordination and instructor feedback that live operations cannot offer on demand.",
+    "transfer_function": "Moves money and staff time from operating organizations and trainees to training providers and simulator manufacturers; moves certification authority from regulators through providers into individual licenses; moves a claim of protection from the operating industry to the public.",
+    "absent_voices": "Residents of communities near hazardous facilities, and frontline workers whose near-misses never reach the scenario library, are not seated when fidelity standards are written; the readings that deny simulation sufficiency are minority positions in those committees.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Overnight disappearance would remove a licensing pathway: operator certification would have to run through live operations, apprenticeship, or other regimes; the training industry would collapse into other forms; and the shared benchmark by which one site's competence is comparable to another's would vanish. The underlying skills would not vanish, but the standardized way of measuring and crediting them would.",
+    "founding_problem": "High-consequence operations need rarely-used catastrophe-avoidance skills maintained between events, without waiting for catastrophes to teach them and without exposing trainees or the public to real danger.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Training providers and regulators attest the problem is live. Independent corroboration comes from human-factors research on skill decay and transfer of training, and from accident investigations that record both successes of simulator-trained crews and failures the simulator did not model. No party outside the training apparatus attests that simulation alone closes the problem; the sibling readings attest it does not."
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.36
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.47
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.51
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.27
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.32
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.37
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.32
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.44
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.55
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where is the disagreement among the readings of the competence_retention_exercise kernel located structurally?",
+      "resolution_mechanism": "Compare the sibling readings' declared victim sets, epsilon values, and exit structures: if they share the standing arrangement as referent but assign different directionality to the same seats, the disagreement is located in the transfer-of-training premise rather than in the arrangement itself.",
+      "impact": "If the disagreement is located in the transfer premise, this reading's classification shifts toward snare as transfer evidence weakens; if it is located in visceral stakes, the disagreement is orthogonal to procedural competence and this reading's classification is stable.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer-frame omega: this constraint is one reading (simulation_as_sufficient) of the competence_retention_exercise kernel; sibling readings are catastrophe_as_necessary and near_miss_as_bridge."
+    },
+    {
+      "id": "transfer_of_training_validity",
+      "question": "Do simulator-acquired cognitive and procedural skills transfer with structural equivalence to real high-stakes events?",
+      "resolution_mechanism": "Prospective transfer studies comparing simulator-trained and experience-trained cohorts on real-event performance; incident data stratified by training pathway; physiological stress measures in simulator versus real events.",
+      "impact": "Weak transfer would establish the equivalence claim as cover for the training apparatus's extraction (snare side); strong transfer would move the classification toward rope.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether simulation demands are structurally equivalent to real events."
+    },
+    {
+      "id": "proxy_metric_goodhart",
+      "question": "Does simulator performance scoring measure operational competence or the ability to pass designed scenarios?",
+      "resolution_mechanism": "Compare scenario pass rates against independent assessments and real-event outcomes; audit scenario libraries for teaching-to-the-test and for omitted failure modes.",
+      "impact": "If scores are decoupled from competence, the theater ratio is understated and the credentialing apparatus is extractive independent of the training's genuine value.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether simulator metrics index competence or scenario-passing skill."
+    },
+    {
+      "id": "cs_framing_under_determination",
+      "question": "Is this commitment system better framed as the fidelity standard (expertise-grounded) or as the licensing mandate (extraction-grounded)?",
+      "resolution_mechanism": "Examine who actually adjudicates disputes over required hours and fidelity levels: technical standards bodies versus regulators whose committees are staffed by the training industry.",
+      "impact": "Under the licensing-mandate framing authority_grounding is extraction and the arrangement reads more extractive; under the fidelity-standard framing it is expertise and the interpretation layer absorbs the drift.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Framing under-determination for cs_structure."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "High-consequence industries maintain catastrophe-avoidance competence through high-fidelity simulation: full-scope control-room replicas, level-D flight simulators, scenario-driven team drills, and scored performance. This story is the simulation_as_sufficient reading of the competence_retention_exercise kernel: the claim that the cognitive and procedural demands of high-fidelity simulation are structurally equivalent to real events, so that competence can be measured by simulator metrics and catastrophes prevented rather than experienced. The reading is institutionally dominant: licensing standards count simulator hours as competence, and the training infrastructure has become the primary competence-maintenance mechanism. The standing arrangement under contest is that training-and-certification regime; assessed from the authoring seat it is claimed tangled_rope: it genuinely coordinates (rare scenarios practiced without risk, a shared benchmark across sites, debriefable failure) while also sustaining extraction (mandated hours, fidelity escalation, credential dependency) whose costs concentrate on trainees and, residually, on communities with no seat at the table. Per epsilon-invariance the three readings of this kernel are separate constraints sharing one referent; this file authors only the simulation_as_sufficient reading and links to its siblings through network.affects_constraints.",
+    "key_agents": [
+      "licensing_and_regulatory_bodies: agenda setter (institutional/constrained) â mandates simulator hours and fidelity levels; defines what counts as competence",
+      "training_providers: agenda setter and beneficiary (institutional/constrained) â designs scenarios, delivers exercises, scores performance, collects fees",
+      "simulator_manufacturers: beneficiary (organized/mobile) â sells fidelity; gains from every escalation of the fidelity standard",
+      "trainee_operators: payer (moderate/constrained) â bears mandated hours and career-dependent scoring",
+      "exposed_communities: payer and excluded voice (powerless/trapped) â bears residual risk, holds no seat in standards",
+      "human_factors_researchers: analytical observer (analytical/analytical) â measures transfer of training and publishes both support and challenge"
+    ],
+    "logic_rationale": "Extractiveness 0.55: the arrangement's extractive component is substantial but not dominant. The simulator regime delivers real competence (rare scenarios can be repeated, debriefed, and standardized in ways live operations cannot), so this is not a snare; but mandated hour counts and fidelity escalation are decoupled from demonstrated transfer, and the credential gate makes the training industry a necessary intermediary, so it is not a rope either. Suppression 0.55: alternatives to simulator certification (apprenticeship, mentored live work, near-miss-driven learning) are subordinated by licensing rules rather than by force, so the suppression is regulatory. Theater 0.42 at the end of the interval: scenario design increasingly targets passable scenarios and compliance hours, though the core exercise remains functional. Accessibility collapse 0.55: once the licensing structure is understood, a trainee's alternatives narrow sharply, while industry-level alternatives remain imaginable. Resistance 0.45: the sibling readings represent real dissent in human-factors and HRO communities, and trainees resist at the margin. The measurement series runs on one shared grid (0, 6, 12, 18, 24, 30) so no metric is silently backfilled: extraction and mandated suppression both rise as fidelity standards and required hours expand, and theater rises more slowly as scoring becomes a target. Claim and metrics are authored independently: tangled_rope is what I take to be structurally true; the metrics are what I take to be descriptively true; the engine may compute something else, and that divergence is the measurement the corpus exists to take.",
+    "perspectival_gap": "From the training provider's seat the arrangement is coordination: scenarios are engineered to teach, failures are debriefed, competence is real. From the trainee's seat the same exercises are a gate: hours are mandatory, scores determine employability, and the scenarios are curated by people whose product is the credential. From the exposed community's seat the exercise regime is a promise the industry makes about risk that the community cannot verify and did not negotiate. From the regulator's seat it is a standard that must be defended against both under- and over-training. The engine computes these divergences from role, power, and exit; the reading's equivalence claim does not adjudicate them.",
+    "directionality_logic": "Beneficiaries: training providers and simulator manufacturers collect fees and authority from mandated exercise, with mobile exit (manufacturers) or a constrained but profitable position (providers), so they sit near the beneficiary end. Victims: trainee operators bear mandatory hours, career risk, and proxy evaluation with constrained exit, so they sit near the target end; exposed communities are powerless and trapped with no exit from residual risk, so they sit at the target end. Regulators set the agenda but are constrained by statute and by the expertise the training industry supplies, which is why their position is not the full-beneficiary end their formal authority would suggest. No overrides are authored: the beneficiary/victim declarations plus exits already carry the structural relationships.",
+    "mandatrophy_analysis": "The founding problem (maintaining rarely-exercised catastrophe-avoidance skill) is live, so this is not a mandatrophy case, and the tangled_rope classification prevents two opposite mislabels. Treating it as rope would accept the equivalence claim as coordination and miss that the training apparatus reproduces itself through mandated hours whose marginal competence value is unmeasured. Treating it as snare would dismiss the genuine, demonstrated value of simulation as mere cover. The theater ratio rising from 0.18 to 0.42 tracks the drift from training-for-competence toward training-for-certification; if it keeps rising while extraction grows, the computed type should drift toward piton or snare territory, which is the lifecycle signal to record rather than pre-judge.",
+    "kernel_context": "Kernel: competence_retention_exercise. This story instantiates the simulation_as_sufficient reading: high-fidelity simulation is genuine exercise of catastrophe-avoidance competence. Sibling readings (other constraints, not this one): catastrophe_as_necessary (only real catastrophic events provide the learning and stakes required) and near_miss_as_bridge (real-world near-misses validate and update simulator training). The readings share the standing arrangement as epsilon referent but differ on what maintains competence; the committer structure is recorded in omegas and cs_structure rather than in the standard fields."
+  },
+  "boltzmann": {
+    "coordination_type": "identity_coordination"
+  },
+  "network": {
+    "affects_constraints": [
+      "competence_retention_exercise__catastrophe_as_necessary",
+      "competence_retention_exercise__near_miss_as_bridge"
+    ],
+    "dual_formulation_note": "The competence_retention_exercise kernel decomposes into three readings that share the standing arrangement (how high-consequence organizations maintain catastrophe-avoidance competence) as epsilon referent but differ on what maintains it: catastrophe_as_necessary (real events), near_miss_as_bridge (real-world feedback validates simulation), and simulation_as_sufficient (this story: simulation is structurally equivalent). They are separate constraints because their epsilon values, victim sets, and beneficiary structures differ; they are linked because each is cited as evidence in disputes over the others."
+  },
+  "gain_flow": "training_providers",
+  "fixing_cost": "prohibitive",
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "expertise",
+    "interpretation_layer_present": true,
+    "reference_frame": "simulator_centered_competence_framework",
+    "drift_state": {
+      "moment": "contemporary_fidelity_expansion",
+      "direction": "axiom_overriding",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "catastrophe_as_necessary",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "near_miss_as_bridge",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "simulation_demands_structurally_equivalent",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "simulator_performance_indexes_operational_competence",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

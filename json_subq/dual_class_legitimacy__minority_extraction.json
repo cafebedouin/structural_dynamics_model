@@ -1,0 +1,349 @@
+{
+  "header": {
+    "constraint_id": "dual_class_legitimacy__minority_extraction",
+    "version": "1.0",
+    "generated_date": "2026-08-04",
+    "status": "ACTIVE",
+    "story_uid": "92946f9f-6b7f-4792-ad8c-f5f1aa7fe90d"
+  },
+  "base_properties": {
+    "extractiveness": 0.62,
+    "suppression": 0.55,
+    "theater_ratio": 0.44,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.42,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Minority Governance Entitlement Under Dual-Class Structures",
+    "topic_domain": "corporate_governance/securities_law/organizational_economics",
+    "requires_active_enforcement": true,
+    "has_sunset_clause": false,
+    "beneficiaries": [
+      "founder_controllers"
+    ],
+    "victims": [
+      "class_a_public_shareholders",
+      "index_fund_minority_holders"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "founder_controllers",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Hold high-vote Class B stock that elects a board majority and controls charter amendments; their voting power exceeds their equity stake by design. They can convert to Class A and sell at will while retaining control, and they must consent to any sunset, so the arrangement's continuation is their decision."
+    },
+    {
+      "name": "class_a_public_shareholders",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Provide most of the equity capital and absorb most of the residual risk, but elect a minority of directors and cannot initiate charter changes. Selling is the only real lever, and selling forfeits exposure to a company they may still want to own; their votes cannot bind the controller."
+    },
+    {
+      "name": "index_fund_minority_holders",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Aggregate large minority stakes through index and active funds. They cannot exit a name without tracking error against an index, vote against controller-favored proposals with predictable defeats, and rely on private engagement whose only sanction is public criticism. Aggregation gives them a voice but not a binding vote."
+    },
+    {
+      "name": "ipo_new_public_investors",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Buy Class A shares at or after the IPO on terms set before they arrived: the dual-class charter, the controlled-company elections, and any sunset (or its absence) are already fixed. They can decline to subscribe, but they have no seat in the negotiation and no way to condition their capital on governance terms."
+    },
+    {
+      "name": "controlled_company_board",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Sits on a board that is exempt, as a controlled company, from majority-independent and independent-committee requirements. Directors administer the charter, review related-party transactions with conflicted majorities, and serve at the controller's pleasure; their independence is a matter of personal posture, not structural position."
+    },
+    {
+      "name": "listing_authority",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Administers listing standards that permit dual-class capital structures and grant controlled-company exemptions. It could require sunsets or independent-committee conditions but competes with rival venues for listings and has declined to impose them; investor petitions are heard and deferred."
+    },
+    {
+      "name": "proxy_advisory_firms",
+      "role": "observer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Publish voting recommendations that shape minority votes. They can recommend against controller-preferred directors and say-on-pay proposals, but those votes are advisory or unwinnable; their influence runs through persuasion and public scoring, not through any binding authority."
+    },
+    {
+      "name": "securities_regulator",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Enforces disclosure and can write securities rules. It has deliberated dual-class and control-premium questions and largely left them to exchanges and state law; its investor advisory committee presses for action while issuers and exchanges resist. It can change the disclosure regime without touching the structure."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Pools dispersed public capital into firms that controllers can run on a long horizon without short-term displacement, on standardized listing and disclosure terms that let strangers price the shares they buy.",
+    "transfer_function": "Moves voting control, board seats, and agenda authority from dispersed capital providers to founder-controllers. Residual economic risk flows the opposite way: public holders absorb the downside of decisions they cannot authorize, while the control premium accrues to the controller.",
+    "absent_voices": "Class A holders as a class have no seat where the charter is negotiated; minority-backed director nominees are structurally excluded; IPO purchasers arrive after the terms are fixed. They would object to permanent voting asymmetry, but no organized body can speak for them with binding force.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If dual-class charters and controlled-company exemptions vanished overnight, control would become contestable within a proxy cycle: activists and acquirers could assemble votes, board turnover and takeover bids would rise, IPO and founder-compensation terms would reprice, and the venture-to-public transition would renegotiate around explicit sunsets. The market would rearrange around a one-share-one-vote default with negotiated deviations rather than a permanent controller carve-out.",
+    "founding_problem": "How to let founders of high-growth companies raise public capital without being displaced from a long-horizon strategy, while giving public investors standard terms to price concentrated control.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Founder-controllers and their advisors attest that the problem is live. Outside the beneficiary set, proxy advisors, public pension funds, and the academic finance literature on dual-class valuation discounts attest that the justification is largely spent or that the remedy costs more than the problem it solves. Class A holders themselves corroborate nothing: they have no organized voice that could attest either way."
+  },
+  "gain_flow": "founder_controllers",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 5,
+      "value": 0.46
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.54
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.57
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 25,
+      "value": 0.6
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.62
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 5,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.31
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.35
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 25,
+      "value": 0.4
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.44
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.33
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 5,
+      "value": 0.36
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 15,
+      "value": 0.44
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 25,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.55
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This story is the minority_extraction reading of the dual_class_legitimacy kernel: the standing arrangement in which public Class A shares carry one vote while founder-held Class B shares carry many, and controlled companies are exempt from board-independence requirements. The reading holds that governance is an entitlement proportional to capital committed and risk borne, and therefore that a controller who has contributed a fraction of the equity while the public absorbs most of the residual risk receives governance value that has not been earned. The referent is the standing arrangement, not the alternative the reading would put in its place: extractiveness is authored for the dual-class/controlled-company regime as it operates, assessed from this reading's seat. Sibling readings (founder_stewardship, disclosure_consent) are other constraints on the same kernel, linked via network.affects_constraints, and are not folded into this one's epsilon.",
+    "key_agents": [
+      "- founder_controllers: agenda setter and beneficiary (powerful/arbitrage) â sets charter terms and collects governance value at a fraction of the risk capital",
+      "- class_a_public_shareholders: primary target (moderate/constrained) â bears residual risk without proportional voice",
+      "- index_fund_minority_holders: organized target (organized/constrained) â aggregates minority stakes but cannot bind",
+      "- ipo_new_public_investors: excluded party (moderate/constrained) â buys terms already fixed",
+      "- controlled_company_board: secondary agenda setter (institutional/constrained) â administers the exemption",
+      "- listing_authority: rule setter (institutional/constrained) â permits the structure and the exemption",
+      "- proxy_advisory_firms: advocacy observer (organized/constrained)",
+      "- securities_regulator: analytical observer (institutional/analytical)"
+    ],
+    "logic_rationale": "Extraction is 0.62: a substantial share of governance value (board control, charter control, related-party approval) flows to a controller whose capital contribution is a small fraction of the total risk capital. Suppression is 0.55 rather than higher: there is no coercion in the classic sense, but voice is suppressed structurally through super-voting shares, controlled-company exemptions, and charter provisions that make change require controller consent. Theater is 0.44 and rising: independent directors, advisory say-on-pay votes, and independent-committee process on related-party transactions supply the form of minority protection while the controller retains the substance. Accessibility collapse is 0.45: alternatives exist (sell, engage, litigate) but each is partial. Resistance is 0.42: proxy advisors, pension funds, and litigation mount real opposition, but they cannot bind. All three tracked metrics share one seven-point grid so no metric is sampled on a different time basis.",
+    "perspectival_gap": "From the founder_controllers' seat the arrangement is the deliberate price of long-horizon mission execution and is legitimately earned by creating the enterprise; from the Class A seat the same structure is a transfer of voice to a party bearing less risk. The engine computes the seat divergence from the structural data; this story does not adjudicate it. The board seat is genuinely dual-positioned: it administers the structure while serving at the controller's pleasure.",
+    "directionality_logic": "founder_controllers are the declared beneficiaries: they collect governance value and the control premium at low capital cost, and their exit options are arbitrage-grade (they can sell while retaining control). Class A holders and index funds are the declared victims and payers: they bear the risk and are constrained to exit without voice. Because derivation runs per power atom and both institutional agenda setters and institutional payers exist here, no directionality override is authored: an override on 'institutional' would apply to seats on both sides and would be wrong for one of them.",
+    "mandatrophy_analysis": "The tangled_rope claim is doing real work: the arrangement has a live coordination function (capital formation without displacement pressure) and asymmetric extraction (governance value to the controller) through the same structure. If the coordination function were shown to have atrophied (the founder departed but control passed to heirs, no sunset, exemptions retained), the structure would drift toward a snare or a piton, and the engine's temporal and theater measures are the instruments for detecting that. Reading it as pure rope would mislabel the extraction; reading it as pure snare would erase the genuine coordination problem the structure solves at IPO.",
+    "kernel_context": "Kernel dual_class_legitimacy, reading minority_extraction. Sibling readings: founder_stewardship (concentrated founder control legitimately serves all shareholders by enabling long-horizon mission execution) and disclosure_consent (legitimacy rests on informed consent under Securities Act disclosure, not on control parity). This reading locates the disagreement on the entitlement itself: not whether control is disclosed, and not whether it yields good strategy, but whether disproportionate control can be legitimate at all when capital and risk are disproportionate."
+  },
+  "omegas": [
+    {
+      "id": "kernel_contest_location",
+      "question": "Where is the disagreement among the readings located: on the legitimacy of control concentration itself, on whether disclosure cures it, or on whether it produces good strategy?",
+      "resolution_mechanism": "Compare the structural deltas of the three readings on the same referent; if founder_stewardship and disclosure_consent agree that concentration is permissible and differ only in justification, the contest is normative rather than structural.",
+      "impact": "If the contest is purely normative, the extraction measured here is contested as a conclusion but not as a fact; if it is structural, the sibling readings should compute materially different seat classifications.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Locates the kernel contest for this reading."
+    },
+    {
+      "id": "control_premium_vs_stewardship_benefit",
+      "question": "Does the dual-class valuation discount measure extraction, or is it offset by founder-specific returns that accrue to all holders?",
+      "resolution_mechanism": "Long-run matched event studies of dual-class versus single-class firms, plus natural experiments from voluntary sunsets and index-inclusion rule changes.",
+      "impact": "A discount driven by agency costs supports the extraction reading and raises epsilon; evidence that dual-class firms outperform under founder tenure would lower epsilon and support founder_stewardship.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the control premium is a transfer or a priced benefit."
+    },
+    {
+      "id": "exit_quality_under_index_membership",
+      "question": "Is market exit a genuine alternative for Class A holders, or does index membership make exit self-defeating?",
+      "resolution_mechanism": "Measure tracking constraints, tax friction, and the share of minority holdings held by index vehicles that cannot exit a constituent.",
+      "impact": "If exit is nominal, the target seats sit closer to the trapped end and effective extraction rises; if exit is real, directionality moves toward symmetric.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether selling shares is a real exit."
+    },
+    {
+      "id": "exemption_versus_vote_extraction",
+      "question": "How much of the measured extraction comes from the super-voting shares themselves versus the controlled-company exemptions?",
+      "resolution_mechanism": "Compare controlled companies that keep majority-independent boards and committees against those that take the full exemption, holding voting structure constant.",
+      "impact": "If the exemption carries most of the extraction, the fix is regulatory and cheap relative to charter amendment; if the votes carry it, only controller consent can change the structure.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Which mechanism carries the extraction."
+    },
+    {
+      "id": "sunset_efficacy",
+      "question": "Do sunset provisions convert dual-class structures into proportional governance, or do controllers renegotiate around them?",
+      "resolution_mechanism": "Track post-sunset recapitalizations and control transfers at companies whose charters included time- or ownership-based sunsets.",
+      "impact": "If sunsets reliably convert, the transitory characterization of founder control becomes defensible and the extraction is bounded; if they are renegotiated, the tangled_rope reading holds and may degrade toward snare.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether sunsets actually transfer control."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "dual_class_legitimacy__founder_stewardship",
+      "dual_class_legitimacy__disclosure_consent"
+    ],
+    "dual_formulation_note": "The dual_class_legitimacy kernel decomposes into three readings that share the referent (the standing dual-class/controlled-company arrangement) but differ in epsilon and beneficiary structure: founder_stewardship reads it as coordination (low extraction, benefit across all holders), disclosure_consent reads it as a consent regime (moderate extraction, cured by disclosure), minority_extraction reads it as asymmetric extraction (higher extraction, controller beneficiaries, Class A victims). The stories are linked, not merged: each carries its own epsilon per the epsilon-invariance principle."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reference_frame": "proportional_governance_entitlement",
+    "drift_state": {
+      "moment": "post_ipo_dual_class_normalization",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "founder_stewardship",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "disclosure_consent",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "proportional_governance_entitlement",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "control_concentration_imposes_agency_costs",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

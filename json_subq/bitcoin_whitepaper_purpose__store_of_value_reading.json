@@ -1,0 +1,390 @@
+{
+  "header": {
+    "constraint_id": "bitcoin_whitepaper_purpose__store_of_value_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-12",
+    "status": "ACTIVE",
+    "story_uid": "0f2dbc11-0de3-4706-9197-f3e256f42ba9"
+  },
+  "base_properties": {
+    "extractiveness": 0.58,
+    "suppression": 0.45,
+    "theater_ratio": 0.38,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Bitcoin Base-Layer Capacity Cap Under the Store-of-Value Reading",
+    "topic_domain": "technology/monetary/distributed_systems",
+    "requires_active_enforcement": true,
+    "accessibility_collapse": 0.52,
+    "resistance": 0.55,
+    "beneficiaries": [
+      "long_term_self_custodial_holders",
+      "institutional_custodians_and_etf_issuers",
+      "miners_hashpower",
+      "lightning_routing_hubs"
+    ],
+    "victims": [
+      "low_value_onchain_transactors",
+      "bandwidth_constrained_node_operators"
+    ],
+    "vindicated_propositions": [
+      "self_sovereign_verification_doctrine"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "full_node_operators",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Run validating software that independently checks every block and transaction against the consensus rules, including the block-size limit and the issuance schedule. They bear disk, bandwidth, and uptime costs and receive no protocol revenue; what they get is the assurance that no miner, custodian, or counterparty can change the rules on them without their validation. Their exit is to stop validating, losing that assurance, or to accept a heavier chain they cannot fully verify."
+    },
+    {
+      "name": "bitcoin_core_maintainers",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Curate the reference implementation and the review process through which consensus changes must pass. They can propose and merge code but cannot force adoption: node operators either upgrade or do not. They are bound to a norm of minimal change and to public review, which limits unilateral action even where they favor a change."
+    },
+    {
+      "name": "long_term_self_custodial_holders",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Hold coins for years under self-custody, treating the asset as a savings vehicle rather than a payment channel. Capped capacity and the resulting fee market protect the scarcity premium they hold, and the verifiability norm protects them from counterparty dilution. They can sell at any time, so the constraint binds them far less than its rhetoric suggests."
+    },
+    {
+      "name": "institutional_custodians_and_etf_issuers",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "biographical",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Package exposure to the asset for clients through funds, trusts, and custody accounts, collecting management fees on holdings that never touch a self-custodied key. They are the seat that converts the store-of-value reading into a product: the more the base layer is a settlement reserve rather than a payments rail, the more the custody wrapper is the accessible form. They exit easily by redeeming or closing products."
+    },
+    {
+      "name": "miners_hashpower",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Commit capital to specialized hardware and energy contracts, earning the block subsidy plus the fees paid by whoever needs block space. Capped capacity makes block space scarce, which is what makes fees meaningful, but the same cap bounds their revenue and the declining subsidy leaves them dependent on the fee market they help enforce. Their capital is largely sunk, so exit is slow and costly."
+    },
+    {
+      "name": "lightning_routing_hubs",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Operate well-capitalized nodes with many channels, earning routing fees and controlling the liquidity that lets other users transact off-chain. They absorb the payment volume the base layer cannot carry, which is exactly the demand the capacity constraint creates. They can reallocate capital between channels or leave the routing business without losing their funds."
+    },
+    {
+      "name": "low_value_onchain_transactors",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Need to move small amounts on the base layer: remittance senders, small merchants, savers in inflationary economies with little capital. They bid against each other and against larger users for a fixed quantity of block space, and when fees spike they are priced out entirely. Their alternatives are waiting, using an off-chain layer that requires liquidity they do not have, or holding through a custodian who does."
+    },
+    {
+      "name": "bandwidth_constrained_node_operators",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "regional",
+      "situation": "Attempt to validate independently on metered or slow connections in regions where bandwidth is expensive relative to income. The verification requirement that legitimizes the arrangement is exactly what they cannot meet, so they prune, trust a third party, or stop validating. They bear the cost of the norm without receiving its assurance."
+    },
+    {
+      "name": "big_block_proponents",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Argued between 2015 and 2017 for raising the block-size limit so the base layer could serve as a payments network, and were outvoted in the social consensus that node operators and economic nodes enforce. Their fork exists as a separate chain that captured a small fraction of the market value. They remain outside the interpretation that won, and their continued critique is the empirical test of whether the capacity constraint was a choice or a necessity."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Maintains a single, globally shared ledger with no trusted issuer: any participant can independently verify the full history and the issuance schedule, and proof-of-work makes extending one agreed chain more profitable than rewriting it. The coordination problem solved is agreeing on one transaction history and one monetary supply among mutually distrusting parties.",
+    "transfer_function": "Moves value toward whoever already holds the asset and toward block producers. Scarcity of block space transfers transaction fees from users needing settlement to miners; the verifiability norm transfers risk away from self-custodians and toward those who cannot run infrastructure; the store-of-value framing transfers monetary premium from late entrants to early holders and from key-holders to custody intermediaries serving those who cannot hold keys.",
+    "absent_voices": "Users who need cheap everyday on-chain transactions - remittance senders, small merchants, unbanked users with little capital - have no seat in protocol governance; they express themselves only by leaving or by using custodial products. Bandwidth-constrained validators in the global south are similarly absent from the technical forums where the capacity question is decided. Big-block proponents were present and lost, and now sit outside consensus.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the base-layer rules disappeared overnight, off-chain channels would be unable to enforce their commitments, custodial IOUs would remain, and the monetary premium attached to verifiable settlement would migrate elsewhere; miners would lose the chain their hardware secures; holders would lose the assurance that their units are not being inflated. The surrounding institutions would reorganize around whatever settlement assurance remained.",
+    "founding_problem": "Prevent double-spending in online payments without a trusted third party: a peer-to-peer electronic cash system where proof-of-work timestamps a transaction history anyone can verify, so no mint or clearinghouse is needed.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The whitepaper's title, abstract, and section headings attest the double-spend problem directly; the store-of-value reading is corroborated mainly by the market behavior of holders, custodians, and miners (who benefit from it) and by the observed failure of the large-block fork to capture value. Independent academic and central-bank analyses broadly agree the double-spend problem was solved while disputing whether the payments use case it was framed around was abandoned or deferred to off-chain layers. No party outside the benefiting set attests that 'store of value' was the founding purpose."
+  },
+  "interval": {
+    "start": 0,
+    "end": 16
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.08,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 3,
+      "value": 0.14,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.24,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 9,
+      "value": 0.38,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.48,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 14,
+      "value": 0.54,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 16,
+      "value": 0.58,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.05,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 3,
+      "value": 0.09,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.13,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 9,
+      "value": 0.22,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.29,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 14,
+      "value": 0.34,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 16,
+      "value": 0.38,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.05,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 3,
+      "value": 0.1,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.18,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 9,
+      "value": 0.28,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.36,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 14,
+      "value": 0.42,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 16,
+      "value": 0.45,
+      "basis": "observed"
+    }
+  ],
+  "commentary": {
+    "narrative_context": "Bitcoin's base layer keeps a hard cap on block size, and under the store-of-value reading that cap is not an engineering residue to be lifted when demand rises but the expression of the whitepaper's actual commitment: a chain every participant can validate on ordinary hardware, with decentralized verification as the binding constraint and throughput subordinated to it. This is one reading of the bitcoin_whitepaper_purpose kernel. The sibling electronic_cash_reading takes the title's 'cash' telos as binding and assesses the same code as a payments system whose fees defeat its stated use; its beneficiary set is merchants and transactors rather than holders and node operators, and its extractiveness against the same referent is higher because it reads the fee market as a failure rather than a feature. The two stories share a referent but not an Îµ, which is why they are authored separately and linked in network.affects_constraints rather than merged with a measurement parameter.",
+    "key_agents": [
+      "full_node_operators: Rule enforcers (moderate/constrained) - validate every block, hold the cap, receive no protocol revenue",
+      "bitcoin_core_maintainers: Code curators (organized/constrained) - propose changes that node operators may or may not adopt",
+      "long_term_self_custodial_holders: Primary beneficiaries (moderate/mobile) - collect the scarcity premium, fully exit-capable",
+      "institutional_custodians_and_etf_issuers: Beneficiaries (institutional/arbitrage) - monetize the settlement-reserve framing through custody",
+      "miners_hashpower: Beneficiaries (organized/trapped) - collect fees the cap creates, but hold sunk hardware",
+      "lightning_routing_hubs: Beneficiaries (organized/mobile) - absorb off-chain volume the cap forces upward",
+      "low_value_onchain_transactors: Primary targets (powerless/constrained) - priced off the base layer",
+      "bandwidth_constrained_node_operators: Targets (powerless/trapped) - carry the verification norm without its assurance",
+      "big_block_proponents: Excluded (organized/constrained) - lost the consensus and forked away"
+    ],
+    "logic_rationale": "Extractiveness is authored at 0.58 for the interval end: by 2025 a satoshi-scale on-chain payment costs more in fees than many users' entire transaction values, and the fee market plus the scarcity premium transfer value from late, small, and non-technical participants to holders, custodians, and miners. Suppression is lower (0.45) because no one is coerced into using the chain - the constraint operates through price and liquidity rather than force - but it is nonzero because the alternatives (custodial accounts, hub-mediated Lightning) reproduce the trust the base layer claims to eliminate. Theater is 0.38: the verifiability norm is genuinely practiced by a minority of users while a larger share of the 'don't trust, verify' rhetoric is performed by users who hold through custodians; the function is real but the population performing it is much smaller than the population citing it. Accessibility collapse (0.52) and resistance (0.55) reflect that big-block alternatives remain technically available and lost politically. The measurement series run on one shared grid - years 0, 3, 6, 9, 12, 14, 16 from genesis - so every metric is authored at every examined point; extractiveness and suppression rise together as the fee market matured and custody re-intermediated access, and the 2017 fork shows as acceleration between years 6 and 9. suppression_requirement is tracked because the enforcement of the cap genuinely hardened over the interval: after the fork, the default rule set consolidated and social enforcement of 'no hard fork' became explicit.",
+    "perspectival_gap": "From the holder's and node operator's seat the arrangement is a genuine coordination achievement: property rights no issuer can dilute, enforced by software they can run themselves. From the low-value transactor's seat the same rules are a price gate - the assurance they are told they are receiving is one they cannot afford to exercise, and the practical form of the system is a custodial account or a hub-mediated channel. Miners sit between: they enforce the rules with hash power and collect the fees the cap creates, but the cap also bounds their revenue and their hardware is sunk. The engine computes these per-seat classifications from the power/exit/scope data; the authored claim does not adjudicate them.",
+    "directionality_logic": "Long-term self-custodial holders, custodians and ETF issuers, miners, and Lightning hubs are declared beneficiaries: each collects something from the arrangement - scarcity premium, custody fees, fees and subsidy, routing revenue - without bearing the capacity cost. Low-value on-chain transactors and bandwidth-constrained node operators are declared victims: the first group is priced off the base layer, the second bears the verification burden the legitimacy claim rests on without receiving its assurance. Full-node operators and Core maintainers are agenda setters: they enforce and curate but do not collect protocol revenue, so they are not listed as beneficiaries even though the arrangement depends on them. Big-block proponents are the excluded seat: they argued for the alternative and lost consensus.",
+    "mandatrophy_analysis": "The classification question is whether the capacity cap is coordination (a shared, minimal rule set letting distrusting parties agree) or extraction wearing coordination's clothes (a scarcity device transferring value to incumbents). The tangled_rope claim records that both are present in the same structure: the cap genuinely preserves independent validation for those who can perform it, and it genuinely extracts from those who cannot. The mislabeling risk runs both ways. Reading it as pure rope would ignore that the beneficiaries of the fee market and scarcity premium are concentrated while the costs fall on the least powerful. Reading it as pure snare would ignore that the verification function is real, that every chain adopting larger blocks re-centralized validation, and that persistence depends on voluntary adoption by node operators rather than coercion. The store-of-value reading is also where mandatrophy is most plausible: if the payments purpose died in 2017 while the network continues to justify the cap by a verifiability norm most users do not practice, the constraint drifts from tangled_rope toward piton. The founding_problem_status x disappearance_verdict pair (contested x world_rearranges) keeps that flag open rather than resolved.",
+    "kernel_context": "Kernel: bitcoin_whitepaper_purpose. This story is the store_of_value_reading: the whitepaper's purpose is a maximally verifiable, credibly neutral settlement network whose monetary properties follow from decentralization, with on-chain capacity subordinated to full-node verifiability. Sibling readings: electronic_cash_reading (the title's 'cash' telos is binding; everyday low-fee payments are the point) and nakamoto_oracle_opacity (the founder's 2011 disappearance leaves no authoritative interpreter of the text). The readings disagree about where the base layer's capacity limit sits in the purpose hierarchy - design commitment, engineering residue, or uninterpretable text."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "This story is one reading of the bitcoin_whitepaper_purpose kernel: at which structural element do the readings disagree?",
+      "resolution_mechanism": "Decompose the kernel by whitepaper section (abstract, timestamp server, proof-of-work, network, incentives) and test which reading's commitments each section supports; the sibling electronic_cash_reading locates the disagreement at whether the base layer's capacity limit is a design goal or an engineering residue.",
+      "impact": "If the disagreement is located at the base-layer capacity question, the readings are Îµ-distinct constraints as modeled; if it is located downstream at an application question, the two stories may be one constraint with a scope parameter and would need merging.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Where the store_of_value_reading and electronic_cash_reading structurally diverge"
+    },
+    {
+      "id": "sibling_reading_delta",
+      "question": "What would the electronic_cash_reading change structurally if it were the reading instantiated?",
+      "resolution_mechanism": "Compare the two stories' beneficiary and victim sets: the cash reading seats merchants, payment processors, and low-fee transactors as beneficiaries, and seats node operators in bandwidth-constrained regions as victims of the capacity its model requires; it also raises accessibility collapse for alternative settlement and reads lower extractiveness for the base layer.",
+      "impact": "If the sibling's structural delta is small, the reading choice is mostly rhetorical and the kernel is not genuinely contested; if large, the kernel decomposition is doing real analytic work.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Structural delta of the sibling electronic_cash_reading"
+    },
+    {
+      "id": "interpreter_authority_after_founder_absence",
+      "question": "With the founder absent since 2011, what authority settles whether the whitepaper's purpose is store of value or cash?",
+      "resolution_mechanism": "Track which institutions' actions move the market price and which maintainers' code changes achieve consensus adoption; document the social layer (forums, conferences, mailing lists) where contested interpretations are adjudicated.",
+      "impact": "If no authority settles it, this reading is a market-discovered equilibrium rather than a textual interpretation, and the kernel's meaning is whatever the dominant coalition practices - which makes the beneficiary structure of that coalition the real object of analysis.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Interpretive authority in the absence of the founder"
+    },
+    {
+      "id": "full_node_verifiability_empirics",
+      "question": "Is full-node verification actually attainable for ordinary participants, or does it require specialized hardware, bandwidth, and skill most users lack?",
+      "resolution_mechanism": "Measure the distribution of node hardware, bandwidth, and uptime across regions; track initial-sync time and disk requirements across releases; compare against the population that actually self-custodates.",
+      "impact": "If verification is accessible only to a technical minority, the reading's foundational claim is aspirational: the decentralization it subordinates capacity to is itself concentrated, and the beneficiary set is narrower than claimed.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether full-node verifiability is broadly attainable or a specialist practice"
+    },
+    {
+      "id": "lightning_trust_minimization",
+      "question": "Does off-chain scaling preserve the trust-minimization the base layer provides, or reintroduce custodial and hub dependencies?",
+      "resolution_mechanism": "Measure channel liquidity distribution, hub centrality, force-close success rates, and the share of Lightning value in custodial wallets; test whether a user without inbound liquidity can transact non-custodially.",
+      "impact": "If Lightning is hub-dependent and liquidity-gated, the capacity constraint has relocated rather than solved the problem, and the victim set is larger than the base-layer fee market alone suggests.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether Lightning preserves trust minimization or relocates extraction"
+    },
+    {
+      "id": "security_budget_sustainability",
+      "question": "Can the fee market sustain proof-of-work security as the block subsidy decays, given that fees are the only on-chain revenue under subordinated capacity?",
+      "resolution_mechanism": "Model fee revenue against hash-rate cost under declining subsidy scenarios; compare historical fee share during high- and low-congestion periods.",
+      "impact": "If fee revenue is insufficient, the capacity constraint produces a long-run security deficit borne by all users, extending the victim set beyond those priced off.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether fee revenue can replace subsidy under capped capacity"
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "global_infrastructure"
+  },
+  "network": {
+    "affects_constraints": [
+      "bitcoin_whitepaper_purpose__electronic_cash_reading",
+      "bitcoin_whitepaper_purpose__nakamoto_oracle_opacity"
+    ],
+    "dual_formulation_note": "The whitepaper-purpose kernel is decomposed into readings that share a referent (the 2008 whitepaper and the system it specifies) but differ in Îµ: the store-of-value reading assesses a settlement-reserve arrangement with subordinated capacity; the electronic-cash reading assesses the same system as a payments network whose fees block its stated use. Because Îµ changes with the reading, they are authored as separate constraints linked here rather than as one story with a measurement parameter."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "verifiable_settlement_base_layer",
+    "drift_state": {
+      "moment": "post_institutional_custody_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "electronic_cash_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "verifiability_outranks_throughput",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      },
+      {
+        "atom": "transactional_convenience_is_deferrable_to_offchain_layers",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "gain_flow": "long_term_self_custodial_holders",
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "header": {
+    "constraint_id": "income_support_commitment__dependency_trap_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "story_uid": "99da49e7-3cdc-4e77-ba08-a9bca6dc51c0"
+  },
+  "base_properties": {
+    "extractiveness": 0.48,
+    "suppression": 0.55,
+    "theater_ratio": 0.36,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.45,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Unconditional Income Support as Dependency Trap",
+    "topic_domain": "political_economy/social_policy",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "labor_market_exiting_recipients",
+      "welfare_administration",
+      "low_wage_employers"
+    ],
+    "victims": [
+      "working_taxpayers",
+      "long_term_dependent_recipients"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "income_support_legislature",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Enacts benefit levels, financing, and eligibility, and can change them by statute. It gets credit for generosity and is blamed for shortfalls, and it owns the tax side as well as the spending side. Detailed tradeoffs are delegated to agencies and courts while the political benefit of announcing expansions stays with the chamber. It faces concentrated lobbying from those who run and receive the program against diffuse pressure from those who pay for it."
+    },
+    {
+      "name": "welfare_administration",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Runs eligibility, payment, and case management. Its budget, headcount, and organizational standing grow with caseload and with the complexity of the rules it applies. It holds the operational knowledge of how the scheme actually behaves and exercises discretion that legislation does not fully specify. It cannot set benefit levels, but it shapes who gets paid and how easily."
+    },
+    {
+      "name": "labor_market_exiting_recipients",
+      "role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Receive cash while reducing or ending paid work. In the short run their consumption and free time rise, and that gain is real and immediate. Returning to work means losing the transfer, often abruptly, and possibly accepting a wage below what the transfer plus incidental earnings provides. They are the least able to relocate, litigate, or wait out a bad year."
+    },
+    {
+      "name": "long_term_dependent_recipients",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Receive the same transfer after a long spell out of work. Their skills are unused, their work networks have thinned, and their employment record reads to hiring managers as a gap. They collect cash and give up future earnings, job offers, and bargaining position. Exit is hardest from here, because the transfer has shifted from supplementing their income to substituting for it."
+    },
+    {
+      "name": "working_taxpayers",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Fund the transfer through taxes. Each pays a small share and the class pays a decisive total. They can vote and organize, and they can change residence or the form of their income only at real cost. They also live with the wage floor the transfer sets in low-wage labor markets, which cuts both ways: it may raise offers, and it may ration entry-level jobs."
+    },
+    {
+      "name": "low_wage_employers",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "arbitrage",
+      "spatial_scope": "regional",
+      "situation": "Hire from a labor pool whose reservation wage is partly set by the transfer. The availability of income support lets them fill positions at lower pay and reduces upward pressure on entry wages. They relocate operations readily and lobby on both benefit levels and labor rules."
+    },
+    {
+      "name": "future_taxpayers",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Not yet voters. They will inherit whatever obligations the scheme accumulates and cannot decline them. Their interest enters the debate only through proxy arguments about solvency, and they are the least able of anyone to contest the present arrangement."
+    },
+    {
+      "name": "recipients_who_exited_to_work",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Left the rolls for employment. They know what exit costs in lost benefits, retraining, and time, and what it pays. Because they are no longer recipients, their testimony rarely enters the room where levels and phase-outs are set, and their evidence is treated as anecdote rather than data."
+    },
+    {
+      "name": "economic_policy_researchers",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Estimate the labor-supply, poverty, and health effects of the transfer from randomized pilots, cross-state variation, and natural experiments. They have no direct claim on the money, but their numbers decide which arguments are treated as credible. They can publish, and they cannot compel either side to accept their estimates."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Pools income risk across people and time so that unemployment, disability, caregiving, or old age does not mean destitution; it also sustains demand in downturns and lets a worker refuse a job below a floor. That is the problem it solves, stated without evaluation.",
+    "transfer_function": "Moves purchasing power from net taxpayers, and from future taxpayers through accumulated obligations, to people outside employment, and moves administrative resources to the agencies and organizations that run and defend the scheme. In this reading it also moves labor supply away from the taxed sector and toward the supported sector.",
+    "absent_voices": "Future taxpayers, who will service the commitment but have no vote; recipients who exited to work, whose direct testimony about the cost of exit no longer counts because they are not recipients; and the recipients' later selves, who bear the skill depreciation but are not present when enrollment decisions are made.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the commitment disappeared overnight, millions of households would lose their main income within a payment cycle, consumption would fall sharply, and both labor markets and the political order would reorganize around emergency provision. Whether that reorganization produced more employment or more destitution is contested, but nothing in the arrangement suggests the world would stay roughly the same.",
+    "founding_problem": "Industrial-era income insecurity: mass unemployment, old-age destitution, and the absence of any institution that pooled risk for workers whose earnings could stop through no fault of their own.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Social historians of the founding statutes attest the original problem independently of the program's beneficiaries. Its current status is disputed from outside the beneficiary set: labor economists working from randomized negative-income-tax trials and the Finnish basic-income experiment attest a real but modest labor-supply response; dependency critics read the same estimates as evidence that the founding problem for able-bodied recipients is solved and the scheme now subsidizes non-participation; rights-based advocates read them as evidence the scheme is doing what it was built to do. No source outside the benefiting apparatus attests that the present unconditional design is the minimal solution to the founding problem."
+  },
+  "gain_flow": "labor_market_exiting_recipients",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.34
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.45
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.48
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.29
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.33
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.36
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.55
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The income-support commitment is a standing arrangement in which the state transfers cash to people outside paid employment, financed by taxation. This reading holds that when the transfer is unconditional and open-ended it sets a floor against which work is priced: taking a job means losing the benefit, so the reward for working at the margin is small or negative. Recipients who respond by leaving the labor market lose the daily exercise of skills, the networks that route opportunity, and the record employers read as evidence of employability. Over time the transfer converts from a supplement into a substitute, and the population it supports becomes harder to move back into work. On this reading the cost lands on two parties at once: net taxpayers who fund the transfer, and long-term recipients whose earnings capacity is consumed by it. The scheme persists because the immediate beneficiaries are organized and vocal while the long-run costs are diffuse and delayed.",
+    "key_agents": [
+      "income_support_legislature: agenda setter (institutional/constrained) â enacts levels and eligibility, takes credit for generosity, delegates the hard tradeoffs",
+      "welfare_administration: agenda setter and secondary beneficiary (institutional/constrained) â administers caseloads; budget and standing scale with program size",
+      "labor_market_exiting_recipients: primary beneficiary (powerless/constrained) â collect the transfer while reducing work; the short-run gain is real",
+      "long_term_dependent_recipients: primary target and nominal beneficiary (powerless/trapped) â collect cash but pay in foregone earnings capacity",
+      "working_taxpayers: primary target (organized/constrained) â finance the transfer as a diffuse class",
+      "low_wage_employers: secondary beneficiary (powerful/arbitrage) â hire from a pool whose reservation wage the transfer sets",
+      "future_taxpayers: excluded seat (powerless/trapped) â inherit the fiscal commitment with no voice",
+      "recipients_who_exited_to_work: excluded seat (powerless/mobile) â hold the exit evidence, no longer counted as recipients",
+      "economic_policy_researchers: analytical observer (analytical/analytical) â supply the elasticity estimates both sides cite"
+    ],
+    "logic_rationale": "Extractiveness is set at 0.48 and rises across the interval: the transfer is a real movement of resources from the taxed to the supported population, and the reading's claim is that the movement grows as the benefit becomes a larger share of a recipient's attainable wage. Suppression is 0.55 at the end of the interval. It is not police coercion here; it is the closure of the work alternative as the benefit rises relative to the wage a recipient can command, including the implicit tax of benefit withdrawal. It is authored as rising because the period modeled is one of expanding entitlement and relaxed work-conditioning: the formal use of force declines while the economic closure of the exit rises. Theater is 0.36 and rises more slowly than extraction, consistent with a scheme whose announced purpose persists while its practical function drifts toward maintenance of non-participation. Accessibility collapse (0.45) is moderate: jobs exist and exit happens, but it is costly. Resistance (0.45) is moderate: the scheme is actively defended by organized recipients, administrators, and allied advocates, and actively attacked by fiscal critics. The interval abstracts thirty years of the scheme's development, scaled 0â30. All three series are authored on one shared grid (t = 0, 6, 12, 18, 24, 30) so no metric is sampled at a time point the others do not cover.",
+    "directionality_logic": "Short-run exiting recipients collect cash without work and are powerless but not targeted: they sit near the beneficiary end. The administration's budget and standing scale with the scheme, so it sits near the beneficiary end despite being an agenda setter. Low-wage employers gain a workforce whose reservation wage is set by the transfer, with arbitrage-grade exit. Working taxpayers fund it, cannot exit cheaply, and have no direct claim on the transfer: they sit near the target end. Long-term recipients collect the same cash but pay in diminished earnings capacity and trapped exit, so their d is highest of anyone: the same transfer produces opposite signs at the recipient's two ends because what changes between them is the stock of human capital, not the flow of money. Future taxpayers and exited recipients are excluded rather than targeted: they have standing but no seat.",
+    "perspectival_gap": "The seats separate sharply. From the legislature and the administration, the scheme is a working institution whose continuation is routine. From the short-run recipient it is a raise. From the long-run recipient it is a ceiling: the benefit is worth more than the wage they can now command, and the wage they can command falls the longer they stay. From the taxpayer it is a bill with no visible counterpart. The reading asserts only that the long-term recipient's seat is where the sign flips; the engine computes the per-seat values from the structural data.",
+    "mandatrophy_analysis": "Mandatrophy is the possibility that a mandate has outlived its function and persists by inertia. Claiming tangled_rope rather than snare keeps the coordination function in view: risk pooling is real and a pure-extraction label would miss it. Claiming tangled_rope rather than rope keeps the asymmetric incidence in view: the transfer is not financed by its beneficiaries, and the long-run costs land on people who did not choose them. The drift series is the mandatrophy evidence. Extraction and suppression rise while theater rises more slowly, which fits a scheme whose announced function persists while its practical function shifts toward maintenance of non-participation. The R5 interview records the same tension: the founding problem is contested rather than dead, so no capture flag is asserted on the strength of this story alone.",
+    "kernel_context": "This constraint is one reading of the kernel income_support_commitment. It instantiates the dependency_trap_reading: unconditional, open-ended transfers suppress the return to work and depreciate recipients' earnings capacity. Sibling readings instantiate different constraints over the same referent: the freedom_floor_reading reads unconditionality as autonomy-enabling and locates the harm in conditionality, while the targeting_efficiency_reading locates the question in who receives support rather than in whether support is paid. The readings differ on where the harm is located (recipient dependence versus recipient subordination) and on the incidence of cost (taxpayer versus recipient), not on the existence of the transfer. Within this reading's own tradition, the crude premise that cutting cash alone is a sufficient reform target has been superseded by designs pairing conditionality with work supports such as childcare and wage subsidies."
+  },
+  "omegas": [
+    {
+      "id": "labor_supply_response_magnitude",
+      "question": "How large is the labor-supply reduction caused by an unconditional transfer at realistic benefit levels?",
+      "resolution_mechanism": "Randomized negative-income-tax trials, cross-state benefit variation, and the Finnish and Stockton basic-income experiments, pooled into participation elasticities by household type.",
+      "impact": "If the response is small relative to the transfer, extractiveness falls and the arrangement moves toward the coordination end. If it is large and persistent, this reading's extraction claim strengthens and the burden on the named targets grows.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Size of the work-disincentive effect."
+    },
+    {
+      "id": "skill_atrophy_causality",
+      "question": "Is the earnings decline of long-term recipients caused by non-employment itself, or mostly by selection into non-employment?",
+      "resolution_mechanism": "Longitudinal data on the same individuals around job loss and benefit take-up, plus policy discontinuities that extend or cut receipt for otherwise comparable people, and disposition-time experiments that return people to work.",
+      "impact": "If mostly selection, the claim that recipients are harmed by the transfer weakens and they are better described as beneficiaries with poor outside options. If mostly atrophy, the dual beneficiary/target structure is confirmed and the long-term seat's directionality stays high.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Causal attribution of earnings decline."
+    },
+    {
+      "id": "kernel_reading_underdetermination",
+      "question": "Where is the harm of unconditional support located: in the recipient's dependence on the transfer, or in the conditionality any alternative would impose? Which structural element do the readings actually disagree on?",
+      "resolution_mechanism": "Hold the referent fixed (the standing transfer arrangement) and compare how each reading's structural declarations change the computed classification. Identify which element, unconditionality, targeting, or labor-market effect, flips the result.",
+      "impact": "This story is the dependency-trap reading. A sibling reading authors the same referent with low extractiveness and the recipient as beneficiary; another locates the question in recipient selection rather than in the transfer's existence. If the recipient-autonomy framing is adopted, this story's directionality for the long-term recipient inverts from target to beneficiary.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer-frame under-determination across readings of the same kernel."
+    },
+    {
+      "id": "employment_reduction_welfare_status",
+      "question": "When a recipient works less, is that harm (a foreclosed opportunity) or benefit (chosen leisure)?",
+      "resolution_mechanism": "Survey and behavioral evidence on preferences and job search among recipients: do reduced hours reflect refusal of available jobs, or unavailability of jobs paying above the benefit?",
+      "impact": "If reduced employment is mostly chosen, the beneficiary seat widens and the target claim narrows. If mostly involuntary, the trap claim is stronger and the long-term seat's directionality rises further.",
+      "confidence": "medium",
+      "type_class": "preference",
+      "description": "Normative status of reduced employment."
+    },
+    {
+      "id": "administrative_interest_in_expansion",
+      "question": "Does the administering apparatus have an institutional interest in maintaining or expanding caseloads independent of recipient welfare?",
+      "resolution_mechanism": "Budget and staffing data, cross-agency comparisons, and studies of caseworker discretion and error rates.",
+      "impact": "If yes, the agenda-setter seat is also a beneficiary and its directionality moves toward the beneficiary end. If no, the seat is a neutral administrator and the reading's beneficiary structure rests on recipients and employers alone.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the administrator is a beneficiary in its own right."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "income_support_commitment__freedom_floor_reading",
+      "income_support_commitment__targeting_efficiency_reading"
+    ],
+    "dual_formulation_note": "The income_support_commitment kernel decomposes into readings that share a referent, the standing transfer arrangement, but differ in extractiveness and in beneficiary/target structure. The freedom-floor reading locates harm in conditionality and value in unconditionality; the targeting-efficiency reading locates the question in who receives rather than whether support is paid; this reading holds the transfer's unconditionality itself to be the mechanism of harm. Each is authored as its own constraint with its own Îµ and its own structural declarations, and they are linked rather than averaged."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reference_frame": "reciprocity_conditioned_safety_net",
+    "drift_state": {
+      "moment": "post_conditionality_relaxation_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "freedom_floor_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "targeting_efficiency_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "reciprocity_conditions_legitimate_support",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "sustained_nonemployment_depreciates_human_capital",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "cash_transfer_alone_is_sufficient_reform_target",
+        "role": "secondary",
+        "status": "overridden",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

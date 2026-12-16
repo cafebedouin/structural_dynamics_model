@@ -1,0 +1,345 @@
+{
+  "header": {
+    "constraint_id": "preparedness_transmission__hybrid_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "story_uid": "a6bbdfce-c5d1-4e80-afc9-e987997c057b"
+  },
+  "base_properties": {
+    "extractiveness": 0.55,
+    "suppression": 0.45,
+    "theater_ratio": 0.62,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.35,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Stratified Preparedness Transmission: Engineering Competence Retained, Civilian Coordination Knowledge Decayed",
+    "topic_domain": "institutional/civil_defense/disaster_risk_management",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "engineering_professional_bodies",
+      "political_budget_authorizers",
+      "exercise_and_certification_contractors"
+    ],
+    "victims": [
+      "civilian_population_in_hazard_zones",
+      "local_emergency_managers",
+      "frontline_responders"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "infrastructure_engineering_agencies",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Own and inspect dams, levees, bridges, utilities, and building-code compliance. Their knowledge travels through licensure, sealed drawings, design standards, and periodic condition assessments, and it leaves records that outside parties can audit. When a storm arrives, their structures mostly do what they were designed to do, and their failures show up as physical failures that can be attributed to a component, a load, or an inspection."
+    },
+    {
+      "name": "emergency_management_doctrine_bodies",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Write the doctrine, exercise requirements, grant conditions, and accreditation cycles that local agencies must satisfy. They define what counts as prepared through documentation rather than through observed coordination. Their authority is real, but their knowledge of any particular community's actual coordination practice arrives second-hand, as paperwork produced by people they never meet."
+    },
+    {
+      "name": "local_emergency_managers",
+      "role": "payer",
+      "secondary_role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Run the drills, write the after-action reports, staff the operations center when something happens, and rotate through posts faster than the relationships they depend on. Their budgets are tied to documented exercises rather than to sustained staffing, so the documentation survives the people. They carry professional and legal liability for coordination failures they did not design and cannot fix alone, and leaving means abandoning a career built on the same credential system."
+    },
+    {
+      "name": "civilian_population_in_hazard_zones",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Live where the hazard is and receive warnings, evacuation orders, and shelter instructions. They are the ones who find out whether the coordination works, and they find out during the event. They have almost no visibility into the exercises staged on their behalf, and for many of them leaving is expensive, delayed, or impossible. The physical protection they get is real; the human chain that is supposed to reach them is the part that thins."
+    },
+    {
+      "name": "frontline_responders",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "immediate",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Fire, EMS, and police crews who arrive first and meet the coordination gap directly: incompatible radios, unfamiliar mutual-aid partners, missing local knowledge, and a command structure that exists on paper. Their own craft competence is high and continuously exercised. The system they step into is not necessarily assembled by the time they arrive, and they absorb the consequences of that."
+    },
+    {
+      "name": "engineering_professional_bodies",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Licensure boards, standards committees, and professional societies that define and certify engineering competence. They hold credentialing authority and the fees that come with it. Their methods demonstrably work, which makes their authority difficult to challenge and lets their evidentiary style serve as the model for preparedness generally."
+    },
+    {
+      "name": "political_budget_authorizers",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Legislatures and executives who appropriate money. Visible capital projects, inspection regimes, and exercise reports produce ribbon-cuttings and audit trails, while maintaining human coordination capacity produces nothing photographable and nothing that fits a press release. They collect credit for the first and are rarely held to account for the second, and they can move credit between jurisdictions and between budget lines without bearing any of the operational risk."
+    },
+    {
+      "name": "exercise_and_certification_contractors",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Design and run exercises, write plans, and issue certifications. Their revenue depends on the exercise regime's format requirements, so they are paid to produce documentation that satisfies the format. They sit close to the doctrine bodies that write those requirements, and their work is measured by whether the file is complete, not by whether anything was learned."
+    },
+    {
+      "name": "hazard_researchers_and_after_action_analysts",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Study after-action reports, disaster case data, and exercise records. They can compare what was claimed before an event with what was actually coordinated during it, which is where the gap between documented and operational capacity becomes visible. They neither collect from the arrangement nor pay its costs, but their findings are the main place the stratification can be seen from outside."
+    },
+    {
+      "name": "community_volunteer_responders",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "immediate",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Neighborhood groups, volunteers, faith-based responders, and community emergency teams who know the streets, the vulnerable residents, and the informal shelters. They have no standing in exercise design or accreditation, their knowledge is not recorded in the system that certifies preparedness, and they are usually folded in only after an event has started, when the coordination gap is already open."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Transmits, across generations and across agencies, the knowledge and practice required to protect people and structures from hazards: design standards and inspections for the physical layer, and warning, evacuation, incident command, mutual aid, and public instruction for the human layer.",
+    "transfer_function": "Moves public money, authority, and liability. Resources flow toward the layers that can be measured and documented, while the cost of coordination failure is transferred forward to the people in hazard zones and to the responders and local managers who meet it first.",
+    "absent_voices": "Residents of hazard zones appear in the process as planning inputs rather than participants, and they would argue for coordination capacity they can actually rely on rather than exercise documentation. Also absent: the institutional memory of local emergency managers, which turns over faster than the grant cycle, and community volunteer responders, whose local knowledge is never entered into the record that certifies preparedness.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the arrangement vanished overnight, building codes, dam inspections, credentialing, and warning systems would not maintain themselves; local preparedness staff would be reassigned; exercise and certification work would end; and the doctrine that defines what counts as prepared would lose its authority. The physical layer would degrade slowly through loss of inspection and standards, and the coordination layer would lose even the ritual form that currently keeps a skeleton of shared procedure in place.",
+    "founding_problem": "Industrial societies needed a way to keep hazard protection coherent across many agencies, many jurisdictions, and many generations: standards for structures, systems for warning, and a public that knows what to do when the systems speak.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Engineering bodies and inspectors attest that the physical problem is still live and that their layer performs to standard. Emergency management scholars, after-action reports, and people in hazard zones attest that the coordination problem has shifted rather than been solved, and that documented preparedness has outrun operational preparedness. No party outside the exercise-and-documentation apparatus attests independently that the coordination layer is adequate."
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.43
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.47
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.51
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.53
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.35
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.42
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.48
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.54
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.58
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.62
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.34
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.41
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.43
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.45
+    }
+  ],
+  "commentary": {
+    "narrative_context": "Civil-defense preparedness is transmitted through two very different channels, and the difference between them matters more than the aggregate level of 'preparedness'. The physical channel runs through engineering: design codes, sealed drawings, licensed inspectors, periodic condition assessments, and structures whose failures are visible and attributable. The coordination channel runs through people: emergency managers, responders, volunteers, and residents who must act together under stress using knowledge that is largely tacit, largely local, and largely exercised in scripted settings. Over the measured interval the physical channel held while the coordination channel thinned, and the documentation produced by both grew. The arrangement keeps this stratification in place: it delivers real protection through the first channel and the appearance of protection through the second, and the same institutions audit both with the same paperwork. The interval indexes a thirty-year institutional window (t=0 the early post-drawdown baseline, t=30 the contemporary state); every temporal series is authored on one shared six-point grid.",
+    "key_agents": [
+      "- infrastructure_engineering_agencies: Primary agenda setter on the physical channel (institutional/constrained) â maintains standards and inspections whose knowledge transmits verifiably.",
+      "- emergency_management_doctrine_bodies: Primary agenda setter on the coordination channel (institutional/constrained) â defines preparedness through documentation requirements.",
+      "- local_emergency_managers: Dual-positioned seat (organized/constrained) â administer the exercise regime locally while bearing its liability and its staff turnover.",
+      "- civilian_population_in_hazard_zones: Primary target (powerless/constrained) â receive both the real physical protection and the thin coordination chain.",
+      "- frontline_responders: Target at the point of contact (organized/constrained) â meet the coordination gap in person.",
+      "- engineering_professional_bodies: Structural beneficiary (organized/mobile) â hold credentialing authority grounded in the layer that works.",
+      "- political_budget_authorizers: Structural beneficiary (powerful/arbitrage) â collect credit for visible capital and inspection work without carrying operational risk.",
+      "- exercise_and_certification_contractors: Structural beneficiary (organized/mobile) â revenue tied to documentation format rather than to learning outcomes.",
+      "- hazard_researchers_and_after_action_analysts: Analytical observer (analytical/analytical) â the external vantage where claimed and observed coordination can be compared.",
+      "- community_volunteer_responders: Excluded seat (moderate/constrained) â hold local coordination knowledge that the certification system does not record."
+    ],
+    "logic_rationale": "Extractiveness is authored at 0.55: substantial public resources and risk are transferred, but genuine protection is also delivered, so the constraint is neither benign nor purely extractive. Theater is 0.62 because a majority of the sustained activity in the coordination layer is documentary rather than exercised â plans written to a format, exercises designed to satisfy grant conditions, certifications renewed without unscripted stress. Suppression is 0.45: compliance is held by grant conditions, liability exposure, accreditation requirements, and credentialing gatekeeping rather than by direct coercion. Accessibility collapse is 0.45 because alternatives persist (mutual aid, community networks, private preparedness, professional craft within responding agencies), and resistance is 0.35 because local managers and analysts do push back, though weakly relative to the apparatus they face. The measurement series show extraction rising modestly (0.38 to 0.55) while theater rises faster (0.35 to 0.62) and the suppression requirement needed to hold the arrangement in place climbs steadily (0.30 to 0.45): the arrangement has to invest more in compliance machinery as the coordination knowledge it presumes thins. The claim (tangled_rope) and the metrics are authored independently; the engine computes what they imply.",
+    "directionality_logic": "Declared beneficiaries are the seats that collect from the arrangement without carrying its operational risk: engineering_professional_bodies (credentialing authority and fees grounded in the layer that performs), political_budget_authorizers (visible deliverables and credit without operational exposure), and exercise_and_certification_contractors (revenue tied to documentation format). Declared victims are the seats that bear the costs: civilian_population_in_hazard_zones (receive the coordination chain under stress with no visibility into its testing), local_emergency_managers (liability and turnover without resources to match), and frontline_responders (meet the gap at the point of contact). The agenda-setter seats sit between: infrastructure agencies are beneficiaries of legitimacy but constrained non-exiters who genuinely deliver, and doctrine bodies hold authority while being structurally insulated from the consequences of what they require.",
+    "perspectival_gap": "From the agenda-setter seats the arrangement looks like a functioning system of professional standards: inspections are completed, codes are met, exercises are held, and accreditation is maintained. From the payer seats the same structure looks like an unverified promise: the drill was staged, the report was written by someone who has since left, and the radio still does not talk to the neighboring jurisdiction. The gap is largest between the doctrine bodies and the local managers, who are formally partners in the same enterprise but occupy opposite sides of the documentation boundary. The engine computes this divergence from the declared structural data; nothing here adjudicates which seat is right.",
+    "mandatrophy_analysis": "The founding problem was coherent hazard protection across agencies and generations. In the physical layer it is still live and the mandate matches the function. In the coordination layer the mandate persists while the function it was meant to secure has thinned: exercises continue because grant conditions require them, not because they produce coordinated capacity. That partial mandatrophy is exactly what distinguishes this reading from a blanket hollowing claim and from a live-exercise claim. The R5 mismatch check is informative here: founding_problem_status is contested while disappearance_verdict is world_rearranges, so the arrangement would be missed if it vanished even though part of it is already running on inertia. Classifying this as tangled_rope rather than rope keeps the real coordination function in view without letting it launder the extraction; classifying it as something other than a pure extraction trap keeps the engineering layer's genuine work from being dismissed as cover.",
+    "kernel_context": "This constraint is the hybrid reading of the preparedness_transmission kernel. The kernel is the single commitment that a society transmits hazard-protection capability across generations and agencies; the husk reading holds that the drill-and-inspection regime has become memorial ritual with operational knowledge hollowed out, and the competence reading holds that each generation re-validates capability through live practice. This reading locates the disagreement in the layer boundary: competence transmits through credentialed, inspected, auditable channels in the physical layer, while civilian coordination knowledge decays through staff turnover, procedural compliance, and the absence of unstaged stress. The siblings are not rival estimates of one number; they are rival claims about whether preparedness decomposes into layers with different transmission dynamics at all."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_contest",
+      "question": "This constraint is the hybrid reading of the preparedness_transmission kernel: is the transmission failure stratified (physical layer intact, coordination layer decayed), or is it uniform across layers?",
+      "resolution_mechanism": "Compare physical-system performance and coordination-layer performance under the same unstaged stressor, using post-incident data rather than exercise records, and read the result against the husk and competence readings of the same kernel.",
+      "impact": "If coordination failure is general and the physical layer is also ritual, the husk reading gains support and this reading's stratified claim weakens. If drills demonstrably transmit coordination capacity across staff turnover, the competence reading gains support.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Where the hybrid reading sits relative to the uniform-hollowing and live-exercise readings of the same kernel."
+    },
+    {
+      "id": "layer_boundary_placement",
+      "question": "Is the physical/coordination boundary real, or does 'infrastructure performs as designed' itself depend on human coordination (operators, maintenance crews, control rooms, mutual aid) that is decaying?",
+      "resolution_mechanism": "Trace a specific infrastructure success back from structure to operator: was the dam's performance a property of concrete and design margin, or of the crew that operated the spillway? Reconstruct incidents in which both layers were stressed at once.",
+      "impact": "If physical-layer success is itself coordination-dependent, the stratification collapses: the decay is deeper than this reading claims and the boundary is an artifact of where measurement stops.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether the layer boundary is a structural fact or a measurement artifact."
+    },
+    {
+      "id": "drill_knowledge_residue",
+      "question": "Do drills and exercises transmit coordination knowledge that survives staff turnover, or do they transmit only documentation?",
+      "resolution_mechanism": "Compare jurisdictions matched on resources but differing in exercise style (tabletop documentation versus full-scale unannounced) on unscripted performance, and measure knowledge retention across turnover events.",
+      "impact": "If drills transmit nothing durable, this reading collapses toward the husk reading for the coordination layer; if they transmit substantially, it collapses toward the competence reading.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether exercise activity leaves durable coordination capacity behind."
+    },
+    {
+      "id": "competence_measurement_circularity",
+      "question": "Is 'high infrastructure competence' measured by performance, or by the inspection regime that the same institutions administer?",
+      "resolution_mechanism": "Independent failure-rate analysis of structures under load compared against inspection findings; compare inspection-claimed condition with observed performance.",
+      "impact": "If competence is inferred from self-administered inspection, the physical layer's apparent health is partly an artifact of the same evidence regime that fails in the coordination layer, and the stratification is shallower than it appears.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the physical layer's competence is independently established or self-attested."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "preparedness_transmission__husk_reading",
+      "preparedness_transmission__competence_reading"
+    ],
+    "dual_formulation_note": "The preparedeness_transmission kernel decomposes into three readings that share one kernel and differ in their structural claims: competence_reading (live exercised knowledge), husk_reading (memorial ritual with hollowed operational knowledge), and this hybrid_reading (stratified transmission across a physical/coordination layer boundary). They are separate constraints rather than one constraint with a measurement parameter because their epsilon referents differ in structure: this reading's extraction is concentrated in the coordination layer's documentary substitution, the husk reading's would be general, and the competence reading's would be near the coordination end. All three are linked so that contamination or evidence affecting one propagates to the others."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "expertise",
+    "interpretation_layer_present": true,
+    "reference_frame": "two_channel_preparedness_transmission",
+    "drift_state": {
+      "moment": "post_infrastructure_hardening",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "husk_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "competence_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "preparedness_competence_is_stratified",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "inspection_evidence_does_not_transfer_to_coordination",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

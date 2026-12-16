@@ -1,0 +1,239 @@
+{
+  "header": {
+    "constraint_id": "permissive_license_text__commons_coordination_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "story_uid": "505afe65-55cd-4d50-bc95-fdf5727e46b2"
+  },
+  "base_properties": {
+    "extractiveness": 0.1,
+    "suppression": 0.04,
+    "theater_ratio": 0.12,
+    "accessibility_collapse": 0.1,
+    "resistance": 0.2,
+    "claimed_type": "rope",
+    "human_readable": "Permissive License Text as Commons Coordination Standard",
+    "topic_domain": "software_licensing/intellectual_property/technology_governance",
+    "requires_active_enforcement": false,
+    "beneficiaries": [
+      "universal_implementer_pool",
+      "downstream_commercial_integrators"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "universal_implementer_pool",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Anyone who reuses the code: a solo developer, a research lab, a firm. The text hands them a standing permission to copy, modify, merge, and distribute without negotiation, with no royalty owed and no further restriction imposed on their own derivative works. Attribution and the warranty disclaimer are all that flows back. They can leave for other code or other terms at any time, which is why the grant has to be attractive rather than enforced."
+    },
+    {
+      "name": "downstream_commercial_integrators",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Firms that fold permissively licensed components into products they ship under proprietary terms. The grant lets them do so without publishing their own code; what they owe back is the attribution notice and nothing else. They receive the same terms as every other implementer, but they have the resources to comply at scale and to press standards bodies over license vocabulary."
+    },
+    {
+      "name": "upstream_license_authors",
+      "role": "agenda_setter",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "The people who attach the text to their work. They keep copyright and give away the right to exclude: they set the terms for their own releases and can choose different terms for the next one. What they get back is credit, adoption, and volunteered contributions. Their leverage is per-project, not systemic."
+    },
+    {
+      "name": "open_source_license_stewards",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Bodies that maintain the canonical list of approved license texts and machine-readable identifiers. They own no code; they administer the vocabulary that lets an implementer recognize a permissive grant at a glance and lets compliance tooling check it automatically. Their process is slow, consensus-bound, and exposed to license-proliferation pressure from every direction."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Removes per-transaction legal negotiation from code reuse. Copyright's default is all-rights-reserved, so every copy, merge, or redistribution across an organizational boundary would otherwise require permission. The text supplies one short, standard, machine-recognizable grant that any implementer can accept by compliance alone, so a universal pool can build on the same code without bilateral agreements.",
+    "transfer_function": "Moves permission-to-implement, and the code itself, from upstream authors to the implementer pool, and moves attribution credit back. No royalties and no reciprocal source release: the only return channel is the notice plus whatever contributions the pool volunteers.",
+    "absent_voices": "The end user of a downstream product is never a party and never reads the terms; contributors who would want reciprocity have no standing in the text itself. Both are present in the wider licensing debate but absent from this grant, which is part of why the grant stays short enough to be read.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Every project that depends on permissively licensed code would have to renegotiate or stop: the default reverts to all-rights-reserved, cross-organizational reuse slows to negotiated pace, and the compliance tooling that assumes standardized permissive terms loses its object. The pool would fragment into bilateral agreements.",
+    "founding_problem": "Default copyright makes reuse a legal transaction: without a grant, each copy or derivative across an organizational boundary needs permission, a per-project negotiation cost that scales with the number of parties.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Attested outside the beneficiary set by legal and economic scholarship on transaction costs in licensing, by standards bodies and procurement rules that mandate permissive terms for interoperability, and by the stewardship bodies that maintain the license list. Reciprocity advocates corroborate the founding problem while disputing that this text resolves it."
+  },
+  "gain_flow": "diffuse",
+  "interval": {
+    "start": 0,
+    "end": 35
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.05
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 7,
+      "value": 0.06
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 14,
+      "value": 0.08
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 21,
+      "value": 0.09
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 28,
+      "value": 0.1
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 35,
+      "value": 0.1
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.03
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 7,
+      "value": 0.05
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 14,
+      "value": 0.07
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 21,
+      "value": 0.09
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 28,
+      "value": 0.11
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 35,
+      "value": 0.12
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where does the disagreement among readings of the permissive license text actually sit: in the welfare of implementers, in the distribution of value between authors and integrators, or in the reciprocity obligation the text omits?",
+      "resolution_mechanism": "Measure contribution and derivative-value flows under permissive versus reciprocal terms; if integrators capture most downstream value while upstream contribution stagnates, the disagreement is distributive; if commons output grows with permissive adoption, it is about welfare.",
+      "impact": "A distributive finding would move this reading's extractiveness upward toward the tangled-rope region and give the reciprocal reading a victim set; a welfare finding would keep the rope classification and leave the proprietary-capture reading as a local case.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Locates the sibling-reading disagreement for the permissive_license_text kernel."
+    },
+    {
+      "id": "attribution_sufficiency",
+      "question": "Does an attribution notice constitute adequate return to upstream authors, or is it structurally insufficient as reciprocity?",
+      "resolution_mechanism": "Track contribution-back rates and commercial value capture for a matched sample of permissively licensed projects.",
+      "impact": "If attribution is insufficient, the constraint is partly extractive and the reciprocal alternative gains support; if sufficient, the rope classification holds.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether attribution satisfies the authorial claim under permissive terms."
+    },
+    {
+      "id": "friction_sensitivity_of_reuse",
+      "question": "How much does legal friction actually suppress implementation, compared with the counterfactual of negotiated or reciprocal licenses?",
+      "resolution_mechanism": "Natural experiments where procurement or standards bodies mandate permissive terms, compared with domains relying on negotiated licenses.",
+      "impact": "If reuse is insensitive to license friction, the coordination function is smaller than this reading claims and the extractiveness proportionally larger.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "The causal size of the friction-reduction effect."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The permissive license text (MIT, BSD, Apache-2.0 family) is a short standing grant layered over copyright: it keeps the author's copyright and gives everyone else permission to copy, modify, merge, publish, and distribute, conditioned only on keeping the notice. This story is the commons-coordination reading of the permissive_license_text kernel: it treats the text as a low-extraction coordination standard whose function is to remove per-transaction legal negotiation from reuse and to make a universal implementer pool possible. The sibling readings of the same kernel are separate constraints linked through network.affects_constraints and are not described here. Metrics are authored as descriptively true of the text's operation, independently of the rope claim.",
+    "key_agents": [
+      "universal_implementer_pool: Primary beneficiary (moderate/mobile) â receives the standing grant, owes only attribution",
+      "downstream_commercial_integrators: Beneficiary (organized/mobile) â commercial reuse under proprietary terms",
+      "upstream_license_authors: Agenda setter (moderate/mobile) â choose and attach the terms",
+      "open_source_license_stewards: Agenda setter (institutional/constrained) â administer the canonical license vocabulary"
+    ],
+    "logic_rationale": "Rope rather than tangled rope: the text coordinates (it lets strangers combine code without negotiation) and carries no asymmetric extraction that requires enforcement. Extractiveness of 0.10 is the residual cost of attribution compliance and notice management; suppression of 0.04 because nothing is coerced (the grant is an offer, and refusal means simply not using the code); accessibility_collapse of 0.10 because alternatives (reciprocal, proprietary, public domain) remain fully available; resistance of 0.20 because reciprocity advocates and license critics actively argue against permissive norms without obstructing the grant's operation. Theater of 0.12: some compliance activity is ritual (headers copied without understanding, identifier tags added to satisfy tooling) but the notice requirement is functional. The temporal record runs on one shared grid of six time points across the interval (early standardization to the contemporary platform era); both tracked metrics drift slowly upward as compliance infrastructure professionalizes, and the final values equal the base properties. Claim and metrics are authored independently: if the engine computes a different seat type, that divergence is the measurement.",
+    "perspectival_gap": "From the implementer seat the text is pure coordination: a permission with no price. From the author seat it is a gift with a small asymmetry: the author surrenders exclusion and receives credit and adoption rather than payment. From the steward seat it is administrative vocabulary, and the approval process is where the real contest lives. The engine computes these differences from the declared power and exit atoms; no seat is a target because there is no victim set.",
+    "directionality_logic": "Both declared beneficiary groups sit near the beneficiary end (low d): they collect the grant without administering it. Upstream authors sit near symmetric: they give away exclusion rights and receive attribution and contributions. Stewards sit slightly above symmetric: they bear maintenance costs for a vocabulary others use without capturing the reuse benefit. No agent is declared a victim, so no seat sits at the full-target end; the residual extraction is spread thinly rather than concentrated.",
+    "mandatrophy_analysis": "No mandatrophy: the founding problem (default copyright makes reuse a per-project negotiation) is live, and the text still performs the function it was written for. Theater is low, and the drift state records license proliferation around the edges rather than an atrophied core. The constraint does not persist by inertia; it persists because implementers keep choosing it.",
+    "kernel_context": "Kernel: permissive_license_text, the short grant layered over copyright. This story instantiates the commons_coordination_reading: the text minimizes legal friction and thereby maximizes implementation freedom for a universal pool. Sibling readings, not part of this constraint: corporate_moat_reading (the same terms enable proprietary capture) and copyleft_counterfactual_reading (the absence of reciprocity is the defect and viral reciprocity is the alternative). The readings share the text and differ in where they locate its costs, which is why they are linked as a constraint family rather than merged."
+  },
+  "boltzmann": {
+    "coordination_type": "information_standard"
+  },
+  "network": {
+    "affects_constraints": [
+      "permissive_license_text__corporate_moat_reading",
+      "permissive_license_text__copyleft_counterfactual_reading"
+    ],
+    "dual_formulation_note": "The permissive_license_text kernel decomposes into three readings: commons coordination (this story), corporate moat, and copyleft counterfactual. They share the same text and differ in where they locate its costs; each is a separate invariant-extractiveness constraint linked to the others."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "practice",
+    "reference_frame": "frictionless_reuse_norm",
+    "drift_state": {
+      "moment": "contemporary_platform_era",
+      "direction": "practice_drift",
+      "magnitude": "minor",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "corporate_moat_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "copyleft_counterfactual_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "frictionless_reuse_is_the_primary_aim_of_licensing",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      },
+      {
+        "atom": "attribution_is_sufficient_return_to_authors",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

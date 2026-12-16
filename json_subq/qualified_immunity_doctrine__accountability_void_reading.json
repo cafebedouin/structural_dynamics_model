@@ -1,0 +1,328 @@
+{
+  "header": {
+    "constraint_id": "qualified_immunity_doctrine__accountability_void_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "story_uid": "3879b27d-a7ac-4fcd-9038-de9c41047c93"
+  },
+  "base_properties": {
+    "extractiveness": 0.82,
+    "suppression": 0.78,
+    "theater_ratio": 0.42,
+    "accessibility_collapse": 0.72,
+    "resistance": 0.55,
+    "claimed_type": "snare",
+    "human_readable": "Qualified Immunity Doctrine (Accountability Void Reading)",
+    "topic_domain": "legal/constitutional/civil_rights",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "shielded_officers",
+      "municipal_liability_pools",
+      "police_unions"
+    ],
+    "victims": [
+      "unremedied_violation_victims",
+      "over_policed_communities",
+      "incarcerated_claimants"
+    ]
+  },
+  "interval": {
+    "start": 0,
+    "end": 59
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.35
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.45
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 36,
+      "value": 0.58
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 48,
+      "value": 0.7
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 59,
+      "value": 0.82
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 36,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 48,
+      "value": 0.36
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 59,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 36,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 48,
+      "value": 0.68
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 59,
+      "value": 0.78
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where does this reading part company with its siblings: in the doctrine's function, its operation, or its provenance?",
+      "resolution_mechanism": "Structural comparison across the three readings: the protective-scaffold reading would author the officers as coordinated beneficiaries with low extraction; the constitutional-fidelity reading would authorize the same operational bar but ground the defect in the absence of constitutional or statutory authorization; this reading grounds it in remedy foreclosure.",
+      "impact": "If the operation is as this reading describes, the scaffold reading's function claim is understated and the fidelity reading's authorization question becomes decisive. If the protective function is real and sufficient, this reading's extractiveness is overstated and the constraint is better modeled as a tangled rope.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "The disagreement among the kernel's readings is located in the doctrine's operation, not its stated function or its provenance."
+    },
+    {
+      "id": "protective_function_residue",
+      "question": "How much of the immunity bar tracks genuinely unsettled law rather than foreclosing remedy independent of the officer's good faith?",
+      "resolution_mechanism": "Disaggregate immunity grants by whether the constitutional question was genuinely open (circuit split, no controlling precedent) or settled in the circuit; compare with jurisdictions that eliminated the defense for state claims.",
+      "impact": "A large genuinely-open-law fraction supports the protective-scaffold reading and lowers effective extraction; a small fraction supports this reading's near-absolute-bar claim.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "How much of the bar is genuine protection for unsettled-law conduct versus remedy foreclosure."
+    },
+    {
+      "id": "victim_set_boundary",
+      "question": "Does the victim set contain only claimants whose rights were adjudicated and left unremedied, or also the larger set whose cases ended at the immunity stage with no merits ruling?",
+      "resolution_mechanism": "Code dismissed cases by stage and by whether the court expressed any view of the merits; some opinions note that the conduct was unconstitutional while granting immunity because the law was not clearly established.",
+      "impact": "If most dismissals occur without a merits ruling, the victim set is defined by alleged rather than established violations, and the extraction figure must be reported with that provenance.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether the victim set is merits-adjudicated or immunity-screened."
+    },
+    {
+      "id": "gain_incidence",
+      "question": "Do the gains from immunity accrue to the officer (impunity), to the municipal risk pool (no payout), or to the institution (no public finding)?",
+      "resolution_mechanism": "Indemnification data on personal payments by officers, combined with judgment and settlement data for the pools and with the record of constitutional rulings issued.",
+      "impact": "If the fiscal gain lands with the pools while impunity lands with the officers, the beneficiary set and the gain_flow seat diverge and the extraction should be reported as institutional rather than individual.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Where the immunity's gains land: officer, pool, or institution."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "Qualified immunity is the judge-made doctrine that shields government officials from damages liability under 42 U.S.C. Â§1983 unless the official violated a right that was 'clearly established' at the time of the conduct. This file is one reading of that kernel: the accountability-void reading, which holds that the doctrine's operative work is not the protection of good-faith conduct but the systematic foreclosure of any remedy for constitutional violations, so that the cost of the violation stays with the person who suffered it while the officer is guaranteed impunity. The reading does not claim the doctrine's stated rationale is insincere; it claims the rationale does not describe what the doctrine does. Sibling readings locate the same kernel differently: the protective-scaffold reading takes officer protection to be the doctrine's real function, and the constitutional-fidelity reading locates the defect in the doctrine's lack of constitutional or statutory authorization regardless of its policy effects. Only the accountability-void reading is instantiated here; the other readings are other constraints.",
+    "key_agents": [
+      "shielded_officers: Primary beneficiary (moderate/mobile) â would otherwise face personal liability for constitutional violations; the doctrine ends the case before any merits finding",
+      "municipal_liability_pools: Institutional beneficiary (institutional/mobile) â the treasury that would satisfy a judgment; immunity removes the payout, the settlement value, and the public finding",
+      "police_unions: Organized beneficiary and political defender (organized/mobile) â converts the members' dispersed interest into a concentrated voice against contraction",
+      "federal_judiciary: Agenda setter (institutional/constrained) â administers the doctrine, defines what counts as clearly established, and resolves immunity at pleading or summary judgment",
+      "unremedied_violation_victims: Primary target (powerless/trapped) â carry the injury, then lose the damages action at the immunity stage without a ruling on the conduct",
+      "over_policed_communities: Target class (powerless/trapped) â the incidence of violations concentrates here; each immunity grant removes a public accounting",
+      "incarcerated_claimants: Excluded payer (powerless/trapped) â exhaustion, the PLRA, and immunity compound the same bar; rarely represented, rarely reported",
+      "civil_rights_scholars: Analytical observer (analytical/analytical) â code decisions, document circuit splits, and compare rationale with outcomes"
+    ],
+    "logic_rationale": "Extractiveness (0.82) is high because the remedy is extinguished before the merits: the damages path that Â§1983 supplies is closed in the large majority of actions against officers, so the injury (medical cost, lost income, disability, death, dignitary harm) is not transferred anywhere. Suppression (0.78) is high because the bar is maintained by screening machinery rather than by the merits: pleading standards, summary judgment, interlocutory appeal, discretionary certiorari, fee-shifting risk, and the 'clearly established' specificity requirement. Theater (0.42) is moderate rather than high: the clearly-established inquiry is conducted as a real doctrinal analysis with briefs and opinions, but on this reading the analysis is outcome-directed, defining the right at the specificity of the facts at hand so that the inquiry ratifies a conclusion it appears to derive. Accessibility collapse (0.72) is substantial but not total: alternatives persist (state constitutional claims in jurisdictions that eliminated the defense, injunctive and declaratory relief, Monell claims against municipalities, internal discipline, political reform), which is why it is not 1.0. Resistance (0.55) is real: reform coalitions, dissenting justices, state legislatures, and the plaintiffs' bar contest the doctrine without dislodging it. The temporal series runs on one shared grid so that each metric is authored at every examined time point: extraction accumulates as the doctrine moved from a good-faith defense (Pierson v. Ray, 1967) to an objective standard (Harlow, 1982), to discretionary sequencing (Pearson, 2009), to summary per curiam reversals of denials of immunity (Kisela, 2018; City of Tahlequah, 2021).",
+    "perspectival_gap": "From the bench, the doctrine is a settled boundary rule that disposes of cases without reaching constitutional questions. From the officer's seat, it is an assurance that no finding will attach to the conduct. From the claimant's seat, the same structure is a closed door: the injury is real, the right may be real, and the case ends with neither a remedy nor a ruling. From the pools' seat, it is an actuarial line that removes the payout. The engine computes these differences from power and exit; this file supplies the structural data and does not adjudicate between the seats.",
+    "directionality_logic": "shielded_officers and municipal_liability_pools are declared beneficiaries: the first receives the immunity, the second the treasury effect. Both have mobile exit from the constraint (they can leave the relationship without loss), which keeps their directionality near the beneficiary end. unremedied_violation_victims and over_policed_communities are declared victims with trapped exit (no remedy path, no exit from the policing relationship), which pushes their directionality toward the target end; incarcerated_claimants are victims whose exit is further constrained by exhaustion and the PLRA. federal_judiciary is an agenda setter rather than a collector, police_unions are organized beneficiaries who defend the arrangement, and civil_rights_scholars occupy an analytical seat. No directionality override is authored: the role and exit declarations already distinguish the seats, and an override keyed to a power atom would collapse the officer and the pool (both beneficiaries) or the claimant and the prisoner (both powerless) rather than differentiate them.",
+    "mandatrophy_analysis": "This reading's mandatrophy claim is that the doctrine's founding justification has outlived its function while the arrangement persists on the strength of its beneficiaries. The founding problem was officer over-deterrence under unsettled law; the reading observes that officers are indemnified in the studied jurisdictions, that immunity is granted where the law was settled, and that application turns on the specificity of precedent rather than on the officer's good faith. If the function is atrophied and persistence is maintained by concentrated beneficiaries over a diffuse and powerless cost-bearer, the structure is a mandate that has outlived its function. The claim is bounded: it is about the doctrine's operation, not a claim that protection is worth nothing, and the founding-problem status is authored 'contested' rather than 'dead' because the protective premise is still asserted by courts and unions and the empirical case is not settled.",
+    "kernel_context": "Kernel: qualified_immunity_doctrine. This file is the accountability_void_reading. Sibling readings: protective_scaffold_reading (immunity as necessary protection for vigorous enforcement) and constitutional_fidelity_reading (immunity as judicially fabricated doctrine without constitutional or statutory authorization). The readings differ on where the disagreement is located: this one locates it in the doctrine's operation, the scaffold reading in its function, the fidelity reading in its provenance. All three remain live positions held by different parties, so the relations are declared coexisting rather than foreclosing."
+  },
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "qualified_immunity_doctrine__protective_scaffold_reading",
+      "qualified_immunity_doctrine__constitutional_fidelity_reading"
+    ],
+    "dual_formulation_note": "This constraint is one reading of the qualified_immunity_doctrine kernel. The accountability-void reading (this file) treats the doctrine as an extraction mechanism whose protective rationale is cover; the protective-scaffold reading treats the protection as the doctrine's function; the constitutional-fidelity reading treats the doctrine as unauthorized regardless of function. Each reading authors its own epsilon over the same standing arrangement; they are linked as a family rather than merged into one story because their structural data (victim sets, beneficiary sets, authority grounding) differ materially."
+  },
+  "stakeholders": [
+    {
+      "name": "shielded_officers",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Named defendants in damages actions under Â§1983 for uses of force, warrantless entries, and arrests without probable cause. The doctrine ends the case before any finding on the conduct, so what they receive is not a trial defense but the assurance that no judgment and no public record will attach. In the large jurisdictions that have been studied, officers pay almost none of the damages themselves; their employers indemnify them. Their relationship to the arrangement is that of a recipient who can leave the job without losing anything."
+    },
+    {
+      "name": "municipal_liability_pools",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Risk pools, self-insurance funds, and city budgets that would satisfy a judgment against an officer and that fund the defense. They gain from immunity the removal of payout, settlement value, and the finding that would support reform, and they bear the litigation cost of obtaining that removal. They are not themselves at risk of injury from the underlying conduct, so their position is comfortable either way."
+    },
+    {
+      "name": "police_unions",
+      "role": "beneficiary",
+      "secondary_role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Organized defenders of the doctrine. They bargain over discipline, file amicus briefs, and make contraction politically costly. Their members are the people the doctrine shields, and the organization converts that dispersed interest into a concentrated voice. They can absorb reform attempts without direct structural loss."
+    },
+    {
+      "name": "federal_judiciary",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "District and circuit judges who apply the doctrine: they decide what counts as clearly established, resolve immunity at pleading or summary judgment, and hear interlocutory appeals. The Supreme Court sets the standard and reviews denials, often summarily. Lower courts are bound by precedent; the Court could revise the doctrine at any term, so the authority to change it is present but not exercised."
+    },
+    {
+      "name": "unremedied_violation_victims",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "People who were shot, beaten, gassed, or detained without cause, or whose homes were entered unlawfully. They carry the injury (medical debt, lost work, disability, grief) and then lose the damages action at the immunity stage, often without any ruling on whether the conduct was constitutional. What remains is a set of partial alternatives: state-court claims in the states that have eliminated the defense, injunctive relief, a claim against the municipality, or nothing."
+    },
+    {
+      "name": "over_policed_communities",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Neighborhoods where stops, arrests, and force concentrate. Each grant of immunity removes a public accounting that would otherwise be available to the community, and the pattern is collective even when the injury is individual. There is no exit from the policing relationship itself, and the horizon is generational rather than personal."
+    },
+    {
+      "name": "incarcerated_claimants",
+      "role": "payer",
+      "secondary_role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Prisoners and detainees with excessive-force or medical-indifference claims. They bear the same costs as other claimants plus exhaustion requirements, the Prison Litigation Reform Act's limits, and the near-absence of counsel. Their claims are the most likely to be dismissed and the least likely to be reported, so they are structurally out of the conversation even while paying into it."
+    },
+    {
+      "name": "civil_rights_scholars",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Researchers and law professors who code immunity decisions, document circuit splits, and compare the doctrine's stated rationale with its outcomes. They neither collect from the doctrine nor bear its direct costs; their position is analytical, and their output is the main outside record of how the doctrine operates."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Supplies a shared expectation about when damages liability attaches to officials acting under legal uncertainty, so that officers, courts, and litigants can act without each case reopening the question of exposure; secondarily it lets courts decide constitutional cases without imposing retroactive liability for law that was not yet settled.",
+    "transfer_function": "Moves the cost of constitutional violations (medical expense, lost income, incapacity, death, dignitary harm) onto the person who suffered them, by extinguishing the corresponding liability; the benefit (impunity, no payout, no public finding) moves to the officer and the municipal treasury.",
+    "absent_voices": "Would object if present: incarcerated claimants, the estates of the deceased, unrepresented claimants, and the communities who never learn whether the conduct was constitutional because the case ends at the immunity stage. Comparative courts in jurisdictions that abandoned the defense are also absent from the domestic conversation, though their experience bears directly on the deterrence question.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the doctrine disappeared overnight, Â§1983 damages actions would proceed to the merits; the pools would face judgments and reprice; departments would face financial and injunctive pressure; courts would issue constitutional rulings that now go unwritten; and the insurance and municipal-budget arrangements built around non-liability would reorganize. The policing relationship itself would not vanish, which is why the verdict is rearrangement rather than dissolution.",
+    "founding_problem": "Officials sued for damages under Â§1983 needed a defense where they acted in good faith under law that was not yet settled, so that personal liability would not deter vigorous enforcement and courts could develop constitutional law without retroactive punishment for novelty (Pierson v. Ray, 1967; Harlow v. Fitzgerald, 1982).",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Defenders inside the beneficiary set attest that the problem is live: the Supreme Court's opinions in Harlow, Pearson, Kisela, and City of Tahlequah, police unions, and municipal insurers. Critics attest otherwise from outside that set: dissenting justices (notably Sotomayor's opinions and statements respecting denials of certiorari), empirical scholarship on grant rates and circuit splits, state legislatures that eliminated the defense for state claims (Colorado 2020, New Mexico 2021, Virginia 2021), and Department of Justice pattern-or-practice findings. The contest is double: whether the founding problem survives, and whether the doctrine addresses it at all, given that officers are typically indemnified."
+  },
+  "gain_flow": "shielded_officers",
+  "fixing_cost": "prohibitive",
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reference_frame": "section_1983_remedial_mandate",
+    "drift_state": {
+      "moment": "contemporary",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "protective_scaffold_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "constitutional_fidelity_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "impunity_is_the_structural_output",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "a_right_without_a_remedy_is_no_right",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

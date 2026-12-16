@@ -1,0 +1,331 @@
+{
+  "header": {
+    "constraint_id": "acceptable_risk_for_energy__comparative_risk_dominant",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "story_uid": "aa9b87b7-185a-4c3b-b415-1fc0912cf033"
+  },
+  "base_properties": {
+    "extractiveness": 0.58,
+    "suppression": 0.55,
+    "theater_ratio": 0.38,
+    "accessibility_collapse": 0.46,
+    "resistance": 0.58,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Comparative Energy-Risk Acceptability Criterion (no absolute threshold)",
+    "topic_domain": "risk_assessment/energy_policy/public_safety_governance",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "nuclear_operators",
+      "fossil_generation_incumbents"
+    ],
+    "victims": [
+      "host_and_waste_burden_communities",
+      "future_generations",
+      "climate_vulnerable_populations"
+    ]
+  },
+  "interval": {
+    "start": 0,
+    "end": 50
+  },
+  "stakeholders": [
+    {
+      "name": "energy_risk_regulators",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Administers the comparison that decides acceptability: selects which technologies count as comparators, which mortality and dose endpoints are counted, and which reference points are treated as non-absolute. Its authority rests on the comparison being accepted as the arbiter of acceptability; it could in principle change the comparator set, but doing so would reopen every licensing decision it has made. What flows through it is decisional authority, not revenue."
+    },
+    {
+      "name": "nuclear_operators",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Builds and operates reactors and seeks licenses for new builds and for waste storage. The comparison hands it a favorable ordinal position, since its routine and accident mortality per unit of electricity is small against the coal comparator, and the operative output of the comparison is its license to operate. It supplies data and framing but does not administer the comparison. Its capital and sites are sunk, so exit is constrained: it could relocate the enterprise but not abandon the fleet within the horizon."
+    },
+    {
+      "name": "fossil_generation_incumbents",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Operates the comparator fleet. Its harm is the currency in which acceptability is denominated, so its continued operation is structurally required for the verdict to be favorable, and the no-absolute-threshold premise protects it from being shut down on absolute grounds. It also pays in legitimacy, being the benchmark that justifies the alternative, and its assets are mobile across jurisdictions and fuels."
+    },
+    {
+      "name": "host_and_waste_burden_communities",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Lives near reactors, uranium extraction sites, and waste facilities. Its local risk is compared against a coal comparator that is not near it, and its dose is judged acceptable because the alternative is worse. It can relocate at personal cost, but the waste stays, and its bargaining position inside the comparison is weak because the comparison is aggregate while its exposure is local."
+    },
+    {
+      "name": "future_generations",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "civilizational",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Inherits the waste inventory and any long-lived contamination. They cannot appear in the proceeding, cannot consent, and cannot exit. What reaches them is the residual: whatever risk remains after the comparison has declared it acceptable, with their burden explicitly subordinated to present urgency."
+    },
+    {
+      "name": "climate_vulnerable_populations",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Their exposure is the stated reason the comparison is said to favor the low-carbon source, but they sit in no proceeding. They gain if the criterion actually accelerates substitution away from fossil fuels, and they bear cost while the fossil comparator remains the baseline and substitution proceeds slowly, with their harm counted as a number in a ratio. Migration is possible but constrained."
+    },
+    {
+      "name": "absolute_limit_claimants",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Argue that some risks are unacceptable regardless of comparison: radiological-protection precaution advocates, anti-nuclear groups, and some affected communities. Under a no-absolute-threshold criterion their central argument is procedurally inadmissible, so they must recast it as a comparative claim to be heard, which concedes the frame. They are present in the room and absent from the decision's grammar."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Provides a common scale on which competing energy hazards can be ranked, so that protective effort goes where it does the most good and no single hazard is either fetishized or ignored; under this reading it also supplies the justification for substituting a low-mortality source for a high-mortality one.",
+    "transfer_function": "Moves the burden of proof and the burden of residual risk: from technologies with favorable comparisons onto the communities, future people, and populations that carry their residual and tail risks; and moves decisional authority from absolute-limit claimants to the bodies that administer the comparison.",
+    "absent_voices": "Communities that would refuse any added dose; future generations who inherit the waste and cannot appear; climate-vulnerable populations invoked as the justification but never seated; and claimants for absolute limits, whose argument is inadmissible under the criterion's own grammar.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the criterion vanished overnight, licensing would fall back on absolute dose limits or precautionary refusal; the operating basis of the existing fleet, the waste-siting argument, and the climate-substitution justification would all lose their shared metric, and both nuclear and fossil operators would face a different burden of proof. The comparison apparatus is load-bearing for the regulatory world, not decorative.",
+    "founding_problem": "Risk decisions were being made by single-hazard alarm or by absolute intuition: a technology could be blocked by any nonzero hazard while a worse one passed unnoticed, and protective effort had no way to be allocated across competing energy hazards.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Attested from outside the benefiting set by public-health epidemiology, which independently confirms that comparative hazard ranking across energy sources was and is a real allocation problem (air-pollution mortality estimates for coal dwarf most other energy risks). Critics from environmental-justice scholarship and radiological-protection precaution argue the founding problem is now answered by the comparison yet the criterion persists as a legitimacy machine for incumbents. No party inside the benefiting set attests that the frame should be abandoned."
+  },
+  "gain_flow": "nuclear_operators",
+  "fixing_cost": "prohibitive",
+  "omegas": [
+    {
+      "id": "comparator_selection",
+      "question": "Which technologies belong in the comparison set, and does the acceptability verdict survive changing it from coal to firmed renewables plus storage?",
+      "resolution_mechanism": "Recompute acceptability against a low-carbon comparator portfolio (wind and solar plus storage) rather than against coal, using the same mortality, land-use, and waste endpoints.",
+      "impact": "If the comparative advantage collapses against a decarbonized comparator, the residual-risk transfer is no longer justified by aggregate risk reduction and the constraint moves toward the extraction end; if the advantage survives, the coordination reading is strengthened.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Comparator-dependent acceptability of the risk being judged."
+    },
+    {
+      "id": "climate_vulnerable_net_direction",
+      "question": "Are climate-vulnerable populations net beneficiaries or net bearers of this criterion?",
+      "resolution_mechanism": "Estimate the marginal effect on decarbonization speed (build rates, coal substitution) against the delay imposed by keeping the fossil comparator in operation, and compare with the counterfactual policy path.",
+      "impact": "If net bearers, their directionality sits near the target end and the victim declaration is confirmed; if net beneficiaries, they belong on the beneficiary side and the reading's own justification is corroborated.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Net direction of the climate-vulnerable seat."
+    },
+    {
+      "id": "kernel_reading_aggregation_operator",
+      "question": "This constraint is one reading (comparative_risk_dominant) of the kernel acceptable_risk_for_energy; where exactly do the sibling readings disagree with it?",
+      "resolution_mechanism": "Hold the hazard evidence fixed and vary only the aggregation operator: ordinal comparison against a live alternative (this reading), lexicographic priority to catastrophic tails (catastrophic_tail_dominant), probability-weighted expected cost (expected_value_dominant).",
+      "impact": "A sibling reading changes the metric (ordinal benchmark vs. tail severity vs. expected annual cost) and the foregrounded victim set (climate-vulnerable populations here; future generations under the tail reading). If the readings converge on the same licensing verdict, the disagreement is about justification rather than classification.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer structure: aggregation operator that differs across kernel readings."
+    },
+    {
+      "id": "intergenerational_weighting",
+      "question": "Is the subordination of intergenerational waste burden to present urgency a factual claim about urgency or an implicit discount rate?",
+      "resolution_mechanism": "Surface the discount rate implied by the criterion's treatment of long-lived waste and compare it with the rate implied by its treatment of present air-pollution mortality.",
+      "impact": "If an implicit discount is doing the work, the no-absolute-threshold premise is not neutral between present and future people, and future generations' directionality is confirmed at the target end.",
+      "confidence": "medium",
+      "type_class": "preference",
+      "description": "Whether urgency is empirical or a discount choice."
+    },
+    {
+      "id": "absolute_threshold_residue",
+      "question": "Does the no-absolute-threshold premise describe the institution, given that hard dose and exposure limits remain in force?",
+      "resolution_mechanism": "Audit licensing decisions for limits that function as absolute constraints (public dose limits, emergency planning thresholds) despite the comparative framing.",
+      "impact": "If hard limits are operative, the constraint is a hybrid whose suppression is higher than the comparative rhetoric suggests and whose no-absolute-threshold claim is nominal.",
+      "confidence": "high",
+      "type_class": "empirical",
+      "description": "Whether absolute thresholds survive in practice."
+    }
+  ],
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.45
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.57
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 50,
+      "value": 0.58
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.31
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.35
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.37
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 50,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.54
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 50,
+      "value": 0.55
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This constraint is the comparative_risk_dominant reading of the kernel acceptable_risk_for_energy: a risk is acceptable only relative to the risks of the alternatives, and there is no absolute threshold. Its epsilon referent is the standing arrangement under contest, the comparative acceptability criterion as actually administered in energy licensing, assessed by this reading's own lights rather than against the arrangement the reading would prefer. The reading performs a genuine coordination function: it converts incommensurable hazard claims into an ordinal ranking, so that protective effort can be allocated across competing energy hazards and a low-mortality source can be substituted for a high-mortality one. It also performs asymmetric work: because acceptability is denominated in the harm of the comparator, the comparator's continued operation is structurally required for the verdict, and the residual risk is deposited on seats that never enter the comparison. The claim/metric split is deliberate; the reading presents itself as coordination while the metrics describe actively administered hybrid operation.",
+    "key_agents": [
+      "energy_risk_regulators: agenda setter (institutional/constrained) - administers the comparison, selects comparators, and owns the reference points declared non-absolute",
+      "nuclear_operators: primary beneficiary (powerful/constrained) - receives the license and legitimacy the comparison produces",
+      "fossil_generation_incumbents: comparator beneficiary (powerful/mobile) - supplies the justifying harm and is protected by the no-absolute-threshold premise",
+      "host_and_waste_burden_communities: primary target (moderate/constrained) - bears siting, accident, and waste residuals the aggregate comparison discounts",
+      "future_generations: target (powerless/trapped) - inherits the waste inventory and cannot appear",
+      "climate_vulnerable_populations: target and invoked beneficiary (powerless/constrained) - their exposure justifies the substitution but they sit in no proceeding",
+      "absolute_limit_claimants: excluded (moderate/constrained) - their central argument is inadmissible under the criterion's grammar"
+    ],
+    "logic_rationale": "Extraction is high (0.58) because the criterion's operative product is the transfer of residual risk onto the seats that carry it, justified by an aggregate comparison they do not control. Suppression is near that level (0.55) because the comparative grammar is enforced procedurally: an absolute-limit objection must be recast as a comparative claim to be heard, which concedes the frame, and the licensing authority's standing rules govern who can make that recast. Theater is moderate (0.38): the comparison does real analytic work, but probabilistic risk assessments and optimization demonstrations are partly ritual, and the comparator set is a policy choice presented as a measurement. Accessibility collapse is middling (0.46): once the frame is accepted, absolute alternatives are hard to articulate, but they remain articulable from outside the institution. Resistance (0.58) is real and originates with the excluded seat, not with the beneficiaries. The measurement series runs on one shared time grid (t = 0, 10, 20, 30, 40, 50) so every metric is authored at every examined time point rather than backfilled.",
+    "perspectival_gap": "From the regulator's seat the criterion is legitimate authority: it is the only basis on which competing hazards can be ranked and protective effort allocated. From nuclear operators it is a shield with a license attached; from fossil incumbents it is a shield with a sting, since their harm is the currency. From host communities, future generations, and climate-vulnerable populations it is a burden-shifting device: their risk is judged acceptable because someone else's is worse, and they cannot contest an aggregate with a local claim. The engine computes these divergences from power, exit, and role; the authored claim does not adjudicate them.",
+    "directionality_logic": "The regulator administers but does not collect, sitting near the middle and slightly beneficiary-side because its authority is constituted by the comparison. Nuclear operators sit near the beneficiary end: the comparison's operative output is their license to operate, and the receipt surface names them because that is the seat the gains demonstrably accrue to. Fossil incumbents are dual: protected by the no-absolute-threshold premise but delegitimized by being the benchmark, so their effective position is nearer the middle than their beneficiary declaration alone suggests. Host communities, future generations, and climate-vulnerable populations are targets: they bear the residual with constrained or trapped exit. Absolute-limit claimants are excluded rather than extracted from; their exclusion is the enforcement object itself.",
+    "mandatrophy_analysis": "The founding problem, allocating protective effort across competing energy hazards, is still live, so this is not a mandatrophy case in the strict sense; the criterion is not a dead mandate kept theatrically. But the answer has drifted: the comparison now functions as a legitimacy machine for the comparator set rather than as an allocation mechanism, and the intergenerational and distributional terms have been subordinated to present urgency. Classifying it as tangled rope rather than snare preserves the real coordination work; classifying it as tangled rope rather than rope preserves the asymmetric burden-shifting. The piton reading fails on cost asymmetry: the administrators could change the comparator set, and the beneficiaries have every incentive to litigate any change, so persistence here is defended rather than inertial.",
+    "kernel_context": "Kernel acceptable_risk_for_energy; this constraint is the comparative_risk_dominant reading. Sibling readings: catastrophic_tail_dominant (lexicographic priority to low-probability high-consequence events, irreversibility, and intergenerational burden) and expected_value_dominant (probability-weighted annual cost and climate benefit). All three share a referent but not an epsilon: they differ in the aggregation operator (ordinal comparison against a live alternative here, tail severity there, expected cost there) and in which victims the criterion foregrounds (climate-vulnerable populations here, future generations under the tail reading). The disagreement is located in the aggregation operator, not in the hazard data."
+  },
+  "boltzmann": {
+    "coordination_type": "information_standard"
+  },
+  "network": {
+    "affects_constraints": [
+      "acceptable_risk_for_energy__catastrophic_tail_dominant",
+      "acceptable_risk_for_energy__expected_value_dominant"
+    ],
+    "dual_formulation_note": "The kernel acceptable_risk_for_energy decomposes into three readings that share a referent (the standing arrangement of energy-risk acceptability) but not an epsilon: this reading assesses the arrangement by ordinal comparison against live alternatives, the tail reading by irreversible worst case, the expected-value reading by probability-weighted annual cost. They are linked here as a constraint family, not as measurement variants of one constraint."
+  },
+  "cs_structure": {
+    "kernel_codification": "distributed",
+    "authority_grounding": "expertise",
+    "interpretation_layer_present": true,
+    "reference_frame": "relative_risk_ordering_benchmark",
+    "drift_state": {
+      "moment": "contemporary_climate_urgency_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "catastrophic_tail_dominant",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "expected_value_dominant",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "no_absolute_threshold_only_comparative_ordering",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      },
+      {
+        "atom": "fossil_comparator_sets_nuclear_acceptability",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "present_urgency_overrides_intergenerational_burden",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

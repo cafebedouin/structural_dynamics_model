@@ -1,0 +1,362 @@
+{
+  "header": {
+    "constraint_id": "liability_attribution__shared_liability",
+    "version": "1.0",
+    "generated_date": "2026-08-04",
+    "status": "ACTIVE",
+    "story_uid": "dc800275-485d-4645-93b6-e8206497c845"
+  },
+  "base_properties": {
+    "extractiveness": 0.62,
+    "suppression": 0.55,
+    "theater_ratio": 0.42,
+    "accessibility_collapse": 0.5,
+    "resistance": 0.6,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Joint Value-Chain Liability Attribution by Causal Contribution and Control",
+    "topic_domain": "technology_governance/legal_theory/regulatory_design",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "injured_claimants",
+      "indemnity_insurers",
+      "contract_advantaged_integrators"
+    ],
+    "victims": [
+      "model_developers",
+      "model_deployers",
+      "open_source_maintainers",
+      "end_users"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "injured_claimants",
+      "role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "People and firms harmed by a deployed AI system. The joint-allocation rule gives them a claim against several parties instead of one, which is often the only reason a case can be pursued at all. They still carry years of litigation, expert costs, and the burden of showing contribution; their practical choice is to settle cheaply, join a class, or drop the claim."
+    },
+    {
+      "name": "indemnity_insurers",
+      "role": "beneficiary",
+      "secondary_role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "continental",
+      "situation": "Underwrite the value chain and price model opacity into premiums, exclusions, and sublimits. Their underwriting terms decide in practice who carries which risk long before a court allocates anything. They can withdraw from a line or tighten terms, and they shape allocation by requiring insureds to pass liability through contracts."
+    },
+    {
+      "name": "contract_advantaged_integrators",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Large downstream platforms and enterprises that can negotiate indemnities, self-insure, and choose among suppliers. The vaguer the contribution standard, the more allocation follows the contracts they draft. They bear liability on paper and shift it through terms of service, procurement requirements, and insurance."
+    },
+    {
+      "name": "model_developers",
+      "role": "payer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Build and release the base model. They have real control over capability, safeguards, and documentation but little visibility into how a downstream deployer configures or uses the system. Under shared allocation they are pulled into every downstream claim, must produce contribution evidence, and either indemnify deployers or lose business."
+    },
+    {
+      "name": "model_deployers",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Operate the system in context: hospitals, banks, agencies, schools. They control deployment decisions and the human workflow around the model but cannot inspect its internals. They are the customer-facing defendant, so they absorb the first claims and then seek contribution upstream, often at a cost larger than the recovery."
+    },
+    {
+      "name": "open_source_maintainers",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Release weights and code without legal resources, insurance, or indemnity capacity. The allocation rule treats them as contributors by the same standard as a firm, but they cannot price the risk or pass it on; their practical exit is to stop publishing, which removes the public good rather than the risk."
+    },
+    {
+      "name": "end_users",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Carry the cost through prices, insurance-loaded fees, and reduced availability of tools that become too liability-heavy to offer. They receive the service and have no seat in the allocation, though the premiums and settlements that fund it are priced back into what they pay."
+    },
+    {
+      "name": "courts_and_legislatures",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Write the allocation rule and apply it case by case. They decide what counts as causal contribution, whether liability is joint and several, and how contractual indemnity interacts with statutory allocation. Their reasoning is the constraint's official text; the practical allocation emerges from settlements they never see."
+    },
+    {
+      "name": "unrepresented_harm_victims",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Harmed by the system but outside the claim: diffuse injuries, future cohorts, people whose losses fall below the cost of proof. They would object to an allocation that distributes liability among well-lawyered parties while leaving them uncompensated, but they never enter the negotiation or the docket."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Provides one allocation rule for harms produced by multi-party AI systems so that courts, insurers, and contracting parties can value and settle claims without tracing every causal link. It defines who may be sued, in what proportion, and therefore what risk can be priced, insured, and resolved.",
+    "transfer_function": "Moves money and risk: recoveries flow to harmed claimants; judgments, settlements, premiums, and indemnities flow from value-chain parties found to have contributed. Contractual indemnity and underwriting terms move risk from smaller value-chain parties toward better-capitalized integrators and insurers, and price pass-through moves part of it to end users.",
+    "absent_voices": "Harmed parties who never file (cost of proof exceeds recovery), future claimants not yet injured, and the public bearing price pass-through have no seat at the allocation table. Open-source maintainers are nominally liable but structurally absent from the indemnity negotiations that set the de facto allocation. Their absence is what makes an allocation 'by contribution' look consensual.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If joint value-chain liability vanished overnight, claimants would revert to suing only the party nearest the harm (usually the deployer or service provider), upstream developers would become effectively immune for downstream misuse, the indemnity market for AI deployments would lose its pricing basis, and contracting would reorganize around local warranties instead of chain-wide allocation.",
+    "founding_problem": "Harms from AI systems emerge from a chain of contributors (data, base model, fine-tune, integration, deployment context) and no single party holds both the knowledge and the resources to answer for them. A liability rule was needed to give claimants a recovery path without requiring them to trace causation through opaque systems.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Courts and claimants attest the problem is still live, citing opacity and deep-pocket gaps. Insurers and large integrators attest it is substantially solved by the current allocation and warn that expansion would chill deployment. Independent legal scholars and consumer advocates, outside the benefiting set, attest that allocation has shifted from contribution toward wherever the insurance and the contracts sit. No developer or deployer attests that the current allocation tracks actual control."
+  },
+  "gain_flow": "indemnity_insurers",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.4
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.45
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.59
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.62
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.23
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.29
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.34
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.32
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.37
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.47
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.51
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.55
+    }
+  ],
+  "commentary": {
+    "narrative_context": "Joint value-chain liability is the reading of the liability-attribution kernel in which responsibility for harm from an AI system is apportioned among the parties whose conduct contributed to it and who exercised control over the risk, rather than concentrated on the developer or the deployer alone. The constraint is the standing allocation arrangement under contest: a statutory-and-doctrinal rule administered by courts, priced by insurers, and shaped in practice by indemnification contracts. It does real coordination work: it gives claimants a recovery path and gives the value chain a price for risk. It also extracts: because causal contribution is hard to establish in opaque systems, allocation in practice tracks bargaining power, insurance capacity, and proximity to the end user. The claim and the metrics are authored independently; the engine computes the per-seat types.",
+    "key_agents": [
+      "injured_claimants: beneficiary of the recovery path (powerless/constrained) - receive recoveries, bear litigation cost and delay",
+      "indemnity_insurers: beneficiary and de facto agenda setter (institutional/mobile) - price opacity and write the exclusions that decide who really pays",
+      "contract_advantaged_integrators: beneficiary (powerful/mobile) - shift the burden by contract and self-insure",
+      "model_developers: payer (institutional/constrained) - upstream contribution without deployment visibility",
+      "model_deployers: payer (organized/constrained) - customer-facing defendant with context control but no internals visibility",
+      "open_source_maintainers: payer (moderate/trapped) - liability without indemnity capacity",
+      "end_users: payer (powerless/constrained) - price pass-through and reduced availability",
+      "courts_and_legislatures: agenda setter (institutional/constrained) - set and administer the allocation rule",
+      "unrepresented_harm_victims: excluded (powerless/trapped) - harmed but absent from the allocation"
+    ],
+    "logic_rationale": "Extraction (0.62) is high because the standard's central input, causal contribution, is not observable in general-purpose models: what gets allocated is the cost of risk, and risk is priced by capital and contract rather than by control. Suppression (0.55) is moderate because participation is compulsory - no party may opt out of tort liability - while contract, insurance, and jurisdiction remain outlets. Theater (0.42) is moderate: risk assessments, model documentation, and indemnification clauses are real work, but a large share of them allocates blame rather than reduces harm. Resistance (0.60) is high: developers and deployers resist expansion, open-source maintainers resist being named, claimants resist caps and contribution defenses. All three series share one grid (0, 6, 12, 18, 24, 30) so no metric is backfilled from its end state at earlier time points.",
+    "perspectival_gap": "From the claimant seat the arrangement is a thin but real recovery path. From the deployer seat it is a funnel that collects claims it cannot answer and then sends them upstream at its own cost. From the developer seat it is liability without context. From the insurer seat it is a pricing problem. From the integrator seat it is a contracting problem. These are one structure seen from different positions; the engine computes the divergence from power and exit rather than from this prose.",
+    "directionality_logic": "injured_claimants, indemnity_insurers, and contract_advantaged_integrators are declared beneficiaries: the first receives the recovery path, the second prices and collects the risk premium, the third can shift the burden by contract. model_developers, model_deployers, open_source_maintainers, and end_users are declared victims: each pays with constrained or trapped exit and without leverage to set the terms. No per-atom directionality override is authored, because the institutional power atom contains both a payer (model_developers) and a beneficiary (indemnity_insurers) - a single per-atom d would be wrong for one of them, and the structural derivation from beneficiary/victim plus exit is the better input.",
+    "mandatrophy_analysis": "The classification must separate a real coordination function from extraction riding on it. The coordination function is genuine: without an allocation rule there is no settlement value, no insurable risk, and no recovery for harms diffused across a chain. The extraction is equally real: allocation tracks bargaining power and insurance capacity because contribution is unmeasurable. A pure-snare reading would deny the coordination function and misdescribe why the rule persists; a pure-rope reading would deny that the parties bearing the costs are the parties with the least ability to set them. If the causal-contribution measurability omega resolves against measurability, the coordination story becomes cover and the constraint should reclassify toward snare for small value-chain parties; if it resolves for measurability, most of the measured extraction is administration cost and the rope component dominates.",
+    "kernel_context": "This constraint is the shared_liability reading of the liability_attribution kernel. Its sibling readings are developer_liability (upstream creation as the primary locus) and deployer_liability (deployment context control as the primary locus). The shared reading does not deny either contribution; it denies that a single locus is the right unit of allocation, and holds that allocation should follow contribution and control wherever they sit on the chain. The disagreement among readings is located in the unit of allocation, not in the facts about who does what."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_framing",
+      "question": "Is shared value-chain liability a distinct constraint, or the composition of the developer_liability and deployer_liability readings?",
+      "resolution_mechanism": "Compare structural deltas: if this reading's victim set is exactly the union of the siblings' and its coordination costs are additive, it decomposes into them; if the allocation rule generates new structure (indemnity markets, contractual distribution of opacity burden), it is distinct.",
+      "impact": "If decomposable, this reading should be modeled as a downstream composition of the sibling constraints rather than a peer reading; if distinct, its own epsilon and type stand.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether the shared reading is a distinct constraint or a composition of the two primary readings."
+    },
+    {
+      "id": "allocation_locus_disagreement",
+      "question": "Is the disagreement among the kernel's readings located in the facts about who controls the risk, or in the normative unit of allocation?",
+      "resolution_mechanism": "Empirical control analysis of real deployments: if one party controls all material risk decisions, the shared reading collapses into that sibling; if control is genuinely distributed, the shared reading is the only one whose unit matches the structure.",
+      "impact": "If the disagreement is normative, the three readings are policy options and each classification is independent; if empirical, the losing readings are misdescriptions and their extraction values should be read as such.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Where the kernel disagreement is located: facts about control or the normative unit of allocation."
+    },
+    {
+      "id": "causal_contribution_measurability",
+      "question": "Can causal contribution across a multi-party AI value chain be established with enough precision that allocation actually tracks it?",
+      "resolution_mechanism": "Compare awarded shares against independent technical causal analysis in decided cases and settlements; if awards track contract structure, insurance limits, and proximity to the end user rather than contribution, the standard is allocating by leverage.",
+      "impact": "If unmeasurable, the extraction is structural rather than incidental and the constraint is closer to a snare for small value-chain parties; if measurable, the extraction measured here is mostly administration cost.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the causal-contribution standard is administrable in opaque systems."
+    },
+    {
+      "id": "insurance_capture_vs_pooling",
+      "question": "Do indemnity and insurance markets absorb the coordination benefit (stable risk pooling) or capture the extraction (premiums priced on opacity they do not reduce)?",
+      "resolution_mechanism": "Loss-ratio and underwriting-profit analysis of AI liability lines against the risk-reduction investments insurers actually require of insureds.",
+      "impact": "If capture dominates, gain_flow to insurers is confirmed and their seat moves toward agenda_setter; if pooling dominates, they are coordination infrastructure and the extraction sits with the contracting parties instead.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the insurance layer coordinates risk or captures rent."
+    },
+    {
+      "id": "joint_and_several_allocation_form",
+      "question": "Is the liability joint and several (any solvent party can be made to pay the whole judgment) or several (each pays its apportioned share)?",
+      "resolution_mechanism": "Jurisdictional comparison of enacted rules and of settlement patterns under each form.",
+      "impact": "Joint and several concentrates recovery on deep pockets and drives indemnity contracting, raising extraction from capital-poor parties; several follows contribution more closely and narrows the insurance market's scope.",
+      "confidence": "high",
+      "type_class": "preference",
+      "description": "The structural form of the allocation rule."
+    },
+    {
+      "id": "developer_deployer_boundary_stability",
+      "question": "Is the developer/deployer distinction stable for general-purpose models that downstream parties fine-tune, host, and configure?",
+      "resolution_mechanism": "Case analysis of where material control actually resides in fine-tuned and hosted deployments.",
+      "impact": "If unstable, the allocation standard's referents dissolve and liability reverts to whoever is nearest the harm or deepest in pocket - the arrangement the reading was meant to replace.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether the allocation rule's two principal categories remain distinguishable in practice."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "liability_attribution__developer_liability",
+      "liability_attribution__deployer_liability"
+    ],
+    "dual_formulation_note": "liability_attribution is one kernel with three readings: developer_liability, deployer_liability, and shared_liability. Each reading is a separate constraint with its own epsilon and its own beneficiary/victim structure; they are not one constraint with a measurement parameter. This file is the shared_liability reading and links to its siblings rather than absorbing them."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reference_frame": "chain_wide_causal_apportionment",
+    "drift_state": {
+      "moment": "contemporary_general_purpose_model_deployment",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "developer_liability",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "deployer_liability",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "allocation_by_causal_contribution_and_control",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "control_is_distributed_across_the_value_chain",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "opacity_costs_follow_contractual_allocation",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

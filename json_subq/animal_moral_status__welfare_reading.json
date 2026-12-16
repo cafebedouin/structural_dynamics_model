@@ -1,0 +1,320 @@
+{
+  "header": {
+    "constraint_id": "animal_moral_status__welfare_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-05",
+    "status": "ACTIVE",
+    "story_uid": "3e72c201-b301-4438-8500-f16ead3ca280"
+  },
+  "base_properties": {
+    "extractiveness": 0.45,
+    "suppression": 0.5,
+    "theater_ratio": 0.42,
+    "accessibility_collapse": 0.35,
+    "resistance": 0.4,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Animal Welfare Standard: Regulated Use with Minimized Suffering",
+    "topic_domain": "ethics/legal philosophy/animal studies",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "regulated_animal_industries",
+      "animal_welfare_organizations",
+      "consumers_of_animal_products"
+    ],
+    "victims": [
+      "animals_under_regulated_use"
+    ],
+    "vindicated_propositions": [
+      "sentience_as_moral_status_criterion",
+      "humane_use_doctrine"
+    ]
+  },
+  "interval": {
+    "start": 0,
+    "end": 40
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.38
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 8,
+      "value": 0.4
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 16,
+      "value": 0.41
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 32,
+      "value": 0.44
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.45
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 8,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 16,
+      "value": 0.27
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.32
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 32,
+      "value": 0.37
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 8,
+      "value": 0.56
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 16,
+      "value": 0.54
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.53
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 32,
+      "value": 0.51
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.5
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_reading_identity",
+      "question": "Which reading of the animal_moral_status kernel does this constraint instantiate, and what would a sibling reading change structurally?",
+      "resolution_mechanism": "Compare this reading against its siblings: the property_reading denies animals independent moral standing, which would collapse the victim set to economically valued suffering; the abolitionist_reading treats use itself as the violation, which would move animals from victims-of-cruelty to victims-of-use.",
+      "impact": "If this reading is really property management in welfare dress, effective extraction approaches the property reading's; if it is a transitional stage toward abolition, the use-permission premise rather than the standards is the structure to measure.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Records that this story is the welfare_reading of the animal_moral_status kernel, with property_reading and abolitionist_reading as siblings."
+    },
+    {
+      "id": "use_method_separability",
+      "question": "Is the permissibility of use separable from the methods of use, or does regulating methods legitimize the use it regulates?",
+      "resolution_mechanism": "Compare jurisdictions with strict welfare rules against those with near-abolitionist rules (fur farming bans, crate bans, slaughter requirements), and measure whether method regulation reduces suffering without reinforcing demand for the product.",
+      "impact": "If separable, the coordination function is genuine and extractiveness belongs near the low end; if inseparable, the welfare standard is partly a legitimizing function and extractiveness should rise toward the abolitionist reading's assessment.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether method regulation is independent of the use it regulates."
+    },
+    {
+      "id": "legitimacy_vs_suffering_function",
+      "question": "How much of the welfare regime's activity actually reduces animal suffering, and how much produces moral license for industries and legitimacy for welfare organizations?",
+      "resolution_mechanism": "Audit certification schemes against outcome measures (mortality, morbidity, behavioral indicators) and compare industry growth under certification with growth absent it.",
+      "impact": "A high legitimacy share would move the classification toward extraction-dominant; a high suffering-reduction share toward coordination-dominant.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "The split between the welfare regime's coordination and legitimizing functions."
+    },
+    {
+      "id": "animal_interest_representation",
+      "question": "Who can legitimately speak for animals in standard-setting, and do proxy representatives (welfare organizations, veterinarians, industry scientists) track animal interests or institutional interests?",
+      "resolution_mechanism": "Compare standards set under different representative configurations, and use preference studies measuring animals' own choices among housing and handling conditions.",
+      "impact": "If proxies systematically diverge from animal interests, effective suppression and extraction are higher than the declared structural data show.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether proxy representation of animals is genuine or institutional."
+    }
+  ],
+  "stakeholders": [
+    {
+      "name": "animals_under_regulated_use",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Live inside the standards they are subject to: housed, handled, transported, and killed under rules written by others. The rules limit some pain and permit much of it. They cannot refuse the arrangement or leave it, and their own preferences among conditions are rarely measured. What protection they receive arrives through human proxies."
+    },
+    {
+      "name": "regulated_animal_industries",
+      "role": "beneficiary",
+      "secondary_role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Raise, process, and sell animals or animal products. They must meet the welfare standards to keep operating lawfully, and in exchange they receive moral license and a stable market: compliance certifies them as humane and softens the demand that they stop. They lobby over the content of the standards and bear costs when the standards tighten."
+    },
+    {
+      "name": "animal_welfare_organizations",
+      "role": "beneficiary",
+      "secondary_role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Set, certify, or contest welfare standards and speak publicly for animals. Their standing depends on the regulated-use system they seek to improve: they gain legitimacy and members from the arrangement, and their critiques are addressed to it rather than to ending it. They bear the costs of fundraising dependence and of compromise with the industries they audit."
+    },
+    {
+      "name": "government_regulatory_agencies",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Write and enforce the welfare rules, inspect premises, and prosecute cruelty. They hold legal authority over both the animals and the industries, but their capacity is budget-limited and their standards are shaped by the industries they regulate. They answer to legislatures and courts for the balance they strike."
+    },
+    {
+      "name": "consumers_of_animal_products",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Buy and eat the products. They receive cheap food and the moral comfort of labels saying the animals were treated well, and they bear almost none of the costs directly. Exit is easy in principle â they can stop buying â and rarely taken. They are the diffuse demand the arrangement serves."
+    },
+    {
+      "name": "abolitionist_advocates",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Argue that regulating use legitimizes it and that animals should not be used at all. They are admitted to consultations but not to the authoritative standard-setting, and their position is treated as outside the range of reasonable policy. They bear social costs for the claim and have almost no exit except continuing to argue."
+    },
+    {
+      "name": "animal_law_scholars",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Study the statutes, case law, and welfare science without using animals or setting standards. They document how the rules are interpreted and where the lines are drawn. They neither collect from the system nor pay its costs, though their analyses can shift the terms of the debate."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Sets a shared, enforceable floor for the treatment of animals held in human use: it defines what counts as cruelty, coordinates inspection and certification across industries and jurisdictions, and lets people who disagree about the morality of use agree on limits to suffering.",
+    "transfer_function": "Transfers continued legal authority over animals' lives to regulated industries and consumers while transferring the residual suffering onto the animals; it transfers legitimacy to the industries certified as humane and to the welfare bodies that certify them.",
+    "absent_voices": "The animals themselves cannot speak or consent; their preferences among housing and handling systems are rarely measured and never authoritative. Advocates who reject use altogether are consulted but not seated at the standard-setting table, and the animals' interest in not being used has no representative in the room.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the welfare regime vanished overnight, farms and abattoirs would lose their legal license, inspectors would stop visiting, and the moral cover that lets consumers and industries continue would collapse. The field would reorganize around either unregulated use or abolitionist pressure, and both industries and welfare bodies would be reconstituted.",
+    "founding_problem": "Industrial and agricultural animal use produced visible, avoidable suffering with no shared standard for what counted as humane and no legal line between cruelty and ordinary practice.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Welfare organizations attest that the problem is still live and that standards need strengthening; regulated industries attest it is substantially solved by current standards. From outside the beneficiary set, abolitionist scholarship and independent veterinary inspection data attest that suffering remains routine under compliant conditions, so the founding problem of cruelty is at best partly solved and the founding function of legitimization was never acknowledged."
+  },
+  "gain_flow": "regulated_animal_industries",
+  "fixing_cost": "prohibitive",
+  "commentary": {
+    "narrative_context": "The welfare reading holds that animals are sentient beings whose suffering should be minimized within systems of regulated use: cruelty is wrong, and use is permissible when it is humane. The constraint is the standing arrangement that reading describes: a legal-moral regime of standards, inspection, certification, and slaughter rules governing animals held for food, research, work, and companionship. The regime coordinates a genuine moral consensus about cruelty while distributing its costs and benefits unevenly. Animals bear the suffering that the standards permit; industries keep the use and receive moral license; consumers receive cheap products and moral comfort; welfare organizations and regulators derive standing from administering the compromise. The metric profile is authored as descriptively true of that arrangement, and the claimed type is authored independently from the structural facts: there is a real coordination function, there is asymmetric extraction, and the structure requires active enforcement to hold.",
+    "key_agents": [
+      "animals_under_regulated_use: Primary target (powerless/trapped) â bears the suffering the standards permit",
+      "regulated_animal_industries: Primary beneficiary (institutional/constrained) â keeps the use and receives moral license",
+      "animal_welfare_organizations: Beneficiary and standard-setter (organized/mobile) â gains legitimacy from administering the compromise",
+      "government_regulatory_agencies: Agenda setter (institutional/constrained) â writes and enforces the standards",
+      "consumers_of_animal_products: Beneficiary (organized/mobile) â cheap products and moral comfort",
+      "abolitionist_advocates: Excluded (organized/constrained) â would object to use itself, not seated at the table",
+      "animal_law_scholars: Analytical observer (analytical/analytical) â sees the full structure without collecting or paying"
+    ],
+    "logic_rationale": "The welfare regime does real work: it defines cruelty, funds inspection, prosecutes the worst conduct, and has reduced some suffering relative to unregulated use. That is why the coordination function is genuine and pure-extraction labelling would be wrong. But compliance does not end suffering: routine confinement, mutilation, transport, and killing are legal under standards, so extractiveness is authored at 0.45 rather than near zero. Suppression is 0.50 because the animals' captivity is total and the legal structure forecloses non-use alternatives for the humans who hold them. Theater is 0.42: certification, labeling, and assurance schemes have multiplied faster than outcome measures, so a growing share of activity produces reassurance rather than welfare. Accessibility collapse is 0.35 because alternatives to regulated use remain thinkable and are actively advocated, but are institutionally marginal. Resistance is 0.40: industries resist tightening, advocates resist the arrangement itself. Measurement grid: one shared six-point grid across all three tracked metrics. base_extractiveness rises from 0.38 to 0.45 as industrial scale outpaces standards; theater_ratio rises from 0.18 to 0.42 as assurance substitutes for inspection; suppression_requirement falls from 0.58 to 0.50 as public enforcement capacity is replaced by industry self-certification.",
+    "perspectival_gap": "From the regulator's and the industry's seats this is a working coordination system that has made animal treatment better than it would otherwise be; from the animal's seat and the abolitionist's seat the same structure is a legitimizing apparatus that continues to impose the suffering it claims to minimize. The engine computes each seat's type from power, exit, and the declared beneficiary/victim structure rather than from the rhetoric, so the divergence should appear as a difference between the beneficiary seats and the trapped payer seat.",
+    "directionality_logic": "animals_under_regulated_use are declared victims: powerless, trapped, with no exit from the arrangement, so their directionality sits near the full-target end and their effective extraction is amplified. regulated_animal_industries and consumers_of_animal_products are declared beneficiaries: they keep the use and receive moral license, so their directionality sits near the beneficiary end and their effective extraction is damped or inverted into subsidy. animal_welfare_organizations are beneficiaries with a standard-setting role: their legitimacy depends on the arrangement, which pulls them toward the beneficiary end, but they bear real costs of compromise, so their seat should compute intermediate. abolitionist_advocates are excluded rather than coordinated: their exclusion is what the arrangement's legitimacy requires. animal_law_scholars are neutral observers.",
+    "mandatrophy_analysis": "The welfare arrangement's founding mandate was to stop cruelty; whether that mandate is still live is contested. If the standards now primarily certify use rather than reduce suffering, the mandate has atrophied while the institution persists, which is the mandatrophy signature. The classification resists both mislabels: pure coordination would ignore that the suffering is asymmetric and borne by the trapped seat; pure extraction would ignore that the standards do reduce suffering and coordinate a real moral disagreement. Tangled rope records both: a genuine coordination function and asymmetric extraction through the same structure, held in place by active enforcement.",
+    "kernel_context": "This constraint is the welfare_reading of the animal_moral_status kernel. The kernel is the moral status of animals; the sibling readings are property_reading (animals as subordinate resources with no independent standing) and abolitionist_reading (animals as rights-bearing individuals for whom use itself is the violation). This reading locates the disagreement at the permissibility of use: it accepts sentience-based moral standing but denies that standing entails non-use. Its structural signature is that animals enter the victim set for cruelty but not for use."
+  },
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "animal_moral_status__property_reading",
+      "animal_moral_status__abolitionist_reading"
+    ],
+    "dual_formulation_note": "The animal_moral_status kernel decomposes into three readings with distinct epsilon values over the same referent: property_reading (animals as resources; lowest moral consideration, highest tolerance for suffering), welfare_reading (sentience with regulated use; moderate extraction with a genuine coordination function), and abolitionist_reading (use as violation; highest extraction attributed to the standing arrangement). The welfare reading is the operative legal-moral arrangement in most jurisdictions, which is why both siblings are modeled as structurally related to it: it constrains the property reading's reach and absorbs the abolitionist critique into reform."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "expertise",
+    "interpretation_layer_present": true,
+    "reference_frame": "sentience_grounded_regulated_use",
+    "drift_state": {
+      "moment": "contemporary_industrial_scale",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "property_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "abolitionist_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "sentience_grounds_moral_consideration",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "humane_standards_legitimate_continued_use",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

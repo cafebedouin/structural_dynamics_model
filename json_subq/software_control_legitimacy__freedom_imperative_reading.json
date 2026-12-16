@@ -1,0 +1,336 @@
+{
+  "header": {
+    "constraint_id": "software_control_legitimacy__freedom_imperative_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "44b73680-cd26-4731-ab8a-cc968d65e015"
+  },
+  "base_properties": {
+    "extractiveness": 0.85,
+    "suppression": 0.78,
+    "theater_ratio": 0.45,
+    "accessibility_collapse": 0.62,
+    "resistance": 0.68,
+    "claimed_type": "snare",
+    "human_readable": "Proprietary Software Control (Freedom Imperative Reading)",
+    "topic_domain": "software_engineering/intellectual_property/political_economy",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "proprietary_software_vendors",
+      "platform_gatekeepers"
+    ],
+    "victims": [
+      "software_users",
+      "free_software_developers"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "proprietary_software_vendors",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Write the software, keep its source closed, and license copies under terms that say what the buyer may and may not do with it. Revenue arrives as licenses, subscriptions, and commissions, and the license text plus technical locks together decide whether a user may inspect, modify, or move the program. The vendor answers for support and security, and can end a product line while installations remain in use."
+    },
+    {
+      "name": "platform_gatekeepers",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Operate the device platforms and app stores through which most software reaches people. They collect distribution commissions and hardware margins that depend on locked bootloaders and exclusive stores, and they decide which programs are admitted. They write little of the software but take a share of every transaction that crosses their gate."
+    },
+    {
+      "name": "software_users",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Run licensed software to work, bank, communicate, and reach government services. The copy can be changed or withdrawn by the vendor, the data flows outward, and documents and workflows tie people to particular products. Free replacements exist, but switching costs time, compatibility, and sometimes employment, and hardware may be locked against them. Every person who uses proprietary software is in this class, whether or not they notice the terms."
+    },
+    {
+      "name": "free_software_developers",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Build and maintain the alternative: operating systems, compilers, libraries, and applications whose source everyone may read and change. Much of the work is unpaid or funded through foundations and donations, and contributors carry legal risk from patents and anti-circumvention rules while having to interoperate with proprietary formats to be usable at all. They benefit from the commons they build but hold no seat at the licensing table governing the platforms their code runs on."
+    },
+    {
+      "name": "copyright_enforcement_authorities",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Register copyrights and patents, hear infringement suits, and enforce anti-circumvention rules. Their authority is statutory: they apply a policy they did not write, and their dockets are driven by the parties who litigate. A court can enjoin a device owner from modifying hardware they bought."
+    },
+    {
+      "name": "security_researchers_and_repair_technicians",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Need to read and modify the code running the devices they repair or test, and are barred from doing so by license terms and anti-circumvention law. They would argue for the right to inspect and fix; when they act anyway they do it at legal risk. They are not seated in the negotiation between vendors and customers."
+    },
+    {
+      "name": "competition_and_privacy_regulators",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Examine whether tying software to hardware, bundling products, or imposing data terms is anticompetitive or unlawful. They take testimony, commission economic studies, and can impose remedies that would alter license terms. They see the arrangement from outside, with no license to lose and no source code to read."
+    },
+    {
+      "name": "corporate_software_licensees",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Buy seats and cloud subscriptions for employees. They negotiate discounts and receive support and indemnity, but they inherit the vendor's roadmap and audit terms, and their documents and data end up inside the vendor's product. They could fund alternatives but generally do not, because the switching cost falls on them and the benefit is diffuse."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Funds and maintains expensive, long-lived software: someone is paid to write, secure, document, and support code, and a single accountable party answers for defects and updates. It also coordinates interoperability by publishing interfaces and certifying what runs on a platform.",
+    "transfer_function": "Moves money, data, and decision rights. Money: license and subscription fees, app-store commissions, and support contracts flow from users and licensees to vendors and platform operators. Data: telemetry and usage flow from users to vendors. Decision rights: authority over what the software does on a user's machine moves from the person running it to the party licensing it.",
+    "absent_voices": "People barred from the conversation: repair technicians and security researchers silenced by anti-circumvention law; users in regions priced out of licenses; future users who inherit format and data lock-in; and developers of interoperable alternatives blocked by patents. Each would argue for source access and free replacement, and none is seated at the licensing table.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If proprietary control vanished overnight, license and subscription revenue and the firms built on it would collapse; maintenance, security response, and support would have to be funded through foundations, public procurement, and service contracts; interoperability would be renegotiated around open standards; and every device owner could inspect and change the software they run. The software economy would reorganize around different institutions rather than stop.",
+    "founding_problem": "Software is costly to write and keep working. Early computing needed a way to pay for that work, get working copies into users' hands, and assign responsibility for defects, support, and compatibility.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Vendors attest that the problem is live, pointing to payroll, liability, and sustained maintenance. Outside the beneficiary set, free software foundations, public research institutions, and economists of open-source production attest that it is substantially solved by other funding models (support contracts, foundations, public funding, hosted services) - which is why they read the arrangement as persisting on lock-in and rent rather than on necessity. No single seat can settle it."
+  },
+  "gain_flow": "proprietary_software_vendors",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 40
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 8,
+      "value": 0.62
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 16,
+      "value": 0.68
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.74
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 32,
+      "value": 0.8
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.85
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 8,
+      "value": 0.23
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 16,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.33
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 32,
+      "value": 0.4
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 8,
+      "value": 0.47
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 16,
+      "value": 0.57
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.65
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 32,
+      "value": 0.72
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.78
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The constraint is the standing arrangement of proprietary software control: source kept closed, binaries licensed under terms forbidding study, modification, and redistribution, backed by copyright, patent, contract, and technical locks. This story is the freedom imperative reading of that arrangement. From this reading's seat, the arrangement is not a neutral business model but a structure that denies users control over the machines they own and the data they generate: you may run the software, but you may not know or change what it does, and the vendor may alter or revoke it unilaterally. The reading's claim is categorical - proprietary software is ethically illegitimate - so extractiveness is authored high and every user of proprietary software enters the victim set, while the metrics below record the arrangement's actual operation honestly and independently of that claim.",
+    "key_agents": [
+      "proprietary_software_vendors: agenda-setter and concentrated beneficiary (institutional power, mobile exit) - set license terms and collect the extraction",
+      "platform_gatekeepers: beneficiary (institutional power, arbitrage exit) - capture distribution rents from locked devices and stores",
+      "software_users: primary target (powerless, constrained exit) - bear the denial of control, the lock-in, and the data flow",
+      "free_software_developers: target and commons builder (organized power, constrained exit) - build the alternative and carry interoperability and legal costs",
+      "copyright_enforcement_authorities: enforcement seat (institutional power, constrained exit) - convert license terms into legal force",
+      "security_researchers_and_repair_technicians: excluded seat (moderate power, trapped exit) - barred from inspecting and fixing the code they service",
+      "competition_and_privacy_regulators: analytical observer (institutional power, analytical exit) - see the structure without a license at stake",
+      "corporate_software_licensees: organized target (organized power, constrained exit) - pay at scale but inherit the vendor's roadmap and audit terms"
+    ],
+    "logic_rationale": "Metric rationale: extractiveness is 0.85 because this reading measures extraction as denial of control rather than price - a zero-price proprietary program still keeps the user from studying or changing it, so the extraction does not vanish when the license fee does. Suppression is 0.78: exits are held shut by law (anti-circumvention, patents, contract), by technical measures (signed bootloaders, DRM), and by network and format effects, so persistence is not merely preference. Theater is 0.45: some of the apparatus does real work (support, security response, liability), while a growing share is ritual - unreadable and unnegotiable EULAs, you-do-not-own-what-you-bought notices, and security claims that anti-circumvention rules make hard to test. Accessibility collapse is 0.62: free alternatives exist and work, but the cost of switching is social and economic, not only technical. Resistance is 0.68: four decades of organizing, litigation, and standards work are mounted against the arrangement. Claim and metrics are authored independently: the reading's structural claim is snare (the coordination story separable from the control - see the separability omega), while the metrics record the arrangement's actual operation, including the coordination it does provide. If the engine computes a different type from the structural data, that divergence is the measurement, not an error to reconcile. Temporal data: all series share one six-point grid (0, 8, 16, 24, 32, 40, spanning 1983-2023). Extraction, theater, and suppression requirement all rise as the arrangement hardened - anti-circumvention law, app stores, and hosted software each added an enforcement layer - and the final point of each series equals the corresponding base property.",
+    "perspectival_gap": "Seat divergence: from the vendor's seat the license is the boundary of a product - code is written, supported, and sold, and the user is a customer. From the user's seat the same license is a standing denial: the machine is owned, the software is not, and the terms can change without consent. From the repair technician's seat it is a legal wall. From the regulator's seat it is a market structure to be tested. The engine computes each seat's classification from power, exit options, and the beneficiary/victim declarations; the divergence is the structure, not a contradiction in the story.",
+    "directionality_logic": "Vendors and platform gatekeepers are declared beneficiaries: the extraction - fees, commissions, telemetry - accrues to them, so their directionality sits at the beneficiary end. Users and free software developers are declared victims: users pay money, data, and control; developers pay unpaid labor, legal risk, and interoperability burden. Corporate licensees pay too, but with negotiated terms and support, so their position is nearer symmetric than an individual user's even though it stays on the paying side. The excluded technicians are barred outright, which is what the anti-circumvention machinery maintains.",
+    "mandatrophy_analysis": "The founding problem - funding expensive software - is contested as to status. If it were dead while the arrangement persisted, the R5 mismatch check (dead x world_rearranges) would flag a zombie; contested honestly declines that shortcut, because the problem is neither demonstrably dead nor demonstrably live. The classification does prevent the opposite error: reading the arrangement as a mountain of necessity, as if software could not exist under other funding models. It has identifiable beneficiaries, identifiable victims, and active enforcement, so it is a defended institutional choice, not a natural limit. Fixing cost is authored prohibitive: the arrangement is embedded in international copyright and patent law, platform hardware, and the revenue model of a large industry, so removing it means reorganizing an economy, not amending a rule.",
+    "kernel_context": "Kernel software_control_legitimacy. This story instantiates the freedom_imperative_reading: control over software belongs to the people who run it, because freedom is the point, and proprietary control is illegitimate. Siblings: property_rights_reading (control as creator property - legitimate authority to restrict), pragmatic_openness_reading (control as methodology - open source is better software, proprietary models remain legitimate), commons_reading (control as negotiated commons governance - neither absolute freedom nor absolute property). The readings share the referent - the standing arrangement that assigns control over software - and differ on where legitimate control sits and on who counts as the beneficiary: users as rights-holders (this reading), creators, the commons, or development outcomes."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_committer_structure",
+      "question": "This is one reading of kernel software_control_legitimacy. Where exactly do the sibling readings diverge structurally, and what would change if this reading were not the one instantiated?",
+      "resolution_mechanism": "Compare the four readings over the same referent: property_rights_reading locates legitimate control in creators, pragmatic_openness_reading in development outcomes, commons_reading in negotiated collective management, freedom_imperative_reading in users. The disagreement is located at the beneficiary/victim assignment: whether users are principals (rights-holders) or customers subject to vendor authority.",
+      "impact": "Under the property reading the same arrangement computes as coordination with users as customers; under this reading it computes as extraction with users as victims. Extractiveness and the classification change with the reading, not with the arrangement - which is why each reading is a separate constraint.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer structure: freedom_imperative_reading of kernel software_control_legitimacy."
+    },
+    {
+      "id": "coordination_extraction_separability",
+      "question": "Is sustained software development separable from proprietary control, or is the funding function structurally bound to exclusive licensing?",
+      "resolution_mechanism": "Evidence from free software ecosystems, foundation- and publicly-funded projects, and support-contract and service funding: compare maintenance, security response, and innovation outcomes per dollar across proprietary and open models.",
+      "impact": "If separable, the coordination story is cover and the arrangement is pure extraction (snare); if not, part of the measured extraction is the price of coordination itself (tangled rope). The authored claim is snare; the engine's computation from the structural data is the independent read.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether the coordination the arrangement provides is separable from the control it imposes."
+    },
+    {
+      "id": "beneficiary_of_legitimate_software_control",
+      "question": "Who is the proper beneficiary of legitimate software control: users as rights-holders, developers as incentive-holders, or the governed commons?",
+      "resolution_mechanism": "Normative argument, not data: this is the question the kernel's readings answer differently. The freedom reading answers users as rights-holders; the property reading answers creators; the commons reading answers the governed collective; the pragmatic reading answers development outcomes.",
+      "impact": "The answer determines whose directionality inverts. Under this reading, users are the principals a legitimate arrangement must serve, so the standing arrangement's beneficiary assignment (vendors) is the inversion under contest; under the property reading the same assignment is the legitimate return on investment.",
+      "confidence": "low",
+      "type_class": "preference",
+      "description": "Normative beneficiary question: users as rights-holders rather than customers."
+    },
+    {
+      "id": "suppression_mechanism_structural_or_internalized",
+      "question": "Is the suppression users experience structural (law, DRM, formats, network effects) or internalized (users equating proprietary software with computing itself and treating free alternatives as unserious)?",
+      "resolution_mechanism": "Post-exit trajectory: observe users who switch to free software. If dependency and anxiety persist after the legal and technical barriers are removed, the suppression is partly internalized.",
+      "impact": "If internalized, the arrangement's effective suppression is higher than the structural measure, and the accessibility-collapse value understates how far alternatives have closed for the people inside it.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Structural versus internalized suppression mechanism."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "software_control_legitimacy__property_rights_reading",
+      "software_control_legitimacy__pragmatic_openness_reading",
+      "software_control_legitimacy__commons_reading"
+    ],
+    "dual_formulation_note": "Kernel family software_control_legitimacy: four readings of one standing arrangement, each authored as its own constraint with its own extractiveness. This reading is the deontological pole - it denies that the arrangement's coordination, efficiency, or property claims can justify the denial of user control, which changes the legitimacy conditions the other readings must answer."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reference_frame": "user_sovereignty_over_computing",
+    "drift_state": {
+      "moment": "contemporary_cloud_and_app_store_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "property_rights_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "pragmatic_openness_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "commons_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "users_must_control_their_computing",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "proprietary_control_is_inherently_unjust",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "efficiency_cannot_justify_denied_freedom",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

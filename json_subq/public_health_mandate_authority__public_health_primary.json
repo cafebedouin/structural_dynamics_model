@@ -1,0 +1,338 @@
+{
+  "header": {
+    "constraint_id": "public_health_mandate_authority__public_health_primary",
+    "version": "1.0",
+    "generated_date": "2026-06-11",
+    "status": "ACTIVE",
+    "story_uid": "bcdec778-9e7c-477a-8d14-51aa879c7188"
+  },
+  "base_properties": {
+    "extractiveness": 0.45,
+    "suppression": 0.58,
+    "theater_ratio": 0.3,
+    "accessibility_collapse": 0.42,
+    "resistance": 0.62,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Public Health Mandate Authority (Public-Health-Primary Reading)",
+    "topic_domain": "public_health/constitutional_law/bioethics",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "immunocompromised_population",
+      "healthcare_infrastructure",
+      "vaccinated_public"
+    ],
+    "victims": [
+      "frontline_healthcare_workers",
+      "people_with_medical_contraindications",
+      "unvaccinated_low_income_workers"
+    ]
+  },
+  "interval": {
+    "start": 0,
+    "end": 24
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.28
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 5,
+      "value": 0.45
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.47
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.45
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 5,
+      "value": 0.15
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.26
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 5,
+      "value": 0.6
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.7
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 15,
+      "value": 0.62
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.58
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_reading_underdetermination",
+      "question": "Is the public-health-primary reading the correct structure of the mandate authority, or does the kernel resolve better under the bodily-autonomy or proportionality readings?",
+      "resolution_mechanism": "Cross-reading comparison of the sibling constraints' computed seat classifications against the legal doctrines each reading predicts, plus observed judicial outcomes across jurisdictions.",
+      "impact": "If another reading fits the kernel better, this story's moderate extractiveness and its victim set (contraindicated people and low-income workers rather than the unvaccinated) would shift toward the autonomy reading's high extractiveness with the unvaccinated as victims.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Committer-frame under-determination: this is one reading of the public_health_mandate_authority kernel among three."
+    },
+    {
+      "id": "protective_efficacy_of_mandates",
+      "question": "How much of the observed decline in severe outcomes is attributable to mandates rather than to prior infection, voluntary uptake, or viral evolution?",
+      "resolution_mechanism": "Natural experiments across jurisdictions with and without mandates, adjusting for prior immunity, vaccine timing, and variant mix.",
+      "impact": "If the marginal protective effect is small, the coordination function shrinks and the coercion borne by the resistant dominates the ledger; if large, the coercion is more nearly proportionate to the protection bought.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether mandates measurably protect the vulnerable commons."
+    },
+    {
+      "id": "free_rider_vs_dissenter",
+      "question": "Should the unvaccinated be counted as free-riders imposing an externality, or as dissenters bearing a protected cost?",
+      "resolution_mechanism": "Normative adjudication, not data: it turns on whether population immunity is treated as a public good to which all owe contribution, or medical intervention as something requiring consent.",
+      "impact": "Determines whether the unvaccinated appear in the victim set at all: this reading excludes them, the bodily-autonomy reading includes them, and the proportionality reading weighs them.",
+      "confidence": "low",
+      "type_class": "preference",
+      "description": "Status of the unvaccinated: free-rider or dissenter."
+    },
+    {
+      "id": "immunocompromised_dependency",
+      "question": "Do mandates actually reduce risk to the immunocompromised, or do they mainly shift risk in time and function as symbolic reassurance?",
+      "resolution_mechanism": "Serosurveillance and outcome data for immunocompromised cohorts during and after mandate periods, compared with alternative protections (antivirals, prophylaxis, ventilation, shielding support).",
+      "impact": "If mandates protect them poorly, the beneficiary declaration weakens and the arrangement moves closer to extraction justified by an invoked commons.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the vulnerable commons is genuinely protected or symbolically invoked."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The public health mandate authority is the legal and institutional power of health agencies to impose vaccination, testing, masking, or isolation requirements, enforced through conditions on employment, schooling, and service access. This story is one reading of the contested kernel public_health_mandate_authority. The public_health_primary reading holds that the mandate is an obligation to protect the vulnerable commons: immunocompromised people who cannot mount protective immunity, and healthcare infrastructure that must absorb surge. Sibling readings are separate constraints, not parts of this one: bodily_autonomy_primary treats the mandate as a categorical violation of bodily sovereignty, and proportionality_reading treats legitimacy as a sliding scale over threat severity, alternatives, coercion magnitude, and duration. They are linked via network.affects_constraints. The referent is the same standing arrangement in all three; the readings differ in how they assess it: this reading authors moderate extractiveness (0.45) because it sees the mandate as protective coordination carrying a real but bounded coercion cost concentrated on the resistant, while the autonomy reading would author substantially higher extractiveness (the coercion is the essence) and the proportionality reading authors threat-conditional extractiveness.",
+    "key_agents": [
+      "public_health_agencies: agenda setter (institutional/constrained) - issue, administer, and defend mandates at legal and political risk",
+      "immunocompromised_population: primary beneficiary (powerless/trapped) - their safety depends on other people's immunity and they cannot buy that protection privately",
+      "healthcare_infrastructure: beneficiary (institutional/constrained) - absorbs surge and enforces mandates on its own workforce",
+      "vaccinated_public: beneficiary (organized/mobile) - receives herd protection but can exit risk expectations more easily than anyone else",
+      "mandate_resistant_individuals: payer (moderate/constrained) - bear exclusion and compulsion; this reading treats that cost as chosen rather than inflicted",
+      "frontline_healthcare_workers: payer and beneficiary (organized/constrained) - protected by and subject to the same instrument",
+      "people_with_medical_contraindications: payer (powerless/trapped) - cannot comply at any price but are swept by exclusion when exemptions are narrow",
+      "unvaccinated_low_income_workers: payer, excluded (powerless/trapped) - least buffer against exclusion and least represented in either side of the debate",
+      "courts_constitutional_review: observer (institutional/analytical) - balance necessity against rights without paying any of the costs"
+    ],
+    "logic_rationale": "Extractiveness is authored at 0.45 because the referent is the standing mandate arrangement: the coercion is real and concentrated (exclusion from employment, schooling, and services, plus legal penalties), but it is bounded by exemption processes, litigation, and exit for most of the population, and the protection it buys is a non-excludable good the vulnerable cannot produce for themselves. Suppression is 0.58 - compliance is produced substantially by the cost of exclusion rather than persuasion, although resistance was organized and legal. Theater is 0.30 at the interval end and rising across the series: as the acute emergency closed, the protective function attenuated while the authority structure and its enforcement apparatus persisted, so a growing share of mandate activity is institutional maintenance rather than transmission control. Accessibility collapse is 0.42 because alternatives to mandates (targeted prophylaxis, ventilation, antivirals, voluntary uptake) were available; the mandate did not close off every option. Resistance is 0.62: litigation, state legislation, and organized refusal. The claimed type is tangled_rope: a genuine coordination function (externality reduction, surge protection) and an asymmetric extraction (coercion concentrated on those least able to absorb it) run through the same instrument. Claim and metrics are authored independently; where the reading's own framing would say pure coordination, the metrics record the divergence and the engine measures it.",
+    "perspectival_gap": "From the agenda-setter seat the arrangement is an obligation discharged at legal risk; from the immunocompromised seat it is an insufficient shield that never reaches zero risk; from the resistant seat it is compulsion; from the contraindicated and low-income seats it is a trap with no compliant path; from the courts' seat it is doctrine to be balanced. The same structure carries opposite signs of effective extraction depending on where a seat stands, and that divergence is exactly what the engine computes from the declared beneficiary and victim positions rather than from the claim.",
+    "directionality_logic": "The immunocompromised population, hospital capacity, and the vaccinated public are net beneficiaries: protection flows toward them and their reduction in risk is what the mandate manufactures, so their directionality sits near the beneficiary end. Mandate-resistant individuals, contraindicated people, and low-income workers bear the transfer and face constrained or trapped exits, so their directionality sits near the target end; the contraindicated and low-income seats sit highest because they cannot buy compliance at any price. Agencies are mid-low: they administer the arrangement but also absorb litigation and political cost. Courts are analytic: neither collecting nor paying.",
+    "mandatrophy_analysis": "The founding problem's status is contested: agencies attest it persists in endemic form, while courts and litigants attest the acute phase has passed and the authority now outlives its justification. Because the status is contested rather than dead, the mismatch consumer does not flag capture or zombie persistence; but the rising theater series documents the drift independently - enforcement effort increasingly defends institutional authority rather than transmission control. The tangled_rope classification prevents two errors: reading the protective function as pure extraction (the snare mislabel) and reading the coercion as pure coordination (the rope mislabel). Fixing cost is prohibitive in consequence rather than in effort: the mandate can be rescinded cheaply, as courts did, but the cost of doing so falls on the vulnerable commons, who cannot absorb it.",
+    "kernel_context": "Kernel public_health_mandate_authority. This file instantiates the public_health_primary reading: mandate authority is an affirmative obligation to protect those who cannot protect themselves, and the externality imposed by non-compliance grounds compulsion. Sibling readings are bodily_autonomy_primary (categorical bodily sovereignty; no collective benefit justifies non-consensual intervention) and proportionality_reading (legitimacy as a sliding scale over severity, alternatives, coercion magnitude, and duration). The disagreement is located in what the mandate's essence is - protection or coercion - and in how to count the unvaccinated: free-riders in this reading, victims in the autonomy reading, parties to be weighed in the proportionality reading. Same referent, different readings, different extractiveness values."
+  },
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "public_health_mandate_authority__bodily_autonomy_primary",
+      "public_health_mandate_authority__proportionality_reading"
+    ],
+    "dual_formulation_note": "The three stories are readings of one kernel, not components of one mechanism: they share the referent (the standing mandate arrangement) but instantiate different constraints with different extractiveness, victim sets, and beneficiaries. They are linked for contamination analysis because a legitimacy shift in one propagates to the others - a court ruling that strengthens public-health authority weakens the autonomy reading's legal footing, and vice versa."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reference_frame": "vulnerable_commons_protection_obligation",
+    "drift_state": {
+      "moment": "post_emergency_legal_reversal",
+      "direction": "authority_erosion",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "bodily_autonomy_primary",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "proportionality_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "collective_protection_obligation",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "epidemic_externality_grounds_compulsion",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "public_health_agencies",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Hold statutory and constitutional authority to declare emergencies, issue orders, and enforce them through licensing, funding, and employment conditions. They carry the legal risk of every order, depend on political tolerance and court deference, and cannot abandon the role without forfeiting institutional credibility. Their authority expands in emergencies and contracts under litigation."
+    },
+    {
+      "name": "immunocompromised_population",
+      "role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "People whose immune response is weakened by treatment, transplant, or disease. They cannot fully protect themselves: their risk depends on other people's immunity. The mandate's protection reaches them as a non-excludable good they cannot buy privately, and their risk rises first when others decline. They have no exit from shared air and public infrastructure."
+    },
+    {
+      "name": "healthcare_infrastructure",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Hospitals and clinics absorb the surge. They cannot refuse unwell patients, cannot relocate, and must triage when capacity fills. The mandate protects their operating margin against surge cost and staff illness; they also bear the administrative cost of enforcing it on their own workforce."
+    },
+    {
+      "name": "vaccinated_public",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "People who complied and receive herd protection. They can move, change jobs, and opt out of risk more easily than the powerless. They benefit from others' compliance, carry some intervention risk themselves, and expect reciprocity; their exit options make them the least committed to maintaining the mandate."
+    },
+    {
+      "name": "mandate_resistant_individuals",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "People who decline the required intervention for reasons of conscience, risk belief, or mistrust. They face exclusion from jobs, schooling, and services plus legal penalties, but they are organized, litigate, and can sometimes relocate or obtain exemptions. This reading treats their cost as the price of a chosen refusal rather than a harm inflicted on them."
+    },
+    {
+      "name": "frontline_healthcare_workers",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Work inside the institution the mandate protects, bear high exposure, and are also subject to the mandate as an employment condition. They enforce it at intake and carry its staffing consequences. Their protection and their coercion come from the same instrument."
+    },
+    {
+      "name": "people_with_medical_contraindications",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Cannot safely take the required intervention but are still swept by the mandate's exclusions when exemption processes are narrow or slow. Their cost is imposed with no corresponding choice, and they have little capacity to litigate or change employers. They are the seat where the protection rationale and the coercion most sharply diverge."
+    },
+    {
+      "name": "unvaccinated_low_income_workers",
+      "role": "payer",
+      "secondary_role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Workers in shift-based and in-person jobs who face exclusion with the least buffer: no savings, no remote option, no legal resources, and administrative burdens in obtaining records or exemptions. Their situation is rarely represented in either the public-health defense or the autonomy objection, and they bear the cost first."
+    },
+    {
+      "name": "courts_constitutional_review",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Review mandates against constitutional limits, weigh public health necessity against individual rights, and can stay or void orders. They hear testimony from the other seats but pay none of the costs themselves; their decisions reset the legal environment for everyone else."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Raises population immunity and reduces transmission of a communicable disease, solving the collective-action problem in which each person's privately rational non-participation degrades a non-excludable protective good that the most vulnerable cannot produce for themselves.",
+    "transfer_function": "Moves risk and cost: the protective burden is transferred from the vulnerable commons (immunocompromised people, hospital capacity) onto the able-bodied who must produce immunity, and exclusion transfers cost from the complying public onto those who decline. Compliance sends protection outward; the mandate sends the burden of producing it inward.",
+    "absent_voices": "Low-income unvaccinated workers and people with medical contraindications are absent from the policy conversation: they bear exclusion but are represented neither by the public-health defense nor by the organized autonomy objection. Future patients who would need the protected hospital capacity are also absent, having no present seat.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the mandate authority vanished overnight, employment and service-access conditions, hospital staffing requirements, litigation dockets, and state emergency statutes would reorganize within months; the protective burden would shift back to voluntary compliance and private precautions, and the immunocompromised would face immediately higher exposure. The authority is a human arrangement rather than a natural fact, but many arrangements depend on it.",
+    "founding_problem": "A fast-spreading pathogen threatened to overwhelm hospital capacity and kill people who could not protect themselves through their own immune response, while the cost of protection could be deferred by those less exposed.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Public health agencies and hospital-load data attest the problem persists in endemic form; courts and civil-liberties litigants attest the acute problem has passed and the authority now outlives it. Outside the benefiting agencies, no comprehensive source attests that the mandate is still necessary at its original scope, and independent epidemiologists are split - so no corroboration from outside the beneficiary set is presently unified."
+  },
+  "gain_flow": "immunocompromised_population",
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

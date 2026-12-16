@@ -1,0 +1,299 @@
+{
+  "header": {
+    "constraint_id": "monopoly_rulebook__extraction_demo_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "8c114a81-7410-44b9-a872-4e232568bed4"
+  },
+  "base_properties": {
+    "extractiveness": 0.64,
+    "suppression": 0.5,
+    "theater_ratio": 0.5,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.4,
+    "claimed_type": "mountain",
+    "emerges_naturally": true,
+    "requires_active_enforcement": true,
+    "human_readable": "Monopoly Rulebook as Extraction Demonstration",
+    "topic_domain": "game theory / social coordination / institutional design",
+    "beneficiaries": [
+      "winning_landlord",
+      "game_publisher"
+    ],
+    "victims": [
+      "eliminated_players",
+      "property_poor_players"
+    ],
+    "vindicated_propositions": [
+      "rent_concentration_thesis"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "game_publisher",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Holds and licenses the official text: prints the rulebook, sets the branding, and decides what counts as the authorized game. Collects the franchise's revenue without sitting at any table. It could revise the rules tomorrow and mostly does not, because the property-trading formula is the product; its stake in any single match is zero and its stake in the text staying fixed is large."
+    },
+    {
+      "name": "table_banker",
+      "role": "agenda_setter",
+      "power": "moderate",
+      "time_horizon": "immediate",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "A player drafted into administering the bank: issues starting capital, collects and pays rent, runs auctions, and polices whether payments and trades follow the text. Does not share in the rent flow, but is the seat that makes the rules binding at the table. The role can be challenged or rotated, yet someone must hold it or play stops."
+    },
+    {
+      "name": "winning_landlord",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "immediate",
+      "exit_options": "mobile",
+      "spatial_scope": "local",
+      "situation": "The player who has consolidated a color group or the high-rent spaces and now receives payment on nearly every circuit of the board. Rent received buys more titles, which raises future rent; the position compounds and needs no further defense. They can bank the win and leave, and the rules give them no reason to."
+    },
+    {
+      "name": "property_poor_players",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Players holding a scatter of ungrouped titles who pay more rent than they collect. Their only recourse is trading, and the player with the consolidated position has the most to offer and the least need to. Not bankrupt yet, but being drained: every circuit of the board narrows what they can do."
+    },
+    {
+      "name": "eliminated_players",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "immediate",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Bankrupted players: titles and cash go to a creditor or the bank and they are out of the match. No re-entry, no loan, no reset is in the rules. They can leave the table, but inside the game there is nothing to return to, and play continues without them."
+    },
+    {
+      "name": "house_rules_players",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "immediate",
+      "exit_options": "mobile",
+      "spatial_scope": "local",
+      "situation": "Play variants that add liquidity or slow elimination: payouts on Free Parking, a salary for passing Go, skipped auctions, no rent in jail. Their corrections are marked unofficial and are not what ranked play uses. They would argue the official endgame is decided long before it ends; the official text does not answer them, it simply does not include them."
+    },
+    {
+      "name": "board_game_historians",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Document the lineage: Magie's 1904 patent, the Landlord's Game's two rule sets, the Quaker variant, the sale to Parker Brothers. They sit at no table and share in no rent; their evidence is the archive, and it is the main corroboration for the founding problem that lies outside the publisher's own account."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Supplies one authoritative rule set: a shared board, turn order, bank, property ledger, and resolution procedure, so that a group can play a competitive trading game without renegotiating terms on every move. It also supplies a cultural standard that makes matches comparable across tables, ages, and tournaments.",
+    "transfer_function": "Moves cash and property titles upward through the rent ladder: the bank issues starting capital, rent moves it from whoever lands to whoever owns the space, and trading consolidates color groups until one seat holds the board's rent-generating capacity while the others hold assets that only pay out. The terminal transfer is the bankrupted player's estate into a creditor's hands.",
+    "absent_voices": "Bankrupted players who have left the table, house-rule players whose redistribution variants are marked unofficial, and historians who note the game's anti-rent origin. They would object that the endgame is locked in well before the last roll, that the skill narrative covers a position-driven outcome, and that elimination is a design choice rather than a discovered economic law.",
+    "disappearance_verdict": "contested",
+    "disappearance_rationale": "The specific culture around this text -- the branded board, ranked play, the family ritual, the publisher's franchise -- would rearrange into some other property-trading game within a generation. But the concentration dynamic would re-instantiate in whatever replaced it, which is exactly what this reading asserts: the rulebook is replaceable, the rent dynamic is not. The parties disagree about which of these is the real disappearance.",
+    "founding_problem": "To make the consequences of land rent visible: Elizabeth Magie's Landlord's Game (patented 1904) was built to demonstrate that rent collection concentrates ownership until everyone but the landlord is dispossessed. The commercially published rulebook inherited the mechanics while dropping the anti-monopoly rule set that made the demonstration symmetric.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The publisher attests the game as a family competition and a skill contest. Outside that beneficiary set, board-game historians and the surviving 1904 patent and Landlord's Game variants attest the anti-rent pedagogical origin, and independent analysis of the endgame attests the concentration dynamic. Whether the demonstration still teaches or now celebrates its winner is disputed by parties who are not the publisher."
+  },
+  "interval": {
+    "start": 0,
+    "end": 90
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.12
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.22
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.33
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 45,
+      "value": 0.45
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 60,
+      "value": 0.54
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 75,
+      "value": 0.6
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 90,
+      "value": 0.64
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.15
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 45,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 60,
+      "value": 0.44
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 75,
+      "value": 0.48
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 90,
+      "value": 0.5
+    }
+  ],
+  "omegas": [
+    {
+      "id": "natural_law_or_constructed_rulebook",
+      "question": "Is the wealth concentration a structural feature of exchange under rent, or an artifact of this rulebook's specific design choices: no redistribution, uncapped rent escalation, winner takes all?",
+      "resolution_mechanism": "Compare variants that keep the property mechanics but alter the redistributive rules (Magie's anti-monopoly rule set, house rules with a salary on Go, tournament rule sets) and simulate whether concentration still converges to a single holder.",
+      "impact": "If concentration persists across variants, the mountain claim is supported. If it depends on the chosen parameters, the constraint is a constructed arrangement and 'inevitability' is a design claim rather than a discovered law.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Natural-law versus constructed-rulebook ambiguity in the concentration dynamic."
+    },
+    {
+      "id": "kernel_reading_location",
+      "question": "This constraint is one reading of the monopoly_rulebook kernel; where exactly do the sibling readings disagree with it?",
+      "resolution_mechanism": "Structural comparison against monopoly_rulebook__social_scaffold_reading (house rules as required correction) and monopoly_rulebook__tournament_orthodoxy_reading (the text as immutable competitive authority): the readings differ on whether elimination is necessary, where authority sits, and whether skill or rent position governs the endgame.",
+      "impact": "If the disagreement is only normative, the siblings are observer-axis variants of one constraint. If they assign different structural roles to elimination and to text authority, they are genuinely distinct constraints and the family decomposition is correct.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Location of the disagreement within the monopoly_rulebook kernel."
+    },
+    {
+      "id": "skill_vs_position",
+      "question": "How much of a match's outcome is attributable to trading skill versus dice and initial property position?",
+      "resolution_mechanism": "Tournament records, Monte Carlo simulation of the official rules under fixed strategies, and analysis of actual trading behavior.",
+      "impact": "If position dominates, the meritocratic claim is cover and the structural-necessity reading strengthens. If skill dominates, this reading describes only the tail of matches rather than their shape.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether outcomes are skill-determined or position-determined."
+    },
+    {
+      "id": "pedagogical_valence",
+      "question": "Does the demonstration teach the critique of monopoly or the celebration of the winner?",
+      "resolution_mechanism": "Measure player attitudes before and after play, and examine the game's cultural framing, in which the winner is celebrated and the bankrupted player is simply out.",
+      "impact": "Determines whether the founding problem is live (the demonstration still teaches) or dead-but-persisting (the critique inverted into celebration), and therefore whether the genealogy mismatch flag should fire.",
+      "confidence": "low",
+      "type_class": "preference",
+      "description": "Whether the pedagogy critiques or celebrates the demonstrated concentration."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The Monopoly rulebook read as an extraction demonstration: the rules form a closed engine in which rent paid on a landed space is unrequited transfer to a title holder, unimproved properties appreciate through color-group consolidation, and no redistribution mechanism exists to reverse an accumulated position. On this reading elimination is not an accident of bad dice but the terminal state the rules are built to reach: one surviving landlord holding the board's rent-generating capacity. This is one reading of the monopoly_rulebook kernel, generated as its own eps-invariant constraint. The social-scaffold reading (house rules as needed correction) and the tournament-orthodoxy reading (the text as legitimate competitive authority) are siblings, not contents of this story. The claim and the metrics are authored independently: the claim is mountain, because the reading presents the concentration as an inevitable structural dynamic, while the metrics describe a substantially extractive, moderately resisted arrangement with identifiable beneficiaries -- exactly the false-summit signature the engine's evaluation path exists to catch.",
+    "key_agents": [
+      "winning_landlord: Primary beneficiary (powerful/mobile) -- collects the consolidated rent stream",
+      "game_publisher: Institutional text authority and franchise beneficiary (institutional/arbitrage)",
+      "eliminated_players: Primary target (powerless/trapped) -- bankrupted out of the match",
+      "property_poor_players: Secondary target (powerless/constrained) -- drained without consolidating",
+      "table_banker: Enforcement seat (moderate/constrained) -- administers the bank and polices the rules",
+      "house_rules_players: Excluded voices (moderate/mobile) -- corrections marked unofficial",
+      "board_game_historians: Analytical observer (analytical/analytical) -- archive evidence on the game's lineage"
+    ],
+    "logic_rationale": "Metrics are authored from what the rulebook does, not from the claim. Extractiveness is 0.64 because rent is unrequited transfer and the endgame concentrates the board's rent-generating capacity in one seat. Suppression is 0.50 because the rules bind absolutely inside the match while nothing binds a player to the match. Theater ratio is 0.50 because strategic framing is real early and mostly ceremony once a color group is consolidated. Accessibility collapse is 0.45 because other games and house variants stay available even though in-match alternatives collapse. Resistance is 0.40 because house-ruling, quitting, and critique are live. The claim is mountain: the reading asserts that concentration is inevitable and elimination structurally necessary. That claim and these metrics are deliberately independent facts. The declared beneficiaries (winning_landlord, game_publisher) are what route the story through false-summit evaluation, where the engine decides whether 'inevitable' names a natural law or a rulebook choice. The temporal series share one grid (0, 15, 30, 45, 60, 75, 90 minutes) so every metric is authored at every point: extractiveness climbs from 0.12 at the opening to 0.64 by the endgame as rents compound, and theater ratio rises from 0.15 to 0.50 as the strategic narrative outlives the contest.",
+    "perspectival_gap": "The same text reads differently by seat. The winning landlord experiences a well-coordinated contest that rewards position. The bankrupted player experiences an absorbing end state with no re-entry. The publisher experiences a durable cultural standard it did not have to defend at any table. The house-ruler experiences an endgame the official rules will not repair. The engine computes these per-seat classifications from power and exit; nothing here is authored as a per-seat type, and the claim does not adjudicate between the seats.",
+    "directionality_logic": "Beneficiaries are declared where value flows toward a seat: winning_landlord collects the rent stream, game_publisher collects the franchise. Victims are declared where value flows away: eliminated_players lose their assets and their seat, property_poor_players are drained without ever consolidating. table_banker administers without collecting, house_rules_players sit outside the official conversation, historians are analytical. The derivation gives the winner and the publisher low d and the victims high d; no override is needed because the declarations already match the structural relationship.",
+    "mandatrophy_analysis": "The founding problem was anti-rent pedagogy: the Landlord's Game was built to show that rent concentrates ownership. The mechanism survives intact while its valence inverted, since the demonstration now reads as a celebration of the winner. Classifying the text as pure extraction would miss the genuine coordination it supplies (a playable, comparable contest). Classifying it as pure coordination would miss that elimination is the designed terminal state. The structural data carry both: coordination function stated, beneficiaries and victims named, enforcement located at the table. The genealogy mismatch is not asserted: founding_problem_status is contested rather than dead, because whether the demonstration still teaches is precisely what the pedagogical_valence omega leaves open.",
+    "kernel_context": "Kernel: monopoly_rulebook. This constraint is the extraction_demo_reading: the rulebook as a machine that demonstrates rent-driven concentration and treats elimination as the necessary outcome. Siblings, not contents of this story: social_scaffold_reading (house rules inject liquidity and preserve coordination by preventing the mandated endgame) and tournament_orthodoxy_reading (the text is the legitimate competitive framework, skill determines outcomes, house rules obscure competitive depth). The readings disagree about where authority sits, text versus table practice, and about whether elimination is necessary or remediable. This story relates to the scaffold reading by coexistence and to the orthodoxy reading by influence, since accepting the extraction reading pressures the orthodoxy's meritocratic legitimacy without refuting it."
+  },
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "monopoly_rulebook__social_scaffold_reading",
+      "monopoly_rulebook__tournament_orthodoxy_reading"
+    ],
+    "dual_formulation_note": "The monopoly_rulebook kernel decomposes into three readings linked as a family. This extraction reading holds that concentration is structural and elimination necessary. The social-scaffold reading holds that correction is required for social playability. The tournament-orthodoxy reading holds that the text is authoritative and skill decides outcomes. They share a kernel and differ in epsilon: this reading sees substantial extraction, the scaffold reading sees partial coordination under strain, the orthodoxy reading sees near-negligible extraction. They are linked rather than merged because their beneficiary sets, authority claims, and failure modes differ."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reference_frame": "rent_extraction_demonstration",
+    "drift_state": {
+      "moment": "contemporary_competitive_family_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "social_scaffold_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "tournament_orthodoxy_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "rent_extraction_converges_to_monopoly",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "elimination_is_the_lesson_not_a_defect",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "gain_flow": "winning_landlord",
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

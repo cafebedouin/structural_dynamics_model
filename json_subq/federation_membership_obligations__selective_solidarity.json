@@ -1,0 +1,368 @@
+{
+  "header": {
+    "constraint_id": "federation_membership_obligations__selective_solidarity",
+    "version": "1.0",
+    "generated_date": "2026-08-05",
+    "status": "ACTIVE",
+    "story_uid": "691fa582-bb93-4d68-8f87-0698c7d7c4ba"
+  },
+  "base_properties": {
+    "extractiveness": 0.55,
+    "suppression": 0.61,
+    "theater_ratio": 0.31,
+    "accessibility_collapse": 0.55,
+    "resistance": 0.45,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Tiered Free Movement: Welfare Access by Contribution Status",
+    "topic_domain": "political_economy/federalism/migration_policy/welfare_state",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "host_member_state_welfare_funds",
+      "employing_sectors",
+      "sedentary_welfare_recipients_and_contributors"
+    ],
+    "victims": [
+      "economically_inactive_mobile_workers",
+      "mobile_family_caregivers_and_dependents",
+      "posted_and_seasonal_workers",
+      "sending_member_state_governments"
+    ],
+    "vindicated_propositions": [
+      "contributory_insurance_reciprocity"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "member_state_welfare_administrations",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Register residence, test habitual residence, verify contribution records and sickness insurance, and decide benefit eligibility case by case. They answer to national electorates and to federal courts at the same time: a grant can be politically costly, a refusal can be litigated. Their discretion is real but bounded by treaty rights, directives, and case law, and their caseloads concentrate on people who cannot document continuous employment."
+    },
+    {
+      "name": "federation_court_of_justice",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "continental",
+      "situation": "Adjudicates whether residence and benefit conditions breach free movement and citizenship rights. It has upheld the exclusion of economically inactive persons who neither work nor seek work, while protecting claims of workers who lost employment involuntarily. Its rulings define the outer bounds within which administrations and legislatures operate; it neither pays benefits nor collects contributions."
+    },
+    {
+      "name": "mobile_employed_workers",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Pay social insurance contributions in whichever state they currently work. Their records are coordinated across systems but not merged, so entitlements accrue in fragments; leaving a job can mean losing residence rights for themselves and their families, while staying means accepting the host system's terms. They gain genuine portability and lose continuity."
+    },
+    {
+      "name": "economically_inactive_mobile_workers",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "continental",
+      "situation": "Job-seekers, people with illness or disability, and those who left work to care for others. They must demonstrate sufficient resources and sickness insurance to reside, and they are commonly excluded from non-contributory benefits because they have no recent contribution record. Their alternative to staying is returning to a place where housing, employment, and family ties may be gone."
+    },
+    {
+      "name": "mobile_family_caregivers_and_dependents",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "continental",
+      "situation": "Care for children, elderly relatives, or disabled family members without pay or contribution credit. Their residence derives from the worker's status; divorce, bereavement, or the worker's job loss can collapse the household's rights at once. Their work is real to the household and to the host economy but invisible to the social insurance record."
+    },
+    {
+      "name": "posted_and_seasonal_workers",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Work in a host state for weeks or months while remaining attached to the home state's insurance scheme, so contributions accumulate elsewhere and the host state counts them as non-contributors. Agricultural, construction, and logistics work is often seasonal, and breaks in employment reset the clock that determines benefit access."
+    },
+    {
+      "name": "host_member_state_welfare_funds",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Receive contributions and taxes from mobile workers, frequently before those workers can claim anything, and are relieved of the costs of their upbringing and of the care of those they left behind. Their fiscal position improves most where mobile workers are young, employed, and short-tenured, and worsens where workers stay, age, and claim pensions."
+    },
+    {
+      "name": "employing_sectors",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Hire mobile labor in agriculture, construction, hospitality, care, and logistics. They gain a workforce whose education and children's care were paid for elsewhere, and they are not obligated to support the welfare access of the people they employ. Their capital moves between states more easily than the workers can."
+    },
+    {
+      "name": "sedentary_welfare_recipients_and_contributors",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Participate in the host welfare system as contributors, recipients, or both. The constraint defends them against claims they believe would dilute their benefits, and they also rely on mobile workers for care, food production, and services. Their exit is political rather than personal: they can vote, but they cannot leave the system."
+    },
+    {
+      "name": "sending_member_state_governments",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Educate and raise people who then contribute elsewhere, and receive remittances in return. They have no authority over host-state benefit rules and little leverage to demand portability. Aging populations at home depend on workers who may not return, while host states receive their working years."
+    },
+    {
+      "name": "third_country_national_family_members",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "continental",
+      "situation": "Family members who are not federation citizens hold derivative residence through the citizen they join, and their welfare access is governed by a separate and narrower regime than the tiering this story describes. They have the most to lose from any tightening of family-based residence, but they speak in the debate only through the citizen whose status they depend on."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Coordinates social security across separate welfare states so that a person who works in one federation member and lives in another is insured somewhere: one set of rules determines which system is competent, contributions are aggregated for certain benefits, and insured persons can move without losing coverage. It also allocates responsibility for people who are not working, which no single member's system can do for a mobile population.",
+    "transfer_function": "Moves contributions, taxes, and unpaid care labor from mobile workers and their states of origin toward host-state welfare funds and employers of mobile labor; moves benefit eligibility from a residence-and-citizenship basis toward an employment-and-contribution basis, transferring risk onto those with interrupted, unpaid, or foreign-credited work histories.",
+    "absent_voices": "Economically inactive migrants, family caregivers, disabled people, seasonal workers, and third-country family members appear in the policy debate mostly through litigation and NGOs rather than as participants; sending-state communities are represented by migration ministries, if at all. The mobility right itself is usually argued by lawyers on behalf of individuals who cannot afford the process.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If residence conditions and contribution thresholds vanished overnight, several million mobile citizens' status and benefit entitlements would change at once, host welfare budgets would face immediate claims, national electorates would react, and employers' labor supply would shift. Coordination of social security (which state pays for whom) would remain necessary, but the tiering and its enforcement machinery would be gone.",
+    "founding_problem": "How to open internal borders to labor mobility among welfare states that are separately financed and differently generous, without creating a common welfare budget or letting access to the most generous system become the reason to move. The federation needed a rule for deciding which state is responsible for a person's social protection.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Member state governments attest that the sustainability problem is live and cite fiscal exposure; the federal court's case law treats it as a legitimate concern. Independent empirical research on benefit receipt among mobile citizens, using national administrative and Eurostat data, finds small effects relative to host populations and attests that the welfare-magnet problem is far less acute than political actors claim. The parties disagree about whether the problem persists in a different form (short tenure, in-work poverty) rather than disappearing."
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.34
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.39
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.44
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.15
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.19
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.23
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.27
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.31
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.38
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.46
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.53
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.61
+    }
+  ],
+  "commentary": {
+    "narrative_context": "Within a federation of welfare states, free movement is guaranteed but social protection remains national. Access is tiered by contribution history and economic activity: a mobile worker who is employed accumulates rights, while a mobile citizen who is inactive, caring, studying, or ill faces residence conditions and exclusion from non-contributory benefits. This story is one reading of the kernel federation_membership_obligations, the selective_solidarity reading: welfare access follows the contributory principle rather than citizenship. It is not integration_primary (mobility rights override welfare boundaries) and not member_sovereignty_primary (member states retain closure authority). The constraint is claimed as a tangled rope: it coordinates social security across states and simultaneously extracts from those whose contributions are unpaid, interrupted, or credited elsewhere, and from the states that raised them.",
+    "key_agents": [
+      "member_state_welfare_administrations: agenda setter (institutional/constrained) â administer residence and benefit conditions between national electorates and federal courts",
+      "federation_court_of_justice: agenda setter (institutional/analytical) â sets the outer bounds of welfare exclusion through case law",
+      "mobile_employed_workers: mixed seat (moderate/constrained) â contribute in the host state, gain portability, lose continuity",
+      "economically_inactive_mobile_workers: primary target (powerless/trapped) â no recent contribution record, conditional residence, excluded from non-contributory benefits",
+      "mobile_family_caregivers_and_dependents: primary target (powerless/trapped) â unpaid care without contribution credit, derivative residence",
+      "posted_and_seasonal_workers: primary target (powerless/constrained) â contributions credited to the home state, counted as non-contributors in the host state",
+      "host_member_state_welfare_funds: primary beneficiary (institutional/constrained) â receive contributions before claims become admissible",
+      "employing_sectors: beneficiary (organized/mobile) â gain a labor supply without carrying its social reproduction costs",
+      "sedentary_welfare_recipients_and_contributors: beneficiary (organized/constrained) â protected boundary, also dependent on mobile labor",
+      "sending_member_state_governments: cost bearer (moderate/constrained) â raise the workers whose working years are taxed elsewhere",
+      "third_country_national_family_members: excluded (powerless/trapped) â derivative residence under a separate and narrower welfare regime"
+    ],
+    "logic_rationale": "Extractiveness is authored at 0.55 (the series' end value): substantial but not total, because the coordination half delivers real portability for continuous workers while the tiering imposes real losses on the discontinuous. Suppression is 0.61 and rises across the interval: persistence depends on administrative verification (registration, habitual residence tests, contribution records, sickness insurance) rather than on participants' preference, and the case law tightened conditions over the period. Theater is 0.31: the genuine-link and reasonable-prospect-of-employment assessments have a partly performative character, since outcomes are largely determined by the contribution record, but the administration is not mostly theater. Accessibility collapse is 0.55: return to the state of origin, family dependency, informal work, or another member state remain available alternatives, each costly. Resistance is 0.45: litigation, advocacy, and some member states and courts contest the tiering, while host electorates contest its generosity. The three metric series share one time grid (0, 6, 12, 18, 24, 30) so every metric is authored at every examined point.",
+    "perspectival_gap": "From the host welfare fund's seat the arrangement looks like sound allocation: mobile workers contribute before they claim, and the system's finances are protected. From the economically inactive migrant's seat the same arrangement looks like exclusion from a system that counts her care, her illness, or her job search as nothing while counting a seasonal contract as everything. From the employing sector's seat it is simply a labor supply. The same structural data produces different per-seat classifications; the engine computes them and the authored claim does not adjudicate between them.",
+    "directionality_logic": "host_member_state_welfare_funds is the named gain seat: contributions and taxes flow in before claims are admissible, and the fund is relieved of the costs of the workers' upbringing and partly of their dependents' care. employing_sectors benefit without running the arrangement, since the labor supply is flexible and the social costs are carried by workers and sending states. sedentary_welfare_recipients_and_contributors benefit from the protective boundary. economically_inactive_mobile_workers, family caregivers and dependents, and posted and seasonal workers are targets: their contributions are unpaid or credited elsewhere, their residence is conditional, and their exit is costly. sending_member_state_governments bear the cost of training people whose working years are taxed elsewhere, partly offset by remittances. Mobile employed workers are the mixed case: payers of contributions whose portability is incomplete, and beneficiaries of the mobility right.",
+    "mandatrophy_analysis": "The founding problem (allocating social protection responsibility across separately financed welfare states) is contested rather than dead. The portability half is still functional; the exclusion half is justified by a fiscal-burden premise that independent evidence treats as much weaker than political actors claim. The classification prevents two mislabelings: reading the arrangement as pure coordination would ignore that the exclusion falls systematically on those whose contributions are unpaid or foreign; reading it as pure extraction would ignore that coordinating social security across dozens of systems is a genuine service the excluded also rely on when they work. The contested status of the founding problem is what keeps this a tangled rope rather than a piton.",
+    "kernel_context": "Kernel: federation_membership_obligations. This story is the selective_solidarity reading: welfare access follows contribution and economic activity rather than citizenship or nationality. Sibling readings: integration_primary (free movement is constitutive of citizenship and welfare boundaries must yield) and member_sovereignty_primary (member states retain closure authority over welfare). The disagreement is located at the access criterion, and this reading's structural delta is the bifurcation of mobile workers into employed (full rights) and economically inactive (restricted rights), with cost-bearing distributed by contribution status rather than citizenship or nationality."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where is the disagreement among the readings of federation_membership_obligations structurally located, and what would a sibling reading change?",
+      "resolution_mechanism": "Compare the readings' structural deltas: integration_primary relocates welfare-boundary authority to the federal mobility right; member_sovereignty_primary keeps it with member states; this reading relocates it to contribution status, which cuts across both. The disagreement is located at the access criterion, not at the existence of free movement.",
+      "impact": "If the disagreement is at the access criterion, the readings are distinct constraints with distinct beneficiary and victim sets and must not be averaged into one epsilon. A sibling reading would change the beneficiary set (integration_primary: mobile workers as rights-holders), the authority grounding (member_sovereignty_primary: member-state practice), and the classification at the economically inactive seat.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "This constraint is one reading (selective_solidarity) of the kernel federation_membership_obligations; the disagreement is located at the welfare access criterion."
+    },
+    {
+      "id": "welfare_magnet_empirical_status",
+      "question": "Is the fiscal burden that justifies tiering welfare access by contribution status empirically real for host member states?",
+      "resolution_mechanism": "Administrative and Eurostat data on benefit receipt, employment, and fiscal contribution of mobile citizens by member state, plus research on whether benefit levels influence mobility decisions.",
+      "impact": "If the burden is negligible, the contribution tiering is extraction rather than coordination and the seat at the economically inactive migrant computes as far more extractive; if substantial, the coordination function is real and part of the measured extraction is the price of coordination.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the fiscal-burden premise of selective solidarity is empirically supported."
+    },
+    {
+      "id": "contribution_measurement_boundary",
+      "question": "What counts as contribution for the purposes of the tiering: only paid, declared employment, or also unpaid care, study, disability, and job search?",
+      "resolution_mechanism": "Counterfactual eligibility modeling that recomputes the bifurcation if care work and job search received contribution credit, compared with member states that already credit care years.",
+      "impact": "If care and job search were credited, much of the economically inactive class would move into the contributing class and the bifurcation would collapse; the constraint's extraction would then concentrate on the discontinuity of records across states rather than on inactivity.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "The boundary of what counts as contribution determines who is inside solidarity."
+    },
+    {
+      "id": "employed_worker_net_directionality",
+      "question": "For the mobile worker in employment, does portability of social security roughly balance the losses from fragmented records and short-tenure exclusion, or does the worker remain a net target?",
+      "resolution_mechanism": "Longitudinal data on contribution records, benefit receipt, and return migration across member states; comparison of workers who move once with those who move repeatedly.",
+      "impact": "If the worker is a net target, that seat sits nearer the full-target end and the classification at moderate power shifts toward the more extractive type; if roughly symmetric, the worker is a genuine beneficiary of the coordination half and the extraction falls mainly on non-workers and dependents.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the employed mobile worker is a net beneficiary or net target of the tiering."
+    },
+    {
+      "id": "coordination_extraction_separability",
+      "question": "Is the coordination function (allocating social security responsibility across states and making contributions portable) structurally separable from the tiering that excludes the economically inactive?",
+      "resolution_mechanism": "Natural experiment from member states with residence-based or universal minimum income for mobile citizens, and from periods before the case-law tightening: does portability hold without exclusion?",
+      "impact": "If separable, the tiering is extraction riding on a genuine coordination function and the coordination half could survive removal of the tiering; if inseparable, the exclusion is part of what makes the coordination financeable.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether the coordination and extraction halves of the arrangement can be separated."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "federation_membership_obligations__integration_primary",
+      "federation_membership_obligations__member_sovereignty_primary"
+    ],
+    "dual_formulation_note": "Constraint family: federation_membership_obligations is decomposed into three readings (integration_primary, member_sovereignty_primary, selective_solidarity). This story is the selective_solidarity reading. The readings share the referent (the free movement and welfare coordination arrangement) but author different epsilons because the arrangement extracts differently under each reading: integration_primary treats welfare closure as the extraction and the mobility right as near-zero cost; member_sovereignty_primary treats the mobility right as the extraction imposed on host welfare states; this reading treats the contribution tiering as a coordination/extraction hybrid distributing cost by activity status. Do not average epsilons across the family."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "distributed",
+    "reading_relations": [
+      {
+        "sibling_id": "integration_primary",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "member_sovereignty_primary",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "solidarity_conditioned_on_contribution",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "contribution_standard_applies_regardless_of_nationality",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      }
+    ],
+    "reference_frame": "reciprocal_social_insurance_federation",
+    "drift_state": {
+      "moment": "contemporary_precarious_mobility_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "header": {
+    "constraint_id": "bitcoin_whitepaper_purpose__nakamoto_oracle_opacity",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "f794ee69-6f3f-4895-8278-974de2031bf1"
+  },
+  "base_properties": {
+    "extractiveness": 0.58,
+    "suppression": 0.38,
+    "theater_ratio": 0.62,
+    "accessibility_collapse": 0.45,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Nakamoto Oracle Opacity: The Whitepaper as Contested Substrate",
+    "topic_domain": "distributed_systems/monetary_theory/technology_governance",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "mining_pools",
+      "exchange_custodians",
+      "self_claimed_satoshi_claimants"
+    ],
+    "victims": [
+      "ordinary_holders",
+      "big_block_faction",
+      "full_node_operators"
+    ],
+    "vindicated_propositions": [
+      "no_founder_authority_doctrine"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "bitcoin_core_maintainers",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Hold the merge keys and the BIP editorial process for the reference implementation. They publicly deny interpretive authority while their acceptance or rejection of a change is the practical threshold for what ships under the Bitcoin name. They are funded by grants and sponsorship, answer to a diffuse user base, and cannot resign the interpretive seat without someone else filling it; their exit is constrained by reputation inside the ecosystem."
+    },
+    {
+      "name": "mining_pools",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Aggregate hashpower and sell it to the highest-paying chain. When a fork opens they can mine both sides, converting interpretive ambiguity into revenue, and they signal for upgrades whose legitimacy they do not control. Their hashpower is mobile across chains; their political authority was tested in 2017 and discounted afterward, but fork arbitrage and the fee stream the ambiguity protects continue to flow to them."
+    },
+    {
+      "name": "exchange_custodians",
+      "role": "beneficiary",
+      "secondary_role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Assign the BTC ticker and decide which fork gets liquidity and customer access. They do not read the whitepaper to adjudicate; they convert an unadjudicable interpretive contest into a market listing, collecting trading, custody, and listing revenue from every fork they admit. Their exit is easy: they can list all sides and let customers choose, which is precisely how the ambiguity's value accrues to them."
+    },
+    {
+      "name": "self_claimed_satoshi_claimants",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "identity_locked",
+      "spatial_scope": "global",
+      "situation": "Claim to be the absent founder or his legitimate heir; the 2015-2016 identity claims and the later BSV campaign are the public cases. The claim converts the oracle vacuum into attention, a following, and a tradable network. It cannot be publicly abandoned without dissolving the position that sustains them, so their exit is identity-locked even though the underlying evidence is contested."
+    },
+    {
+      "name": "ordinary_holders",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Hold balances for savings or payment. Every fork dilutes the meaning of what they hold and every ticker dispute forces them to trust a custodian for the name of their own asset. They have no seat in the mailing lists or mining signaling, bear fee spikes and reorg confusion, and their only exit is to sell or to custody with someone else."
+    },
+    {
+      "name": "big_block_faction",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Advocated larger blocks as the whitepaper's cash purpose, lost the Bitcoin ticker and the reference repository in 2017, and continued on Bitcoin Cash and its descendants. They still claim whitepaper fidelity and cite the title and payment sections, but the split cost them liquidity, developer talent, and the name; they bear the costs of having lost an interpretive contest no text could settle in their favor."
+    },
+    {
+      "name": "full_node_operators",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Run validating software and thereby enforce whatever rules they accept. They are the stated ground of legitimacy for every fork, yet they are dispersed, cannot coordinate interpretation, and must choose among implementations whose defaults are set elsewhere. They bear hardware, bandwidth, and upgrade costs, and can exit to another chain or implementation only by abandoning the network they validated."
+    },
+    {
+      "name": "satoshi_nakamoto",
+      "role": "excluded",
+      "power": "powerful",
+      "time_horizon": "civilizational",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "The absent founder, who stopped posting in 2010 and said in April 2011 that he had moved on. He holds the earliest coins and could speak at any moment, which makes every fidelity claim both possible and permanently unverifiable. He is not in the conversation and has declined to return to it; his silence is the seat around which the others organize."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Supplies a common reference text and rule-set that independent implementers, node operators, and miners can cite to converge on compatible consensus rules without a sovereign or trusted third party. With no interpreter to decree meaning, agreement must be produced socially, which is the coordination the arrangement performs.",
+    "transfer_function": "Moves interpretive legitimacy, and the market value that follows it, from the absent founder to whoever successfully claims fidelity to the text. During a fork it moves holder value toward exchanges, miners, and claimants who can price or mine both sides, and it moves the costs of the split onto holders and losing factions.",
+    "absent_voices": "Satoshi Nakamoto, who withdrew and declined to return, is the most consequential absent voice: he could clarify the text and does not. Ordinary users who want a stable medium of exchange have no seat in the mailing lists, mining signaling, or ticker decisions that settle the question for them. Future holders inherit irreversible protocol choices they never voted on.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If an authoritative interpreter appeared overnight, contested upgrade paths, opcode sets, and monetary parameters would be adjudicated instead of fought out; the BIP process would become subordinate to the oracle; exchange ticker arbitration would lose its adjudicative role; minority fidelity claims would lose their ground; and the ossification strategy would end. The seats that now profit from ambiguity would have to renegotiate their positions.",
+    "founding_problem": "How can a monetary system change its rules without a sovereign or trusted third party while remaining credible to holders? The whitepaper supplied a fixed reference, and the founder's withdrawal removed the interpreter who could have settled what it meant.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Satoshi's own withdrawal message attests the disappearance, not the intent. Protocol historians and the public archives of the blocksize war attest the subsequent interpretive contest from outside the benefiting parties; the Bitcoin Cash and BSV splits are public evidence that fidelity claims did not converge. No one corroborates the founder's intended resolution, because he never gave one after 2011."
+  },
+  "gain_flow": "exchange_custodians",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 0,
+    "end": 15
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 3,
+      "value": 0.35
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.43
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 9,
+      "value": 0.49
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.54
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 15,
+      "value": 0.58
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 3,
+      "value": 0.31
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.44
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 9,
+      "value": 0.52
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.58
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 15,
+      "value": 0.62
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.22
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 3,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 9,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 15,
+      "value": 0.38
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The Bitcoin whitepaper is a kernel: a fixed text that many parties cite as the network's charter. This reading holds that the decisive event was not anything the text says but the author's 2011 withdrawal, which removed the only interpreter who could settle disputes by fiat and left the text as contested substrate. What governs now is the absence of an oracle: every faction claims fidelity, no mechanism adjudicates between the claims, and forks proliferate as the default form of disagreement. The constraint models that governance arrangement and the seats it creates: maintainers who deny authority while exercising it, miners and exchanges that price the ambiguity, claimants who try to occupy the founder's seat, holders and losing factions that bear the costs, and the absent founder whose silence makes every fidelity claim possible and unverifiable. It is one reading of the kernel, authored as a clean constraint in its own right.",
+    "key_agents": [
+      "bitcoin_core_maintainers: agenda setter (organized / constrained) - holds merge keys and the BIP process; denies interpretive authority while exercising it",
+      "mining_pools: beneficiary (organized / mobile) - mine both sides of forks and sell hashpower to whichever chain pays",
+      "exchange_custodians: beneficiary and agenda setter (institutional / arbitrage) - assign the BTC ticker and convert interpretive contests into listings",
+      "self_claimed_satoshi_claimants: beneficiary (moderate / identity_locked) - attempt to occupy the absent founder's seat by identity claim",
+      "ordinary_holders: payer (powerless / constrained) - bear dilution, fee spikes, and ticker confusion with no interpretive seat",
+      "big_block_faction: payer (organized / constrained) - lost the name and liquidity in 2017 while still claiming whitepaper fidelity",
+      "full_node_operators: payer (moderate / constrained) - enforce rules but cannot coordinate interpretation across implementations",
+      "satoshi_nakamoto: excluded (powerful / mobile) - the absent founder who could clarify the text and does not"
+    ],
+    "logic_rationale": "Extractiveness is 0.58 because the interpretive vacuum yields real rents (ticker assignment, fork arbitrage, identity claims) that are paid for by holders and losing factions, not because the network fails to coordinate on rules. Suppression is 0.38: exits are formally open (anyone may fork) but social enforcement of the Bitcoin name, mailing-list moderation, and custodial ticker control make staying costly. Theater is 0.62 because fidelity claims are largely ritual: the whitepaper is cited to ratify decisions more often than to make them. Accessibility collapse (0.45) reflects that forking is cheap in code but expensive in liquidity and network effects; resistance (0.55) reflects the active fork, litigation, and founder-clarification campaigns the arrangement meets. The temporal series runs on one shared grid (0, 3, 6, 9, 12, 15, years since 2011): extraction accumulates, theater rises, and suppression spikes during the 2015-2017 blocksize war before decaying into normalization. suppression_requirement is authored because the enforcement capacity of the interpretive regime genuinely changed over the interval, not merely its extraction.",
+    "perspectival_gap": "The same arrangement computes differently by seat. For exchange custodians and miners the vacuum is an opportunity: they can act on both sides of a fork and are paid for liquidity and hashpower regardless of which reading wins. For Core maintainers it is responsibility without authority: they are blamed for every decision while denying that they decide. For holders, node operators, and the losing faction it is extraction: their holdings and work are diluted or redirected by contests they cannot adjudicate. The absent founder sits outside the arrangement: he could end the ambiguity and does not.",
+    "directionality_logic": "Beneficiaries are the seats that collect from the ambiguity without bearing its costs: exchanges (ticker and listing rents), miners (fork arbitrage and fee streams), and self-claimed founder claimants (attention and a tradable network). Victims are the seats that bear the costs: ordinary holders (dilution, fee spikes, ticker confusion), the losing big-block faction (lost name, liquidity, and developer talent), and dispersed full-node operators (infrastructure and upgrade costs without interpretive coordination). Core maintainers are agenda setters, neither collecting rents nor bearing the full costs; the absent founder is excluded, since he would have something to say and is not in the conversation.",
+    "mandatrophy_analysis": "The whitepaper's mandate has partly atrophied: it is cited more for legitimacy than for specification, and the network's real governance runs through maintainers, miners, exchanges, and node operators. This is not a pure piton, because identifiable seats do profit from the ambiguity and because the shared text still performs genuine coordination across independent implementations. It is not a pure rope either: the coordination is real, but the fidelity claims that sustain it transfer value to seats that do not bear the costs. Tangled rope is the honest classification. If the whitepaper_operative_vs_totem omega resolves to totem and no seat captured the gains, the arrangement would drift toward piton; the gain_flow receipt (exchange_custodians) is what keeps that resolution from being the default. Fixing is prohibitive: it would require an interpreter accepted by all factions, and every candidate interpreter is itself a faction.",
+    "kernel_context": "Kernel: bitcoin_whitepaper_purpose. This story instantiates the nakamoto_oracle_opacity reading: the 2011 disappearance eliminated authoritative interpretation and left the kernel text as contested substrate. Sibling readings (other constraints, not this one): electronic_cash_reading (the title's cash telos is binding; everyday transactional use with low fees) and store_of_value_reading (decentralization and full-node verifiability are binding; on-chain capacity is subordinated to them). This reading does not adjudicate between them; it holds that the text cannot, and that no convergence mechanism exists without founder clarification."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where is the disagreement among readings of bitcoin_whitepaper_purpose located, and does this reading measure the same quantity as its siblings?",
+      "resolution_mechanism": "Compare the sibling stories' structural data (extractiveness, beneficiaries, victims, claimed types) side by side. This story instantiates nakamoto_oracle_opacity; electronic_cash_reading and store_of_value_reading locate the binding commitment in the monetary function. No single story can adjudicate the kernel.",
+      "impact": "If the disagreement is located in interpretive authority rather than monetary purpose, this reading's extractiveness measures governance rent and is not commensurable with sibling values; if it is located in the same monetary question, the family's readings can be ranked on one axis.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "This is one reading of bitcoin_whitepaper_purpose; sibling readings locate the kernel's binding commitment in cash use versus full-node verifiability."
+    },
+    {
+      "id": "oracle_reconstruction_feasibility",
+      "question": "Could an authoritative interpreter be reconstructed (a canonical specification, a foundation, a court-like process, or a constitutional convention), and would it reduce fork proliferation?",
+      "resolution_mechanism": "Observe whether any candidate interpreter can secure acceptance across maintainers, miners, exchanges, and node operators; compare fork rates before and after any such institution emerges.",
+      "impact": "If reconstruction is cheap, the vacuum is a piton of inertia and theater rather than a structural tangled rope; if it is prohibitive, the opacity is load-bearing and the extraction is structural.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the missing oracle is replaceable and whether replacement would converge interpretation."
+    },
+    {
+      "id": "founder_intent_recoverability",
+      "question": "Is Satoshi's intended reading recoverable from the surviving corpus (whitepaper, forum posts, emails), or is it irreducibly underdetermined?",
+      "resolution_mechanism": "Archival philology of the public and private corpus; even a complete corpus cannot settle whether the founder's 2008-2010 intent binds 2020s conditions.",
+      "impact": "If recoverable, the oracle could be simulated by scholarship and this reading's opacity claim weakens; if not, every fidelity claim is permanently non-adjudicable.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether the absent founder's intent can be read off the surviving corpus."
+    },
+    {
+      "id": "whitepaper_operative_vs_totem",
+      "question": "Does the whitepaper actually constrain protocol decisions, or is it a post-hoc totem for decisions already made by maintainers, miners, and markets?",
+      "resolution_mechanism": "Trace upgrade debates (blocksize, SegWit, Taproot, opcode additions) for whitepaper citations that changed outcomes rather than ratified them.",
+      "impact": "If totem, theater_ratio is high and the constraint leans piton; if operative, the shared text is doing genuine coordination work and the tangled-rope reading is confirmed.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the kernel text is causally operative or ceremonial."
+    },
+    {
+      "id": "exchange_ticker_as_de_facto_oracle",
+      "question": "Do exchange ticker assignments function as the de facto oracle the founder's absence removed?",
+      "resolution_mechanism": "Compare market naming conventions with developer and node consensus during fork events; test whether ticker changes preceded or followed node-adoption changes.",
+      "impact": "If exchanges adjudicate, gain_flow is correctly concentrated there and the constraint is a captured arrangement; if nodes and developers adjudicate and exchanges merely follow, the gains are more diffuse and the piton risk rises.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether custodial ticker assignment is the operative interpreter of the kernel."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "information_standard"
+  },
+  "network": {
+    "affects_constraints": [
+      "bitcoin_whitepaper_purpose__electronic_cash_reading",
+      "bitcoin_whitepaper_purpose__store_of_value_reading"
+    ],
+    "dual_formulation_note": "The label bitcoin whitepaper purpose conflates three structurally distinct constraints: the monetary-use reading (electronic cash), the security and decentralization reading (store of value), and this interpretive-authority reading (oracle opacity). They share a kernel text but have different extractiveness, different beneficiaries, and different failure modes; per the epsilon-invariance principle they are separate stories linked as a family, not one story with a measurement parameter."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "distributed",
+    "reference_frame": "text_as_sufficient_specification",
+    "drift_state": {
+      "moment": "post_blocksize_war",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "electronic_cash_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "store_of_value_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "interpretive_authority_irrecoverably_absent",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "textual_fidelity_claims_non_adjudicable",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

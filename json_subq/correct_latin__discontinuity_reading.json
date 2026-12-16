@@ -1,0 +1,347 @@
+{
+  "header": {
+    "constraint_id": "correct_latin__discontinuity_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "story_uid": "47fcf66e-92fc-44b4-91b1-9df006f6f1d5"
+  },
+  "base_properties": {
+    "extractiveness": 0.62,
+    "suppression": 0.72,
+    "theater_ratio": 0.42,
+    "accessibility_collapse": 0.55,
+    "resistance": 0.5,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Humanist Classical Norm Imposed over Medieval Latin",
+    "topic_domain": "historical_linguistics/philology/intellectual_history",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "humanist_philologists",
+      "classical_text_printers",
+      "latin_school_establishment"
+    ],
+    "victims": [
+      "scholastic_latin_users",
+      "monastic_copyists",
+      "latin_students"
+    ]
+  },
+  "interval": {
+    "start": 1400,
+    "end": 1700
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1400,
+      "value": 0.4
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1450,
+      "value": 0.46
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1500,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1550,
+      "value": 0.56
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1600,
+      "value": 0.59
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1650,
+      "value": 0.61
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1700,
+      "value": 0.62
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1400,
+      "value": 0.12
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1450,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1500,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1550,
+      "value": 0.29
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1600,
+      "value": 0.34
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1650,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1700,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1400,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1450,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1500,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1550,
+      "value": 0.62
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1600,
+      "value": 0.67
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1650,
+      "value": 0.7
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1700,
+      "value": 0.72
+    }
+  ],
+  "stakeholders": [
+    {
+      "name": "humanist_philologists",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Collate and emend ancient manuscripts, publish corrected editions, and write the grammars that fix the Classical authors as the model of Latin prose. Their standing and patronage depend on the authority of the recovered canon: the more decisively the inherited medieval Latin is shown to be defective, the more necessary their labor appears. Exit is constrained; leaving the canon would mean leaving the profession the canon defines."
+    },
+    {
+      "name": "latin_school_establishment",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Builds the grammar syllabus, examines students, and licenses teachers on the Classical standard. The syllabus, the examination, and schoolroom discipline are the machinery by which inherited Latin is made shameful and the canon is made compulsory. Its institutional existence depends on the standard being both teachable and enforceable at scale."
+    },
+    {
+      "name": "classical_text_printers",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "continental",
+      "situation": "Produce the editions, grammars, and lexica that the standard makes valuable: a text certified as corrected sells, and a text certified as defective does not. They carry the commercial risk and collect the commercial return of the canon, and can move to another city or another learned market if one closes."
+    },
+    {
+      "name": "scholastic_latin_users",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "identity_locked",
+      "spatial_scope": "continental",
+      "situation": "Theologians, jurists, and university masters who work in the Latin inherited from the medieval schools. Once the standard is imposed, the same Latin that carried their professional authority is reclassified as a defect; they are expected to relearn their prose, and their inheritance becomes evidence against them. Their professional identity is fused with the language they use, so exit is hard to imagine even where the new standard is conceded to be correct."
+    },
+    {
+      "name": "monastic_copyists",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "generational",
+      "exit_options": "trapped",
+      "spatial_scope": "regional",
+      "situation": "The scribes and monks who copied, preserved, and glossed the very manuscripts the philologists recover. They are named as the source of the corruption, while the surviving texts they produced are the only means by which the ancient authors exist at all. They have little voice in the new settlement and few alternatives to the scriptorium and its script."
+    },
+    {
+      "name": "latin_students",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Boys in the grammar schools who drill in imitation of Cicero in order to enter the professions. They bear the years of exercise, the beating, and the stigma of barbarism, and the prize is admission to a class they were not born into. Forgoing Latin means forgoing the learned careers."
+    },
+    {
+      "name": "medieval_latinists",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Modern scholars who read medieval Latin as a coherent learned variety with its own syntax, vocabulary, and registers, and who hold that the rupture narrative is a humanist periodization rather than a linguistic event. They have no seat in the schoolroom's definition of correctness, though they catalogue and edit the manuscripts on which the Classical editions depend."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Provides a single stable reference norm for a language used across a millennium and a continent: the Classical corpus fixes spelling, syntax, and vocabulary so that texts copied at different times and places can be compared, emended, and understood by a community holding a shared standard, and it organizes a teachable curriculum in which competence can be certified.",
+    "transfer_function": "Moves cultural authority, institutional position, and print revenue from late-medieval scholastic and monastic Latin users to humanist scholars, editors, printers, and grammar schools; it also moves labor, converting student years and scribal work into the corrected canon.",
+    "absent_voices": "The medieval authors and scribes whose Latin was redefined as barbarous. They are dead and enter the record only through the manuscripts the philologists used and, later, through medievalist scholars. Also absent: Latin users outside the schools, such as women religious and chancery clerks, whose usage never entered the debate over correctness.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If the Classical standard vanished overnight, the school Latin curriculum, the canon of set authors, the emendation industry, the prestige economy of the learned classes, and the boundary between Latin and barbarous would all reorganize. Medieval Latin would simply be Latin, and the manuscripts would be read without a purity axis. A shared code would be re-established on some other basis, but these specific institutions would not survive.",
+    "founding_problem": "The Latin of the learned world had drifted far from the Latin of its inherited texts, and those texts survived only in copies whose errors accumulated. A standard was needed to compare witnesses, distinguish error from usage, and teach a common medium.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Humanist philologists attest that the corruption was real and ongoing, citing the state of the manuscripts they collated. Medievalist and historical-linguistic scholarship attests that medieval Latin was a coherent variety and that the rupture is a humanist periodization rather than a linguistic break. The manuscripts themselves attest that the Classical authors survive only through the copying the humanists condemned. No source outside the benefiting parties corroborates the strong claim that the medieval tradition was mere corruption."
+  },
+  "gain_flow": "humanist_philologists",
+  "fixing_cost": "prohibitive",
+  "commentary": {
+    "narrative_context": "The humanist settlement that fixed the Classical authors as the sole norm of correct Latin and treated the Latin of the medieval schools as deviation to be reconstructed out of existence. Its authority rests on three supports: a corpus of ancient texts recovered from manuscripts, a grammar that prescribes imitation of that corpus, and a school system that examines and certifies on it. This reading holds that the medieval forms leave the legitimate usage set at a declared rupture, and that reconstruction is the reoccupation of an extinct form from textual symbols: the pure language is recovered from the text, not from the practice that carried it. The scores below describe how that standard actually operated rather than how it presented itself: a genuine coordination service (a shared, teachable, comparable code for a millennium of texts) borne by a structure that concentrated authority and revenue in the restoring bloc while reclassifying the inherited users of Latin as defective.",
+    "key_agents": [
+      "humanist_philologists: primary agenda-setters and normative beneficiaries (organized/constrained) â they define correctness and gain authority from the canon.",
+      "latin_school_establishment: institutional enforcers (institutional/constrained) â they make the standard compulsory and examinable.",
+      "classical_text_printers: commercial beneficiaries (organized/mobile) â they sell corrected texts.",
+      "scholastic_latin_users: primary payers (moderate/identity_locked) â their professional Latin is reclassified as a defect.",
+      "monastic_copyists: diffuse payers (powerless/trapped) â blamed for corruption while being the sole source of the texts.",
+      "latin_students: pedagogical payers (powerless/constrained) â they bear the drill and the stigma.",
+      "medieval_latinists: excluded counter-voice (moderate/mobile) â they describe medieval Latin as an autonomous variety."
+    ],
+    "logic_rationale": "Extractiveness 0.62: the beneficiaries are not charged for the authority they hold, while the condemned seats pay in professional standing, text loss, and years of drill. The transfer is real but does not exhaust the arrangement, so it sits well above zero and below the pure-extraction range. Suppression 0.72: the norm was made compulsory through teacher licensing, examination, press privilege, and the indexing of medieval authorities. This is raw structural suppression and is not scaled by any context dimension. Theater 0.42: textual recovery was real work, but a large share of activity maintained the purity narrative (emending away barbarisms, ritual citation of canonical authors, display of corrected texts) rather than solving the coordination problem. Accessibility collapse 0.55 and resistance 0.50 are moderate because medieval Latin never stopped being used in church, chancery, law, and medicine, and because scholastics and later medievalists mounted a real counter-claim. The measurement series share one time grid (1400-1700, seven points per metric), so no metric's absence injects an end-state value at an earlier time. Claim and metrics are authored independently: the tangled-rope claim records that both a coordination function and asymmetric extraction are present, and the metrics record how much of each I believe is actually there. The commitment-system drift is marked unacknowledged: medieval Latin has been granted a separate academic field, but the normative structure that defines correctness has not conceded that its rupture premise was overridden.",
+    "perspectival_gap": "From the humanist seat the arrangement is a disinterested restoration, and the medieval users are the authors of their own obsolescence. From the scholastic seat the same structure is a displacement dressed as correction: the criterion of correctness changed under them while their competence did not. From the copyist seat it is blame for a service. From the student seat it is a costly gate with a real prize behind it. The engine computes these divergences from power, exit, and role data; the authored claim does not adjudicate them.",
+    "directionality_logic": "The beneficiaries are humanist philologists, printers, and the school establishment: the standard subsidizes their authority and revenue, so their directionality sits near the beneficiary end and their effective extraction is damped. The targets are scholastic Latin users (identity-locked, professional Latin fused with standing), monastic copyists (trapped, no alternative script), and students (constrained, costly alternative), whose directionality sits near the target end and whose extraction is amplified. Medieval Latinists are neither: they are excluded from the normative conversation and analytically mobile within their own field, so no beneficiary or victim declaration carries them and their directionality falls to the engine's fallback. No overrides are declared, because beneficiary/victim plus exit already distinguishes the seats: what separates scholastic users from students is identity lock, not power.",
+    "mandatrophy_analysis": "The classification keeps the coordination component visible. Read as pure extraction, the real function of a shared textual standard would be lost; read as pure coordination, the asymmetric gains of the humanist-print-school bloc over the condemned tradition would be lost. The tangled-rope claim records both. The R5 mismatch check is the relevant test: the founding problem (unstable norm, accumulating error) is contested rather than dead, while the world would plainly rearrange if the constraint vanished. Contested with world_rearranges does not raise the capture flag; a dead founding problem with world_rearranges would.",
+    "kernel_context": "One reading of the correct_latin kernel: discontinuity_reading. It holds that the Classical attested form is the norm, that a rupture separates it from medieval usage, and that recovery is reoccupation from textual witnesses. Siblings are continuity_reading and hybrid_reading; their structural challenge is recorded in the kernel omega rather than in this file's metrics."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_under_determination",
+      "question": "Of the declared readings of the correct_latin kernel (continuity, discontinuity, hybrid), which correctly describes the relation between Classical and medieval Latin?",
+      "resolution_mechanism": "Comparative description of medieval Latin syntax and lexicon against late-antique registers, together with the codicological record of what was actually transmitted and how.",
+      "impact": "If continuity holds, this arrangement is low-extraction coordination and the medieval users are not a displaced class at all; if discontinuity holds as authored here, the rupture makes them payers of a standard they never chose. Every seat's classification moves with the reading.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Which reading of the correct_latin kernel is structurally correct."
+    },
+    {
+      "id": "recovery_paradox",
+      "question": "How is the Classical form recovered from textual sources when every surviving source is a product of the medieval transmission declared corrupt?",
+      "resolution_mechanism": "Stemmatic and codicological analysis of the surviving witnesses. The humanist answer is that error is separable from the archetype; the medievalist answer is that recovery is itself a medieval achievement.",
+      "impact": "If recovery depends wholly on the condemned transmission, the causal story (corrupt age, pure text) inverts and the copyists become creditors rather than debtors of the standard.",
+      "confidence": "high",
+      "type_class": "empirical",
+      "description": "Whether the pure form is separable from the transmission that preserves it."
+    },
+    {
+      "id": "medieval_latin_autonomy",
+      "question": "Is medieval Latin a degraded approximation of Classical, or an autonomous learned variety with internally consistent norms?",
+      "resolution_mechanism": "Descriptive grammar of medieval registers (subordination, prepositional drift, Greek and vernacular calques) against the Classical baseline, read by register rather than by error.",
+      "impact": "If autonomous, the corruption predicate measures distance from a canon rather than linguistic deficiency, and the payer seats shift from the direction of deficiency toward displaced legitimacy.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the corruption predicate is a linguistic fact or a canonical comparison."
+    },
+    {
+      "id": "humanist_standard_capture",
+      "question": "Was the restoration primarily an epistemic service to the texts or an institutional capture of the learned market by humanist scholars and printers?",
+      "resolution_mechanism": "Accounting of patronage, print revenue, and university appointments accruing to the reformers relative to their philological output, compared with the medieval institutions they displaced.",
+      "impact": "If capture dominates, the coordination function is largely cover and the arrangement is closer to pure extraction; if service dominates, the coordination component is genuine and the extraction is a surcharge on it.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether the restoration was epistemic service or institutional capture."
+    },
+    {
+      "id": "suppression_mechanism_ambiguity",
+      "question": "Is the standard's suppression structural (examinations, licensing, censorship) or internalized (the shame of barbarism carried by the users themselves)?",
+      "resolution_mechanism": "Post-institutional trajectory: whether the stigma of medieval forms persists among users after the examination and licensing machinery no longer enforces it.",
+      "impact": "If internalized, the effective suppression is higher than the structural measure, because the targets carry it after exit.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Structural versus internalized suppression mechanism."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "information_standard"
+  },
+  "network": {
+    "affects_constraints": [
+      "correct_latin__continuity_reading",
+      "correct_latin__hybrid_reading"
+    ],
+    "dual_formulation_note": "The correct-Latin kernel decomposes into three readings that share a referent but not an epsilon: continuity (medieval Latin as legitimate evolved Latin), discontinuity (this story: rupture, reconstruction from texts), and hybrid (transmission plus targeted correction). They are linked because evidence cited for one is routinely cited for another; the edge records citation traffic, not agreement."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "continuity_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "hybrid_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "classical_attested_form_is_the_norm",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "rupture_between_classical_and_medieval_usage",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "reconstruction_from_text_is_independent_of_transmission",
+        "role": "secondary",
+        "status": "overridden",
+        "grounding_type": "instrumental"
+      }
+    ],
+    "reference_frame": "classical_attested_norm",
+    "drift_state": {
+      "moment": "contemporary_descriptive_linguistics",
+      "direction": "axiom_overriding",
+      "magnitude": "substantial",
+      "acknowledged": false
+    }
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

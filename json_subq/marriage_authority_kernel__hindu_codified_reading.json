@@ -1,0 +1,402 @@
+{
+  "header": {
+    "constraint_id": "marriage_authority_kernel__hindu_codified_reading",
+    "version": "1.0",
+    "generated_date": "2026-07-26",
+    "status": "ACTIVE",
+    "story_uid": "4582a46a-3c75-44bc-97f2-7bfa2c607dff"
+  },
+  "base_properties": {
+    "extractiveness": 0.55,
+    "suppression": 0.6,
+    "theater_ratio": 0.3,
+    "accessibility_collapse": 0.65,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Codified Hindu Marriage Law as Interpreted by Civil Courts",
+    "topic_domain": "law/religion/governance",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "family_law_bar",
+      "hindu_priestly_officiants",
+      "hindu_undivided_family_coparceners"
+    ],
+    "victims": [
+      "hindu_married_women",
+      "dalit_and_lower_caste_hindus"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "indian_state_codifier",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Enacted the Hindu Marriage Act in 1955 and has amended it repeatedly (equal divorce grounds in 1976, coparcenary rights in 2005). Defines who counts as Hindu for marriage purposes, fixes grounds for divorce and maintenance, and maintains the court system that applies the text. It has taken over a jurisdiction formerly exercised by caste and sect authorities, and it carries the political cost of every amendment."
+    },
+    {
+      "name": "civil_courts_and_high_courts",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Interpret the statute case by case: marriage validity, divorce, maintenance, custody, restitution of conjugal rights. They read down sections, fill gaps the text leaves, and increasingly measure the statute against constitutional rights. They are bound by precedent and by the political reaction their rulings provoke."
+    },
+    {
+      "name": "family_law_bar",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "regional",
+      "situation": "Litigates and advises within the personal-law system and earns fees from contested validity, divorce, maintenance, and custody proceedings regardless of which party prevails. Its professional interest lies in the system's complexity and in the persistence of separate personal-law regimes that keep cases inside specialized practice."
+    },
+    {
+      "name": "hindu_priestly_officiants",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Perform the rites whose performance the statute makes constitutive of a valid marriage, and collect fees and gifts for a legally consequential act. Their authority is ritual rather than adjudicative: courts can invalidate a marriage where the ceremony is not proved, so their gatekeeping role is real but subordinate to judicial finding."
+    },
+    {
+      "name": "hindu_undivided_family_coparceners",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Hold joint-family property whose devolution depends on marriage validity, legitimacy of children, and the marital status of widows. The personal-law framework keeps succession questions inside a religiously defined system; the 2005 coparcenary amendment diluted but did not dissolve the patrilineal structure they sit inside."
+    },
+    {
+      "name": "hindu_married_women",
+      "role": "payer",
+      "secondary_role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Carry asymmetric costs: evidentiary burdens in cruelty and adultery proceedings, custody patterns that historically favored fathers, weak enforcement of maintenance orders, and the restitution of conjugal rights. They also collect real statutory gains: rights to divorce, maintenance, and coparcenary property. Exit from the marriage is possible but costly; exit from the framework itself is not available."
+    },
+    {
+      "name": "dalit_and_lower_caste_hindus",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Come under the Act through the legal definition of Hindu identity, and their marriages are administered by an interpretive tradition built historically on Brahminical commentaries. The Act validates inter-caste marriages that earlier regimes did not, but caste endogamy remains socially enforced and the ascriptive legal identity persists whether or not they claim the Hindu label."
+    },
+    {
+      "name": "scheduled_tribe_hindus",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Expressly outside the Act's application and governed instead by customary law, despite religious overlap with Hindu practice. They are excluded from the statutory marriage, divorce, and maintenance regime, and their customary systems may carry lower marriage ages or weaker protections for women. Their objection is not heard in the personal-law conversation."
+    },
+    {
+      "name": "hindu_children_in_custody_disputes",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "national",
+      "situation": "Are the objects rather than parties of custody and guardianship decisions. Their welfare is the statutory criterion, but they have no standing to shape the proceedings, and the outcome is settled between parents, lawyers, and courts."
+    },
+    {
+      "name": "khap_and_caste_councils",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Enforce gotra and caste marriage norms outside the courts, sometimes coercing couples whom the statute treats as validly married, and sometimes mediating where state processes are slow. They contest the courts' practical authority over marriage without formally rejecting the statute; prosecutions against them are occasional rather than routine."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Provides one rule-set for validity, divorce, maintenance, and custody to a religiously defined population with many sects and customs, and one court system to interpret it, replacing the pre-1955 patchwork of regional custom and shastric commentary administered by colonial-era courts. It also makes inter-caste marriages legally valid.",
+    "transfer_function": "Moves marital status, property claims, maintenance obligations, and custody between spouses, and moves final interpretive authority over marriage from dharmasastra commentators and caste authorities to the legislature and civil courts.",
+    "absent_voices": "Scheduled Tribe Hindus (statutorily outside the Act), children in custody disputes (no standing), and those who reject the Hindu identity the Act ascribes to them by birth or conversion. Their objections surface only indirectly, in customary-law protections, in custody litigation where they are not parties, and in Dalit critiques of the personal-law system.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Overnight repeal would push marriage adjudication back toward sect and caste customary authorities, village councils, and religious tribunals, with uncertain consequences for women's maintenance and divorce rights and for the validity of inter-caste marriages. Court dockets and the family-law bar would reorganize, and the state would lose a major source of legal legibility over marriages.",
+    "founding_problem": "At independence, Hindu marriage was governed by a fragmented mix of custom and Dharmasastra commentary interpreted by colonial-era courts, varying widely by region and caste and offering limited rights for women within marriage. Codification was meant to produce a uniform, modern, and mildly reformist law.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Women's rights organizations and constitutional jurisprudence (for instance the 2018 judgment striking down the adultery offence) attest, from outside the benefiting seats, that the reformist problem remains live. The state and the bar attest that the unification problem is solved. Dalit jurists and Scheduled Tribe representatives contest whether the arrangement ever addressed their problems. No party outside the beneficiary set attests that the founding problem is fully resolved."
+  },
+  "interval": {
+    "start": 0,
+    "end": 70
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.58
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.57
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.56
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.53
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 50,
+      "value": 0.52
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 60,
+      "value": 0.54
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 70,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.08
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.1
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.14
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 50,
+      "value": 0.25
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 60,
+      "value": 0.28
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 70,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.35
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.62
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 50,
+      "value": 0.66
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 60,
+      "value": 0.6
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 70,
+      "value": 0.6
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The Hindu Marriage Act 1955 codified marriage, divorce, maintenance, and custody for persons legally defined as Hindu (including Buddhists, Jains, and Sikhs), displacing the prior mix of regional custom and Dharmasastra commentary administered by colonial-era courts. Authority under this arrangement runs from the legislature's text through the civil courts, which interpret it in individual cases and increasingly measure it against constitutional rights. The arrangement genuinely coordinates: it gives one rule-set and one adjudicative forum to a religiously defined population, and it validates marriages, including inter-caste marriages, that older regimes did not. It also imposes asymmetric costs: the interpretive tradition it inherited was Brahminical, the gender provisions were negotiated against conservative opposition and remain unevenly enforced, and coverage is determined by ascriptive religious identity, with Scheduled Tribes expressly excluded. The metrics describe the arrangement's operation, not the reading's normative assessment of it.",
+    "key_agents": [
+      "KEY AGENTS (by structural relationship):",
+      "- indian_state_codifier: Agenda setter (institutional/constrained) â enacts and amends the statute",
+      "- civil_courts_and_high_courts: Agenda setter (institutional/constrained) â interprets and applies it",
+      "- hindu_married_women: Primary target (moderate/constrained) holding a secondary beneficiary position",
+      "- dalit_and_lower_caste_hindus: Target (powerless/constrained) under an ascriptive legal identity",
+      "- hindu_undivided_family_coparceners: Beneficiary (powerful/mobile)",
+      "- family_law_bar: Beneficiary (organized/mobile)",
+      "- hindu_priestly_officiants: Beneficiary (moderate/constrained)",
+      "- scheduled_tribe_hindus: Excluded (powerless/constrained)",
+      "- hindu_children_in_custody_disputes: Excluded (powerless/trapped)",
+      "- khap_and_caste_councils: Rival agenda setter (organized/constrained)"
+    ],
+    "logic_rationale": "Extractiveness (0.55) is authored as moderate: the arrangement produces real coordination benefits but also transfers status, property, and authority asymmetrically. Suppression (0.60) reflects active enforcement through courts, criminal bigamy provisions, maintenance execution, and custody orders, not the mere existence of a statute. Theater ratio (0.30) is moderate: courts genuinely adjudicate, while reformist gestures coexist with functioning daily business. Accessibility collapse (0.65) is high because covered persons cannot opt out of the Act's application, though they may marry under the secular statute at a cost. Resistance (0.55) comes from caste councils, orthodox claimants, women's rights litigants, and Dalit critics, each resisting different features. The temporal series share one grid (t = 0, 10, ..., 70): suppression rises with criminal enforcement and the 2005 amendments, then eases as courts impose due-process limits on arrest, while extractiveness declines slowly after the 1976 and 2005 reforms and then flattens as enforcement gaps persist.",
+    "perspectival_gap": "From the agenda-setter seats the arrangement looks like a lawful, bounded coordination of a plural society. From the women's seat it looks like real rights delivered slowly and unevenly. From the coparceners' seat the same rules look like the stable basis of family property. From the Scheduled Tribe seat the arrangement is simply absent. The engine computes these divergences from role, power, and exit rather than from the narrative's tone.",
+    "directionality_logic": "The state legislature and the courts are the agenda-setters: they administer the statute and set its interpretive direction. The declared victims (hindu_married_women, dalit_and_lower_caste_hindus) are the payer seats, carrying asymmetric costs with constrained exit, so they should sit near the target end. The declared beneficiaries (family_law_bar, hindu_priestly_officiants, hindu_undivided_family_coparceners) collect from the arrangement without administering it and sit nearer the beneficiary end. Priestly officiants sit between the two: they collect ceremony fees but have constrained exit and are exposed to judicial proof standards. Scheduled Tribe Hindus are excluded rather than targeted, so their directionality should not read as either beneficiary or payer of this constraint's operation.",
+    "mandatrophy_analysis": "The underlying question is whether the Hindu personal-law framework's mandate has outlived its function: the fragmentation problem is largely solved, while the reformist function remains partial. The classification does not force a single verdict. The coordination function is real, so this is not a pure snare, and the asymmetric extraction is real, so it is not a pure rope. Whether the residual mandate is dead is recorded in the R5 interview and in the omegas rather than asserted in the metrics.",
+    "kernel_context": "This constraint is one reading of the marriage_authority_kernel: the hindu_codified_reading, in which marriage and family law authority derives from the Hindu Marriage Act 1955 as interpreted by civil courts. Sibling readings instantiate the same kernel from other authority seats (muslim shariat, Christian canonical, Parsi communal, secular civil). This file authors the Hindu codified reading alone; the others are separate constraints linked through network.affects_constraints."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_commitment",
+      "question": "Which authority seat does the marriage-authority kernel instantiate for Hindus: statutory text read by civil courts, or dharmasastra mediated by religious authorities?",
+      "resolution_mechanism": "Compare the classifications of the sibling readings of the same kernel and cross-read the network edges linking them.",
+      "impact": "If a dharmasastra-mediated reading is stronger for sub-domains such as ritual validity or prohibited degrees, this reading's extractiveness would be redistributed toward those sub-domains.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "This story is one reading of the marriage_authority_kernel; the reading boundary is itself contestable."
+    },
+    {
+      "id": "customary_norm_survival",
+      "question": "How much of marriage practice is still governed by caste and gotra custom rather than by the statutory framework?",
+      "resolution_mechanism": "Survey and litigation data comparing registered and customary marriages, council interventions, and ceremony-proof disputes.",
+      "impact": "High survival would raise the effective authority of non-statutory seats and lower this reading's descriptive accuracy as an account of actual governance.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Statutory uniformity versus persistent customary practice."
+    },
+    {
+      "id": "constitutional_review_boundary",
+      "question": "Can the personal-law framework be subjected to constitutional rights review without dissolving personal law as a category?",
+      "resolution_mechanism": "Track the Supreme Court's personal-law jurisprudence after the 2018 adultery judgment and the legislative response to it.",
+      "impact": "If review is accepted, the authority seat shifts from statute to constitutional court, changing this reading's authority grounding and drift direction.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Whether constitutional review displaces statutory authority."
+    },
+    {
+      "id": "tribal_exclusion_status",
+      "question": "Is the Scheduled Tribe exclusion a protection of customary autonomy or a denial of statutory marriage protections?",
+      "resolution_mechanism": "Compare maintenance, divorce, and marriage-age outcomes for Scheduled Tribe women under customary law versus the statutory regime.",
+      "impact": "If it is a denial of protection, the excluded seat should be reclassified as a payer, raising extractiveness.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether exclusion from the Act is protective or deprivational."
+    },
+    {
+      "id": "gender_equity_measurement",
+      "question": "Does the formal gender neutrality of the post-1976 divorce grounds translate into substantive equity, given the maintenance enforcement gap?",
+      "resolution_mechanism": "Enforcement data on maintenance orders and custody outcomes.",
+      "impact": "If enforcement is weak, the formal equity gains are partly theatrical and extractiveness is higher than the 1955-2005 trend suggests.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Formal versus substantive gender equity."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "marriage_authority_kernel__muslim_shariat_reading",
+      "marriage_authority_kernel__christian_canonical_reading",
+      "marriage_authority_kernel__parsi_communal_reading",
+      "marriage_authority_kernel__secular_civil_reading"
+    ],
+    "dual_formulation_note": "The marriage_authority_kernel decomposes into five readings: Hindu codified, Muslim shariat, Christian canonical, Parsi communal, and secular civil. Each is a separate constraint with its own extractiveness, beneficiaries, and victims; they are linked here as a constraint family. This file is the Hindu codified reading only."
+  },
+  "gain_flow": "family_law_bar",
+  "fixing_cost": "prohibitive",
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reference_frame": "codified_statutory_hindu_law_authority",
+    "drift_state": {
+      "moment": "contemporary_constitutional_rights_era",
+      "direction": "axiom_overriding",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "muslim_shariat_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "christian_canonical_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "parsi_communal_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "secular_civil_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "civil_courts_are_final_interpreter_of_codified_hindu_law",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "statutory_uniformity_overrides_community_custom",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "ceremonial_rites_retain_legal_validity",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

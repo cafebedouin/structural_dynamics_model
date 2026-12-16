@@ -1,0 +1,309 @@
+{
+  "header": {
+    "constraint_id": "software_source_status__freedom_imperative_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-12",
+    "status": "ACTIVE",
+    "story_uid": "caafb0c2-e19d-432e-963b-43f33662f28e"
+  },
+  "base_properties": {
+    "extractiveness": 0.76,
+    "suppression": 0.78,
+    "theater_ratio": 0.4,
+    "accessibility_collapse": 0.55,
+    "resistance": 0.6,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Proprietary Software Source Restriction (Freedom-Imperative Reading)",
+    "topic_domain": "software engineering / intellectual property / political economy of technology",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "proprietary_software_vendors"
+    ],
+    "victims": [
+      "users_of_proprietary_software",
+      "independent_software_developers",
+      "public_institutions_dependent_on_vendors"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "proprietary_software_vendors",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Write and enforce the license terms: source is withheld, modification and redistribution are reserved, circumvention is forbidden. Justify the terms as protecting investment, allocating liability, and paying for support quality. Collect license and subscription revenue directly, control the roadmap and interoperability, and can change terms unilaterally at the next release."
+    },
+    {
+      "name": "users_of_proprietary_software",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Receive a binary and a take-it-or-leave-it license. Cannot read, repair, audit, or continue using the software independently of the vendor, and bear lock-in through data formats, workflows, and devices. Exit means abandoning accumulated data and habits, so most stay. Pay in money and in lost control."
+    },
+    {
+      "name": "independent_software_developers",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Build on top of proprietary platforms, SDKs, and APIs whose terms may change without notice, sometimes under NDA and patent grants. Gain distribution and tooling from the platform, but lose the ability to fork, port, or maintain their own work if the vendor withdraws. Can choose a free stack instead and lose market access."
+    },
+    {
+      "name": "public_institutions_dependent_on_vendors",
+      "role": "payer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Procure proprietary systems for administration, health, records, and defense under long contracts, certification regimes, and audit rules. Receive support and liability coverage from the vendor, but bear lock-in and escalating costs, and cannot verify the software they run on the public's behalf. Exit is constrained by procurement law, interoperability, and the absence of supported alternatives."
+    },
+    {
+      "name": "free_software_stewards",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Maintain and distribute source-available alternatives under licenses guaranteeing users the freedom to run, study, modify, and share. Argue that source access is a condition of user autonomy, not a vendor concession. Are not party to the proprietary license conversation, though they compete for the same users and are cited by vendors as evidence of openness."
+    },
+    {
+      "name": "regulators_and_courts",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Interpret and enforce copyright, contract, and anti-circumvention law, and hear disputes over license terms. Neither collect license fees nor are bound by a single vendor's terms, but their rulings determine whether the restriction is enforceable at all."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Allocates rights and obligations over a shared software artifact so that many parties can invest, distribute, support, and rely on it with predictable terms: who may run it, who may modify it, who bears liability, who maintains it.",
+    "transfer_function": "Moves control over source code, modification rights, and license fees from users and downstream developers to vendors, as the price of using the software.",
+    "absent_voices": "Users never negotiate the license; terms arrive take-it-or-leave-it. Free-software stewards and would-be modifiers are structurally kept out of the source by copyright, contract, and technical protection measures. They would argue that restrictions on reading, running, and changing code are illegitimate, but the enforcement machinery is what makes their absence possible.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If proprietary licensing vanished overnight, vendor funding and support models, liability arrangements, and public procurement would reorganize; source would become inspectable and forkable; maintenance would shift to different stewardship and funding institutions. Whether the rearrangement would be better is precisely what the kernel contest is about.",
+    "founding_problem": "Software production needed a way to coordinate investment, liability, and support across many contributors and customers, and a license is the legal instrument that defines who may do what with a work.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Vendors attest the problem is live, citing investment and liability exposure. Free-software stewards and independent legal scholars attest that the coordination is achievable without source restriction, since free-software projects coordinate contributors, distribute liability, and receive support under non-proprietary terms. No party outside the benefiting set attests that proprietary restriction specifically is necessary."
+  },
+  "interval": {
+    "start": 1983,
+    "end": 2026
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1983,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1992,
+      "value": 0.56
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2001,
+      "value": 0.62
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2010,
+      "value": 0.67
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2018,
+      "value": 0.72
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 2026,
+      "value": 0.76
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1983,
+      "value": 0.15
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1992,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2001,
+      "value": 0.25
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2010,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2018,
+      "value": 0.35
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 2026,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1983,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1992,
+      "value": 0.61
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2001,
+      "value": 0.66
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2010,
+      "value": 0.71
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2018,
+      "value": 0.75
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 2026,
+      "value": 0.78
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The standing arrangement under contest is proprietary software licensing: the source code of a program is withheld from the people who run it, and users receive only a restricted right to execute binaries under terms the vendor sets and may revise. This story instantiates the freedom-imperative reading of the software_source_status kernel. From this seat the license is not a neutral allocation of rights but a constraint that separates people from the code that structures their work, records, and devices: they cannot read it, repair it, continue it, or share it. The reading holds that software freedom is a fundamental ethical requirement and that proprietary software is an injustice, so source restriction is assessed as extraction against the user rather than as a legitimate condition of exchange. The metrics describe the arrangement's operation as this reading sees it; the claimed type records that a real coordination function (rights, liability, support, funding) and an asymmetric transfer run through the same structure.",
+    "key_agents": [
+      "proprietary_software_vendors: agenda setter and primary beneficiary (institutional/arbitrage) - writes and enforces license terms, collects license and subscription revenue",
+      "users_of_proprietary_software: primary target (powerless/constrained) - receive binaries only; bear lock-in and unilateral terms",
+      "independent_software_developers: target (moderate/constrained) - build on terms they cannot negotiate",
+      "public_institutions_dependent_on_vendors: institutional target (institutional/constrained) - procure locked systems under long contracts",
+      "free_software_stewards: excluded counter-seat (organized/arbitrage) - maintain source-available alternatives, not party to the license conversation",
+      "regulators_and_courts: analytical observer (institutional/analytical) - interpret and enforce copyright, contract, and anti-circumvention law"
+    ],
+    "logic_rationale": "Extraction is high (0.76 at the end of the interval) because the license transfers control over modification and continuation, not merely a fee: users cannot inspect or repair software they depend on, and terms can change unilaterally. Suppression is higher (0.78) because the arrangement is maintained by legal enforcement (copyright, contract, anti-circumvention) and technical measures, not by users' preference. Theater is moderate (0.40): vendors perform openness through community editions, open APIs, and open-source contributions while retaining the source of the core product. Accessibility collapse is moderate (0.55) because free-software alternatives genuinely exist but are penalized by formats, hardware locks, and procurement. Resistance (0.60) is real: the free-software movement, repair advocates, and competition regulators contest the arrangement. All three tracked metrics share one six-point grid so no metric is silently backfilled at an unexamined time point; the final grid values are the base_properties values.",
+    "directionality_logic": "The vendor seat is the structural beneficiary: it sets the terms, controls the source, and collects the revenue, so its directionality sits near the beneficiary end. Users are the structural targets: they pay in money and in lost control, and hold constrained exit because data, workflows, and hardware are bound to the vendor, so their d sits near the target end. Independent developers are targets with some platform benefit; public institutions are targets with institutional power but constrained exit. Free-software stewards are excluded rather than coordinated - their exclusion is part of what the enforcement maintains. Regulators sit analytical, neither collecting nor bound by a single vendor's terms.",
+    "perspectival_gap": "From the vendor seat the arrangement is coordination it built and maintains: a license that funds development, allocates liability, and supports customers. From the user seat the same structure is a constraint on what may be done with a device one owns, backed by law and technical measures. The engine computes the per-seat divergence from the structural data; the authored claim does not adjudicate it.",
+    "mandatrophy_analysis": "The mandate question is whether the founding function (coordinating investment, liability, and support) still requires source restriction, or whether the restriction has outlived the function and is maintained for rent. The classification is tangled_rope rather than snare precisely because the coordination component is real; it is not piton because a concentrated beneficiary still captures the extraction and actively maintains the arrangement, so the cost-asymmetry test fails. If the coordination component were shown separable from restriction (see coordination_requires_restriction), the arrangement would move toward snare; if vendor capture decayed while the machinery persisted theatrically, it would move toward piton. The classification also prevents the reverse error: reading the real coordination function as if it justified the whole transfer.",
+    "kernel_context": "This constraint is one reading of the software_source_status kernel: the freedom-imperative reading. Sibling readings are software_source_status__pragmatic_development_reading, software_source_status__property_rights_reading, and software_source_status__utilitarian_hybrid_reading. This reading locates the contest in the moral status of the user's relationship to the code - source access is a user right, not a vendor concession. The property-rights reading locates it in the creator's legitimate restriction, the pragmatic reading in development quality, the utilitarian hybrid in aggregate welfare. The kernel (who may read, run, modify, and share software) is read differently, and each reading is a separate constraint with its own extractiveness."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where does the freedom-imperative reading of software_source_status diverge structurally from its sibling readings?",
+      "resolution_mechanism": "Compare the constraints generated for each reading: the property-rights reading locates the disagreement in the legitimacy of the creator's restriction, the pragmatic reading in development quality, the utilitarian hybrid in aggregate welfare, while this reading locates it in the moral status of the user's relationship to the code.",
+      "impact": "If the disagreement is deontological, as this reading holds, no amount of quality or welfare evidence adjudicates between readings; if it is empirical, the sibling readings' evidence could displace this one.",
+      "confidence": "high",
+      "type_class": "conceptual",
+      "description": "Location of the kernel contest for this reading."
+    },
+    {
+      "id": "source_access_inalienability",
+      "question": "Can users validly waive source access by accepting a license, or is the right inalienable as this reading claims?",
+      "resolution_mechanism": "Test whether the right is treated as waivable in analogous regimes (consumer protection, tenant rights, repair rights): if a right can be contracted away, the inalienability premise fails and the constraint becomes a consent-based allocation.",
+      "impact": "If alienable, the extraction is voluntary exchange and the victim set shrinks to those who cannot meaningfully refuse; if inalienable, the license is void as to that right regardless of acceptance.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Whether source access is a waivable term or an inalienable right."
+    },
+    {
+      "id": "coordination_requires_restriction",
+      "question": "Is source restriction structurally necessary for the funding, liability, and support coordination the vendor seat performs, or is the coordination separable from the restriction?",
+      "resolution_mechanism": "Compare free-software projects' funding, support, and liability arrangements with proprietary vendors', and examine whether proprietary restriction earns rents beyond its coordination services.",
+      "impact": "If separable, the coordination component is cover for extraction and the arrangement trends toward snare; if inseparable, part of the measured extraction is the cost of real coordination.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the coordination function can be had without source restriction."
+    },
+    {
+      "id": "institutional_user_complicity",
+      "question": "Are public institutions that procure proprietary systems victims of the constraint or complicit beneficiaries of it?",
+      "resolution_mechanism": "Examine procurement records and contract terms: whether institutions capture support and liability coverage while bearing lock-in costs, and whether they could procure differently without legal penalty.",
+      "impact": "If complicit, the institutional seat's directionality moves toward the beneficiary end and the victim set narrows; if captured, the institutional seat is a target with constrained exit.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether institutional users bear the constraint or share in it."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "software_source_status__pragmatic_development_reading",
+      "software_source_status__property_rights_reading",
+      "software_source_status__utilitarian_hybrid_reading"
+    ],
+    "dual_formulation_note": "The software_source_status kernel decomposes into four readings of the same arrangement (who may read, run, modify, and share software). Each reading is a separate constraint with its own extractiveness: this one assesses source restriction as a denial of an inalienable user right, the property-rights reading assesses it as legitimate creator control, the pragmatic reading as a quality tradeoff, and the utilitarian hybrid as a context-dependent welfare calculation."
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reference_frame": "user_sovereignty_over_software",
+    "drift_state": {
+      "moment": "contemporary_platform_and_cloud_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "property_rights_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "pragmatic_development_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "utilitarian_hybrid_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "source_access_is_an_inalienable_user_right",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "proprietary_restriction_is_categorically_unjust",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      }
+    ]
+  },
+  "gain_flow": "proprietary_software_vendors",
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

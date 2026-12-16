@@ -1,0 +1,367 @@
+{
+  "header": {
+    "constraint_id": "price_formation_kernel__institutional_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-11",
+    "status": "ACTIVE",
+    "story_uid": "3a57e376-faaa-4ee0-97c4-93585f47b2e9"
+  },
+  "base_properties": {
+    "extractiveness": 0.62,
+    "suppression": 0.55,
+    "theater_ratio": 0.45,
+    "accessibility_collapse": 0.6,
+    "resistance": 0.5,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Institutional Construction of Housing Price Formation",
+    "topic_domain": "political_economy/housing_markets",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "incumbent_homeowners",
+      "mortgage_lenders",
+      "real_estate_intermediaries"
+    ],
+    "victims": [
+      "renters",
+      "first_time_buyers"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "local_zoning_authorities",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Administer the use-map that decides how much land may hold housing, of what type, and where. They answer to the residents who attend hearings and can be preempted or sued by higher levels of government. Every price downstream is set against the supply envelope they draw."
+    },
+    {
+      "name": "prudential_regulators",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Set capital requirements, underwriting rules, and the terms on which loans may be originated and securitized. Their mandate is safety and soundness plus broad credit access; the standards they write determine who may enter the market as a borrower and how much credit can bid for the stock."
+    },
+    {
+      "name": "tax_policy_authorities",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Legislatures and tax administrators set how owner-occupied housing, mortgage interest, capital gains, and rental income are treated. Preferences in the code raise the after-tax return to holding, and the incidence of the property tax decides who carries the cost of local services."
+    },
+    {
+      "name": "incumbent_homeowners",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Hold the existing stock and see its value supported by restricted supply, favorable tax treatment, and credit access. They vote, attend hearings, and often oppose new construction nearby. Their wealth is the capitalization of the arrangement; selling realizes the gain."
+    },
+    {
+      "name": "mortgage_lenders",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Originate, fund, and service loans secured by housing collateral. They earn on volume and on the spread between funding cost and lending rate, and their balance sheets are protected by underwriting standards that ration who can borrow. Capital can move to other asset classes, but the mortgage book is central to their earnings."
+    },
+    {
+      "name": "real_estate_intermediaries",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "national",
+      "situation": "Brokerages, listing platforms, appraisers, and title services earn fees proportional to transaction volume and price level. They control the information and access through which buyers reach inventory; both higher prices and restricted turnover feed their revenue."
+    },
+    {
+      "name": "renters",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Pay rent that tracks the price of the stock they are excluded from owning. They have little standing in zoning hearings and bear the cost of restricted supply most directly, with no claim on the appreciation. Moving is possible but typically to another constrained market."
+    },
+    {
+      "name": "first_time_buyers",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Enter the market at prices set by the supply envelope and by what credit standards let peers bid. They carry large loans, compete against investors, and often need family transfers to clear a down payment. Their choice is to pay, to keep renting, or to leave the metro."
+    },
+    {
+      "name": "housing_advocacy_coalitions",
+      "role": "excluded",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Tenant unions and pro-housing groups would argue for supply and tenure alternatives but rarely hold a seat at the zoning board or the lending rulemaking table. Their proposals are treated as one comment among many while owners' objections are treated as standing."
+    },
+    {
+      "name": "housing_economists",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Estimate how much of the price level is attributable to supply restriction, credit conditions, tax treatment, and agglomeration demand. Their decompositions are cited by every other seat; the disagreement is over shares, not over whether institutions matter."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Coordinates land use, service capacity, collateral standardization, and title certainty across fragmented jurisdictions: it separates incompatible uses, makes a durable asset financeable and insurable, and gives lenders a common basis for valuing security.",
+    "transfer_function": "Moves capitalized value from those who need shelter (renters, first-time buyers) to those who already hold the asset and those who intermediate it (owners, lenders, brokerages and platforms), through restricted supply, tax preferences, and credit rationing.",
+    "absent_voices": "Unsheltered households, would-be residents of excluded neighborhoods, and non-market housing providers are structurally absent from zoning hearings and lending rulemaking; they would argue for supply and tenure alternatives, but the venues are dominated by incumbent owners and supervised institutions.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If zoning, lending standards, tax treatment, and platform intermediation vanished overnight, prices would reprice sharply in restricted metros, mortgage credit would seize for lack of prudential standards, and title transfer would lose its trusted record. The arrangement is load-bearing even for those who dispute its distribution.",
+    "founding_problem": "Rapid urban growth needed noxious uses separated from housing, a stable collateral standard so long-lived assets could be financed, and a trusted record of ownership after repeated credit collapses.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Municipal planners and fire and health officials attest that nuisance and safety functions remain live; housing economists, tenant advocates, and fair-housing enforcement records attest that the exclusionary and price-maintenance functions have outlived the founding problem. The beneficiaries attest only the first. No single seat attests both."
+  },
+  "interval": {
+    "start": 0,
+    "end": 100
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.35
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.42
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.5
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 60,
+      "value": 0.56
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 80,
+      "value": 0.6
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 100,
+      "value": 0.62
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.25
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.32
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 60,
+      "value": 0.38
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 80,
+      "value": 0.42
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 100,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.4
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.49
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 60,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 80,
+      "value": 0.54
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 100,
+      "value": 0.55
+    }
+  ],
+  "commentary": {
+    "narrative_context": "In this reading, housing prices are the output of an institutional assembly rather than a natural equilibrium: the supply envelope is drawn by zoning and land-use administration, demand for the stock is rationed by underwriting standards and securitization rules, the after-tax return to holding is set by the tax code, and the matching and information layer is operated by listing platforms, appraisers, and brokerage intermediaries. The reading does not deny scarcity or credit; it claims that the scarcity is administratively produced and the credit administratively channeled. The constraint is the arrangement that produces this price, and it is materially extractive: renters and first-time buyers pay for a stock whose appreciation they do not own, while incumbents, lenders, and intermediaries collect the capitalized difference. It persists because it also does genuine coordination work (nuisance separation, collateral standardization, title certainty) and because it is enforced through permitting, licensing, and lending rules rather than persuasion.",
+    "key_agents": [
+      "incumbent_homeowners: primary beneficiary (organized/biographical) â wealth is the capitalization of restricted supply and favorable credit and tax treatment",
+      "mortgage_lenders: beneficiary (institutional/biographical) â earn spreads on volume secured by appreciating collateral",
+      "real_estate_intermediaries: beneficiary (organized/biographical) â fees scale with price level and turnover",
+      "renters: primary target (powerless/constrained) â pay the excluded-ownership premium with no claim on appreciation",
+      "first_time_buyers: target (moderate/constrained) â bid into the price envelope credit standards permit",
+      "local_zoning_authorities: agenda setter (institutional/constrained) â set the supply envelope",
+      "prudential_regulators: agenda setter (institutional/constrained) â set who may borrow and on what terms",
+      "tax_policy_authorities: agenda setter (institutional/constrained) â set the after-tax return to holding",
+      "housing_advocacy_coalitions: excluded (moderate/constrained) â would argue for supply and tenure alternatives without standing",
+      "housing_economists: analytical observer (analytical/analytical) â decompose price into restriction, credit, tax, and demand components"
+    ],
+    "logic_rationale": "Extractiveness is 0.62: a substantial share of the price is a capitalized administrative scarcity, but not all of it, since agglomeration productivity and construction cost are real. Suppression is 0.55: the arrangement is enforced through permitting, licensing, and underwriting rather than direct coercion, and alternatives (other tenure forms, other jurisdictions) remain partly accessible, which is why accessibility_collapse is 0.6 rather than higher. Resistance is 0.5: tenant and pro-housing coalitions contest it, and some jurisdictions have upzoned. Theater is 0.45: the stated functions (fire safety, infrastructure capacity, prudential soundness) are partly real and partly serve to justify exclusion and price maintenance. The claimed type is tangled_rope because the coordination and the extraction run through the same machinery; the metrics are authored independently of that claim. The interval is a normalized historical span: T=0 is the institutionalization era, T=100 the present, and all three metrics are sampled on one shared grid.",
+    "directionality_logic": "Incumbent homeowners, lenders, and intermediaries sit near the beneficiary end: the constraint subsidizes them through capitalized scarcity, tax preference, and credit access, and their exit (selling, reallocating capital) realizes the gain rather than escaping the constraint. Renters and first-time buyers sit near the target end: they pay the price the arrangement sets and have constrained exit, with renters nearer full target because they hold no appreciation claim and less standing. Zoning authorities, regulators, and tax authorities sit near symmetric or slightly beneficiary-side: they administer the arrangement under political and legal constraint without collecting its rents directly. Advocacy coalitions are excluded rather than targeted, and economists occupy the analytical seat.",
+    "perspectival_gap": "From the owner's seat the arrangement looks like prudent stewardship of a neighborhood and of household wealth; from the renter's seat it looks like an administered exclusion with a rent attached; from the lender's seat it looks like a well-collateralized market with sensible underwriting; from the regulator's seat it looks like a risk-management regime that happens to have distributional side effects. The engine computes each seat separately from the authored power, exit, and role data; the claim type does not adjudicate between them.",
+    "mandatrophy_analysis": "The reading could be mislabeled in two directions. As pure extraction (snare), because the exclusionary and price-maintaining effects are stark and the victims are identifiable. As pure coordination (rope), because title recording, prudential standards, and nuisance separation are genuine public goods that would be missed. Tangled rope holds both: the coordination function is real and the extraction rides through the same enforcement machinery, which is why active enforcement is required to keep the two fused rather than letting upzoning or alternative tenure peel them apart.",
+    "kernel_context": "This constraint is one reading of price_formation_kernel. It instantiates institutional_reading: price formation is constructed by zoning, lending standards, tax treatment, and intermediary platforms. Sibling readings are naturalist_reading (price as objective scarcity and preference equilibrium), georgist_reading (land rent separated from improvement value), and financialization_reading (credit expansion and asset-price feedback). The readings agree on the referent and disagree on the causal composition of the price."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_commitment",
+      "question": "This constraint is one reading of the price_formation_kernel; which reading is it, and where is the disagreement located?",
+      "resolution_mechanism": "Compare against the sibling constraint stories on the same referent (the standing arrangement of urban housing price formation), holding the referent fixed and varying only the causal premise.",
+      "impact": "If the readings converge on the same extractiveness and beneficiary structure, the kernel is not contested and the family should collapse to one story; if they diverge, the family is the correct representation.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Declared reading: institutional_reading of price_formation_kernel."
+    },
+    {
+      "id": "naturalist_reading_delta",
+      "question": "What would the naturalist reading change structurally?",
+      "resolution_mechanism": "Hold the referent fixed and adopt the premise that price is an equilibrium of objective scarcity and preference: extraction should then attribute to scarcity itself, and the agenda-setter seats should carry no extraction because they coordinate a fact rather than construct one.",
+      "impact": "Under the naturalist reading extractiveness would be lower and the zoning, lending, and tax seats would move to the beneficiary side of the derivation; the difference between the two values is the extraction attributable to institutional construction.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Structural delta if the naturalist reading were adopted."
+    },
+    {
+      "id": "georgist_reading_delta",
+      "question": "What would the georgist reading change structurally?",
+      "resolution_mechanism": "Decompose sale prices into location rent and improvement value using assessment data and repeat-sales methods, then compare the extraction attributed to each component.",
+      "impact": "If most of the capitalized gain is location rent, the beneficiary set shifts toward landowners as a class and supports land-value capture remedies; if most is improvement value, the lender and intermediary beneficiaries carry more weight.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Structural delta if the georgist reading were adopted."
+    },
+    {
+      "id": "financialization_reading_delta",
+      "question": "What would the financialization reading change structurally?",
+      "resolution_mechanism": "Test whether price growth is predicted by credit availability and asset-price feedback (mortgage flows, leverage, investor share) independently of the supply envelope, comparing restricted and unrestricted metros across a credit cycle.",
+      "impact": "If credit expansion dominates, the causal seat shifts from zoning authorities toward prudential regulators and lenders and the extraction becomes more cyclical; if the supply envelope dominates, this reading's distribution stands.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Structural delta if the financialization reading were adopted."
+    },
+    {
+      "id": "restriction_vs_agglomeration_share",
+      "question": "How much of the price level is attributable to regulatory restriction as opposed to agglomeration productivity?",
+      "resolution_mechanism": "Cross-metro comparison of prices against wages, construction costs, and regulatory indices, plus natural experiments from upzonings and exogenous demand shocks.",
+      "impact": "A small restriction share weakens the extraction attribution to zoning authorities and lowers extractiveness for this constraint; a large share strengthens it.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Decomposition of price into restriction and productivity components."
+    },
+    {
+      "id": "incidence_ambiguity",
+      "question": "Who ultimately bears the extraction: current renters, first-time buyers, or future owners who pay the price?",
+      "resolution_mechanism": "Track tenure transitions and rent-to-price ratios over time and compare renter-cohort with owner-cohort outcomes in the same metro.",
+      "impact": "If the burden is capitalized into future buyers rather than current renters, the victim set shifts generationally and the directionality of first_time_buyers rises toward full target.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Incidence of the extraction across renter, buyer, and future-owner cohorts."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "resource_allocation"
+  },
+  "network": {
+    "affects_constraints": [
+      "price_formation_kernel__naturalist_reading",
+      "price_formation_kernel__georgist_reading",
+      "price_formation_kernel__financialization_reading"
+    ],
+    "dual_formulation_note": "Constraint family for price_formation_kernel: four readings of one commitment about what determines housing prices. They share the referent and differ in causal composition; each is written as its own story with its own extractiveness, because the values differ across readings and folding them together would violate epsilon-invariance."
+  },
+  "cs_structure": {
+    "kernel_codification": "distributed",
+    "authority_grounding": "distributed",
+    "reference_frame": "institutionally_constituted_price_formation",
+    "drift_state": {
+      "moment": "contemporary_financialized_housing_market",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "naturalist_reading",
+        "relation": "influences"
+      },
+      {
+        "sibling_id": "georgist_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "financialization_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "price_is_constituted_by_enforceable_institutional_rules",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "capitalized_regulatory_gain_accrues_to_incumbent_holders",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "gain_flow": "incumbent_homeowners",
+  "fixing_cost": "prohibitive",
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

@@ -1,0 +1,363 @@
+{
+  "header": {
+    "constraint_id": "gdpr_article_3_scope__effects_jurisdiction_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "97d57c19-a8f9-4c0b-8551-7c6c55700c78"
+  },
+  "base_properties": {
+    "extractiveness": 0.62,
+    "suppression": 0.55,
+    "theater_ratio": 0.35,
+    "accessibility_collapse": 0.48,
+    "resistance": 0.55,
+    "claimed_type": "tangled_rope",
+    "human_readable": "GDPR Article 3(2) Effects-Based Extraterritorial Scope",
+    "topic_domain": "technology_governance/international_law/privacy_regulation",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "eu_data_subjects",
+      "eu_supervisory_authorities",
+      "eu_established_controllers"
+    ],
+    "victims": [
+      "non_eu_controllers",
+      "global_cloud_processors"
+    ]
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.4,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.47,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.52,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.56,
+      "basis": "observed"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.59,
+      "basis": "projected"
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.62,
+      "basis": "projected"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.2,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.24,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.28,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.31,
+      "basis": "observed"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.33,
+      "basis": "projected"
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.35,
+      "basis": "projected"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.34,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.41,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.46,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.5,
+      "basis": "observed"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.53,
+      "basis": "projected"
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.55,
+      "basis": "projected"
+    }
+  ],
+  "omegas": [
+    {
+      "id": "committer_reading_location",
+      "question": "Where exactly is the disagreement between the effects reading and its sibling readings located structurally?",
+      "resolution_mechanism": "Compare where each reading places the jurisdictional hook: on the location of the person affected (effects), on the establishment of the controller (territorial sovereignty), or on the conditions of market entry (market access).",
+      "impact": "If the readings differ only in characterization and not in the operative hook, they are observer-axis variants of one constraint rather than distinct constraints; if the hook itself differs, they are genuinely separate constraints with separate epsilon values.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Location of the kernel disagreement across the three readings."
+    },
+    {
+      "id": "targeting_monitoring_determinacy",
+      "question": "What conduct actually satisfies the Article 3(2) targeting or monitoring test - a website merely accessible in the EU, non-consensual cookies, or any processing of EU residents' data?",
+      "resolution_mechanism": "Court of Justice rulings on the effects test and EDPB guidance on targeting, checked against decisions issued against non-EU controllers.",
+      "impact": "A broad reading pulls nearly all globally operating services into scope and raises effective extraction; a narrow reading confines scope to explicitly EU-directed services and lowers it substantially.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Determinacy of the targeting and monitoring test."
+    },
+    {
+      "id": "protection_versus_apparatus_beneficiary",
+      "question": "Does the extraterritorial scope primarily deliver protection to EU data subjects, or administrative authority and revenue to the EU supervisory apparatus?",
+      "resolution_mechanism": "Compare data-subject remedy rates and complaint outcomes against enforcement budgets, fine revenue destinations, and lead-authority case allocation.",
+      "impact": "If the apparatus is the primary receiver, the constraint sits nearer pure extraction; if data subjects measurably gain remedies, the coordination component dominates the account.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "Whether the benefit lands on data subjects or on the administering institutions."
+    },
+    {
+      "id": "suppression_structural_or_normative",
+      "question": "Is non-EU controller compliance driven by coercion (fines, transfer suspensions, adequacy leverage) or by legitimacy and norm internalization?",
+      "resolution_mechanism": "Compare compliance investment across jurisdictions with differing enforcement risk, and observe behavior shifts after adequacy shocks and transfer-mechanism invalidations.",
+      "impact": "If compliance is largely normative, suppression is lower than the measured value and the constraint sits closer to pure coordination; if largely coercive, closer to pure extraction.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Coercive versus normative mechanism of compliance."
+    },
+    {
+      "id": "one_stop_shop_enforcement_unevenness",
+      "question": "Does the one-stop-shop mechanism concentrate cases with a few lead authorities and produce systematic under-enforcement against non-EU controllers?",
+      "resolution_mechanism": "Cross-national comparison of complaint throughput, fine sizes, and the record of lead authorities hearing the largest cross-border cases.",
+      "impact": "If enforcement is systematically uneven, effective suppression is lower than the nominal value while the practical function of the rule shifts toward market access - pulling this reading toward its market-access sibling.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Enforcement distribution under the one-stop-shop."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This constraint is the effects-jurisdiction reading of GDPR Article 3: it holds that EU data-protection law attaches wherever processing produces effects on people in the EU, and that Article 3(2)'s targeting and monitoring test is the operational expression of that principle regardless of where the controller or processor is established. The reading treats extraterritorial scope as the protective extension of a fundamental right, not as a market condition and not as a sovereignty violation. Epsilon is authored over the standing arrangement of extraterritorial application as it actually operates: substantial compliance transfer from non-EU controllers and processors toward the EU protection regime, real but unevenly distributed coercion, and a genuine coordination core in the form of one interoperable protection baseline for cross-border data. The sibling readings author epsilon over the same arrangement from different premises: the market-access reading treats the same rule as a conditional entry requirement and would locate the extraction in market exclusion rather than in regulatory obligation; the territorial-sovereignty reading treats the same rule as an illegitimate assertion whose costs fall on third-country actors without a corresponding legitimate coordination function. The three are linked rather than averaged into one.",
+    "key_agents": [
+      "eu_supervisory_authorities: Agenda setter (institutional/constrained) - interpret and enforce the scope rule, receive the authority it generates",
+      "european_commission: Agenda setter (institutional/constrained) - makes adequacy decisions and negotiates the external face of the rule",
+      "eu_data_subjects: Primary beneficiary (organized/constrained) - the stated object of protection",
+      "eu_established_controllers: Beneficiary and secondary payer (organized/constrained) - gains a level playing field, pays compliance costs",
+      "non_eu_controllers: Primary target (powerful/constrained) - bears the compliance transfer",
+      "global_cloud_processors: Primary target (powerful/constrained) - the structural chokepoint for enforcement pressure",
+      "third_country_governments: Excluded voice (institutional/constrained) - contest the reach but hold no seat in enforcement",
+      "non_eu_data_subjects: Excluded voice (powerless/trapped) - outside the effects test and without standing",
+      "civil_society_privacy_advocates: Analytical observer (organized/analytical) - produces the external evidence about how the rule is applied"
+    ],
+    "logic_rationale": "Extractiveness is authored at 0.62: the compliance transfer is real, recurring, and largely decoupled from any EU-side service the non-EU controller receives, though it is not total - the protection standard it funds is a genuine public good. Suppression is 0.55 rather than higher because enforcement capacity is patchy and the one-stop-shop concentrates cases in a few lead authorities, while the formal sanctions (up to a percentage of global turnover, transfer suspension, market exclusion) are severe. Theater sits at 0.35: consent banners, paper standard contractual clauses, and representative appointments are partly performative, but the transfer-mechanism litigation and the largest fines are functional. Accessibility collapse is 0.48 because geo-blocking, data localization, contractual mechanisms, and market withdrawal remain available, at cost. Resistance is 0.55: non-EU controllers litigate and lobby, third-country governments legislate blocking statutes, and some member states resist strict interpretation. The measurement series runs on one shared time grid with the last two points marked as projections, reflecting the trajectory of enforcement maturity rather than re-measurement.",
+    "perspectival_gap": "The seat divergence is stark and structural. From the supervisory seat the rule is a mandate: it defines the population of controllers they must regulate and justifies their budget. From the non-EU controller seat the same rule is an obligation imposed by a legislature the agent did not elect, enforced through a market it cannot easily leave. From the EU data-subject seat it is a guarantee that rarely converts into a remedy. From the third-country government seat it is a jurisdiction grab dressed as consumer protection. The engine computes these per-seat divergences from power, exit, and directionality; the authored claim does not adjudicate among them.",
+    "directionality_logic": "EU data subjects are declared beneficiaries: the rule exists to extend protection to them and they bear none of the compliance transfer, so their directionality sits near the beneficiary end, modulated by their constrained exit from data processing generally. Supervisory authorities are declared beneficiaries because enforcement authority, case flow, and fine revenue accrue to them. EU-established controllers are beneficiaries with a payer secondary role: they face the same obligations but gain competitive parity when foreign rivals must meet the same standard to serve the market. Non-EU controllers and global cloud processors are the targets: they pay the compliance transfer with constrained exit (leave the EU market, geo-block, restructure, or litigate) and no share in the rule-making. Third-country governments and non-EU data subjects are excluded rather than coordinated - their exclusion is a structural feature of the scope rule, not an accident.",
+    "mandatrophy_analysis": "The founding problem - cross-border processing creating a protection gap that an establishment-only rule cannot close - is contested rather than dead, so this is not a mandatrophy case in the strict sense. But the enforcement record shows a partial drift toward the market-access function: transfer mechanisms and adequacy diplomacy, rather than data-subject remedies, carry most of the practical weight, and the costs fall most heavily on controllers that have no vote in the regime. Classifying this as pure extraction would misdescribe the genuine protection delivered; classifying it as pure coordination would misdescribe who bears the cost and who administers the benefit. The tangled classification keeps both facts visible and leaves the drift question to the temporal and omega machinery.",
+    "kernel_context": "This is one reading of the Article 3 scope kernel. The effects reading takes the kernel to be a protective rule whose reach follows the person affected. The territorial-sovereignty reading takes the same kernel to be bounded by the territorial limits of regulatory authority, so that reaching conduct abroad exceeds legitimate power. The market-access reading takes the same kernel to be, in operation, a condition of entry to the EU market, with extraterritoriality functioning as standard-setting rather than as a jurisdictional assertion. All three are live positions held by different parties; this story authors only the effects reading."
+  },
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "gdpr_article_3_scope__territorial_sovereignty_reading",
+      "gdpr_article_3_scope__market_access_reading"
+    ],
+    "dual_formulation_note": "The three readings of the Article 3 scope kernel are separate constraints with separate epsilon values over the same standing arrangement, linked so that contamination analysis can propagate between them. The effects reading supplies the jurisdictional hook that the market-access reading re-describes operationally, and that the territorial-sovereignty reading contests normatively."
+  },
+  "stakeholders": [
+    {
+      "name": "eu_supervisory_authorities",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "National data protection authorities, coordinated through the board of supervisors, interpret Article 3(2), receive complaints and breach notifications, decide which controllers are in scope, and issue fines. Their budget, staff, and legal authority come from the regime they administer and they cannot opt out of it; their discretion over enforcement priorities, lead-authority allocation, and fine sizing is where the practical meaning of the scope rule is settled."
+    },
+    {
+      "name": "european_commission",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Negotiates and adopts adequacy decisions, represents the Union in data-transfer disputes with third countries, and proposes amendments to the Regulation. It can widen or narrow the practical reach of the effects test through adequacy findings and international agreements, but it is bound by the Court's interpretation and by member-state politics."
+    },
+    {
+      "name": "eu_data_subjects",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Hold rights of access, erasure, objection, and complaint against controllers wherever those controllers are established, and are represented by authorities and collective action bodies. They cannot opt out of data processing generally and depend on regulators to convert their rights into remedies."
+    },
+    {
+      "name": "eu_established_controllers",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Operate under the same obligations but with the certainty of being in scope, and gain when foreign competitors must meet the same standard to serve the Union market. They also pay compliance costs, and often argue that the extraterritorial rule is applied unevenly or that it burdens them with transfer-mechanism uncertainty they did not create."
+    },
+    {
+      "name": "non_eu_controllers",
+      "role": "payer",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Fall in scope whenever they offer goods or services to people in the Union or monitor their behavior, even with no establishment there. They must appoint a representative, adopt transfer mechanisms, run impact assessments, designate data protection officers, and restructure product and advertising practices. Their options are to comply, geo-block or degrade service for Union users, restructure data flows, litigate, or withdraw from the market."
+    },
+    {
+      "name": "global_cloud_processors",
+      "role": "payer",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Process Union personal data on behalf of controllers worldwide and are pulled into scope through the controller's obligations. They absorb the cost of transfer-mechanism instability, third-country government access demands, and contractual indemnities, and they are the structural chokepoint through which enforcement pressure on many downstream controllers is transmitted."
+    },
+    {
+      "name": "third_country_governments",
+      "role": "excluded",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Object to the extraterritorial reach through diplomatic channels, trade negotiations, blocking statutes, and challenges to adequacy decisions. They hold no seat in Union enforcement proceedings and cannot alter the scope rule directly, though their cooperation determines whether adequacy and transfer mechanisms exist at all."
+    },
+    {
+      "name": "non_eu_data_subjects",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Whose data is processed by the same controllers that the effects test reaches only because Union residents are also affected. They get no protection from Article 3(2) and have no standing to complain to Union authorities; no one represents their interests at the table where the scope rule is decided."
+    },
+    {
+      "name": "civil_society_privacy_advocates",
+      "role": "observer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "analytical",
+      "spatial_scope": "continental",
+      "situation": "Litigate and lobby on the scope question, file complaints on behalf of data subjects, and publish analyses of how enforcement is distributed. They hold no enforcement power and bear neither the fines nor the compliance costs, but they are the main external source of evidence about whether the effects test is applied as protection or as market condition."
+    }
+  ],
+  "gain_flow": "eu_supervisory_authorities",
+  "fixing_cost": "prohibitive",
+  "six_questions": {
+    "coordination_function": "Establishes one interoperable baseline of data-protection obligations so that personal data can move across borders with predictable protections, and gives people in the Union a single expectation of protection regardless of where the entity processing their data is established.",
+    "transfer_function": "Moves compliance cost (legal, technical, organizational), fines, and market-entry friction from globally operating controllers and processors toward the Union protection regime and its supervisory apparatus, while moving data-protection guarantees toward Union data subjects.",
+    "absent_voices": "Non-EU data subjects, whose data is processed by the same controllers but who get no protection and no standing, and third-country governments, whose firms are reached by the rule but who hold only diplomatic channels and no seat in enforcement. Both would argue that the effects test protects only people the Union represents while imposing obligations negotiated by no one at the table.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "If effects-based scope vanished overnight, non-EU controllers would fall outside the Regulation for Union-facing processing, representative requirements and transfer mechanisms would lose their jurisdictional anchor, adequacy decisions would matter mainly for transfers to established controllers, and the protection regime would shrink to the Union's territorial footprint. Compliance programs, officer appointments, adequacy diplomacy, and a substantial enforcement apparatus would reorganize around the narrower scope.",
+    "founding_problem": "Once personal data flowed across borders at scale, processing by entities with no Union establishment could evade Union data-protection law while affecting people living in the Union, leaving a protection gap that an establishment-only rule could not close.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "Union supervisory authorities, the Court's teleological reading of Article 3, and privacy advocates attest that the gap is real and still open, citing targeted advertising and offshore processing. Non-EU controllers, third-country governments, and trade lawyers attest that the gap is now addressed through adequacy and contractual mechanisms and that extraterritorial assertion duplicates other states' laws. No independent party attests that extraterritorial effects jurisdiction is the only available answer to the founding problem; the market-access reading attests that the same rule is now doing a different job."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "lineage",
+    "interpretation_layer_present": true,
+    "reference_frame": "protection_follows_the_data_subject",
+    "drift_state": {
+      "moment": "contemporary_adequacy_era",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": false
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "territorial_sovereignty_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "market_access_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "protection_follows_the_data_subject",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "deontological"
+      },
+      {
+        "atom": "targeting_and_monitoring_establish_scope",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

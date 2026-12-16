@@ -1,0 +1,378 @@
+{
+  "header": {
+    "constraint_id": "transition_causality__hybrid_trigger_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-19",
+    "status": "ACTIVE",
+    "story_uid": "597d1d26-558d-4ba5-b568-7302c23327d9"
+  },
+  "base_properties": {
+    "extractiveness": 0.64,
+    "suppression": 0.58,
+    "theater_ratio": 0.58,
+    "accessibility_collapse": 0.52,
+    "resistance": 0.68,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Dollar-Gold Reserve Standard and Its Managed Transition (Hybrid Trigger Reading)",
+    "topic_domain": "monetary_economics/international_finance",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "us_treasury",
+      "us_commercial_banks",
+      "us_defense_establishment",
+      "west_german_exporters"
+    ],
+    "victims": [
+      "banque_de_france",
+      "bundesbank",
+      "bank_of_england",
+      "us_wage_earners",
+      "peripheral_deficit_countries"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "us_treasury",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Issues the dollar liabilities that foreign central banks hold as reserves, administers the gold window at $35 an ounce, and decides when convertibility is honored, negotiated, or suspended. The reserve role lowers its borrowing costs and lets it finance deficits without the adjustment other countries undergo. Its option set is the widest in the system: it can reprice gold, restrict outflows, or close the window unilaterally."
+    },
+    {
+      "name": "federal_reserve",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Sets dollar credit conditions and operates the swap lines that lend dollars to other central banks defending their parities. It is bound by the gold parity and by the fiscal demands of the Vietnam buildup, and it manages the tension between domestic credit needs and the reserve-currency commitment."
+    },
+    {
+      "name": "imf",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Administers par values and approves parity changes, provides short-term credit to deficit members, and creates SDRs as a negotiated substitute for both gold and dollars. It holds the formal rule-making role but has little leverage over the reserve issuer, so its technical output is a compromise that satisfies neither the Treasury nor the European creditors."
+    },
+    {
+      "name": "us_defense_establishment",
+      "role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "immediate",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Conducts the Vietnam War and depends on deficit financing rather than tax increases. Dollar reserve demand lets the war be financed at lower cost and with less political resistance than an explicit tax bill would have generated; it does not administer the monetary rules and is not the party that negotiates convertibility."
+    },
+    {
+      "name": "us_commercial_banks",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Intermediates the growing offshore dollar deposits of the eurodollar market, lends dollars abroad, and profits from the reserve currency's franchise and from circumventing domestic capital controls. They can move between domestic and offshore markets, so their exposure to the parity is limited relative to the central banks that hold the reserves they create."
+    },
+    {
+      "name": "west_german_exporters",
+      "role": "beneficiary",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "global",
+      "situation": "Sell into world markets with a DM parity held below their competitive level, so they collect the export benefit of the fixed rate. They resist revaluation, which would compress their margins, and their interests diverge from the Bundesbank's, since the central bank accumulates the dollar reserves their sales generate."
+    },
+    {
+      "name": "banque_de_france",
+      "role": "payer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Holds large dollar reserves and redeems them for gold, arguing that the United States is exporting inflation and paying for its deficits with claims on French savings. Redemption is the strongest exit available, but full exit would break the system that supports French trade, so its position is a constrained contest rather than a clean departure."
+    },
+    {
+      "name": "bundesbank",
+      "role": "payer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Accumulates dollar reserves from the German trade surplus and resists revaluation because the government and exporters oppose it. It bears the devaluation risk on its dollar holdings while the same parity benefits German exporters, and it faces speculative inflows it cannot sterilize indefinitely."
+    },
+    {
+      "name": "bank_of_england",
+      "role": "payer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Manages sterling's role as a second reserve currency for the sterling area, defends the parity with borrowed dollars and IMF credit, and is forced to devalue in 1967. It bears the adjustment costs that the reserve issuer does not, and its reserve-holding clients in the sterling area share the losses."
+    },
+    {
+      "name": "us_wage_earners",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Bear the inflation produced by deficit financing and the Vietnam buildup. They have no seat at the monetary table, their real wages erode while the reserve privilege lowers the government's financing costs, and their constrained position means the costs stay with them after the system's rules change."
+    },
+    {
+      "name": "peripheral_deficit_countries",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "global",
+      "situation": "Run deficits that must be adjusted because their currencies are not held as reserves. They negotiate IMF stabilization programs, cut spending, and devalue while their dollar debts grow, and they have no reserve privilege to finance a longer adjustment. Their position is the most exposed in the story: the rules are written by creditors and by the reserve issuer."
+    },
+    {
+      "name": "developing_country_caucus",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Argues in UNCTAD and the UN for a link between SDR creation and development finance, and for adjustment that applies to surplus countries and the reserve issuer as well as to deficit countries. It is organized but not seated in the G10 where the transition is actually negotiated, so its objection is registered outside the room."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Coordinates a common nominal anchor across countries: parities against the dollar, dollar reserves for settlement, IMF credit for imbalances, and lender-of-last-resort capacity at the reserve center, solving the postwar problem of inconvertible currencies, fragmented payments, and inadequate trade liquidity.",
+    "transfer_function": "Moves real resources and seigniorage from foreign dollar holders and inflation-exposed wage earners to the reserve issuer and dollar-area financial institutions: the United States finances deficits, including the Vietnam War, by issuing liabilities that foreign central banks hold as reserves, while deficit countries without the reserve privilege absorb adjustment through IMF conditionality.",
+    "absent_voices": "Developing-country representatives (seated only as excluded in this story) argue that SDR creation should be linked to development finance and that adjustment falls hardest on countries without reserve-currency privilege; they are heard at UNCTAD but not at the G10 table. Peripheral borrowers and US wage earners bear the same costs without a negotiating seat.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Parities, reserve composition, the eurodollar market, and central-bank operating rules all reorganized around floating after 1971-73, and the dollar kept its reserve role without gold backing. The rearrangement is real even under this reading's claim that a different trigger timing would have produced a different date and a different path.",
+    "founding_problem": "Interwar monetary disorder and the postwar dollar shortage: the need for a stable exchange-rate anchor, an adequate reserve asset, and lender-of-last-resort capacity to rebuild trade after the Depression and the war.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "IMF surveillance documents and Triffin's testimony attest that the dollar-shortage framing had inverted into a glut by the mid-1960s; Banque de France and Bundesbank statements attest that the founding problem had become excess dollar creation; the US Treasury attests that the anchor problem remains live. No single source outside the benefiting parties settles which problem is the founding one, which is why the status is contested rather than live or dead."
+  },
+  "interval": {
+    "start": 0,
+    "end": 30
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.44
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 6,
+      "value": 0.48
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 18,
+      "value": 0.6
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 24,
+      "value": 0.63
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.64
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.22
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 6,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.44
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 18,
+      "value": 0.5
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 24,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.42
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 6,
+      "value": 0.5
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.64
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 18,
+      "value": 0.66
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 24,
+      "value": 0.62
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.58
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The constraint is the dollar-gold reserve standard that governed postwar international money: foreign monetary authorities could redeem dollar holdings at $35 an ounce, other currencies fixed parities against the dollar, and the IMF administered the parity rules. Through the 1960s dollar liabilities held abroad outran the gold stock many times over. That is the Triffin structure: the liquidity the world needed was also a set of claims that could not all be honored, so confidence in the peg eroded in proportion to the system's success. This reading treats the structure as slow-burning rather than self-actualizing. The transition to floating required contingent trigger events on a particular schedule: the Vietnam War fiscal shock and the inflation it produced, French gold redemption under de Gaulle, sterling's 1967 devaluation, and private gold speculation that broke the London Gold Pool in 1968. What followed was path-dependent: Nixon's August 1971 suspension of convertibility, the Smithsonian attempt to re-peg, and the 1973 float. The arrangement was also genuinely coordinating: it anchored exchange rates, provided trade liquidity, and gave the reserve center lender-of-last-resort capacity, while transferring seigniorage and inflation costs to foreign dollar holders and wage earners and imposing adjustment discipline on deficit countries that lacked the reserve privilege.",
+    "key_agents": [
+      "us_treasury: reserve issuer and gold-window administrator (institutional/arbitrage) - collects seigniorage and sets convertibility policy",
+      "federal_reserve: monetary authority and swap-line operator (institutional/constrained) - finances deficits and defends parities",
+      "imf: parity administrator and SDR creator (institutional/constrained)",
+      "us_defense_establishment: war financier (institutional/constrained) - receives deficit financing without tax adjustment",
+      "us_commercial_banks: eurodollar intermediaries (organized/mobile)",
+      "west_german_exporters: competitive beneficiaries of the DM parity (organized/mobile)",
+      "banque_de_france: principal gold redeemer and dollar holder (institutional/constrained)",
+      "bundesbank: dollar-reserve holder resisting revaluation (institutional/constrained)",
+      "bank_of_england: sterling reserve manager (institutional/constrained)",
+      "us_wage_earners: domestic inflation bearers (moderate/constrained)",
+      "peripheral_deficit_countries: adjustment-disciplined borrowers (powerless/trapped)",
+      "developing_country_caucus: SDR-link advocates outside the G10 (organized/constrained)"
+    ],
+    "logic_rationale": "Extractiveness (0.64) is authored high because the reserve issuer's seigniorage and inflation tax are decoupled from the cost of providing the settlement service; it rises steadily across the interval as dollar liabilities outgrow gold. Suppression (0.58) is moderate: maintenance relied on capital controls, gold-window management, swap lines, central-bank cooperation, and IMF conditionality, and the series peaks around the 1968 gold crisis before falling as parities were abandoned. Theater ratio (0.58) is high by the end because gold-pool and swap-line activity increasingly defended a parity whose unsustainability was common knowledge. Accessibility collapse (0.52) and resistance (0.68) record that alternatives (gold, SDRs, floating, the eurodollar market) were available but costly, and that the arrangement met real resistance from reserve holders, speculators, and domestic wage earners. The hybrid reading is visible in the shape of the data: structural accumulation (monotone extractiveness) plus trigger-shaped discontinuities (the suppression peak and the post-1971 fall). The interval maps T=0 to about 1960 and T=30 to about 1975. All three tracked metrics share one grid, so every value is authored at every examined point. The claimed type is the author's structural judgment, not a reading off these metrics: the standard coordinated real payments while extracting asymmetric rents and requiring active enforcement.",
+    "perspectival_gap": "From the US Treasury seat the arrangement is a coordination success that it maintains for the world and that only foreign gold redemption makes look extractive; from the Banque de France seat the same arrangement exports inflation and denies Europe the reserve asset it is owed; from the peripheral borrower seat it is an adjustment regime with a lender of last resort for the center and conditionality for everyone else. The Bundesbank seat is split from German exporters by the same parity: the central bank accumulates depreciating dollars while exporters collect the competitive benefit. The engine computes these seat differences from the declared structural data; the authored claim does not adjudicate them.",
+    "directionality_logic": "Beneficiaries are declared where value demonstrably flows in: the US Treasury (reserve seigniorage and low-cost deficit financing), US commercial banks (the eurodollar franchise), the defense establishment (war finance without tax adjustment), and West German exporters (undervalued DM). Victims are declared where value demonstrably flows out: European central banks and sterling-area holders whose reserve claims were inflated away, US wage earners whose real income fell to the inflation tax, and peripheral deficit countries that absorbed adjustment. Developing-country representatives sit in the excluded seat: they would object but are not in the G10 room. Power and exit differentiate the seats: the Treasury has the widest option set (it can suspend convertibility unilaterally), while peripheral borrowers are trapped and wage earners are constrained. No directionality overrides are declared because the derivation from beneficiary/victim declarations plus exit options already distinguishes the seats.",
+    "mandatrophy_analysis": "The founding problem was interwar monetary disorder plus the postwar dollar shortage. By the mid-1960s the shortage had inverted into a glut, so the arrangement's mandate outlived its function while the arrangement persisted: the reserve issuer collected seigniorage and no European alternative (gold, SDRs) could be coordinated. That persistence is a genuine cost-asymmetry rather than pure theater: the Treasury could end convertibility at low cost to itself, while the negotiated reform that would have preserved the system - symmetric adjustment, an SDR link, a gold-price change - was prohibitive for the coalition that would have had to bear it. Reading this as pure extraction would miss the real coordination (trade and payments expanded under the standard); reading it as pure coordination would miss the asymmetric rents and the enforcement that held them. The hybrid reading keeps both terms in view and treats the transition as structure-plus-trigger rather than as either choice or inevitability.",
+    "kernel_context": "Kernel: transition_causality, the causal structure of the Bretton Woods transition. This constraint instantiates the hybrid_trigger_reading: structural contradictions accumulated but required contingent trigger events to actualize collapse. Sibling readings: contingent_choice_reading (the transition was a policy decision that could have been avoided) and overdetermined_collapse_reading (the transition was structurally inevitable through reinforcing contradictions). This reading locates the disagreement in the weight assigned to the Triffin constraint versus the timing of the Vietnam fiscal shock and the French gold redemptions."
+  },
+  "omegas": [
+    {
+      "id": "trigger_necessity",
+      "question": "Were the Vietnam fiscal shock and the French gold redemptions necessary triggers, or would any plausible shock have actualized the collapse at roughly the same time?",
+      "resolution_mechanism": "Archival counterfactual analysis of gold-pool flows, dollar-overhang data, and fiscal chronologies, compared across the 1968 gold crisis and the 1971 convertibility decision.",
+      "impact": "If any trigger would have done, this reading moves toward overdetermined collapse; if the specific triggers were necessary, it moves toward contingent choice.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the named triggers were necessary or merely the first available."
+    },
+    {
+      "id": "counterfactual_timing_viability",
+      "question": "Could a different trigger timing - no Vietnam escalation, an earlier gold-price adjustment, French cooperation - have extended the par-value system beyond 1973?",
+      "resolution_mechanism": "Comparative analysis of the Smithsonian period and later fixed-rate experiments, plus archival evidence on the 1968 and 1971 decision margins.",
+      "impact": "High counterfactual viability supports this reading's medium-viability claim; low viability supports overdetermined collapse.",
+      "confidence": "low",
+      "type_class": "empirical",
+      "description": "How much a different trigger schedule could have delayed the transition."
+    },
+    {
+      "id": "gold_run_endogeneity",
+      "question": "Were French gold redemptions an exogenous trigger or an endogenous response to the Triffin dynamics they helped actualize?",
+      "resolution_mechanism": "Analysis of Banque de France reserve decisions against the dollar-overhang trajectory: whether redemption followed or preceded confidence shocks.",
+      "impact": "If endogenous, the trigger/structure distinction weakens and the reading moves toward overdetermination; if political and exogenous, the hybrid reading is strengthened.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether the trigger was independent of the structure it triggered."
+    },
+    {
+      "id": "seigniorage_incidence",
+      "question": "Did the reserve privilege accrue to the US Treasury, to US banks and corporations, or to the US economy as a whole?",
+      "resolution_mechanism": "Decomposition of the reserve-currency benefit into financing-cost savings, bank franchise rents, and terms-of-trade effects.",
+      "impact": "Determines whether the beneficiary set is right and whether gain_flow should name the Treasury or a broader seat.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Where the reserve-currency rents actually landed."
+    },
+    {
+      "id": "kernel_reading_contest",
+      "question": "This constraint is one reading (hybrid_trigger) of the transition_causality kernel; where does the causal weight sit between structural contradiction and contingent trigger?",
+      "resolution_mechanism": "Held open by design: each reading is generated as its own constraint with its own stable metrics, so the evidence is comparison across the readings rather than argument within one reading.",
+      "impact": "If structural weight dominates, the overdetermined reading gains; if trigger timing dominates, the contingent choice reading gains.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "The kernel contest this reading participates in."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "information_standard"
+  },
+  "network": {
+    "affects_constraints": [
+      "transition_causality__contingent_choice_reading",
+      "transition_causality__overdetermined_collapse_reading"
+    ],
+    "dual_formulation_note": "Family member of the transition_causality kernel: the readings share the Bretton Woods transition as referent and are linked so that comparison and contamination propagate across the family."
+  },
+  "gain_flow": "us_treasury",
+  "fixing_cost": "prohibitive",
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reference_frame": "gold_convertibility_par_value_regime",
+    "drift_state": {
+      "moment": "post_smithsonian_float",
+      "direction": "codification_collapse",
+      "magnitude": "severe",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "contingent_choice_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "overdetermined_collapse_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "structural_contradiction_requires_trigger_actualization",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "trigger_timing_shifts_collapse_path_without_indefinite_stability",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

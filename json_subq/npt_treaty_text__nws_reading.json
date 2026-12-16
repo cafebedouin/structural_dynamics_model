@@ -1,0 +1,296 @@
+{
+  "header": {
+    "constraint_id": "npt_treaty_text__nws_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "story_uid": "0dfb454a-41a5-4dc3-9cfc-8fed2a846dec"
+  },
+  "base_properties": {
+    "extractiveness": 0.8,
+    "suppression": 0.68,
+    "theater_ratio": 0.45,
+    "claimed_type": "tangled_rope",
+    "human_readable": "NPT Non-Proliferation Core with Aspirational Article VI Disarmament (NWS Reading)",
+    "topic_domain": "international_law/arms_control/treaty_interpretation",
+    "requires_active_enforcement": true,
+    "accessibility_collapse": 0.52,
+    "resistance": 0.58,
+    "beneficiaries": [
+      "nuclear_weapon_states"
+    ],
+    "victims": [
+      "non_nuclear_weapon_states"
+    ]
+  },
+  "interval": {
+    "start": 0,
+    "end": 56
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.58
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 10,
+      "value": 0.64
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.69
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 30,
+      "value": 0.73
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 40,
+      "value": 0.77
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 56,
+      "value": 0.8
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 10,
+      "value": 0.24
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.3
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 30,
+      "value": 0.36
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 40,
+      "value": 0.41
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 56,
+      "value": 0.45
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.48
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 10,
+      "value": 0.54
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.59
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 30,
+      "value": 0.63
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 40,
+      "value": 0.66
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 56,
+      "value": 0.68
+    }
+  ],
+  "omegas": [
+    {
+      "id": "kernel_npt_treaty_text_nws_reading",
+      "question": "This constraint is one reading of kernel npt_treaty_text (nws_reading). What structural differences would sibling readings nnws_reading and withdrawal_threshold_reading produce?",
+      "resolution_mechanism": "Author and compare the sibling constraint stories; trace each reading's Article II/III/IV/VI/X commitments, beneficiary sets, and enforcement mechanisms.",
+      "impact": "If nnws_reading prevails, Article VI becomes a binding obligation and directionality shifts toward NWS as targets; if withdrawal_threshold_reading prevails, Article X exit options for NNWS change and the suppression metric must be re-read.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer-frame under-determination across NPT treaty readings."
+    },
+    {
+      "id": "article_vi_early_date_ambiguity",
+      "question": "Does Article VI's 'at an early date' create a measurable temporal obligation or only a good-faith aspiration?",
+      "resolution_mechanism": "Review the negotiating record, ICJ advisory opinion, subsequent Review Conference commitments, and state practice; compare NWS and NNWS legal interpretations.",
+      "impact": "If binding, the NWS reading's asymmetry is substantially extractive and possibly snare-like; if aspirational, the arrangement remains a tangled coordination/extraction hybrid.",
+      "confidence": "low",
+      "type_class": "conceptual",
+      "description": "Enforceability of Article VI's timing language."
+    },
+    {
+      "id": "iaea_safeguards_budget_incidence",
+      "question": "How much IAEA safeguards capacity is allocated to NNWS horizontal-proliferation verification versus NWS facilities or disarmament monitoring?",
+      "resolution_mechanism": "Analyze IAEA budget documents, safeguards expenditure categories, Board of Governors reports, and inspection statistics by state category.",
+      "impact": "Concentration on NNWS supports the high-extraction reading; comparable NWS monitoring or disarmament verification would lower the asymmetry.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Distribution of safeguards resources across NPT state categories."
+    },
+    {
+      "id": "article_vi_enforcement_absence",
+      "question": "Is there any institutional mechanism capable of enforcing Article VI disarmament obligations against NWS?",
+      "resolution_mechanism": "Map ICJ jurisdiction, UN Security Council practice, review-conference decisions, and any bilateral or multilateral verification arrangements.",
+      "impact": "If none exists, the NWS reading's suppression and extraction are high; if a mechanism exists but is unused, the classification shifts toward piton or contested enforcement.",
+      "confidence": "high",
+      "type_class": "empirical",
+      "description": "Enforceability of disarmament obligations."
+    }
+  ],
+  "commentary": {
+    "narrative_context": "The NPT's non-proliferation core is operationalized through IAEA safeguards, export controls, and Security Council-backed compliance pressure on non-nuclear-weapon states. In this reading, Article VI's disarmament language is a long-term aspiration whose timing and implementation remain with the nuclear-weapon states, while NNWS bear binding verification obligations. The arrangement has a genuine coordination function -- reducing the number of nuclear-armed states and providing a trusted verification framework -- but it also concentrates interpretive authority and security benefit in the NWS. The claimed type is tangled_rope because coordination and asymmetric extraction coexist; the metrics are authored independently and describe substantial extractiveness and moderate-to-high suppression.",
+    "key_agents": [
+      "nuclear_weapon_states: agenda-setter and beneficiary (institutional/arbitrage) -- interpretive control of Article VI",
+      "non_nuclear_weapon_states: primary payer (organized/constrained) -- safeguards obligations without reciprocal enforcement",
+      "iaea_secretariat: safeguards administrator (institutional/constrained) -- verification capacity concentrated on horizontal proliferation",
+      "nuclear_supplier_group: export-control enforcer (organized/constrained)",
+      "disarmament_coalition: excluded claimant (organized/constrained)",
+      "international_court_of_justice: analytical observer (institutional/analytical)"
+    ],
+    "logic_rationale": "Extractiveness is high (0.80) because the treaty's obligations are asymmetric: NNWS accept safeguards and forgo weapons while NWS retain arsenals and face no comparable enforcement. Suppression (0.68) is moderate-high because exit via Article X is legally available but costly; IAEA verification and export controls make noncompliance visible and punishable. Theater ratio (0.45) reflects the review-conference cycle, where Article VI is repeatedly reaffirmed in language without operational enforcement. Accessibility collapse (0.52) and resistance (0.58) reflect that alternatives -- withdrawal, nuclear pursuit, alternative security arrangements -- remain imaginable but constrained, and that NNWS and civil society actively contest the reading. The claim (tangled_rope) and the metrics are independent: the engine may compute a more extractive seat-level type, which is the measurement of interest.",
+    "perspectival_gap": "From the NWS seat, the treaty is a successful non-proliferation regime with Article VI as progressive implementation; from the NNWS payer seat, it is a conditional bargain whose disarmament side is unenforced; from the IAEA seat, it is a technical verification mandate with a budget that follows the non-proliferation mandate. The engine computes these seat-level differences from power, exit, and role data.",
+    "directionality_logic": "NWS are declared beneficiaries and occupy the agenda-setter seat with arbitrage-grade exit; their d sits near the beneficiary end. NNWS are declared victims and occupy the payer seat with constrained exit; their d sits near the target end. The IAEA secretariat is an agenda-setter but not a declared beneficiary; its d is intermediate. The disarmament coalition is excluded rather than seated as a target; its exclusion is part of the enforcement asymmetry. No directionality overrides are needed because the beneficiary/victim declarations and exit options already differentiate the seats.",
+    "mandatrophy_analysis": "The non-proliferation mandate is live: horizontal proliferation risk and verification needs persist. The disarmament mandate has atrophied into review-conference language without enforcement. This reading treats that atrophy as stable rather than as a defect. The classification prevents mislabeling the regime as pure coordination: the safeguards and export-control machinery are real, but they operate alongside an asymmetric interpretive order. If the non-proliferation function also decayed while review rituals continued, the constraint would drift toward piton; if Article VI were made enforceable, the extraction would fall and the arrangement would move toward rope.",
+    "kernel_context": "Kernel npt_treaty_text; this story instantiates the nws_reading: non-proliferation as the binding operational constraint on NNWS and disarmament as an aspirational long-term goal without enforcement. Sibling nnws_reading would instead treat Article VI as a binding obligation and non-proliferation as conditional restraint; withdrawal_threshold_reading would contest the Article X exit threshold. The disagreement is located in the enforceability of Article VI and the allocation of safeguards resources."
+  },
+  "boltzmann": {
+    "coordination_type": "enforcement_mechanism"
+  },
+  "network": {
+    "affects_constraints": [
+      "npt_treaty_text__nnws_reading",
+      "npt_treaty_text__withdrawal_threshold_reading"
+    ],
+    "dual_formulation_note": "The NPT treaty text is a kernel with multiple readings. This story is the NWS reading; it shares the kernel with nnws_reading and withdrawal_threshold_reading but has a different epsilon, beneficiary structure, and enforcement account. The NWS reading influences the withdrawal-threshold reading by framing non-proliferation as the regime's binding core."
+  },
+  "stakeholders": [
+    {
+      "name": "nuclear_weapon_states",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "global",
+      "situation": "Are recognized nuclear-weapon states under the treaty, interpret Article VI's timing language, and condition disarmament steps on strategic stability. They retain nuclear arsenals while NNWS accept safeguards, and they shape IAEA budgets and review-conference outcomes."
+    },
+    {
+      "name": "non_nuclear_weapon_states",
+      "role": "payer",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Forgo nuclear weapons, accept IAEA safeguards and inspections, and remain dependent on security guarantees or alliances. They can invoke Article X withdrawal but face diplomatic, economic, and security costs; their Article VI expectations have no enforcement channel."
+    },
+    {
+      "name": "iaea_secretariat",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Administers safeguards, verifies declared nuclear material, and reports to the Board of Governors. Its safeguards budget and inspection capacity are overwhelmingly directed at NNWS horizontal-proliferation verification, while NWS facilities and disarmament monitoring fall outside comparable routine inspection."
+    },
+    {
+      "name": "nuclear_supplier_group",
+      "role": "agenda_setter",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Coordinates export controls and technology denial to prevent proliferation. Its restrictions reinforce the NPT's non-proliferation core but also entrench the divide between nuclear possessors and non-possessors."
+    },
+    {
+      "name": "disarmament_coalition",
+      "role": "excluded",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "global",
+      "situation": "Includes NNWS delegations, the Non-Aligned Movement, and civil-society campaigns that read Article VI as a binding obligation. They speak in review conferences and treaty meetings but cannot compel NWS compliance or access comparable enforcement institutions."
+    },
+    {
+      "name": "international_court_of_justice",
+      "role": "observer",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Provides advisory opinions on treaty obligations, including nuclear weapons questions, but its opinions lack direct enforcement. It is an analytical seat that can name legal obligations without changing the operational asymmetry."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Provides a shared non-proliferation norm, a verified safeguards system, and a diplomatic framework that reduces the number of nuclear-armed states and makes proliferation visible.",
+    "transfer_function": "Moves security restraint and verification burdens from NNWS to the NPT regime while leaving nuclear arsenals with NWS; transfers interpretive authority and security benefit toward NWS, and transfers inspection and compliance costs onto NNWS.",
+    "absent_voices": "The NNWS disarmament coalition and civil-society observers argue Article VI is binding and that the bargain is conditioned on disarmament; they are present in review conferences but excluded from enforcement decisions. Would-be nuclear states outside the treaty are also absent from the safeguards bargain.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Without the NPT and its safeguards/export-control network, NNWS would face different security calculations, the IAEA's verification mandate would change, and NWS would lose a central legitimacy framework. The likely result is not a single stable order but a rearrangement toward more proliferation risk and ad hoc security arrangements.",
+    "founding_problem": "Prevent the spread of nuclear weapons after 1945 while managing the existing nuclear arsenals and creating a verification framework for peaceful nuclear cooperation.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "NWS governments and IAEA safeguards reporting attest that the non-proliferation problem remains live. NNWS delegations, the Non-Aligned Movement, and disarmament NGOs attest that the founding bargain included disarmament and that the NWS reading is a later interpretive narrowing. No party outside the NWS beneficiary set corroborates the claim that Article VI is merely aspirational; the ICJ has treated Article VI as an obligation, though without enforcement."
+  },
+  "gain_flow": "nuclear_weapon_states",
+  "fixing_cost": "prohibitive",
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "nnws_reading",
+        "relation": "forecloses"
+      },
+      {
+        "sibling_id": "withdrawal_threshold_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "nonproliferation_obligations_bind_nnws_operationally",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      },
+      {
+        "atom": "article_vi_disarmament_is_progressive_aspiration",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "conventional"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

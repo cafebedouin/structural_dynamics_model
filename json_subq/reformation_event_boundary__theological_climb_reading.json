@@ -1,0 +1,376 @@
+{
+  "header": {
+    "constraint_id": "reformation_event_boundary__theological_climb_reading",
+    "version": "1.0",
+    "generated_date": "2026-06-12",
+    "status": "ACTIVE",
+    "story_uid": "bca0b9b0-2219-4100-a1e0-bca31f5a4b8b"
+  },
+  "base_properties": {
+    "extractiveness": 0.64,
+    "suppression": 0.7,
+    "theater_ratio": 0.52,
+    "accessibility_collapse": 0.55,
+    "resistance": 0.6,
+    "claimed_type": "tangled_rope",
+    "human_readable": "Papal Doctrinal Authority and the Reformation Separation, 1517-1555 (Theological-Climb Reading)",
+    "topic_domain": "religious/institutional/historical",
+    "requires_active_enforcement": true,
+    "beneficiaries": [
+      "papal_curia",
+      "indulgence_financiers",
+      "benefice_holding_clergy",
+      "german_princes",
+      "evangelical_believers"
+    ],
+    "victims": [
+      "lay_communities",
+      "reforming_clergy",
+      "radical_dissenters",
+      "displaced_catholic_clergy"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "papal_curia",
+      "role": "agenda_setter",
+      "secondary_role": "beneficiary",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "Defines what must be believed for salvation, administers the penitential system, and collects annates, tithes, and the curia's share of indulgence receipts. It enforces orthodoxy through canon-law courts, inquisitors, and the secular arm, and after 1517 it must answer the German challenge. Its institutional identity is bound to the doctrine under correction: it cannot concede the point without dissolving its own authority."
+    },
+    {
+      "name": "indulgence_financiers",
+      "role": "beneficiary",
+      "power": "powerful",
+      "time_horizon": "biographical",
+      "exit_options": "mobile",
+      "spatial_scope": "continental",
+      "situation": "Banking houses and papal commissioners who advance payments to the curia and recover them from the sale of indulgences across Germany. Their returns depend on the treasury-of-merit doctrine staying authoritative; they can move capital to other ventures, and they do when the traffic is suppressed."
+    },
+    {
+      "name": "benefice_holding_clergy",
+      "role": "beneficiary",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Bishops, canons, parish priests, and religious houses who hold income-producing offices. Many are absent from their parishes; their livelihood rests on church property and on the doctrinal authority that makes their offices efficacious. They can denounce abuses but cannot easily leave the system that feeds them."
+    },
+    {
+      "name": "german_princes",
+      "role": "beneficiary",
+      "secondary_role": "agenda_setter",
+      "power": "powerful",
+      "time_horizon": "generational",
+      "exit_options": "arbitrage",
+      "spatial_scope": "national",
+      "situation": "Territorial rulers who protect or suppress the reform in their lands, weigh confessional allegiance against interest, and gain jurisdiction over church courts, revenues, and schools. They can choose either side, and the Peace of Augsburg entrenches their power to set the religion of their subjects."
+    },
+    {
+      "name": "habsburg_imperial_authorities",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "continental",
+      "situation": "The Emperor and the imperial diet, who enforce the ban against Luther, summon him to Worms and Augsburg, and prosecute the Schmalkaldic War. Their reach depends on the princes' cooperation and is bounded by war with France and the Ottomans and by the need for a settlement that keeps the Empire from civil war."
+    },
+    {
+      "name": "evangelical_believers",
+      "role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Townspeople and nobles who accept the corrected teaching: they gain vernacular scripture, simplified worship, and the end of compulsory confession and of payments for indulgences, while taking on new catechisms, visitations, and the duty to conform to their prince's confession. They bear the wars of religion that follow 1546."
+    },
+    {
+      "name": "lay_communities",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Townspeople and peasants who pay tithes, buy indulgences, are bound to annual confession and communion, and can be excluded from the sacramental life on which social standing depends. They receive real pastoral care and charity alongside the demands, hold no effective voice in doctrine, and after the settlement have their confession decided by their prince."
+    },
+    {
+      "name": "reforming_clergy",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "identity_locked",
+      "spatial_scope": "regional",
+      "situation": "Luther, Melanchthon, and the evangelical preachers, who are excommunicated, placed under imperial ban, and threatened with execution. They could recant, but recanting would dissolve the person who found the doctrine; they build catechisms, schools, and church ordinances, and depend on princely protection."
+    },
+    {
+      "name": "radical_dissenters",
+      "role": "payer",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "trapped",
+      "spatial_scope": "local",
+      "situation": "Anabaptists, spiritualists, and the peasants of 1525 who take the reformers' teaching further than the reformers allow and are persecuted by Roman and evangelical authorities alike. Drowning, burning, and expulsion reach them from every side, and no territory offers them a safe exit."
+    },
+    {
+      "name": "displaced_catholic_clergy",
+      "role": "payer",
+      "power": "moderate",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Monks, nuns, and parish priests in territories that turn evangelical, who lose their houses, benefices, and legal standing and must conform, emigrate, or live in hiding. Religious houses are dissolved and their property taken by princes; some clergy convert, some join the Catholic reform, some are left destitute."
+    },
+    {
+      "name": "church_historians",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "global",
+      "situation": "Academic and confessional historians who periodize the event, weigh the causal claims, and read visitation records, indulgence accounts, and Luther's manuscripts. They hold no stake in the revenues or the doctrine, though their careers and confessions shape which accounts they defend."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "The Latin church's sacramental and penitential system coordinated a common religious world across Latin Christendom: a shared canon of scripture and creed, a liturgy administered by a trained priesthood, canon-law courts that adjudicated marriage, property, and charity, monastic institutions that preserved learning and ran poor relief, and a doctrinal authority at the center that settled disputes about what must be believed for salvation.",
+    "transfer_function": "It moved money and authority upward: tithes, annates, and indulgence receipts from parishes and towns to the curia, the benefice-holding clergy, and the indulgence commissioners and their banking houses; and it concentrated in the papal magisterium the power to define what the laity must believe and do for salvation.",
+    "absent_voices": "The laity in general, and women in particular, had no seat in councils, disputations, or diets; the radical reformers were excluded from the settlements and suppressed by both Roman and evangelical authorities; the Catholic laity of territories ceded at Augsburg had no voice in their own confession. They would object that both settlements imposed doctrine by territorial authority rather than persuasion.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "The interval shows what happens when the papal monopoly over the terms of salvation is broken in part of Europe: parishes are reorganized, religious houses dissolved, liturgy and catechesis rewritten, church property transferred, and political sovereignty refounded on confessional territory. Partition rather than disappearance still rearranges the world of Latin Christendom; it does not leave it unchanged.",
+    "founding_problem": "How to secure and transmit the means of salvation across a fragmented post-Roman world: which books are scriptural, which creed is apostolic, which sacraments are valid, and who is authorized to say so.",
+    "founding_problem_status": "contested",
+    "founding_problem_corroboration": "The curia attests that the problem was definitively solved by the magisterium; the reformers attest that it remains live and was mis-solved. The nearest corroboration from outside the benefiting parties is the documentary record of visitation reports, synodal statutes, and indulgence accounts, read by academic historians who benefit from neither church: that record shows both functioning pastoral institutions and the fiscal machinery the reformers denounced."
+  },
+  "gain_flow": "papal_curia",
+  "fixing_cost": "prohibitive",
+  "interval": {
+    "start": 1517,
+    "end": 1555
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1517,
+      "value": 0.55
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1521,
+      "value": 0.57
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1525,
+      "value": 0.59
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1530,
+      "value": 0.6
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1534,
+      "value": 0.61
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1547,
+      "value": 0.63
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 1555,
+      "value": 0.64
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1517,
+      "value": 0.45
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1521,
+      "value": 0.48
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1525,
+      "value": 0.46
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1530,
+      "value": 0.5
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1534,
+      "value": 0.53
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1547,
+      "value": 0.55
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 1555,
+      "value": 0.52
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1517,
+      "value": 0.35
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1521,
+      "value": 0.55
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1525,
+      "value": 0.58
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1530,
+      "value": 0.62
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1534,
+      "value": 0.66
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1547,
+      "value": 0.78
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 1555,
+      "value": 0.7
+    }
+  ],
+  "commentary": {
+    "narrative_context": "This story models papal doctrinal authority over the terms of salvation in Latin Christendom as the theological-climb reading assesses it. The arrangement coordinated a genuine religious order - scripture, creed, liturgy, law, charity - and at the same time sustained a doctrinal position the reading holds to be an error, backed by coercive enforcement and fiscal capture. The reading places the event boundary at the doctrinal rupture of 1517 and its imperial settlement in 1555, and treats institutional separation as required by the correction. The claim and the metrics are authored independently: the claim is tangled rope, while the measured profile describes substantial extraction and suppression with a moderate performative share.",
+    "key_agents": [
+      "papal_curia: agenda setter and beneficiary (institutional/constrained) - defines doctrine, collects revenues, enforces orthodoxy",
+      "indulgence_financiers: beneficiary (powerful/mobile) - capture the indulgence traffic",
+      "benefice_holding_clergy: beneficiary (moderate/constrained) - live off church offices",
+      "german_princes: beneficiary and secondary agenda setter (powerful/arbitrage) - gain jurisdiction by choosing sides",
+      "habsburg_imperial_authorities: agenda setter (institutional/constrained) - enforce the ban and convene the diets",
+      "evangelical_believers: beneficiary (powerless/constrained) - gain the corrected teaching, bear the wars of religion",
+      "lay_communities: payer (powerless/constrained) - pay tithes and indulgences, receive pastoral goods",
+      "reforming_clergy: payer (moderate/identity_locked) - excommunicated and banned, cannot recant without self-dissolution",
+      "radical_dissenters: payer (powerless/trapped) - persecuted by both confessions",
+      "displaced_catholic_clergy: payer (moderate/constrained) - lose houses and benefices in evangelical territories",
+      "church_historians: analytical observer (analytical/analytical) - periodize and adjudicate the causal claims"
+    ],
+    "logic_rationale": "Extractiveness 0.64: tithe, annate, and indulgence flows are substantially decoupled from pastoral service, and the benefice market transfers income to officeholders rather than to cure of souls. Suppression 0.70: persistence depends on excommunication, the imperial ban, inquisition, and the secular arm, and after 1525 both confessions deploy coercion. Theater 0.52: real liturgy, charity, and legal function coexist with ceremonial and fiscal performance - relic display, indulgence marketing - and confessional polemic after 1530 adds new performance. Accessibility collapse 0.55: the reform itself proves alternatives existed and were taken, but for most laypeople the sacramental economy made exit costly before the 1520s. Resistance 0.60: the evangelical challenge, the peasants' revolt, and the Catholic recovery all register as active resistance to the arrangement as it stood. The temporal series run on one shared grid (1517, 1521, 1525, 1530, 1534, 1547, 1555) so every metric is authored at every point; enforcement capacity peaks in the Schmalkaldic War and falls back with the Peace of Augsburg, while extraction creeps upward as the remaining Catholic sphere is administered more intensively.",
+    "perspectival_gap": "From the curia's seat the same structure is the guardian of the deposit of faith and the guarantor of order; from the reforming clergy's seat it is a coercive demand to assent to a false doctrine; from lay communities it delivers consolation and demand in one package; from the princes' seat it is a jurisdiction to be acquired. Power and exit differ across these seats, so the engine computes different classifications for each even though all sit inside one arrangement; the aggregate metrics do not adjudicate among them.",
+    "directionality_logic": "The curia, the financiers, the benefice holders, and the princes collect the revenues and jurisdictions the arrangement produces and sit toward the beneficiary end (low d); the curia's own exit is constrained because it cannot abandon the doctrine without dissolving. At the powerless seat the two sides diverge: lay communities pay tithes and indulgences and sit toward the target end, while evangelical believers who embraced the correction gained vernacular scripture and relief from the payments, and the radical dissenters were trapped between both confessions and pay the heaviest costs. reforming_clergy is identity_locked because recantation would dissolve the self that found the doctrine; displaced Catholic clergy pay for a correction they did not choose. Church historians are analytical and take no directionality from the arrangement.",
+    "mandatrophy_analysis": "The claim is tangled rope, not snare: the arrangement genuinely coordinated scripture, liturgy, charity, and law, and its beneficiaries include ordinary believers who received pastoral goods, not only the curia. The claim is also not rope: the fiscal machinery and doctrinal coercion are asymmetric and actively enforced, and the indulgence traffic is a clear transfer from the poor to officeholders and bankers. The founding-problem interview keeps the genealogy honest: its status is contested, and no party outside the dispute attests either genealogy, so the documentary record is the nearest external witness. If the Roman answer were demonstrably correct, the arrangement would read as rope; if demonstrably obsolete, as snare; the contest is why the measured type is entangled.",
+    "kernel_context": "Kernel: reformation_event_boundary. This story instantiates the theological_climb_reading: the Reformation enters history as a climb, a new kernel reading of scripture; the Catholic Church is on the receiving end of theological correction; the beneficiaries are believers freed from false doctrine; the periodization is tight (1517-1555). Sibling readings are political_swap_reading (theology as post-hoc rationalization of a political break and asset transfer) and composite_overdetermination_reading (climb, drop, swap, and emergence as irreducible simultaneous processes with no single driver or periodization). The disagreement between readings is located in causal primacy, in the beneficiary seat, and in the periodization boundary. This reading coexists with the political reading as a rival empirical account held by different parties, and it influences the composite reading, which must include a genuine theological component to remain irreducible rather than reducing to the political account."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location",
+      "question": "Where is the structural disagreement among readings of the reformation_event_boundary kernel located?",
+      "resolution_mechanism": "Compare the readings' authored extractiveness, beneficiary sets, and periodizations over the same referent; if the same arrangement yields different beneficiary seats (curia, princes, believers) or different intervals, the disagreement is located at that structural element rather than in the causal story.",
+      "impact": "If the disagreement is in the beneficiary structure, the theological claim of doctrinal primacy may hold while a political account of who gained also holds; if it is in causal primacy, the readings are rival empirical accounts of one event.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Committer-axis omega: this constraint is one reading (theological_climb_reading) of kernel reformation_event_boundary; sibling readings political_swap_reading and composite_overdetermination_reading differ on causal primacy, beneficiary seat, and periodization."
+    },
+    {
+      "id": "luther_discovery_genuineness",
+      "question": "Was Luther's justification-by-faith insight a genuine doctrinal discovery that drove the separation, or a post-hoc rationalization of a political break?",
+      "resolution_mechanism": "Close reading of Luther's lectures and correspondence from 1513 to 1521 against the chronology of his conflicts with Rome: if the doctrine precedes and constrains his political options (his refusal of armed revolt in 1525, his refusal of Zwingli at Marburg), the discovery is generative; if his positions track protected political interests, it is post-hoc.",
+      "impact": "If post-hoc, this reading collapses into the political_swap_reading; if genuine, a political account must explain the doctrine's independent trajectory.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Causal priority of the theological discovery over the political break."
+    },
+    {
+      "id": "periodization_boundary",
+      "question": "Is the tight 1517-1555 boundary the structurally correct periodization of the event?",
+      "resolution_mechanism": "Test alternative boundaries (1525, 1530, 1555, 1648) against structural markers: at which date does the arrangement's beneficiary structure or enforcement regime change discontinuously?",
+      "impact": "A wider boundary folds the Catholic reform and the political settlement into the event and shifts the measured extractiveness and suppression trajectories; a tighter one isolates the doctrinal rupture and leaves the settlement outside.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Where the event boundary falls."
+    },
+    {
+      "id": "roman_church_victim_status",
+      "question": "Is the Roman Church the victim of theological correction or the extractive author of the arrangement?",
+      "resolution_mechanism": "Separate the institutional seat (curia and hierarchy) from the doctrinal function and measure who captured the revenues and who bore the costs: if the losses fall on ordinary Catholic clergy and laity while the gains sat with the curia, the victim claim is true of some Catholic agents and false of others.",
+      "impact": "If the Church is an author-beneficiary rather than a victim, the victim set shifts toward lay communities and reforming clergy and the directionality of the institutional seat moves toward the beneficiary end.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Victim status of the Roman Church in the correction."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "identity_coordination"
+  },
+  "network": {
+    "affects_constraints": [
+      "reformation_event_boundary__political_swap_reading",
+      "reformation_event_boundary__composite_overdetermination_reading"
+    ],
+    "dual_formulation_note": "The reformation_event_boundary kernel is decomposed into three readings over one referent (the Reformation event) with different causal structures, beneficiary sets, and periodizations. Each reading is extractiveness-invariant on its own terms; the family links them so that contamination in one reading's evidence propagates as a warning to the others rather than silently rewriting them."
+  },
+  "cs_structure": {
+    "kernel_codification": "fixed_text",
+    "authority_grounding": "extraction",
+    "interpretation_layer_present": true,
+    "reference_frame": "theological_primacy_frame",
+    "drift_state": {
+      "moment": "contemporary_historiography",
+      "direction": "practice_drift",
+      "magnitude": "substantial",
+      "acknowledged": true
+    },
+    "reading_relations": [
+      {
+        "sibling_id": "political_swap_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "composite_overdetermination_reading",
+        "relation": "influences"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "sola_fide_genuine_doctrinal_discovery",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "theological"
+      },
+      {
+        "atom": "institutional_separation_required_by_correction",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}

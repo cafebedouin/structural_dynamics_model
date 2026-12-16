@@ -1,0 +1,289 @@
+{
+  "header": {
+    "constraint_id": "preparedness_persistence__competence_reading",
+    "version": "1.0",
+    "generated_date": "2026-08-03",
+    "status": "ACTIVE",
+    "story_uid": "018493e9-562f-4fee-b4a2-b772172aea52"
+  },
+  "base_properties": {
+    "extractiveness": 0.2,
+    "suppression": 0.18,
+    "theater_ratio": 0.24,
+    "accessibility_collapse": 0.35,
+    "resistance": 0.3,
+    "claimed_type": "rope",
+    "human_readable": "Exercised Preparedness Knowledge (Competence Reading)",
+    "topic_domain": "disaster_preparedness/institutional_memory",
+    "beneficiaries": [
+      "emergency_management_agency",
+      "frontline_responders",
+      "critical_infrastructure_operators",
+      "at_risk_residents"
+    ]
+  },
+  "stakeholders": [
+    {
+      "name": "emergency_management_agency",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Runs the regional exercise and inspection cycle: selects scenarios, schedules tabletop and full-scale drills, chairs after-action reviews, and owns the corrective-action tracker. Its standing depends on demonstrated readiness, and it absorbs blame when an incident exposes a gap the cycle missed. It could restructure the program, but the statutory mission and the region's exposure do not go away."
+    },
+    {
+      "name": "frontline_responders",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "organized",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Fire, EMS, police, and public-works crews who staff the drills and inspections. They give up shifts and absorb fatigue to rehearse roles, communication, and equipment handling, and they leave with skills that matter in a real incident. Participation is a professional duty; leaving the profession is the only real exit, and the competence travels with them if they go."
+    },
+    {
+      "name": "critical_infrastructure_operators",
+      "role": "beneficiary",
+      "secondary_role": "payer",
+      "power": "organized",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "regional",
+      "situation": "Utility, water, transit, and hospital engineers who test restoration procedures under exercise conditions and submit to inspections of generators, fuel, and backup systems. They bear the cost of test shutdowns and documentation, and they get verified procedures and surfaced defects in return. Their participation is conditioned by regulatory requirements and by the operational value they see."
+    },
+    {
+      "name": "at_risk_residents",
+      "role": "beneficiary",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "People who live in the exposed areas and never sit at the exercise-planning table. The readiness of the response system arrives to them as protection they cannot inspect, and as residual risk they cannot opt out of. Moving is a partial exit at best; the hazard follows the geography."
+    },
+    {
+      "name": "safety_inspectorate",
+      "role": "agenda_setter",
+      "power": "institutional",
+      "time_horizon": "generational",
+      "exit_options": "constrained",
+      "spatial_scope": "national",
+      "situation": "Conducts unannounced inspections of shelters, hospitals, and utility facilities against code and standards. Its findings can force corrective action, and its evidence is only as good as what it samples. It is audited in turn, and its relationship to the exercising agencies is both adversarial and shared in purpose."
+    },
+    {
+      "name": "under_resourced_volunteer_units",
+      "role": "excluded",
+      "power": "powerless",
+      "time_horizon": "biographical",
+      "exit_options": "constrained",
+      "spatial_scope": "local",
+      "situation": "Small volunteer emergency units that cannot afford the staff time or equipment to join the regional exercise program. They would raise concerns about scenarios that assume resources they lack, but they are not in the planning room. Their exclusion means their real constraints are modeled thinly or not at all."
+    },
+    {
+      "name": "disaster_resilience_researchers",
+      "role": "observer",
+      "power": "analytical",
+      "time_horizon": "generational",
+      "exit_options": "analytical",
+      "spatial_scope": "national",
+      "situation": "Academic and after-action analysts who study exercise records and incident outcomes to test whether exercised capabilities transfer. They do not run the program and do not bear its costs; their evidence is what can corroborate or challenge claims of maintained readiness from outside the agencies."
+    }
+  ],
+  "six_questions": {
+    "coordination_function": "Maintains shared operational knowledge across agencies and across personnel turnover: common procedures, role clarity, radio and information protocols, and equipment familiarity are exercised together so that a multi-actor response can act coherently under stress.",
+    "transfer_function": "Moves time, attention, and agency budget into exercised capability, and moves discovered defects back into corrected procedures and equipment. The labor of responders and operators flows in; a more reliable response flows out to residents and patients.",
+    "absent_voices": "Residents of the most exposed neighborhoods, volunteer units too small to afford participation, and future incident victims are not in the exercise-planning room. They would object to scenario selection that flatters the exercising agencies and to inspections that verify documentation rather than function.",
+    "disappearance_verdict": "world_rearranges",
+    "disappearance_rationale": "Without the exercise and inspection cycle, interagency procedures would drift, equipment defects would be found only in incidents, and turnover would erase tacit knowledge. Learning would relocate to incident after-action reviews, which are slower, costlier, and written in lives. Agencies, responders, and residents who depend on practiced coordination would reorganize around that slower loop.",
+    "founding_problem": "Multi-actor emergency response is low-frequency and high-consequence: agencies rarely face the full event, personnel turn over, and procedures that look adequate on paper fail under stress. The exercise and inspection cycle was built to compress learning before the real incident and to test coordination and equipment under controlled conditions.",
+    "founding_problem_status": "live",
+    "founding_problem_corroboration": "Corroborated outside the exercising agencies by statutory audit offices, by independent resilience researchers, and by incident after-action reports that reproduce findings first surfaced in exercises -- communication failures, generator failures, missing interoperable equipment. No party in the record attests that the founding problem is dead."
+  },
+  "gain_flow": "diffuse",
+  "interval": {
+    "start": 0,
+    "end": 20
+  },
+  "measurements": [
+    {
+      "metric": "base_extractiveness",
+      "time_point": 0,
+      "value": 0.3
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 4,
+      "value": 0.27
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 8,
+      "value": 0.23
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 12,
+      "value": 0.2
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 16,
+      "value": 0.19
+    },
+    {
+      "metric": "base_extractiveness",
+      "time_point": 20,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 0,
+      "value": 0.32
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 4,
+      "value": 0.25
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 8,
+      "value": 0.18
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 12,
+      "value": 0.16
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 16,
+      "value": 0.2
+    },
+    {
+      "metric": "theater_ratio",
+      "time_point": 20,
+      "value": 0.24
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 0,
+      "value": 0.08
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 4,
+      "value": 0.11
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 8,
+      "value": 0.14
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 12,
+      "value": 0.17
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 16,
+      "value": 0.18
+    },
+    {
+      "metric": "suppression_requirement",
+      "time_point": 20,
+      "value": 0.18
+    }
+  ],
+  "commentary": {
+    "narrative_context": "A regional emergency-management system runs a two-decade exercise and inspection cycle: tabletop exercises, full-scale drills, unannounced inspections of shelters, hospitals, and utility facilities, and after-action reviews feeding a corrective-action tracker. Under this reading the cycle is live exercised knowledge: procedures are rehearsed under stress, interagency communication is practiced, latent equipment defects are surfaced, and response competence is carried across personnel turnover by practice rather than by documents alone. The constraint is CLAIMED as coordination with low extraction; the authored metrics describe a mostly functional regime whose costs are modest and whose theater share rises mildly as the program matures. The claim/metric gap is deliberate: the engine measures the divergence, and neither value is tuned to the other.",
+    "key_agents": [
+      "emergency_management_agency: Exercise-program administrator (institutional/constrained) -- sets the cycle, owns corrective actions, gains legitimacy from demonstrated readiness",
+      "frontline_responders: Primary participants and competence beneficiaries (organized/constrained) -- trade shifts and fatigue for practiced skill",
+      "critical_infrastructure_operators: Participating beneficiaries (organized/constrained) -- bear test shutdowns, gain verified restoration procedures",
+      "at_risk_residents: Protected beneficiaries (powerless/constrained) -- bear residual risk, are not at the planning table",
+      "safety_inspectorate: Verification authority (institutional/constrained) -- samples compliance and issues findings",
+      "under_resourced_volunteer_units: Excluded (powerless/constrained) -- cannot afford participation, absent from scenario design",
+      "disaster_resilience_researchers: Analytical observers (analytical/analytical) -- test transfer from exercise to incident performance"
+    ],
+    "logic_rationale": "Extractiveness is low (0.20 at the end of the interval): responders and operators contribute time and agencies contribute budget, but most of that cost is the price of the coordination itself and is offset for participants by the competence they gain. Suppression is low (0.18): participation is partly mandated through accreditation and statutory inspection, yet the regime does not rest on closing exits or suppressing alternatives. Theater is low but nonzero (0.24): tabletop-heavy cycles and compliance paperwork are real, and the series rises after t=12 as the program matures into an accreditation routine. Accessibility collapse is moderate (0.35): a regulated agency cannot easily substitute for exercising, while unregulated actors can learn from real incidents instead. Resistance (0.30) reflects drill fatigue and skepticism among participants. All three tracked series share one time grid (t = 0, 4, 8, 12, 16, 20) so every metric is authored at every examined point.",
+    "perspectival_gap": "From the agency's seat the cycle is a managed program whose value shows up as closed corrective actions; from the responders' seat the same cycle is a mix of genuine skill maintenance and uncompensated extra duty; from the residents' seat it is an unverifiable promise of protection. The inspectorate sees sampled compliance where the agency sees a readiness system, and the excluded volunteer units see assumptions about resources they do not have. The engine computes per-seat divergence from the structural data; the authored claim does not adjudicate it.",
+    "directionality_logic": "The emergency-management agency administers the cycle and derives standing from demonstrated readiness, placing it near the beneficiary end, tempered by its exposure to blame when an incident exposes a gap. Responders and infrastructure operators bear the exercise burden but are the main competence beneficiaries, so they sit near the symmetric point, shifted toward the beneficiary side by skill and safety gains. At-risk residents are full beneficiaries who bear residual risk without participating; their directionality sits closest to the beneficiary end. The inspectorate is mixed: it enforces standards on the regulated while serving the same readiness function for the protected. Excluded volunteer units are outside the exchange rather than targeted by it.",
+    "mandatrophy_analysis": "The founding problem is live: multi-actor response still fails in the ways exercises model, and turnover keeps erasing tacit knowledge. The theater ratio stays well below the substitution threshold, so the program is not a shell; the corrective-action tracker is the operational test that separates maintained function from memorial form. If findings stopped changing procedures, the husk reading would gain force and the constraint would drift toward a piton-like state. The classification therefore rests on evidence of learning, not on the mere existence of drills.",
+    "kernel_context": "This constraint is the competence_reading of the preparedness_persistence kernel: drills and inspections are live exercised knowledge and practice maintains operational readiness. Sibling readings are husk_reading (memorial performance while competence atrophies) and hybrid_reading (stratified preparedness: engineering inspection competent, evacuation drills ritualized). All three read the same practices and the same records and differ on where the evidence is located; this reading locates it in retention and transfer from exercise to incident, and is recorded here as one reading rather than as a verdict over its siblings."
+  },
+  "omegas": [
+    {
+      "id": "kernel_reading_location_competence_vs_husk",
+      "question": "This story is one reading of the preparedness_persistence kernel; where is the competence/husk disagreement structurally located -- in the knowledge content of exercises, in the evidential validity of inspections, or in the retention interval between practice and incident?",
+      "resolution_mechanism": "Component-level measurement: compare exercise-identified capabilities against incident performance records, and audit inspection findings against independently observed equipment condition.",
+      "impact": "If the disagreement is located in inspection validity, the coordination value is overstated; if in retention, the competence reading holds only for recently exercised skills. A sibling reading would reassign the same practices: husk_reading would raise theater_ratio and treat the form as memorial, hybrid_reading would split the practices by component.",
+      "confidence": "medium",
+      "type_class": "conceptual",
+      "description": "Where the kernel's competence/husk disagreement is located."
+    },
+    {
+      "id": "exercise_to_incident_transfer",
+      "question": "Do capabilities demonstrated in drills and inspections transfer to performance in actual incidents?",
+      "resolution_mechanism": "Paired after-action analysis matching exercise findings and mastered procedures to incident performance in the same agencies, plus skill-retention studies across the interval between practice and event.",
+      "impact": "Weak transfer would shift this constraint toward the husk account of practice as memorial; strong transfer corroborates that practice maintains readiness.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether exercised competence predicts incident performance."
+    },
+    {
+      "id": "inspection_construct_validity",
+      "question": "Do inspections measure operational capability or documentation compliance?",
+      "resolution_mechanism": "Blind comparison of inspection scores against unannounced functional tests and equipment condition audits.",
+      "impact": "If inspections mostly measure paperwork, the evidential basis of the competence reading narrows to drills; if they track capability, the reading's scope widens.",
+      "confidence": "medium",
+      "type_class": "empirical",
+      "description": "Whether inspection evidence is capability evidence."
+    }
+  ],
+  "boltzmann": {
+    "coordination_type": "information_standard"
+  },
+  "cs_structure": {
+    "kernel_codification": "formalized",
+    "authority_grounding": "practice",
+    "interpretation_layer_present": true,
+    "reading_relations": [
+      {
+        "sibling_id": "husk_reading",
+        "relation": "coexists_with"
+      },
+      {
+        "sibling_id": "hybrid_reading",
+        "relation": "coexists_with"
+      }
+    ],
+    "axioms": [
+      {
+        "atom": "exercised_performance_carries_preparedness_knowledge",
+        "role": "foundational",
+        "status": "holdable",
+        "grounding_type": "empirically_contingent"
+      },
+      {
+        "atom": "inspection_evidence_tracks_operational_capability",
+        "role": "secondary",
+        "status": "holdable",
+        "grounding_type": "instrumental"
+      }
+    ]
+  },
+  "provenance": {
+    "prompt_commit": "e03e2210ef39e1af4d109acadf9515e5d2d8b7d7",
+    "schema_commit": "685ed7cf90d7b7bdcefb4b3c4e62d9bf2aa6ee28",
+    "generated_date": "2026-12-08",
+    "source_essay": "no_scope_rebuild_subq",
+    "one_shot_example": "agent/example_platform_commission.json",
+    "model": "subq-savant-1.4",
+    "sampling_params": "max_tokens=65536,temperature=model_default,reasoning=model_default",
+    "seeded_from": "none",
+    "draw": 1,
+    "generation_run_id": "none"
+  }
+}
