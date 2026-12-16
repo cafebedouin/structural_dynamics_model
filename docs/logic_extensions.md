@@ -553,21 +553,13 @@ false_ci_rope(C, fcr_evidence(AppType, FailedTests, CouplingScore,
     FailedTests \= [],  % At least one failure
     % ... collect evidence ...
 
-% Priority in constraint_signature/2 (after FNL, before natural_law v6.1)
+% Priority in constraint_signature/2 (after FNL)
 constraint_signature(C, false_ci_rope) :-
     false_ci_rope(C, _), !.
 
-% Natural Law via Emergence (v6.1) — after FCR, before CI_Rope
-% Intercepts natural laws with incidental beneficiaries (e.g., P!=NP)
-% that would otherwise be caught by CI_Rope due to constraint_beneficiary
-% declarations used for perspectival analysis.
-constraint_signature(C, natural_law) :-
-    domain_priors:emerges_naturally(C),
-    get_constraint_profile(C, Profile),
-    natural_law_signature(Profile), !.
 ```
 
-> **v6.1 Addition:** The `natural_law` clause in the priority chain prevents natural laws with incidental beneficiaries from being intercepted by CI_Rope. A constraint that `emerges_naturally` AND passes the full NL profile check is certified as `natural_law` regardless of coordination-function status. Without this, constraints like P!=NP (which have `constraint_beneficiary` declarations for perspectival analysis) would be misclassified as rope.
+> **Retired (OQ-317, 2026-12-15):** v6.1's `natural_law` clause sat here, after FCR and before CI_Rope. It needed evidence that no alternative exists, which no corpus supplies in a form the engine reads, so it never fired. `coordination_scaffold` was retired with it for the same reason.
 
 **Real-World Pattern:**
 
@@ -871,7 +863,6 @@ aggregate_purity_tests(Tests, Verdict) :-
     ).
 
 % PurityClass is one of:
-%   pure_natural_law      — NL signature + all four tests pass (dead-by-range; throws)
 %   pure_coordination     — CI_Rope signature + all four tests pass
 %   pure_scaffold         — has sunset clause + all four tests pass
 %   purity_fail(Reasons)  — one or more tests fail (Reasons = list of failures)
@@ -1619,7 +1610,7 @@ logical_fingerprint.pl (7D fingerprints + coupling)
 
 `signature_detection.pl` / `constraint_signature/2`:
 - Can override metric classification
-- Priority: FNL > FCR > natural_law(v6.1) > CI_Rope > NL > CS > CC > Piton > ambiguous
+- Priority: FNL > FCR > FSM > CI_Rope > unknown (abstain) > CC > ambiguous (NL and CS retired, OQ-317)
 - Slower (requires Boltzmann test), but catches structural properties
 
 **Resolution:**
@@ -1671,30 +1662,10 @@ Boltzmann thresholds are **provisional**:
 
 Currently, FNL/CI_Rope/FCR are already active (they fire in `constraint_signature/2`). To fully activate Boltzmann:
 
-1. In `natural_law_signature/1`, add:
-   ```prolog
-   once(boltzmann_invariant_mountain(C, R)), R = invariant(_)
-   ```
-2. This makes NL signature require full Boltzmann compliance
-
-> **CORRECTION (OQ-302, 2026-08-19).** This step previously read
-> `boltzmann_invariant_mountain(C, true)`. **That instruction is unsatisfiable and would
-> have silently killed the detector.** `boltzmann_invariant_mountain/2`'s second argument
-> is an OUTPUT whose range is `invariant(_)` / `variant(_)` / `inconclusive(_)` — the atom
-> `true` cannot unify with any of the three, so the added goal fails for every constraint
-> and `natural_law_signature/1` becomes unsatisfiable. This is the **bound-argument class**
-> (`build_discipline.md` → *Pattern 7, bound-probe bypasses clause-order*, seen from the
-> spec side): writing a bound value into an output slot answers a different question than
-> the one intended, or — as here — no question at all. The engine implemented this spec
-> faithfully at `boltzmann_compliance.pl:577` with `epistemic_access_check(C, false)`, and
-> the four-test body went unexecuted on every corpus until 2026-08-19
-> (`audits/2026-08-19_oq302_bound_false_repair/`).
->
-> **The corrected step is still an ENHANCEMENT THAT HAS NOT SHIPPED**, and would be
-> vacuous today: `invariant(_)` is currently unreachable, because Test 4 calls
-> `natural_law_signature/1` — which is itself dead-by-range (`has_viable_alternatives/2`'s
-> range is `{true, unknown}`; no clause emits `false`). Measured 2026-08-19: `T4 = fail` on
-> 5,311/5,311 constraints across six legs. Powering it is GAP-08 §7.
+**There is no remaining activation step.** The one that stood here added a Boltzmann test to
+`natural_law_signature/1`, which was retired unfired on 2026-12-15 (OQ-317). An earlier form of the
+step was also unsatisfiable as written: it passed a bound `true` into an output argument
+(`audits/2026-08-19_oq302_bound_false_repair/`; `build_discipline.md` → *Pattern 7*).
 
 ---
 

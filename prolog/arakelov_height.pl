@@ -79,12 +79,11 @@ signature_pressure(C, Context, Pressure) :-
 
 %% conditional_override(+C)
 %  True if the constraint has a conditional (×3 boost) signature override.
-%  Unconditional overrides (natural_law, false_natural_law, coupling_invariant_rope)
+%  Unconditional overrides (false_natural_law, coupling_invariant_rope)
 %  set target probability to 0.95 regardless — their pressure is binary, not diagnostic.
 conditional_override(C) :-
     signature_detection:constraint_signature(C, Sig),
     memberchk(Sig, [false_ci_rope,
-                     coordination_scaffold,
                      constructed_low_extraction,
                      constructed_high_extraction,
                      constructed_constraint]).

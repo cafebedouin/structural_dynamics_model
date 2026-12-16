@@ -58,7 +58,6 @@
 %% constraint_signature(+ConstraintID, -Signature)
 %  Main entry point: classifies structural signature
 %  Returns: false_natural_law | false_ci_rope | coupling_invariant_rope
-%         | natural_law | coordination_scaffold | piton_signature
 %         | constructed_low_extraction | constructed_high_extraction
 %         | constructed_constraint | ambiguous
 %
@@ -71,7 +70,7 @@
 
 % Boltzmann-derived: False Natural Law (v5.1)
 % Intercepts constraints that claim naturality but fail Boltzmann independence.
-% Checked BEFORE natural_law to catch "physics-washed" constraints.
+% Checked first to catch "physics-washed" constraints.
 % FRESH-VARIABLE HEADS + UNIFY-AFTER-CUT (2026-08-17, the dr_type/3 idiom;
 % audits/2026-08-17_bound_dispatch_hardening/). Sig binds AFTER each cut, never in
 % the head, so a bound call cannot skip an earlier lock's commitment (the shape behind
@@ -95,35 +94,18 @@ constraint_signature(C, Sig) :-
 % beneficiaries; a mountain with agent beneficiaries indicates a naturalized
 % constructed constraint. Proposition-kind beneficiaries (doctrines/hypotheses
 % the constraint vindicates) are filtered by narrative_ontology:agent_beneficiary/2
-% and do NOT trip FSM. Checked BEFORE natural_law so agent-beneficiary-bearing
-% constraints are not certified as natural law. NOTE (2026-05-31 gap check):
-% FSM is NOT belt-and-suspenders backup for natural_law_signature's
-% BeneficiaryCount==0 gate — it is the ONLY live beneficiary screen. By cascade
-% construction FSM catches every mountain-metric + emerges_naturally constraint
-% that carries an agent_beneficiary/2 solution, so the constraints that fall
-% through to the natural_law clause below are exactly the agent-beneficiary-blind
-% residue. Measured on testsets_3000 (pre-agency-gate): 0/404 NL-signature
-% constraints carry a constraint_beneficiary fact (corpus held 6739 such facts,
-% none on the 404). NL's own BeneficiaryCount gate read intent_power_change,
-% which is empty corpus-wide (0 facts) — that gate was dormant-over-empty-table,
-% satisfied by absence; it now counts agent beneficiaries (see
-% count_power_beneficiaries). See ISSUES.md OQ on the satisfy-on-absence class.
+% and do NOT trip FSM. This is the only live beneficiary screen on mountain-metric
+% constraints. See ISSUES.md OQ on the satisfy-on-absence class.
 constraint_signature(C, Sig) :-
     false_summit_mountain(C, _), !,
     Sig = false_summit_mountain.
 
-% Boltzmann-derived: Natural Law via Emergence (v6.1)
-% Intercepts before CI_Rope for natural laws with incidental beneficiaries.
-% A constraint that emerges naturally AND passes the full NL profile check
-% is certified as natural_law regardless of coordination-function status.
-% Without this, constraints like P!=NP (which have constraint_beneficiary
-% declarations for perspectival analysis) would be intercepted by CI_Rope
-% and misclassified as rope.
-constraint_signature(C, Sig) :-
-    domain_priors:emerges_naturally(C),
-    get_constraint_profile(C, Profile),
-    natural_law_signature(Profile), !,
-    Sig = natural_law.
+% RETIRED (OQ-317, operator ruling 2026-12-15): the natural_law and coordination_scaffold
+% signatures. Both needed has_viable_alternatives/2 to return a value it never returns, so
+% neither fired on any corpus in use; they were kept only for GAP-08 s7 (an author-independent
+% immovability signal), which was not built by the 2026-11-17 sunset. Nothing here emits either
+% atom. If s7 is ever built, design the detector afresh against it: do not restore these from
+% git. Record: audits/2026-12-15_oq317_socket_retirement/WRITEUP.md.
 
 % Boltzmann-derived: Coupling-Invariant Rope (v5.1)
 % Certifies true coordination mechanisms with full Boltzmann invariance.
@@ -197,13 +179,9 @@ get_constraint_profile(C,
     count_power_beneficiaries(C, BeneficiaryCount),
 
     % Check for viable alternatives.
-    % CONSTANT SLOT (OQ-296, confirmed 2026-08-18): has_viable_alternatives/2 is a
-    % constant function — `unknown` on all 8,688 constraints across seven legs.
-    % Every profile term built here therefore carries `unknown` in the
-    % HasAlternatives position, which is what makes BOTH the natural_law
-    % (== false, :427) and coordination_scaffold (== true, :478) conjuncts
-    % unsatisfiable. The slot is kept, not removed: it re-powers both signatures
-    % at once if GAP-08 §7 lands.
+    % CONSTANT SLOT (OQ-296): has_viable_alternatives/2 returns `unknown` on every corpus in
+    % use, so this position carries no information. The two signatures that tested it are
+    % retired (OQ-317); the slot stays because profile/7 is matched positionally.
     has_viable_alternatives(C, HasAlternatives),
 
     % Compute temporal stability
@@ -237,8 +215,8 @@ count_power_beneficiaries(C, Count) :-
     % (0 facts in BOTH corpora) and so made `BeneficiaryCount == 0` a VACUOUS pass for every
     % constraint (passing by data-absence, never by a checked condition). Absence of a
     % constraint_beneficiary/2 fact is authored-zero (generation emits one when a beneficiary is
-    % declared), so counting authored beneficiaries makes the natural_law gate's
-    % `BeneficiaryCount == 0` an honest check over a NON-empty table — consistent with
+    % declared), so counting authored beneficiaries keeps any
+    % `BeneficiaryCount == 0` test an honest check over a NON-empty table — consistent with
     % false_summit_mountain (:1217) and drl_core:287, which already read constraint_beneficiary.
     % This does NOT populate intent_* (deliberately); whether any of the 404 NL certifications
     % hide an authored winner is a separate corpus-content audit (OQ-45). Success criterion is
@@ -255,36 +233,12 @@ count_power_beneficiaries(C, Count) :-
 
 %% has_viable_alternatives(+Constraint, -HasAlternatives)
 %  Checks if viable alternatives were considered (indicates choice vs necessity).
-%  OQ-43 fifth instance / OQ-44 policy fail-close (operator ruling 2026-06-11):
-%  the default used to be `false`, which the empty corpus-wide
-%  intent_viable_alternative/3 table (GAP-08) satisfied by ABSENCE — and
-%  natural_law_signature requires HasAlternatives == false, so the absence
-%  SUPPORTED every NL certification (pass-open). Default is now `unknown`:
-%  `false` requires authored evidence (none exists — no authoring surface yet),
-%  so NL's == false check fails until the intent layer or an authored
-%  alternatives table exists. The resulting un-certification of
-%  thermal_dissipation_constraint was ACCEPTED in the ruling (a known-vacuous
-%  certification is tolerated rather than undetected). The == true consumers
-%  (coordination_scaffold/successful_coordination) are unchanged: they never
-%  fired on the empty table and still don't.
-%
-%  OQ-113 (closed 2026-06-18, fork (b) — evidence-forced, not chosen): the
-%  RANGE of this builder is exactly {true, unknown}; `false` is
-%  BUILDER-UNREACHABLE (not merely unauthored — there is NO clause that can
-%  emit it). So natural_law_signature/1's `HasAlternatives == false` leg is
-%  DEAD-BY-RANGE on every corpus (0 firings, live-corpus witnessed
-%  has_viable_alternatives never returns false). Powering it is NOT "extend the
-%  builder to emit false" — that collapses into building the GAP-08 §7
-%  author-independent immovability signal (a structural fact written by neither
-%  the author nor the degradation that reads "immovable"), which does not yet
-%  exist. The remaining `false`-sources are falsified: prose/omega-`false` is
-%  the contaminated source GAP-08 rejects (370/627 engine-mountains carry
-%  "impossible alternative" prose AND a contested reading). Refs: OQ-113,
-%  docs/design/design_gaps.md GAP-08 (the §7 author-independent immovability
-%  residual), audits/2026-06-17_mountain_authoring_sweep/ROUTING_SINK_DESIGN.md
-%  §9a(i)/§7. The natural_law detector survives as a wired-but-dark router
-%  socket (OQ-128 retired its override; the gate leg stays documented, not
-%  revived).
+%  Default is `unknown`, not `false` (OQ-43/OQ-44 fail-close, 2026-06-11): an empty
+%  intent_viable_alternative/3 table is no evidence that alternatives are absent.
+%  RANGE is {true, unknown} — no clause can emit `false` (OQ-113) — and `true` needs a table
+%  that is empty on every corpus in use (GAP-08), so in practice this is a constant.
+%  The two signatures that tested it are retired (OQ-317, 2026-12-15). It is still read by
+%  dirac_classification and get_constraint_profile/2, so the predicate stays.
 has_viable_alternatives(C, T) :-
     narrative_ontology:affects_constraint(I, C),
     narrative_ontology:intent_viable_alternative(I, _, _), !,
@@ -324,32 +278,18 @@ compute_variance(Vals, Variance) :-
 
    Decision Tree:
 
-   1. Check Natural Law signature FIRST (most specific)
-      - Extreme collapse + minimal enforcement + no alternatives
-      - Examples: Chaitin's Ω, Heisenberg, Arrow's Theorem
-
-   2. Check Coordination Scaffold SECOND
-      - Extreme collapse + minimal enforcement + HAS alternatives
-      - Examples: Special Relativity, SI Units, ISO Standards
-
-   3. Check Constructed Constraint LAST (most general)
+   1. Check Constructed Constraint, split by extraction
       - Positive enforcement OR beneficiary asymmetries
       - Examples: 26 USC §469, GS1 Barcodes, Hammurabi's Code
 
-   4. Otherwise: ambiguous
+   (Natural Law and Coordination Scaffold checks retired 2026-12-15, OQ-317.)
+
+   2. Otherwise: ambiguous
    ================================================================ */
 
 % Fresh-variable heads + unify-after-cut here too (same change, same rationale);
 % the terminal ambiguous catch-all is KEPT — removing it is a semantics change
 % outside the 2026-08-17 pass.
-classify_by_signature(Profile, _, Sig) :-
-    natural_law_signature(Profile), !,
-    Sig = natural_law.
-
-classify_by_signature(Profile, _, Sig) :-
-    coordination_scaffold_signature(Profile), !,
-    Sig = coordination_scaffold.
-
 % OQ-90 (2026-06-11): the profile-path piton_signature dispatch is RETIRED. piton is
 % now an FCR-branch refinement keyed on computed capture (narrative_ontology:piton_candidate/1
 % via resolve_with_perspectival_check/4), not on the falsified Supp<=0.2 proxy. The old gate
@@ -381,120 +321,8 @@ classify_by_signature(Profile, _, Sig) :-
 classify_by_signature(_, _, Sig) :-
     Sig = ambiguous.
 
-/* ================================================================
-   SIGNATURE 1: NATURAL LAW
-
-   Diagnostic Pattern:
-   ✓ Extreme accessibility collapse (≥ 0.85)
-   ✓ Minimal suppression (≤ 0.15)
-   ✓ Minimal resistance (≤ 0.15)
-   ✓ Zero beneficiaries (no asymmetric winners)
-   ✓ No viable alternatives (not a choice)
-   ✓ Temporally stable (doesn't evolve)
-
-   Interpretation:
-   This is an INHERENT PROPERTY of the system, not a human choice.
-   It cannot be changed by coordination or enforcement.
-
-   Examples:
-   - Chaitin's Omega (algorithmic information limit)
-   - Heisenberg Uncertainty (quantum measurement limit)
-   - Arrow's Impossibility (social choice limit)
-   - Second Law of Thermodynamics (entropy increase)
-   ================================================================ */
-
-natural_law_signature(profile(AccessCollapse, Suppression, Resistance,
-                             BeneficiaryCount, HasAlternatives,
-                             TemporalStability, _CoordinationSuccess)) :-
-
-    % Fail-closed on the `unknown` absence sentinel (2026-06-09): an unauthored
-    % metric arrives as `unknown` from get_metric_average/3; guard with number/1
-    % so the comparisons below FAIL rather than throw type_error. LOAD-BEARING:
-    % reached pre-abstain via the natural_law clause (:117) and the FNL
-    % claimed_natural path and boltzmann_compliance.pl:607.
-    % (Cites refreshed 2026-08-17, OQ-251 audit; both re-verified at edit time —
-    % :112 and :580 had drifted and pointed at unrelated code.)
-    number(AccessCollapse), number(Suppression), number(Resistance),
-
-    % Metric conditions
-    config:param(natural_law_collapse_min, CollapseMin),
-    AccessCollapse >= CollapseMin,  % Default: 0.85
-
-    config:param(natural_law_suppression_max, SuppMax),
-    Suppression =< SuppMax,  % Default: 0.15
-
-    config:param(natural_law_resistance_max, ResMax),
-    Resistance =< ResMax,  % Default: 0.15
-
-    % Structural conditions (CRITICAL for distinguishing from coordination)
-    BeneficiaryCount == 0,  % No asymmetric winners
-    % DEAD-BY-RANGE (OQ-113): has_viable_alternatives/2's range is {true, unknown};
-    % `false` is builder-unreachable, so this leg makes the whole signature
-    % unsatisfiable on every corpus. Powering it = GAP-08 §7 author-independent
-    % immovability signal (unsolved). See has_viable_alternatives/2 header.
-    HasAlternatives == false,  % Not a choice
-    TemporalStability == stable.  % Doesn't evolve
-
-/* ================================================================
-   SIGNATURE 2: COORDINATION SCAFFOLD
-
-   Diagnostic Pattern:
-   ✓ Extreme accessibility collapse (≥ 0.85)
-   ✓ Minimal suppression (≤ 0.15)
-   ✓ Minimal resistance (≤ 0.15)
-   ✓ Zero or few beneficiaries (symmetric benefits)
-   ✓ HAS viable alternatives (WAS a choice)
-   ✓ May be stable or evolving (can be refined)
-
-   KEY DISTINCTION from Natural Law:
-   - Alternatives EXISTED → this was a COORDINATION CHOICE
-   - Success is CONTINGENT → depends on continued acceptance
-   - Could theoretically be replaced → not inherent to reality
-
-   Interpretation:
-   This is a SUCCESSFUL VOLUNTARY STANDARD that everyone adopted
-   because it provides symmetric coordination benefits.
-
-   Examples:
-   - Special Relativity (replaced Newtonian mechanics)
-   - SI Metric System (replaced imperial units)
-   - UTC Time Standard (replaced local solar time)
-   - IP Protocol (replaced other network protocols)
-   ================================================================ */
-
-coordination_scaffold_signature(profile(AccessCollapse, Suppression, Resistance,
-                                       BeneficiaryCount, HasAlternatives,
-                                       _TemporalStability, _CoordinationSuccess)) :-
-
-    % Fail-closed on `unknown` (2026-06-09) — see natural_law_signature. Backstop:
-    % reached only post-abstain via classify_by_signature (:140), but guarded
-    % uniformly (cost-asymmetry ruling: a free guard beats a future throw).
-    number(AccessCollapse), number(Suppression), number(Resistance),
-
-    % Metric conditions (same as natural law)
-    config:param(coordination_collapse_min, CollapseMin),
-    AccessCollapse >= CollapseMin,  % Default: 0.85
-
-    config:param(coordination_suppression_max, SuppMax),
-    Suppression =< SuppMax,  % Default: 0.15
-
-    config:param(coordination_resistance_max, ResMax),
-    Resistance =< ResMax,  % Default: 0.15
-
-    % Structural conditions (DIFFERENT from natural law)
-    BeneficiaryCount =< 1,  % Symmetric or near-symmetric
-    % DEAD-BY-EMPTY-TABLE (OQ-296, confirmed 2026-08-18). The sibling of :427's
-    % DEAD-BY-RANGE: natural_law needs `false` and cannot get it; this needs
-    % `true` and cannot get it either. has_viable_alternatives/2 returns `true`
-    % ONLY from intent_viable_alternative/3, which is EMPTY corpus-wide (GAP-08),
-    % so its live range is the single value {unknown} and this conjunct makes
-    % coordination_scaffold unsatisfiable on every corpus.
-    % Confirmed at edit time: unbound once/1 census over the live leg returns
-    % coordination_scaffold = 0 (audits/2026-08-18_oq296_consumer_honesty/
-    % PHASE0_REWITNESS.md), against a non-degenerate 7-signature histogram.
-    % Powering it is GAP-08 §7, same blocker as natural_law — ONE capability
-    % revives BOTH signatures, which is why neither socket is retired.
-    HasAlternatives == true.  % KEY: This WAS a choice
+% SIGNATURES 1 and 2 (natural_law, coordination_scaffold) RETIRED 2026-12-15, OQ-317 — see the
+% note above the coupling_invariant_rope clause of constraint_signature/2.
 
 /* ================================================================
    SIGNATURE 3: PITON
@@ -645,49 +473,6 @@ confidence_rung_up(high, high).
 profile_numeric(profile(AccessCollapse, Suppression, Resistance, _, _, _, _)) :-
     number(AccessCollapse), number(Suppression), number(Resistance).
 
-compute_signature_confidence(Profile, natural_law, Confidence) :-
-    Profile = profile(AccessCollapse, Suppression, Resistance, _, _, _, _),
-
-    % Count strong indicators
-    findall(1, (
-        (AccessCollapse > 0.95);
-        (Suppression < 0.05);
-        (Resistance < 0.05)
-    ), Indicators),
-    length(Indicators, Count),
-
-    (   Count >= 3 -> Confidence = high
-    ;   Count >= 2 -> Confidence = medium
-    ;   Confidence = low
-    ).
-
-% UNREACHABLE (OQ-296, confirmed 2026-08-18) on two independent counts, and the
-% inner one is the interesting half:
-%   (a) No caller can bind this clause head. signature_confidence/3's profile arm
-%       is reached with the signature the engine ACTUALLY computed, and the only
-%       enumerator is reading_registry's `constraint_signature_pair` domain
-%       (:77-79 = corpus_constraint(C) x constraint_signature(C, Sig)).
-%       coordination_scaffold is never in that pair set; grep confirms no
-%       external caller of signature_confidence/3 outside this file.
-%   (b) Even if reached, `high` is arithmetically unreachable: of the three
-%       indicators below, (HasAlternatives == true) can never hold (:478), so
-%       Count =< 2 always and the Count >= 3 arm is dead. The clause would
-%       silently cap at `medium` — a degraded scale that still looks like a
-%       working one.
-compute_signature_confidence(Profile, coordination_scaffold, Confidence) :-
-    Profile = profile(AccessCollapse, Suppression, _, _, HasAlternatives, _, _),
-    % Strong indicators
-    findall(1, (
-        (AccessCollapse > 0.95);
-        (Suppression < 0.05);
-        (HasAlternatives == true)  % Critical for coordination
-    ), Indicators),
-    length(Indicators, Count),
-    (   Count >= 3 -> Confidence = high
-    ;   Count >= 2 -> Confidence = medium
-    ;   Confidence = low
-    ).
-
 % superseded by OQ-90 FCR refinement; unreachable from profile path (the piton_signature
 % dispatch was retired 2026-06-11). Left in place — removal exceeds the ruled scope.
 compute_signature_confidence(Profile, piton_signature, Confidence) :-
@@ -731,20 +516,6 @@ compute_signature_confidence(_, ambiguous, low).
    ================================================================ */
 
 %% explain_signature(+ConstraintID, +Signature, -Explanation)
-explain_signature(C, natural_law, Explanation) :-
-    get_constraint_profile(C, Profile),
-    Profile = profile(AC, S, R, _, _, _, _),
-    format(atom(Explanation),
-           'NATURAL LAW signature for ~w: Extreme inaccessibility (collapse=~2f) with minimal enforcement (suppression=~2f, resistance=~2f). No viable alternatives exist. This represents an inherent property of the system, not a coordination choice. Cannot be changed by policy.',
-           [C, AC, S, R]).
-
-explain_signature(C, coordination_scaffold, Explanation) :-
-    get_constraint_profile(C, Profile),
-    Profile = profile(AC, S, _, _, _, _, _),
-    format(atom(Explanation),
-           'COORDINATION SCAFFOLD signature for ~w: Extreme accessibility (collapse=~2f) with minimal enforcement (suppression=~2f). Viable alternatives existed historically, indicating this is a successful coordination standard rather than a natural law. Maintains adoption through symmetric benefits.',
-           [C, AC, S]).
-
 % superseded by OQ-90 FCR refinement; unreachable from profile path (dispatch retired 2026-06-11).
 explain_signature(C, piton_signature, Explanation) :-
     get_constraint_profile(C, Profile),
@@ -852,10 +623,8 @@ explain_signature(C, unknown, Explanation) :-
    This is the key integration point: structural signatures
    OVERRIDE modal classification when there's a mismatch.
 
-   Example: Special Relativity
-   - Modal classifier says: "mountain" (suppression=0, snapback=0)
-   - Signature detector says: "coordination_scaffold"
-   - Integrated result: "rope" with note about coordination success
+   Example: a constraint the metrics call snare whose structure certifies
+   as coupling_invariant_rope is returned as rope.
    ================================================================ */
 
 %% integrate_signature_with_modal(+Constraint, +ModalType, -AdjustedType)
@@ -944,10 +713,8 @@ has_metric_perspectival_variance(C) :-
 %   RETIRED under the routing-sink architecture (the engine ROUTES, it does not
 %   RECLASSIFY — only review reclassifies). This clause was the natural_law
 %   OVERWRITE (rope→mountain); it manufactured a verdict rather than flagging a
-%   disagreement. The DETECTOR (`natural_law_signature`/`constraint_signature(C,
-%   natural_law)`) LIVES — demoted from override-trigger to a router input
-%   (currently unpowered: HasAlternatives==false is builder-unreachable, see
-%   ROUTING_SINK_DESIGN.md §9a(i)). Retirement is WITNESSED behavior-neutral: the
+%   disagreement. The detector itself was retired 2026-12-15 (OQ-317).
+%   Retirement of the override was WITNESSED behavior-neutral: the
 %   clause fired 0/3843 across six corpora (the detector that gated it never
 %   succeeds), so removing it changes no dr_type — see §9b.2 and the OQ-128 record.
 %   The retired clause was:
@@ -967,7 +734,7 @@ has_metric_perspectival_variance(C) :-
 % -----------------------------------------------------------------------
 
 % Categorical: natural_law resolver RETIRED 2026-06-17 (OQ-128) — see the retirement
-% tombstone above. The detector survives; the overwrite does not. The other
+% tombstone above. The detector followed on 2026-12-15 (OQ-317). The other
 % resolve_modal_signature_conflict clauses (false_natural_law, ...) are UNTOUCHED.
 
 % FNL RULE (v5.1 §III-A; OQ-138 conversion 2026-07-03):  [ACTIVE, routed]
@@ -1006,10 +773,6 @@ resolve_modal_signature_conflict(ModalType, false_ci_rope, Result) :-
     ;   Result = ModalType              % Ablation: preserve metric-based type
     ).
 
-% Coordination scaffolds should be ROPES not mountains
-% OQ-138 (2026-07-14): RESIDUAL — routes to abstain via residual_route/2 (was `rope`).
-resolve_modal_signature_conflict(mountain, coordination_scaffold, Result) :- !, residual_route(rope, Result).
-
 % False Summit Mountain — OQ-138 (2026-06-21): CONVERTED from RECLASSIFY to ROUTE/COMMENT.
 % FSM no longer overwrites dr_type; it reverts to the metric type (mountain — the
 % authored claim) and its diagnostic rides a victim-discriminated severity
@@ -1041,8 +804,7 @@ resolve_modal_signature_conflict(mountain, constructed_constraint, Result) :- !,
 
 % When metrics fail (unknown), signature provides extraction-aware classification
 % OQ-138 (2026-07-14): RESIDUAL (unknown-input stragglers) — route to abstain via residual_route/2
-% (was `rope`), completing the OQ-37 honest-unknown arc these two clauses had escaped.
-resolve_modal_signature_conflict(unknown, coordination_scaffold, Result) :- !, residual_route(rope, Result).
+% (was `rope`), completing the OQ-37 honest-unknown arc this clause had escaped.
 resolve_modal_signature_conflict(unknown, constructed_low_extraction, Result) :- !, residual_route(rope, Result).
 % OQ-138 (2026-06-21): constructed_high_extraction unknown-input CONVERTED RECLASSIFY→ROUTE.
 % Was `snare` (manufactured a type from unknown metrics, against which type_1_false_summit then
@@ -1062,7 +824,7 @@ resolve_modal_signature_conflict(unknown, ambiguous, Result) :- !, Result = unkn
 resolve_modal_signature_conflict(ModalType, _, ModalType).
 
 %% residual_route(+LegacyTarget, -Result)  — OQ-138 (2026-07-14)
-%  The seven RESIDUAL overwrite clauses route through this. Default (lever 0): abstain to `unknown`
+%  The five RESIDUAL overwrite clauses (seven until OQ-317) route through this. Default (lever 0): abstain to `unknown`
 %  — the honest "a residual signature matched, the engine declines to manufacture a type." Legacy
 %  (lever 1): the historical overwrite target (ablation). The abstain target is `unknown`, NEVER
 %  `untyped`: is_real_type/1 tests `\== unknown`, so `unknown` is filtered out of the H¹ real-seat
@@ -1076,7 +838,7 @@ residual_route(Legacy, Result) :-
     ).
 
 %% residual_signature_firing(+C)  — OQ-138 (2026-07-14) MONITOR
-%  A seat where one of the seven residual (metric-type, signature) patterns is met — i.e. a residual
+%  A seat where one of the five residual (metric-type, signature) patterns is met — i.e. a residual
 %  clause fires. Under the guard the fire routes to `unknown` (no manufacture); this predicate is the
 %  MONITORED surface (a run_pipeline gate RED on count>0 auto-reopens the successor OQ). Detects a
 %  fire regardless of the guard's output token, so it also catches the unknown-input no-op cases.
@@ -1087,11 +849,9 @@ residual_signature_firing(C) :-
     drl_core:metric_based_type_indexed(C, Ctx, MT),
     residual_signature_pattern(MT, Sig).
 
-residual_signature_pattern(mountain, coordination_scaffold).
 residual_signature_pattern(mountain, constructed_low_extraction).
 residual_signature_pattern(mountain, constructed_high_extraction).
 residual_signature_pattern(mountain, constructed_constraint).
-residual_signature_pattern(unknown,  coordination_scaffold).
 residual_signature_pattern(unknown,  constructed_low_extraction).
 residual_signature_pattern(unknown,  constructed_constraint).
 
@@ -1112,8 +872,8 @@ residual_signature_pattern(unknown,  constructed_constraint).
 
    3. Structural Purity (meta-invariant)
       Classifies constraint purity based on all four Boltzmann
-      tests. Pure constraints are either "pure_natural_law",
-      "pure_coordination", or "pure_scaffold". Impure constraints
+      tests. Pure constraints are either "pure_coordination",
+      "pure_scaffold", or "pure_unclassified". Impure constraints
       carry extractive or coupling contamination.
 
    These signatures integrate with the existing classification
@@ -1180,9 +940,8 @@ false_natural_law(C, fnl_evidence(Claim, BoltzmannResult, CouplingScore,
 %  Checks if a constraint claims natural/immutable status.
 %  ClaimType records the form of the claim for evidence trail.
 %
-%  Two sources of naturality claims:
-%  1. Explicit mountain constraint_claim in testset data
-%  2. Profile matches natural_law_signature pattern
+%  One source of naturality claims: an explicit mountain constraint_claim in testset data.
+%  (A second, the natural_law profile match, never fired and was retired 2026-12-15, OQ-317.)
 %
 %  RULED OUT (operator ruling 2026-06-05, OQ-70): the former middle source —
 %  `constraint_indexing:constraint_classification(C, mountain, _)`, i.e. ANY single
@@ -1198,11 +957,6 @@ false_natural_law(C, fnl_evidence(Claim, BoltzmannResult, CouplingScore,
 claimed_natural(C, T) :-
     narrative_ontology:constraint_claim(C, mountain), !,
     T = explicit_mountain_claim.
-claimed_natural(C, T) :-
-    get_constraint_profile(C, Profile),
-    natural_law_signature(Profile),
-    T = natural_law_signature_match.
-
 /* ----------------------------------------------------------------
    SIGNATURE: COUPLING-INVARIANT ROPE (CI_Rope)
    ----------------------------------------------------------------
@@ -1275,11 +1029,6 @@ coupling_invariant_rope(C, ci_rope_evidence(Compliance, ScopeResult,
      4. No excess extraction
 
    Purity classes:
-     pure_natural_law     — NL signature + all four tests pass.
-                            UNREACHABLE pending GAP-08 §7 (OQ-113 limb 2):
-                            the NL signature is dead-by-range, so this subtype
-                            is never emitted; determine_pure_subtype throws if
-                            it ever becomes reachable (the §9b.2 KILL tripwire).
      pure_coordination    — CI_Rope signature + all four tests pass
      pure_scaffold        — has sunset clause + all four tests pass
      purity_fail(Reasons) — one or more tests fail
@@ -1392,21 +1141,8 @@ purity_test_excess(C, Result) :-
 %% determine_pure_subtype(+C, -Subtype)
 %  Given that all purity tests pass, determines which "pure" class.
 %
-%  OQ-113 limb 2 (closed 2026-06-18): the pure_natural_law branch gates on
-%  natural_law_signature/1, which is DEAD-BY-RANGE (its HasAlternatives==false
-%  leg is builder-unreachable — see has_viable_alternatives/2 header). So this
-%  branch is provably 0-firing on every corpus: a documentation/ghost-behavior
-%  hazard, not a live one. Rather than a silent dead clause, it now THROWS — a
-%  tripwire that doubles as the §9b.2 KILL: if a future corpus or schema change
-%  ever powers the detector, this fires LOUD and forces re-derivation rather
-%  than silently emitting pure_natural_law off the burned (non-discriminating)
-%  accessibility/suppression/resistance metrics. Witness it stays unreached:
-%  the OQ-113 probe shows natural_law_signature 0-firing on the live corpus.
-determine_pure_subtype(C, _) :-
-    get_constraint_profile(C, Profile),
-    natural_law_signature(Profile),
-    !,
-    throw(unreachable_pure_natural_law(C)).
+%  The pure_natural_law branch, a tripwire that threw if its dead detector ever fired (OQ-113),
+%  was retired with that detector on 2026-12-15 (OQ-317).
 determine_pure_subtype(C, pure_coordination) :-
     narrative_ontology:has_coordination_function(C),
     % OQ-94 row-3 gate (ruled 2026-06-10, riding with row 1): captured
@@ -1585,7 +1321,7 @@ appears_as_rope(C, T) :-
 %     perspectives-free NL story is protected via this arm.
 %  Both named criterion candidates FAILED the pinned gauntlet (computed-seat
 %  unanimity splits mountain/rope on genuine NL profiles; natural_law_signature
-%  is unsatisfiable — OQ-113). Option 4 (C + no-beneficiary) witnessed
+%  was unsatisfiable — OQ-113, retired OQ-317). Option 4 (C + no-beneficiary) witnessed
 %  under-restrictive (retains 1/6). Extension today = old 6 + 3 NL-certified
 %  mountains with non-unanimous authored seats (OQ-114 adjudicates the 3;
 %  they all declare beneficiaries, so FSM scrutiny is untouched).

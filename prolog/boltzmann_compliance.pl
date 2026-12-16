@@ -467,15 +467,12 @@ coordination_type_to_offset_param(global_infrastructure,   complexity_offset_glo
 %  Returns true if enough indexed classifications exist for a
 %  reliable Boltzmann compliance test, false otherwise.
 %
-%  WARNING — call with an UNBOUND second argument and test the result.
-%  Calling epistemic_access_check(C, false) with `false` bound ALWAYS
-%  succeeds: clause 1's head can't unify with false, so its guard+cut
-%  never run and the catch-all matches every constraint (bound-probe
-%  bypasses clause-order). This made structural_purity/2 unconditionally
-%  `inconclusive` for the whole corpus until 2026-06-03; see
-%  audits/2026-06-03_purity/purity_audit_20260603.md §2. Bound-`true` calls are safe
-%  (clause-1 failure falls through to no solution, not a wrong one).
-epistemic_access_check(C, true) :-
+%  CONVERTED 2026-12-15 (OQ-303 arm (a), due under OQ-317): fresh-variable heads, unify after
+%  the cut. A bound call now means what it says: epistemic_access_check(C, false) succeeds only
+%  when access really is insufficient. Before this it succeeded for every constraint, which
+%  made structural_purity/2 unconditionally `inconclusive` until 2026-06-03 and
+%  boltzmann_invariant_mountain/2 until 2026-08-19. Do not put the atoms back in the heads.
+epistemic_access_check(C, Sufficient) :-
     config:param(boltzmann_min_classifications, MinN),
     findall(Ctx,
         constraint_indexing:constraint_classification(C, _, Ctx),
@@ -494,8 +491,10 @@ epistemic_access_check(C, true) :-
     length(Ctxs, NC),
     length(Names, NS),
     N is NC + NS,
-    N >= MinN, !.
-epistemic_access_check(_, false).
+    N >= MinN, !,
+    Sufficient = true.
+epistemic_access_check(_, Sufficient) :-
+    Sufficient = false.
 
 /* ----------------------------------------------------------------
    PRICE OF ANARCHY / EXCESS EXTRACTION
@@ -584,21 +583,19 @@ coordination_type_to_floor_param(global_infrastructure,   boltzmann_floor_global
 %
 % WHAT THIS BUYS, measured, not asserted (audits/2026-08-19_oq302_bound_false_repair/):
 % six legs, 5,311 constraints. The VERDICT stays constant in kind — `invariant(_)` remains
-% UNREACHABLE, because Test 4 is dead-by-range: natural_law_signature/1 requires
-% HasAlternatives == false and has_viable_alternatives/2's range is {true, unknown} with no
-% clause able to emit `false` (OQ-113; re-witnessed here, T4 = fail on 5311/5311). The
+% UNREACHABLE, because Test 4 always fails: the natural_law detector it called never fired
+% (T4 = fail on 5311/5311) and was retired 2026-12-15 (OQ-317). The
 % PAYLOAD does become per-constraint: 4,558 constraints now reach the body and produce 129-270
 % distinct (T1,T2,T3) tuples per leg, where before every constraint got the same
 % inconclusive(insufficient_data). The 753 constraints with genuinely insufficient epistemic
 % access still report inconclusive (declines-control, 753/753).
 %
 % This is NOT "the invariance check now works". The predicate remains uninformative as a
-% mountain test until T4 is powered (GAP-08 s7 author-independent immovability signal), and
+% mountain test while T4 has no detector, and
 % both its consumers -- boltzmann_shadow_audit/2 and drl_boltzmann_analysis:
 % boltzmann_invariant_check/2 -- are zero-caller static orphans, so nothing downstream moves.
-% The predicate is NOMINATED to OQ-296/OQ-317 (re-review 2026-11-17) for the
-% keep-or-sunset adjudication; nominating is not pre-deciding, and per *Unwired != worthless*
-% it may not be retired on wiring grounds.
+% OQ-317 retired the detector, not this predicate: its other three tests do vary by constraint,
+% and per *Unwired != worthless* it is not retired on wiring grounds.
 boltzmann_invariant_mountain(C, inconclusive(insufficient_data)) :-
     once(epistemic_access_check(C, S)), S == false, !.
 
@@ -626,14 +623,10 @@ boltzmann_invariant_mountain(C, Result) :-
     ;   T3 = pass(no_extraction_data)  % Mountains often have ε ≈ 0
     ),
 
-    % Test 4: Natural law signature (existing check)
-    % Runtime qualification: avoid circular use_module with signature_detection.
-    % Both modules are loaded by stack.pl before any Boltzmann tests run.
-    signature_detection:get_constraint_profile(C, Profile),
-    (   signature_detection:natural_law_signature(Profile)
-    ->  T4 = pass(natural_law_signature)
-    ;   T4 = fail(natural_law_signature)
-    ),
+    % Test 4: Natural law signature. No detector exists (retired 2026-12-15, OQ-317), so this
+    % test cannot pass. Kept as an explicit fail, which is what it returned on every constraint:
+    % dropping it would let `invariant` be certified on three tests out of four.
+    T4 = fail(natural_law_signature),
 
     % Aggregate results
     Tests = [T1, T2, T3, T4],

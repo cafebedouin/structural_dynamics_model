@@ -4,6 +4,9 @@ Generated 2026-05-30 during authored-field liveness audit. Documents three failu
 modes discovered while testing whether authored data fields reach the final static type.
 Scope: things that look right but produce wrong results in practice.
 
+**As of 2026-12-15 the engine no longer emits `natural_law` or `coordination_scaffold` (OQ-317).** The
+examples below that use `natural_law` are kept for the failure they show, not as live queries.
+
 ---
 
 ## 1. `findall` with Sig bound gives wrong constraint lists

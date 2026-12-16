@@ -424,18 +424,7 @@ expected_conflict_pattern(_, cohomology, descent_mismatch(_), DetType,
     'Descent yields different type; perspectival difference is structural') :-
     constructed_type(DetType).
 
-% --- P4: natural_law_incidental_beneficiaries ---
-% True natural laws can have incidental beneficiaries.
-expected_conflict_pattern(C, fingerprint_voids, extractive_voids(_), mountain,
-    natural_law_incidental_beneficiaries,
-    'True natural laws can have incidental beneficiaries') :-
-    % Unbound + post-filter per the bound-selector rule (2026-08-17;
-    % `build_discipline.md` -> *Bound-probe bypasses clause-order*). The former form asked
-    % "satisfies the natural_law clause body", not "the engine assigns natural_law" —
-    % earlier lock clauses fail to UNIFY on the wrong atom so their cuts never fire.
-    % Latent here only because natural_law is 0-firing by construction (OQ-113/OQ-296).
-    catch(( once(signature_detection:constraint_signature(C, Sig)),
-            Sig == natural_law ), _, fail).
+% --- P4: RETIRED 2026-12-15 with the natural_law signature it keyed on (OQ-317); number not reused ---
 
 % --- P5: constructed_non_compliance ---
 % Boltzmann non-compliance expected for constructed types with scope-driven coupling.
@@ -842,7 +831,6 @@ all_patterns([
     signature_override_artifact,
     fcr_gate_deferral,
     cohomological_fracture_divergence,
-    natural_law_incidental_beneficiaries,
     constructed_non_compliance,
     fcr_zero_excess_coupling,
     pre_post_override_divergence,

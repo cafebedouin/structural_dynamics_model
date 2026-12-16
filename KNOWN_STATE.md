@@ -45,6 +45,16 @@ End-of-Session Documentation Review), not in CLAUDE.md.
 
 ---
 
+## 2026-12-15 — [landed] OQ-317 sunset taken: `natural_law` and `coordination_scaffold` signatures RETIRED; `epistemic_access_check/2` converted
+**Files:** prolog/signature_detection.pl, prolog/boltzmann_compliance.pl, prolog/abductive_helpers.pl, prolog/maxent_classifier.pl, prolog/cs_pattern_detection.pl, prolog/routing_sink.pl, prolog/config.pl, python/dispatch_head_check.py
+**Tier:** landed
+
+The engine no longer emits either atom, so a new branch on one is dead on arrival. Neither ever fired on 38 corpora; classification
+output is unchanged. Removed with them: four config thresholds (`natural_law_suppression_max`, `coordination_collapse_min`,
+`coordination_suppression_max`, `coordination_resistance_max`). `natural_law_collapse_min` and `natural_law_resistance_max` STAY:
+`nl_certification_chain/1` reads them. `false_natural_law` and the CS layer's `natural_law_constraint` are different things and are live.
+Bound calls to `epistemic_access_check/2` are now honest. `audits/2026-12-15_oq317_socket_retirement/`, OQ-317, GAP-08.
+
 ## 2026-12-15 — [tripwire] 62 unpushed commits were rewritten before the push; `engine-definitions-2026-09-15` still sits on the old ones
 **Files:** KNOWN_STATE.md
 **Tier:** tripwire
@@ -101,8 +111,8 @@ The optional `boltzmann_floor_override` was authored in 0 of 1005 stories, so `s
 There is no same-model redraw: a SubQ-vs-other contrast has no SubQ draw-noise floor to read against.
 
 **`corpus_census_check.py --repin` now takes `--leg <name>`.** Without it every leg is re-pinned, so adding one leg would also approve
-an unreviewed move on another. Used here to leave `testsets` at 28: its 29th non-story file
-(`objectivity_ideal_contradictions.pl`, uncommitted) still needs an operator ruling, and `corpus census` stays red until then.
+an unreviewed move on another. Used here to leave `testsets` at 28 until the operator ruled on its 29th
+non-story file (`objectivity_ideal_contradictions.pl`), which was committed and pinned later the same day.
 
 ## 2026-10-11 — [landed] Monthly consolidation pass: KNOWN_STATE roll-off, ISSUES compress-on-close, memory front-load, two CLAUDE.md promotions
 **Files:** KNOWN_STATE.md, ISSUES.md, CLAUDE.md, AGENTS.md, issues/INDEX.md, python/pattern_citation_check.py, .claude/agents/repo-blind-reviewer.md, .claude/skills/plan-review/SKILL.md

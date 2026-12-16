@@ -1,10 +1,10 @@
 {
   "manifest": {
-    "store_version": "090071565aaece5ac2ab7adbe908d6161e71715a",
+    "store_version": "8f44ee769b506fa57c2c0b1b81f9a6bebac7f6d3",
     "schema_version": "omega-resolver/1",
-    "generated_at": "2026-12-15T16:52:47"
+    "generated_at": "2026-12-15T23:11:26"
   },
-  "issues_sha": "1f09e3f18dd3823aa58dbf4799741e0f2db60d621320974e3966268ddc17b6b9",
+  "issues_sha": "0d63da1c1a1f0a5ca606759dc5506449378049660f8472fd6463b3493bb305c5",
   "n_entries": 390,
   "active_token_set": [
     "investigating",
@@ -12,11 +12,11 @@
     "partial"
   ],
   "per_status": {
-    "resolved": 177,
+    "resolved": 178,
     "mitigated": 19,
     "disposed": 6,
     "future": 14,
-    "open": 168,
+    "open": 167,
     "partial": 6
   },
   "active": [
@@ -1424,6 +1424,7 @@
         "OQ-137",
         "OQ-296",
         "OQ-302",
+        "OQ-317",
         "OQ-325"
       ]
     },
@@ -1589,22 +1590,6 @@
       "cross_refs": [],
       "mentioned_in": [
         "OQ-296"
-      ]
-    },
-    {
-      "id": "OQ-317",
-      "status": "open",
-      "priority": 3,
-      "summary": "SUNSET: GAP-08 §7 re-review on 2026-11-17; the keep-sockets disposition expires unless someone argues to keep it",
-      "deps": [
-        "splits_from OQ-296"
-      ],
-      "cross_refs": [],
-      "mentioned_in": [
-        "OQ-251",
-        "OQ-296",
-        "OQ-302",
-        "OQ-303"
       ]
     },
     {
@@ -4045,7 +4030,8 @@
         "OQ-37",
         "OQ-43",
         "OQ-44",
-        "OQ-128"
+        "OQ-128",
+        "OQ-317"
       ]
     },
     {
@@ -5410,6 +5396,21 @@
       "mentioned_in": [
         "OQ-309",
         "OQ-333"
+      ]
+    },
+    {
+      "id": "OQ-317",
+      "status": "resolved",
+      "priority": 3,
+      "summary": "SUNSET: GAP-08 §7 re-review on 2026-11-17; the keep-sockets disposition expires unless someone argues to keep it",
+      "deps": [
+        "splits_from OQ-296"
+      ],
+      "cross_refs": [],
+      "mentioned_in": [
+        "OQ-296",
+        "OQ-303",
+        "OQ-318"
       ]
     },
     {

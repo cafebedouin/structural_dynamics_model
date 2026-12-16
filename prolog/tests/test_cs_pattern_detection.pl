@@ -336,21 +336,6 @@ cs_test_case("displaced_beneficiary_silent_on_extraction_authority",
 /* ================================================================
    SYNTHETIC FACTS: cs_grounding_mismatch/3 tests
 
-   test_gm_reverse_natural:
-     extraction AG + natural_law signature (new reverse direction).
-     emerges_naturally asserted; no beneficiaries; NL profile metrics.
-     Signature path: emerges_naturally + NL profile → natural_law.
-
-   test_gm_reverse_coord:
-     extraction AG + coordination_scaffold signature (user-required new direction).
-     No emerges_naturally (blocks natural_law path). HasAlternatives=true via
-     synthetic intervention fact + intent_viable_alternative.
-     Signature path: profile-based → coordination_scaffold.
-
-   test_gm_self_coord:
-     self_enforcing AG + coordination_scaffold signature (new vs shipped masking).
-     Same coordination_scaffold setup as test_gm_reverse_coord.
-
    test_gm_consistent_extraction:
      extraction AG + constructed_high_extraction → cs_grounding_contradiction
      has no clause for this pair → silent.
@@ -364,38 +349,6 @@ cs_test_case("displaced_beneficiary_silent_on_extraction_authority",
 :- multifile narrative_ontology:cs_reading_relation/3.
 :- multifile narrative_ontology:intent_viable_alternative/3.
 
-% test_gm_reverse_natural: extraction AG + natural_law signature
-narrative_ontology:cs_kernel_codification(test_gm_reverse_natural, formalized).
-narrative_ontology:cs_authority_grounding(test_gm_reverse_natural, extraction).
-narrative_ontology:constraint_metric(test_gm_reverse_natural, extractiveness, 0.05).
-narrative_ontology:constraint_metric(test_gm_reverse_natural, accessibility_collapse, 0.92).
-narrative_ontology:constraint_metric(test_gm_reverse_natural, suppression_requirement, 0.03).
-narrative_ontology:constraint_metric(test_gm_reverse_natural, resistance, 0.03).
-domain_priors:emerges_naturally(test_gm_reverse_natural).
-% No beneficiaries → false_summit_mountain fails → natural_law fires
-
-% test_gm_reverse_coord: extraction AG + coordination_scaffold signature
-narrative_ontology:cs_kernel_codification(test_gm_reverse_coord, formalized).
-narrative_ontology:cs_authority_grounding(test_gm_reverse_coord, extraction).
-narrative_ontology:constraint_metric(test_gm_reverse_coord, extractiveness, 0.05).
-narrative_ontology:constraint_metric(test_gm_reverse_coord, accessibility_collapse, 0.92).
-narrative_ontology:constraint_metric(test_gm_reverse_coord, suppression_requirement, 0.03).
-narrative_ontology:constraint_metric(test_gm_reverse_coord, resistance, 0.03).
-% HasAlternatives=true via synthetic intervention:
-narrative_ontology:affects_constraint(test_gm_coord_intervention, test_gm_reverse_coord).
-narrative_ontology:intent_viable_alternative(test_gm_coord_intervention, coord_alt, 0.8).
-% No emerges_naturally → natural_law path blocked → profile-based → coordination_scaffold
-
-% test_gm_self_coord: self_enforcing AG + coordination_scaffold signature
-narrative_ontology:cs_kernel_codification(test_gm_self_coord, distributed).
-narrative_ontology:cs_authority_grounding(test_gm_self_coord, self_enforcing).
-narrative_ontology:constraint_metric(test_gm_self_coord, extractiveness, 0.05).
-narrative_ontology:constraint_metric(test_gm_self_coord, accessibility_collapse, 0.92).
-narrative_ontology:constraint_metric(test_gm_self_coord, suppression_requirement, 0.03).
-narrative_ontology:constraint_metric(test_gm_self_coord, resistance, 0.03).
-narrative_ontology:affects_constraint(test_gm_self_intervention, test_gm_self_coord).
-narrative_ontology:intent_viable_alternative(test_gm_self_intervention, self_alt, 0.8).
-
 % test_gm_consistent_extraction: extraction + constructed_high_extraction → silent
 narrative_ontology:cs_kernel_codification(test_gm_consistent_extraction, formalized).
 narrative_ontology:cs_authority_grounding(test_gm_consistent_extraction, extraction).
@@ -404,12 +357,10 @@ narrative_ontology:constraint_metric(test_gm_consistent_extraction, suppression_
 narrative_ontology:constraint_metric(test_gm_consistent_extraction, accessibility_collapse, 0.50).
 narrative_ontology:constraint_metric(test_gm_consistent_extraction, resistance, 0.50).
 
-% test_gm_consistent_lineage: lineage AG + coordination_scaffold signature → silent.
-% Coordination_scaffold is NOT in cs_extraction_signature, so the masking-direction
-% clause cs_grounding_contradiction(lineage, Sig) :- cs_extraction_signature(Sig) fails.
-% Profile: high AccessCollapse + HasAlternatives=true → coordination_scaffold via
-% profile-based path. Extractiveness=0.05 keeps excess_extraction ≤ fcr_excess_floor
-% (max(0, 0.05 - 0.05) = 0) so false_ci_rope is not triggered.
+% test_gm_consistent_lineage: lineage AG + non-extraction signature → silent.
+% The masking-direction clause needs cs_extraction_signature(Sig), which fails here.
+% (The three fires-cases for natural_law / coordination_scaffold went with their detectors,
+% OQ-317, 2026-12-15.)
 narrative_ontology:cs_kernel_codification(test_gm_consistent_lineage, fixed_text).
 narrative_ontology:cs_authority_grounding(test_gm_consistent_lineage, lineage).
 narrative_ontology:constraint_metric(test_gm_consistent_lineage, extractiveness, 0.05).
@@ -423,18 +374,6 @@ narrative_ontology:intent_viable_alternative(test_gm_lin_intervention, lineage_a
 /* ================================================================
    TEST CASES: cs_grounding_mismatch/3
    ================================================================ */
-
-cs_test_case("gm_reverse_natural_fires",
-    cs_grounding_mismatch(test_gm_reverse_natural, extraction, natural_law),
-    success).
-
-cs_test_case("gm_reverse_coord_fires",
-    cs_grounding_mismatch(test_gm_reverse_coord, extraction, coordination_scaffold),
-    success).
-
-cs_test_case("gm_self_coord_fires",
-    cs_grounding_mismatch(test_gm_self_coord, self_enforcing, coordination_scaffold),
-    success).
 
 cs_test_case("gm_consistent_extraction_silent",
     cs_grounding_mismatch(test_gm_consistent_extraction, _, _),

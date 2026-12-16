@@ -692,14 +692,9 @@ def lint_file(filepath):
     # fails number/1 in profile_metrics_authored/1 and the constraint abstains.
     #
     # SCOPE HONESTY (OQ-296 / OQ-113): the natural_law half of this advisory is about
-    # COVERAGE ONLY, never certification. natural_law_signature/1 is unsatisfiable at
-    # HEAD regardless of what an author declares: its `HasAlternatives == false` conjunct
-    # is DEAD-BY-RANGE, because has_viable_alternatives/2's range is {true, unknown}
-    # (`false` is builder-unreachable — the intent_viable_alternative/3 table is empty,
-    # GAP-08). Adding accessibility_collapse and resistance therefore CANNOT produce an
-    # NL certification; it only restores the authored metric vector so the constraint
-    # stops abstaining. Powering certification is GAP-08 §7 (author-independent
-    # immovability signal, unsolved) — not an authoring action. Do not re-word this
+    # COVERAGE ONLY, never certification. The natural_law signature was retired 2026-12-15
+    # (OQ-317) having never fired. Adding accessibility_collapse and resistance only restores
+    # the authored metric vector so the constraint stops abstaining. Do not re-word this
     # message to instruct authors toward NL certification.
     #
     # Trigger: emerges_naturally declared (definitive mountain signal),
@@ -737,9 +732,7 @@ def lint_file(filepath):
                 f"abstains instead of receiving a signature. Add the missing "
                 f"declarations or reclassify the constraint. NOTE: this restores "
                 f"metric COVERAGE only — it cannot yield a natural_law certification. "
-                f"natural_law_signature/1 is unsatisfiable at HEAD for every constraint "
-                f"(its HasAlternatives == false conjunct is dead-by-range; OQ-113/OQ-296, "
-                f"unblocking is GAP-08 §7), so no authoring action reaches it."
+                f"That signature was retired unfired (OQ-317)."
             )
 
     # 26. METRIC_SOURCE_INCONSISTENCY CHECK

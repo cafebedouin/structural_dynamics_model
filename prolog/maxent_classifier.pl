@@ -363,13 +363,7 @@ apply_signature_override(C, DistIn, DistOut) :-
 %  EXTENDS the OQ-173 seat-aware pattern to the third signature (OQ-173 itself stays
 %  resolved for its own FCR/constructed scope).
 
-%% Unconditional overrides: set target to 0.95, redistribute 0.05 (natural_law, CI-rope NOT converted — keep)
-% DEAD CLAUSE for the natural_law arm (OQ-296, confirmed 2026-08-18): the atom is
-% never produced by constraint_signature/2 (live-leg census 0), so this override
-% has never fired and cannot. The CI-rope arm below is LIVE (15 firings on the
-% live leg) — do not read this note as covering it. Socket kept: GAP-08 §7.
-apply_override_for_sig(_, natural_law, DistIn, DistOut) :-
-    !, override_unconditional(mountain, DistIn, DistOut).
+%% Unconditional overrides: set target to 0.95, redistribute 0.05 (CI-rope, NOT converted — keep)
 %% false_natural_law — CONVERTED (OQ-138, 2026-07-03): boost only under the legacy lever.
 %  Unconditional SHAPE retained (0.95 hard set, not a 3x conditional boost) so lever=1
 %  reproduces legacy maxent byte-for-byte. The fnl_routed guard is kept ahead of the
@@ -397,8 +391,6 @@ apply_override_for_sig(C, false_ci_rope, DistIn, DistOut) :-
     ->  override_conditional(tangled_rope, 3.0, DistIn, DistOut)
     ;   DistOut = DistIn                % Ablation: no boost
     ).
-apply_override_for_sig(_, coordination_scaffold, DistIn, DistOut) :-
-    !, override_conditional(rope, 3.0, DistIn, DistOut).
 apply_override_for_sig(_, constructed_low_extraction, DistIn, DistOut) :-
     !, override_conditional(rope, 3.0, DistIn, DistOut).
 %% constructed_high_extraction — CONVERTED (constructed-3): skip boost at constructed_routed/1 seats

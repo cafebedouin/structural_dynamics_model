@@ -622,6 +622,12 @@ the burden sits on whoever wants to keep: a positive case that §7 has moved, no
 objection.** A deferral that renews itself by silence is how an unpowered socket becomes permanent
 furniture.
 
+**SUNSET TAKEN 2026-12-15 (operator ruling, OQ-317): both signatures are RETIRED.** The date passed with §7
+unbuilt and no case made for keeping them. The gap itself stands: the engine has no author-independent way to
+tell that something is immovable. What ended is the waiting code. Anyone who builds §7 should design its
+detector against the new signal, not restore these from git
+(`audits/2026-12-15_oq317_socket_retirement/WRITEUP.md`).
+
 **The Ω this section inherits, sharpened by OQ-296 (hold it open until §7 is specified).** OQ-296's
 whole finding is that `has_viable_alternatives/2` is a constant because its `true` branch reads an
 empty authored table and its `false` branch is unreachable — i.e. the "is this immovable?" question

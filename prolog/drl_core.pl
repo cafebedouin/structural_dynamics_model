@@ -728,7 +728,7 @@ dr_mismatch(C, perspectival_incoherence, informational) :-
 % ============================================================================
 
 %% dr_signature(+Constraint, -Signature)
-%  Detects structural signature: natural_law | coordination_scaffold | 
+%  Detects structural signature: false_natural_law | coupling_invariant_rope |
 %  constructed_constraint | ambiguous
 %
 %  NOTE: Signatures are NOT indexed - they represent the constraint's

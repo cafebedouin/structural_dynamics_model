@@ -25,7 +25,7 @@ test(residual_clauses_inert_on_corpus) :-
 % Non-vacuity positive control (Build Discipline Pattern 5): the monitor CAN read the residual
 % shape, so the 0 above is measured-empty, not didn't-look.
 test(monitor_non_vacuous) :-
-    signature_detection:residual_signature_pattern(mountain, coordination_scaffold),
+    signature_detection:residual_signature_pattern(mountain, constructed_low_extraction),
     signature_detection:residual_signature_pattern(unknown, constructed_constraint),
     \+ signature_detection:residual_signature_pattern(rope, coupling_invariant_rope).
 

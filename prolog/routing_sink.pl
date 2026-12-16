@@ -19,9 +19,8 @@
 %                the seat-blind constraint_claim(C,T) (live corpus authors ONE
 %                claim, not per-seat). A set; [t1,t2] = self-contradiction.
 %   - engine   : dr_type(C, Seat, T). unknown = honest abstain = ENGINE_SILENT.
-%   - detector : constraint_signature(C, natural_law) — a SOCKETED router input,
-%                currently unpowered (HasAlternatives==false is builder-unreachable,
-%                §9a(i)); records nl_fired|nl_absent, never used to reclassify.
+%   - detector : always nl_absent. The natural_law detector was retired 2026-12-15 (OQ-317); the
+%                field stays so the record shape is unchanged. It carries no information.
 %
 % ADDRESSES — SEVEN typed, MECE buckets, no catch-all (operator ruling 2026-06-17:
 % split the former unrouted_residual reasons into first-class addresses). The four
@@ -114,15 +113,8 @@ engine_reading_at(C, Seat, Engine) :-
     ).
 
 % ---------------------------------------------------------------------------
-% Detector (constraint-level, not seat-level): a socketed router input.
+% Detector (constraint-level, not seat-level). No detector exists (OQ-317); constant by design.
 % ---------------------------------------------------------------------------
-detector_state(C, nl_fired) :-
-    % Unbound + post-filter per the bound-selector rule (2026-08-17;
-    % `build_discipline.md` -> *Bound-probe bypasses clause-order*): a bound selector skips the earlier
-    % lock clauses' cuts and answers "satisfies the clause body", not "the engine
-    % assigns it". Latent today (natural_law is 0-firing by construction, OQ-113), but
-    % this socket exists to be powered, and it would have been wrong the day it was.
-    once(signature_detection:constraint_signature(C, Sig)), Sig == natural_law, !.
 detector_state(_, nl_absent).
 
 % ---------------------------------------------------------------------------

@@ -350,15 +350,7 @@ cs_displaced_beneficiary(C) :-
     cs_authority_grounding(C, AG),
     memberchk(AG, [self_enforcing, lineage, practice, expertise, diffuse_epistemic]),
     signature_detection:constraint_signature(C, Sig),
-    % PARTIALLY DEAD EXCLUSION (OQ-296, confirmed 2026-08-18). Of the three atoms
-    % excluded here, TWO can never occur — natural_law and coordination_scaffold
-    % are 0-firing by construction (signature_detection :427, :478). Only
-    % coupling_invariant_rope is live (15 on the live leg), so in practice this
-    % reads `\+ Sig == coupling_invariant_rope`. The guard still functions, but it
-    % is WEAKER than it looks: it excludes one atom, not three. Direction of the
-    % error is pass-open — more constraints reach the body than the written list
-    % implies. Do not tighten by deleting the dead atoms; GAP-08 §7 restores them.
-    \+ memberchk(Sig, [natural_law, coupling_invariant_rope, coordination_scaffold]),
+    Sig \== coupling_invariant_rope,
     narrative_ontology:cs_story_uid(C, UID),
     narrative_ontology:cs_reading_relation(UID, Target, forecloses),
     cs_resolve_edge_target(C, Target, Sibling),
@@ -389,11 +381,10 @@ cs_resolve_edge_target(_, Target, Target).
        distributed, diffuse_epistemic, self_enforcing) paired with an
        extraction-indicating signature — the cover-story family.
      Reverse direction (NEW): extraction AG paired with genuinely
-       natural/coordination signatures (natural_law, coupling_invariant_rope,
-       coordination_scaffold) — extraction claim contradicts a non-extractive
-       computed structure.
-     Self-enforcing + coordination_scaffold (NEW): authority claims
-       natural necessity but signature shows a chosen, replaceable standard.
+       coordination signatures (coupling_invariant_rope) — extraction claim
+       contradicts a non-extractive computed structure.
+     (The natural_law and coordination_scaffold rows were retired with their
+       detectors, OQ-317, 2026-12-15.)
 
    Silent zone (no clause here):
      - AG=none: wholly excluded from CS patterns; no structural reading.
@@ -436,19 +427,9 @@ cs_grounding_contradiction(distributed,       Sig) :- cs_extraction_signature(Si
 cs_grounding_contradiction(diffuse_epistemic, Sig) :- cs_extraction_signature(Sig).
 cs_grounding_contradiction(self_enforcing,    Sig) :- cs_extraction_signature(Sig).
 
-% DEAD ROWS below (OQ-296, confirmed 2026-08-18): the second argument of
-% cs_grounding_contradiction/2 is the ENGINE signature atom — :416-417 calls
-% constraint_signature(C, Sig) then cs_grounding_contradiction(AG, Sig) — and
-% natural_law / coordination_scaffold are never produced (live-leg census 0).
-% The coupling_invariant_rope row is LIVE. Note the CS layer's own
-% `natural_law_constraint` vocabulary is a SEPARATE namespace and is unaffected.
-% Self-enforcing claims natural necessity; coordination_scaffold says it was a choice.
-cs_grounding_contradiction(self_enforcing, coordination_scaffold).
-
-% Reverse direction: extraction AG + genuinely natural/coordination signatures
-cs_grounding_contradiction(extraction, natural_law).
+% Reverse direction: extraction AG + genuine coordination signature. The second argument is the
+% ENGINE signature atom; the CS layer's own `natural_law_constraint` is a separate vocabulary.
 cs_grounding_contradiction(extraction, coupling_invariant_rope).
-cs_grounding_contradiction(extraction, coordination_scaffold).
 
 /* ================================================================
    TEMPORAL DRIFT: cs_drift_unacknowledged/2

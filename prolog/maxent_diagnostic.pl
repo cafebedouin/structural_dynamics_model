@@ -505,7 +505,6 @@ task5_gaussian_profiles(Context) :-
     format('=== END TASK 5 ===~n').
 
 is_override_sig(coupling_invariant_rope).
-is_override_sig(coordination_scaffold).
 is_override_sig(constructed_low_extraction).
 
 below_025(X) :- X < 0.25.

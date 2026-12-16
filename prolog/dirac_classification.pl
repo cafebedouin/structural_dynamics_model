@@ -367,7 +367,7 @@ describe_freedom(second_class, _, _, no_freedom).
 % coordination_choice(unknown). The term is NOT a measurement of whether
 % alternatives exist — it is the absence sentinel wearing a reading's shape. A
 % consumer that treats coordination_choice(unknown) as "no alternatives found"
-% converts an abstain into a finding. Blocked on GAP-08 §7.
+% converts an abstain into a finding. GAP-08 §7 is unbuilt (sunset taken, OQ-317).
 describe_freedom(first_class, C, _, coordination_choice(HasAlts)) :-
     signature_detection:has_viable_alternatives(C, HasAlts).
 

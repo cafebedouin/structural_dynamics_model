@@ -22,12 +22,9 @@ IS_CONSTRUCTED_PROVENANCE = {
     "measured": "279/279 True on the live leg (2026-08-18)",
     "derivation": "sig not in ('natural_law',)",
     "reason_detector_dark": (
-        "the natural_law signature is 0-firing on every corpus (the cascade "
-        "never emits that atom) — natural_law_signature/1's "
-        "HasAlternatives == false conjunct is "
-        "dead-by-range (has_viable_alternatives/2 range is {true, unknown}, "
-        "intent_viable_alternative/3 empty, GAP-08). The only value that could "
-        "yield False is unreachable."
+        "the engine does not emit natural_law: the signature never fired on any "
+        "corpus in use and was retired 2026-12-15 (OQ-317). The only value that "
+        "could yield False does not exist."
     ),
     "reason_abstain_read_as_assertion": (
         "The `unknown` signature — signature_detection's honest abstain on "
@@ -38,8 +35,8 @@ IS_CONSTRUCTED_PROVENANCE = {
     "do_not_interpret_as": (
         "evidence that the corpus contains no naturally-emerging constraints"
     ),
-    "blocked_on": "GAP-08 §7 (author-independent immovability signal)",
-    "issues": ["OQ-296", "OQ-113"],
+    "blocked_on": "OQ-318 (three-valued consumers)",
+    "issues": ["OQ-296", "OQ-317", "OQ-318"],
 }
 
 
@@ -240,12 +237,8 @@ class CorpusExtractor:
             # both — a reader must not take `True` for a measurement:
             #
             #   (1) DETECTOR DARK. The only value that could make this False is
-            #       `natural_law`, and constraint_signature(C, natural_law) fires
-            #       on ZERO constraints on every corpus: natural_law_signature/1's
-            #       `HasAlternatives == false` conjunct is dead-by-range
-            #       (has_viable_alternatives/2's range is {true, unknown};
-            #       intent_viable_alternative/3 is empty, GAP-08). Powering it is
-            #       GAP-08 §7, unsolved. Measured 279/279 True on the live leg.
+            #       `natural_law`, which never fired and was retired 2026-12-15
+            #       (OQ-317). Measured 279/279 True on the live leg.
             #
             #   (2) ABSTAIN READ AS ASSERTION. `sig not in ('natural_law',)` is
             #       True for the `unknown` signature too — 26/279 rows on the live

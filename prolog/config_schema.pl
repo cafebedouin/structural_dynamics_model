@@ -191,11 +191,7 @@ param_spec(default_theater,        number, range(0.0, 1.0), "Default theater rat
 % ============================================================
 
 param_spec(natural_law_collapse_min,     number, range(0.0, 1.0), "Natural law: min universal inaccessibility").
-param_spec(natural_law_suppression_max,  number, range(0.0, 1.0), "Natural law: max enforcement needed").
 param_spec(natural_law_resistance_max,   number, range(0.0, 1.0), "Natural law: max resistance possible").
-param_spec(coordination_collapse_min,    number, range(0.0, 1.0), "Coordination scaffold: min universal adoption").
-param_spec(coordination_suppression_max, number, range(0.0, 1.0), "Coordination scaffold: max enforcement").
-param_spec(coordination_resistance_max,  number, range(0.0, 1.0), "Coordination scaffold: max opposition").
 param_spec(constructed_suppression_min,  number, range(0.0, 1.0), "Constructed constraint: min enforcement [docs-only]").
 param_spec(constructed_resistance_min,   number, range(0.0, 1.0), "Constructed constraint: min opposition [docs-only]").
 param_spec(constructed_beneficiary_min,  integer, positive,        "Constructed constraint: asymmetric gains threshold [docs-only]").

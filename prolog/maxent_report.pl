@@ -268,7 +268,7 @@ entropy_interpretation(_, 'Very high').
 
 report_override_rope_analysis(Constraints, Context) :-
     format('## Override-Rope Analysis~n~n'),
-    format('Ropes classified via signature override (CI_Rope, coordination_scaffold).~n'),
+    format('Ropes classified via signature override (CI_Rope, constructed_low_extraction).~n'),
     format('These constraints have metrics that do not match the rope profile, '),
     format('producing informatively high entropy.~n~n'),
 
@@ -300,7 +300,6 @@ report_override_rope_analysis(Constraints, Context) :-
     ).
 
 override_rope_signature(coupling_invariant_rope).
-override_rope_signature(coordination_scaffold).
 override_rope_signature(constructed_low_extraction).
 
 /* ================================================================

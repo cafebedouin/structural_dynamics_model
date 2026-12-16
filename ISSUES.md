@@ -4487,7 +4487,7 @@ immovability signal**.
 
 **Resolution note.** `has_viable_alternatives/2` range is `{true, unknown}`, so `natural_law_signature/1`
 is unsatisfiable on every corpus (1,999 stories, positive-controlled; regression
-`prolog/tests/test_oq113_dead_natural_law.pl` 3/3). `determine_pure_subtype/2`'s `pure_natural_law`
+`test_oq113_dead_natural_law.pl` 3/3; detector and test retired 2026-12-15, OQ-317). `determine_pure_subtype/2`'s `pure_natural_law`
 branch now `throw(unreachable_pure_natural_law(C))` — loud the day a corpus powers the detector.
 (a) dissolves (`audits/2026-06-17_mountain_authoring_sweep/universal_degradation_witness.txt`);
 (c) killed by §9a(iii) of `audits/2026-06-17_mountain_authoring_sweep/ROUTING_SINK_DESIGN.md`.
@@ -13899,7 +13899,7 @@ this is the single easiest mistake to make here.
 
 **Falsifier / kill condition:** if a re-run finds `constraint_signature(_, natural_law)` firing on
 ANY corpus at HEAD, this OQ's premise is void and OQ-113's range finding has regressed — HALT and
-re-witness before touching any consumer. (`prolog/tests/test_oq113_dead_natural_law.pl` is the
+re-witness before touching any consumer. (`test_oq113_dead_natural_law.pl`, retired 2026-12-15 with OQ-317, is the
 standing regression, 3/3 green at close.)
 
 *(Body compressed 2026-10-11 at monthly pass per footer rule; full history in git.)*
@@ -14478,6 +14478,10 @@ exclusion), and the genuinely unmeasured residue is runtime-computed selectors o
 `converts-clean` here means *clean under two instruments with known, disjoint, NON-EMPTY blind
 spots* — both blind spots are demonstrated and populated in the partition itself. Conversions
 themselves are still unstarted.
+
+**(a) `epistemic_access_check/2` CONVERTED 2026-12-15** (it was due under OQ-317's date): signatures, purity
+and Boltzmann verdicts identical on 38 corpora, bound-`false` wrong on 27,030 story files before and 0 after
+(`audits/2026-12-15_oq317_socket_retirement/`).
 
 **(a) ROLLOUT HALTED 2026-08-19 — the `latent-B` label does NOT license the conversion
 template, and that needs a ruling** (`audits/2026-08-18_classb_conversion_rollout/`).
@@ -15221,69 +15225,29 @@ real partition or a no-op; that verdict is currently unknown and is being consum
 
 **Ω-type:** Ω_C (a scheduled disposition re-ruling, not a measurement).
 
-**Status:** open — **NOT RIPE until 2026-11-17; returns via the gate** (operator ruling
-2026-08-19, second-instance reviewed): the disposition is deliberately NOT ruled early — ruling
-today would either foreclose the window set 2026-08-18 or renew the socket by fiat, and
-renewal-by-silence is the failure mode this entry exists to prevent. Retire-as-default stands.
+**Status:** resolved — 2026-12-15, **RETIRED** (operator: "retire OQ-317"). No case was made that §7 had
+moved, so the recorded default applied.
 **Priority:** 3
 **Deps:** splits_from OQ-296
 **Sunset:** 2026-11-17
-**Origin:** OQ-296 close, 2026-08-18 — the operator's D1 ruling ("keep sockets, make honest") was
-issued **bounded**, and this entry is the bound.
-**Files:** `docs/design/design_gaps.md`, `prolog/signature_detection.pl`
+**Origin:** OQ-296 close, 2026-08-18: the D1 ruling ("keep sockets, make honest") was issued bounded, and
+this entry was the bound.
+**Files:** `docs/design/design_gaps.md`, `prolog/signature_detection.pl`, `prolog/boltzmann_compliance.pl`
 
-### Trigger mechanics (ruled 2026-08-19 — the passive trigger is now ENFORCED)
+**Resolution note.** `natural_law_signature/1` and `coordination_scaffold_signature/1` are deleted, with
+every clause that called them, every engine row keyed on their two atoms, and four config thresholds nothing
+else read. Neither had fired on any of 38 corpora and archives; classification output is unchanged.
+The date's second obligation is met too: `epistemic_access_check/2` is converted (OQ-303 arm (a)), so
+a bound-`false` call is now honest, and its allowlist row is gone. Evidence and the before/after runs:
+`audits/2026-12-15_oq317_socket_retirement/WRITEUP.md`.
 
-- **Two independent dated hooks, on purpose:** the allowlist row's `REVIEW-BY 2026-11-17` AND
-  this entry's `**Sunset:**` line above — both scanned by `python/sunset_check.py` (gate row
-  `sunset`), which turns RED when today ≥ the date (fires ON the day; same-day boundary is a
-  selftest control). Independence matters: if the OQ-303 arm-(a) conversion lands in October and
-  the allowlist row is deleted per its REMOVE condition, this entry's Sunset line still summons
-  the socket disposition in November — the two obligations share a date but not a carrier.
-- **Licensed responses to the red (pre-committed, so a build-passer cannot convert the sunset
-  into renewal-by-silence-with-extra-steps):** conduct the review, OR extend the date — but an
-  extension is an OPERATOR RULING recorded in this entry, never a silent edit to the date token.
-  The gate's job is to summon; this entry's job is to hold the argument.
-- **For the November desk, stated plainly (operator flag, 2026-08-19): the interim containment
-  is CALLER-scoped and the DEFINITION is unguarded.** The allowlist row (`ATOMS=true`) contains
-  existing callers; nothing stops a NEW bound-`false` call against `epistemic_access_check/2`
-  being written in September — it would be wrong on the day it is written and caught only by the
-  `codewalk caller` gate row's next run. Do not read the allowlist row as coverage of the
-  definition's stealable shape.
+**Kept on purpose.** `has_viable_alternatives/2` (dirac_classification reads it; still constant `unknown`);
+`boltzmann_invariant_mountain/2`, whose Test 4 is now an explicit fail, so `invariant(_)` stays
+unreachable rather than being certified on three tests; the routing sink's `detector` field, constant
+`nl_absent`. Python readers of archived output may still meet the two labels. OQ-318 is unaffected.
 
-**ON THE 2026-11-17 REVIEWER'S DESK, added 2026-08-19 by OQ-302 (a standing condition, not a
-pointer).** `boltzmann_compliance:epistemic_access_check/2` is a `latent-B` predicate whose clause
-order is **STEALABLE at atom `false`** — measured, not inferred: OQ-303 arm (a)'s own
-`clause_order_census.py`, re-run 2026-08-19 with its pre-registered naturally-arising control
-firing first (`signature_grade/2` @ `correction` = 0, @ `commentary` = 1 at `6c1bfa44`), reports
-**steal-risk 1 at `false`, skipped `[true]`, and 0 at `true`**
-(`audits/2026-08-19_oq302_bound_false_repair/oq303_steal_risk_recensus.md`). OQ-302 repaired the
-one live bound-`false` CALLER; **the DEFINITION still carries the shape**, so the next
-bound-`false` call written against it is wrong on the day it is written. Its only containment
-today is a scoped allowlist row in `prolog/codewalk_caller_allowlist.txt` (`ATOMS=true`) whose
-REMOVE condition is the OQ-303 arm (a) conversion and whose REVIEW-BY is **this date**. So the
-November question is not only *keep or sunset the sockets* — it is also: **has the conversion
-landed, and if not, is the allowlist re-argued in the open or is the predicate converted?** An
-allowlist that outlives its conversion is exactly the known-benign gate row OQ-302 existed to
-remove.
-
-**The standing disposition being bounded.** OQ-296 kept `natural_law_signature/1` and
-`coordination_scaffold_signature/1` as unpowered sockets rather than retiring them, on the grounds
-that GAP-08 §7's author-independent immovability signal would revive **both at once** — one
-capability, two signatures. That payoff is the whole justification for keeping dead code.
-
-**The re-review, due 2026-11-17.** If §7 is still unpowered on that date, the disposition returns
-for re-ruling **with retire as the default**.
-
-**The burden sits on whoever wants to KEEP** — a positive case that §7 has actually moved, not an
-absence of objection. A deferral that renews itself by silence is how dead sockets become permanent
-furniture, which is the specific outcome the sunset exists to prevent.
-
-**Surviving Ω, sharpened (hold this open until §7 is specified).** The fiat question does not
-disappear when the signal is built; it **relocates one layer down**: *does the author-independent
-immovability signal produce a non-authored `false`, or does it bottom out in authored inputs one
-layer down?* If the latter, §7 re-creates OQ-296's problem with more machinery — the drift OQ-251
-worried about, performed deliberately. Recorded at GAP-08 §7 as well as here.
+**Still open for anyone who builds §7.** *Does the immovability signal produce a non-authored `false`, or
+does it bottom out in authored inputs one layer down?* Answer it in the design. Recorded at GAP-08.
 
 ## OQ-318 — `is_constructed` reports an honest abstain as an asserted "constructed"; the fix needs three-valued consumers, not a tri-valued field
 

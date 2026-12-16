@@ -167,16 +167,10 @@ BOOL_COMBOS = make_bool_combos()
 # Signatures that change the metric-based type. We enumerate which signatures
 # are possible for each boolean combo, then apply overrides.
 
-# OQ-296 (confirmed 2026-08-18): "natural_law" and "coordination_scaffold" are
-# enumerated here but are NEVER produced by the engine — both signature clauses
-# are unsatisfiable by construction (signature_detection.pl :427 dead-by-range,
-# :478 dead-by-empty-table). A reachability result that reports a type as
-# reachable VIA one of those two atoms is reporting a path the engine cannot
-# take. Left in the enumeration deliberately: this module asks what is reachable
-# in principle, and GAP-08 §7 re-powers both at once.
+# natural_law and coordination_scaffold were retired from the engine 2026-12-15 (OQ-317).
 SIGNATURES = [
-    "natural_law", "false_natural_law", "coupling_invariant_rope", "false_ci_rope",
-    "coordination_scaffold", "piton_signature",
+    "false_natural_law", "coupling_invariant_rope", "false_ci_rope",
+    "piton_signature",
     "constructed_low_extraction", "constructed_high_extraction", "constructed_constraint",
     "ambiguous"
 ]
@@ -184,8 +178,6 @@ SIGNATURES = [
 def signature_override(metric_type, signature):
     """Apply signature override to metric-based type. Returns adjusted type."""
     # Unconditional overrides (strongest)
-    if signature == "natural_law":
-        return "mountain"
     if signature == "false_natural_law":
         return "tangled_rope"
     if signature == "coupling_invariant_rope":
@@ -196,10 +188,7 @@ def signature_override(metric_type, signature):
         return "tangled_rope"  # override case (most common)
 
     # Conditional overrides (depend on metric_type)
-    if signature == "coordination_scaffold":
-        if metric_type in ("mountain", "unknown"):
-            return "rope"
-    elif signature == "constructed_low_extraction":
+    if signature == "constructed_low_extraction":
         if metric_type == "mountain":
             return "rope"
         if metric_type == "unknown":
