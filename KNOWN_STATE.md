@@ -70,11 +70,11 @@ stories of a reading history did not honour describe it being breached, its sibl
 no arrangement (OQ-263 evidence). Do not read such a contrast as one commitment swapped with the rest held. Evidence:
 `audits/2026-12-15_oq390_commitment_algebra/WRITEUP.md`.
 
-## 2026-12-07 — [landed] HANDOFF: SubQ Savant 1.4 leg (`testsets_subq/`) IN FLIGHT — direct API, streaming; free window ends 2026-12-13
+## 2026-12-07 — [landed] SubQ Savant 1.4 leg (`testsets_subq/`) COMPLETE at 1005 and registered 2026-12-15 — direct API, streaming
 **Files:** agent/run_no_scope_stealth.py, docs/technical/bulk_corpus_generation.md, python/shared/corpus_legs.py, python/module_boundary_check.py, python/corpus_census_check.py
 **Tier:** landed
 
-**What is running.** A new model leg over the standard 1005-seed pool
+**What was run.** A new model leg over the standard 1005-seed pool
 (`prolog/kernels/rebuild_2026-06-13/never_generated_seeds.json`), model `subq-savant-1.4`
 (Subquadratic; NOT on OpenRouter), prompt `e03e2210e` (same as the August redraw legs), into
 `prolog/testsets_subq/` + `json_subq/` + `prolog/beta_processed_subq.txt`, raw bodies under
@@ -94,16 +94,15 @@ sent before `store: false` was added) is `constitutional_text_authority__living_
 fixed at 1 — docs claims, [UNVERIFIED] by request; `--reasoning-effort` is refused under this
 provider rather than sent in an unverified shape). Stamped `reasoning=model_default`.
 
-**To resume if the run died** (the ladder makes it idempotent; one driver at a time, and no prompt
-edits while it runs): `.venv/bin/python -u -m agent.run_no_scope_stealth --seeds
-prolog/kernels/rebuild_2026-06-13/never_generated_seeds.json --provider subq --model
-subq-savant-1.4 --leg-name subq --n 0 --workers 8` (SubQ allows 10 concurrent requests). Free
-pricing ends 2026-12-13 per subq.ai/pricing; after that it is $0.10 / $0.50 per 1M in/out.
+**Landed 2026-12-15.** 1005 `.pl` + 1005 JSON, every story `subq-savant-1.4`. Link sweep (OQ-58): 4 of 2,104 unresolved, left as
+they are (two kernels, `abrahamic_covenant` and `treaty_authority_cession`). `classify_corpus` 1005/1005, 0 unclassified, at `d01ce44`
+with the registration edits uncommitted. Registered in `CORPUS_DIRS`, `LIVE_LEGS`, `STAMPED_FILE_COUNTS` and the census baseline.
+The optional `boltzmann_floor_override` was authored in 0 of 1005 stories, so `schema_shape.txt` declares `testsets_subq:empty`.
+There is no same-model redraw: a SubQ-vs-other contrast has no SubQ draw-noise floor to read against.
 
-**Owed once it lands** (runbook §7c registration order): count `.pl` on disk; manual OQ-58
-integrity sweep; `classify_corpus` on the full leg; commit `testsets_subq/` + `json_subq/` + the
-ladder; register in `module_boundary_check.CORPUS_DIRS` → `corpus_legs.LIVE_LEGS` →
-`corpus_census_check.STAMPED_FILE_COUNTS` → census `--repin` (operator-authorized) → runbook §7d.
+**`corpus_census_check.py --repin` now takes `--leg <name>`.** Without it every leg is re-pinned, so adding one leg would also approve
+an unreviewed move on another. Used here to leave `testsets` at 28: its 29th non-story file
+(`objectivity_ideal_contradictions.pl`, uncommitted) still needs an operator ruling, and `corpus census` stays red until then.
 
 ## 2026-10-11 — [landed] Monthly consolidation pass: KNOWN_STATE roll-off, ISSUES compress-on-close, memory front-load, two CLAUDE.md promotions
 **Files:** KNOWN_STATE.md, ISSUES.md, CLAUDE.md, AGENTS.md, issues/INDEX.md, python/pattern_citation_check.py, .claude/agents/repo-blind-reviewer.md, .claude/skills/plan-review/SKILL.md

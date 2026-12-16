@@ -63,6 +63,8 @@ LIVE_LEGS = (
     "testsets_flash3",
     "testsets_flash_think",
     "testsets_flash_think2",
+    "testsets_subq",       # 2026-12-07, complete 1005 (subq-savant-1.4, direct SubQ API, thinking-on at model default,
+                           # prompt e03e2210e); registered 2026-12-15. No same-model redraw, so it has no floor pair.
 )
 
 # NOTE ON module_boundary_check.ALL_ARM_C_LEGS, which now references this

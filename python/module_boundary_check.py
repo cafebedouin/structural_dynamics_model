@@ -353,6 +353,7 @@ CORPUS_DIRS = {
     "testsets_stealth2": "Same-model REDRAW of testsets_stealth at prompt e03e2210 (redraw + prompt change; 2026-08-22).",
     "testsets_nemotron": "Model-named leg (nvidia/nemotron-3-ultra-550b-a55b:free via OpenRouter, reasoning off; 2026-08-21).",
     "testsets_nemotron_think": "Regime-contrast leg (nvidia/nemotron-3-ultra-550b-a55b:free, reasoning ON/default; 2026-08-22).",
+    "testsets_subq": "Model-named leg (subq-savant-1.4, direct SubQ API, reasoning ON/default; 2026-12-07).",
     # OQ-353 arm corpora (2026-08-24). Story files, byte-identical to their sources except
     # where the arm's own construction says otherwise — data, not engine code. They are
     # gitignored and BUILT (reproducible from the manifests + builders in

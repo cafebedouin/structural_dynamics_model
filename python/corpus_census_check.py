@@ -130,6 +130,7 @@ STAMPED_FILE_COUNTS = {
     "testsets_flash3": 958,     # stamped 2026-08-23 (leg landed 2026-08-22)
     "testsets_flash_think": 988,   # stamped 2026-08-23 (leg landed 2026-08-21)
     "testsets_flash_think2": 992,  # stamped 2026-08-23 (leg landed 2026-08-22)
+    "testsets_subq": 1005,      # stamped 2026-12-15 (leg landed 2026-12-07, complete)
 }
 REMEASURE_GROWTH_FACTOR = 2.0
 
@@ -251,7 +252,9 @@ def repin(cause: str, authorized_by: str, legs=LIVE_LEGS) -> int:
             "series unexplainable, and the stratum can move with no commit to point at."
         )
     existing = json.loads(BASELINE.read_text(encoding="utf-8")) if BASELINE.exists() else {}
-    new_legs = {}
+    # Legs not named keep their existing pin, so registering one leg cannot silently
+    # approve a stratum move on another.
+    new_legs = dict(existing.get("legs", {}))
     for leg in legs:
         census = kind_census(leg)
         new_legs[leg] = {k: len(v) for k, v in sorted(census.items())
@@ -276,7 +279,7 @@ def repin(cause: str, authorized_by: str, legs=LIVE_LEGS) -> int:
         "legs": new_legs,
         "provenance": history,
     }, indent=2) + "\n", encoding="utf-8")
-    print(f"corpus_census_check: re-pinned {len(new_legs)} leg(s) — {new_legs}")
+    print(f"corpus_census_check: re-pinned {len(legs)} leg(s) — {new_legs}")
     return 0
 
 
@@ -383,12 +386,14 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--repin", action="store_true")
     ap.add_argument("--selftest", action="store_true")
+    ap.add_argument("--leg", action="append", choices=LIVE_LEGS,
+                    help="with --repin: re-pin only this leg (repeatable); default all")
     ap.add_argument("--cause", default="")
     ap.add_argument("--authorized-by", dest="authorized_by", default="")
     args = ap.parse_args(argv)
 
     if args.repin:
-        return repin(args.cause, args.authorized_by)
+        return repin(args.cause, args.authorized_by, args.leg or LIVE_LEGS)
 
     if args.selftest:
         ok, notes = selftest()

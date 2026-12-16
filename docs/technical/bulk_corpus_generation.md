@@ -245,6 +245,14 @@ OpenRouter's OpenAI-compatible `/chat/completions`. What a future run needs:
   for a single healthy provider before a run; the `stakeholders` omission seen on Flash also
   appears on nemotron — expect ladder reruns.
 
+## 7d. SubQ (direct API) twin — `subq-savant-1.4` SYNC, streaming, reasoning-inflated (2026-12-07)
+
+Same driver as 7c with `--provider subq --model subq-savant-1.4 --leg-name subq --workers 8` (`SUBQ_API_KEY`; not on OpenRouter).
+Complete at 1005/1005. Requests must STREAM: a non-streaming request sat through two 1200 s timeouts. Reasoning cannot be turned off
+(vendor docs, not tested) and is most of the output: 30.4M output tokens, 25.3M of them reasoning. Per-story mean 31,035 in / 30,307
+out. To register a finished leg, re-pin only that leg: `corpus_census_check.py --repin --leg testsets_<leg> --cause … --authorized-by …`.
+Detail: KNOWN_STATE 2026-12-07.
+
 ## 9. Pending generation-regime changes (operator ruling 2026-08-22)
 
 Fixing generation/evaluation is the task; comparability serves it. `prompt_commit` /
